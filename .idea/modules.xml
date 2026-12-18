@@ -3,6 +3,7 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/.idea/ATM Beyond Infinity.iml" filepath="$PROJECT_DIR$/.idea/ATM Beyond Infinity.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../Modpack ref/.idea/Modpack ref.iml" filepath="$PROJECT_DIR$/../Modpack ref/.idea/Modpack ref.iml" />
     </modules>
   </component>
 </project>
