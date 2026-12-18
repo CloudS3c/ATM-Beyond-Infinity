@@ -17,6 +17,13 @@ StartupEvents.registry('item', event => {
       .fireResistant(true)
       .texture(`beyond_infinity:item/${star.id}`)
   })
+
+  event.create('beyond_infinity:paulius_duhas')
+    .displayName('Paulius Duhas')
+    .rarity('epic')
+    .fireResistant(true)
+    .texture('beyond_infinity:item/paulius_duhas')
+    .tag('c:ingots')
 })
 
 StartupEvents.registry('block', event => {

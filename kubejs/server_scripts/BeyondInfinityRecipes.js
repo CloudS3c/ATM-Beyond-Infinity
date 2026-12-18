@@ -73,12 +73,94 @@ ServerEvents.recipes(event => {
     [
       'beyond_infinity:arcane_star',
       'beyond_infinity:galactic_star',
-      'allthecompressed:atm_star_block_3x',
       'beyond_infinity:eldritch_star',
       'beyond_infinity:infinity_star',
       'beyond_infinity:industrial_star',
     ]
   ).id('beyond_infinity:singularity_star')
+
+  // 5. Galactic Star
+  event.shaped(
+    'beyond_infinity:galactic_star',
+    [
+      ' C ',
+      'BAS',
+      ' R ',
+    ],
+    {
+      C: 'adastraplanets:ancient_ship',
+      B: 'adastraplanets:rose_crystal_block',
+      A: 'allthetweaks:atm_star',
+      S: 'adastraplanets:access_card',
+      R: 'adastraplanets:tier_10_rocket',
+    }
+  ).id('beyond_infinity:galactic_star')
+
+  // 6. Arcane Star
+  event.shaped(
+    'beyond_infinity:arcane_star',
+    [
+      'FHS',
+      'RCL',
+      'NB ',
+    ],
+    {
+      F: 'ars_elemancy:elemancer_focus',
+      H: 'allthearcanistgear:unobtainium_hat',
+      S: 'malum:soul_stained_steel_sword',
+      R: 'allthearcanistgear:unobtainium_robes',
+      C: 'allthearcanistgear:creative_spell_book',
+      L: 'allthearcanistgear:unobtainium_leggings',
+      N: 'malum:necklace_of_the_narrow_edge',
+      B: 'allthearcanistgear:unobtainium_boots',
+    }
+  ).id('beyond_infinity:arcane_star')
+
+  // 7. Eldritch Star
+  event.shaped(
+    'beyond_infinity:eldritch_star',
+    [
+      'LHA',
+      'DEG',
+      'BFP',
+    ],
+    {
+      L: 'evilcraft:creative_blood_drop',
+      H: 'born_in_chaos_v1:lord_pumpkinheads_hat_helmet',
+      A: 'aquamirae:abyssal_upgrade_smithing_template',
+      D: 'gobber2:gobber2_chestplate_dragon',
+      E: 'scguns:advanced_exo_suit_core',
+      G: 'dimdoors:garment_of_reality_chestplate',
+      B: 'draconicevolution:chaotic_bow',
+      F: 'scguns:flayed_god',
+      P: 'oritech:promethium_pickaxe',
+    }
+  ).id('beyond_infinity:eldritch_star')
+
+  // 8. Paulius Duhas
+  event.recipes.modern_industrialization.star_altar(2048, 200)
+    .itemIn('6x chemlib:protactinium_metal_block')
+    .itemIn('7x chemlib:radium_metal_block')
+    .itemIn('6x chemlib:polonium_metal_block')
+    .itemIn('7x chemlib:thallium_metal_block')
+    .itemIn('6x chemlib:tantalum_metal_block')
+    .itemIn('7x chemlib:indium_metal_block')
+    .itemIn('6x chemlib:niobium_metal_block')
+    .itemIn('7x chemlib:barium_metal_block')
+    .itemIn('6x chemlib:titanium_metal_block')
+    .itemOut('beyond_infinity:paulius_duhas')
+    .id('beyond_infinity:paulius_duhas')
+
+  // 9. Infinity Star
+  event.recipes.modern_industrialization.star_altar(2048, 200)
+    .itemIn('evolvedmekanism:qio_drive_black_hole')
+    .itemIn('nuclearcraft:quantum_upgrade')
+    .itemIn('60x nuclearcraft:fuel_xenorium_xen_298')
+    .itemIn('nuclearcraft:fuel_californium_lecf_249')
+    .itemIn('createteleporters:quantum_casing')
+    .itemIn('3x beyond_infinity:paulius_duhas')
+    .itemOut('beyond_infinity:infinity_star')
+    .id('beyond_infinity:infinity_star')
 
   // 5. Disable Totem of Death Recall crafting
   event.remove({ output: 'justdirethings:totem_of_death_recall' })
