@@ -1,0 +1,37 @@
+# Only project metadata and overlay directories belong at the root.
+/*
+!/.gitignore
+!/README.md
+!/mods/
+!/kubejs/
+!/config/
+
+# Allow only reviewed additional JARs by exact filename below.
+/mods/*
+!/mods/.gitkeep
+
+/config/*
+!/config/ftbquests/
+/config/ftbquests/*
+!/config/ftbquests/quests/
+/config/ftbquests/quests/*
+!/config/ftbquests/quests/chapters/
+/config/ftbquests/quests/chapters/*
+!/config/ftbquests/quests/chapters/.gitkeep
+!/config/ftbquests/quests/chapters/beyond_infinity_*.snbt
+
+/kubejs/*
+!/kubejs/startup_scripts/
+!/kubejs/server_scripts/
+!/kubejs/client_scripts/
+!/kubejs/assets/
+!/kubejs/data/
+/kubejs/assets/*
+!/kubejs/assets/beyond_infinity/
+
+# Local files
+*.log
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store
