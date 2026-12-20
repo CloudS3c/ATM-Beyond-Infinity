@@ -8,8 +8,6 @@ const SURGE_MULTIPLIERS = {
   'beyond_infinity:glitched_soul_surge': 100
 }
 
-const SOUL_DURATION_TICKS = 300 // Matches industrialforegoingsouls ConfigSoulSurge.SOUL_TIME
-
 const BuiltInRegistries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
 const ItemStack = Java.loadClass('net.minecraft.world.item.ItemStack')
 const SimulatedHydroponicBedTile = Java.loadClass('com.buuz135.industrial.block.agriculturehusbandry.tile.SimulatedHydroponicBedTile')
@@ -20,7 +18,6 @@ const AugmentWrapper = Java.loadClass('com.hrznstudio.titanium.item.AugmentWrapp
 const IFAttachments = Java.loadClass('com.buuz135.industrial.utils.IFAttachments')
 const ItemHandlerHelper = Java.loadClass('net.neoforged.neoforge.items.ItemHandlerHelper')
 const SoulCapabilities = Java.loadClass('com.buuz135.industrialforegoingsouls.capabilities.SoulCapabilities')
-const SoulAction = Java.loadClass('com.buuz135.industrialforegoingsouls.capabilities.ISoulHandler$Action')
 const SoulPipeBlock = Java.loadClass('com.buuz135.industrialforegoingsouls.block.SoulPipeBlock')
 const SoulSurgeBlock = Java.loadClass('com.buuz135.industrialforegoingsouls.block.SoulSurgeBlock')
 const FacingUtil = Java.loadClass('com.hrznstudio.titanium.util.FacingUtil')
@@ -153,36 +150,12 @@ function updateSurgeVisualState(level, pos, state, active) {
   }
 }
 
-function tryConsumeSoulForSurge(level, pos, entity) {
-  let cap = entity.attachments ? entity.attachments.get('soul') : null
-  if (cap != null && cap.fill(-1, SoulAction.EXECUTE) > 0) {
-    return true
-  }
-  // Fallback if directly touching a Soul Laser Base without pipes
-  for (let i = 0; i < ALL_DIRECTIONS.length; i++) {
-    let dir = ALL_DIRECTIONS[i]
-    let neighborPos = pos.relative(dir)
-    let neighborState = level.getBlockState(neighborPos)
-    if (SURGE_MULTIPLIERS[getBlockId(neighborState)] !== undefined) continue
-    let neighborCap = level.getCapability(SoulCapabilities.BLOCK, neighborPos, dir.getOpposite())
-    if (neighborCap != null && neighborCap.drain(1, SoulAction.EXECUTE) > 0) {
-      return true
-    }
-  }
-  return false
-}
-
 function isSurgeActive(level, pos) {
   let state = level.getBlockState(pos)
   let mult = SURGE_MULTIPLIERS[getBlockId(state)]
   if (!mult) return 0
   if (level.hasNeighborSignal(pos)) return 0
-  let be = level.getBlockEntity(pos)
-  if (be == null || be.data == null) return 0
-  if (be.data.getInt('tickingTime') > 0) return mult
-  let cap = be.attachments ? be.attachments.get('soul') : null
-  if (cap != null && cap.getSoulInTank(0) > 0) return mult
-  return 0
+  return mult
 }
 
 function getBedTotalMultiplier(level, bedPos) {
@@ -273,22 +246,7 @@ Object.keys(SURGE_MULTIPLIERS).forEach(surgeId => {
     let pos = block.pos
     let state = level.getBlockState(pos)
 
-    let hasSignal = level.hasNeighborSignal(pos)
-    let tickingTime = entity.data.getInt('tickingTime')
-    let active = false
-
-    if (!hasSignal) {
-      if (tickingTime <= 0) {
-        if (tryConsumeSoulForSurge(level, pos, entity)) {
-          tickingTime = SOUL_DURATION_TICKS
-        }
-      }
-      if (tickingTime > 0) {
-        tickingTime -= 1
-        active = true
-      }
-      entity.data.putInt('tickingTime', tickingTime)
-    }
+    let active = !level.hasNeighborSignal(pos)
 
     if ((entity.tick % 5) === 0) {
       updateSurgeVisualState(level, pos, state, active)
