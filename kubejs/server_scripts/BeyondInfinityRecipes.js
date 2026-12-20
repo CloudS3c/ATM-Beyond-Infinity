@@ -164,52 +164,8 @@ ServerEvents.recipes(event => {
 
   // 5. Disable Totem of Death Recall crafting
   event.remove({ output: 'justdirethings:totem_of_death_recall' })
-})
 
-// 5. Modern Industrialization Quantum Upgrade (append 5x Singularity Star)
-ServerEvents.generateData('after_mods', event => {
-  event.json(
-    'modern_industrialization:recipe/electric_age/upgrades/quantum',
-    {
-      type: 'modern_industrialization:assembler',
-      eu: 32,
-      duration: 1000,
-      item_inputs: [
-        {
-          item: 'modern_industrialization:highly_advanced_upgrade',
-          amount: 32,
-        },
-        {
-          item: 'modern_industrialization:quantum_circuit',
-          amount: 8,
-        },
-        {
-          item: 'modern_industrialization:singularity',
-          amount: 1,
-        },
-        {
-          item: 'modern_industrialization:quantum_circuit_board',
-          amount: 1,
-        },
-        {
-          item: 'beyond_infinity:singularity_star',
-          amount: 5,
-        },
-      ],
-      fluid_inputs: {
-        fluid: 'modern_industrialization:uu_matter',
-        amount: 50,
-      },
-      item_outputs: [
-        {
-          item: 'modern_industrialization:quantum_upgrade',
-          amount: 1,
-        },
-      ],
-    }
-  )
-
-  // Output Multiplier Soul Surges (for Simulated Hydroponic Bed)
+  // 6. Output Multiplier Soul Surges (for Simulated Hydroponic Bed)
   const surgeRecipes = [
     {
       id: 'verdant_soul_surge',
@@ -267,4 +223,48 @@ ServerEvents.generateData('after_mods', event => {
       })
       .id(`beyond_infinity:assembler/${recipe.id}`)
   })
+})
+
+// 5. Modern Industrialization Quantum Upgrade (append 5x Singularity Star)
+ServerEvents.generateData('after_mods', event => {
+  event.json(
+    'modern_industrialization:recipe/electric_age/upgrades/quantum',
+    {
+      type: 'modern_industrialization:assembler',
+      eu: 32,
+      duration: 1000,
+      item_inputs: [
+        {
+          item: 'modern_industrialization:highly_advanced_upgrade',
+          amount: 32,
+        },
+        {
+          item: 'modern_industrialization:quantum_circuit',
+          amount: 8,
+        },
+        {
+          item: 'modern_industrialization:singularity',
+          amount: 1,
+        },
+        {
+          item: 'modern_industrialization:quantum_circuit_board',
+          amount: 1,
+        },
+        {
+          item: 'beyond_infinity:singularity_star',
+          amount: 5,
+        },
+      ],
+      fluid_inputs: {
+        fluid: 'modern_industrialization:uu_matter',
+        amount: 50,
+      },
+      item_outputs: [
+        {
+          item: 'modern_industrialization:quantum_upgrade',
+          amount: 1,
+        },
+      ],
+    }
+  )
 })

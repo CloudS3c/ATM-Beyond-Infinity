@@ -1,5 +1,9 @@
 // Custom items and blocks for ATM Beyond Infinity
 
+if (!global.biRelicBaselines) {
+  global.biRelicBaselines = {}
+}
+
 const STARS = [
   { id: 'industrial_star', name: 'Industrial Star', light: 0.7 },
   { id: 'arcane_star', name: 'Arcane Star', light: 0.8 },

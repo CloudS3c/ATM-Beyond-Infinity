@@ -275,9 +275,7 @@ NativeEvents.onEvent($EventPriority.HIGHEST, $LivingIncomingDamageEvent, event =
 // 6. Secret server-side Relic & Reliquified Artifact stat nerfs (applies to existing maxed & stacked items on /reload)
 // Since Relics only stores quality roll + points on ItemStacks and computes live stats from RelicTemplate,
 // scaling InitialValue/ThresholdValue/TargetValue here weakens all existing maxed relics without client sync.
-if (!global.biRelicBaselines) {
-  global.biRelicBaselines = {}
-}
+const RELIC_BASELINES = global.biRelicBaselines || {}
 
 const RELIC_STAT_SCALES = {
   'relics:ring_of_the_seven_deadly_sins': {
@@ -363,7 +361,7 @@ NativeEvents.onEvent($ModifyRelicTemplateEvent, event => {
       let targetVal = st.getTargetValue()
 
       let baseKey = `${stack.id}|${abId}.${stId}`
-      let base = global.biRelicBaselines[baseKey]
+      let base = RELIC_BASELINES[baseKey]
       if (!base) {
         base = {
           initMin: initVal.getMinValue(),
@@ -372,7 +370,7 @@ NativeEvents.onEvent($ModifyRelicTemplateEvent, event => {
           threshMax: threshVal.getMaxValue(),
           target: targetVal.getTargetValue(),
         }
-        global.biRelicBaselines[baseKey] = base
+        RELIC_BASELINES[baseKey] = base
       }
 
       initVal.setMinValue(base.initMin * scale)
