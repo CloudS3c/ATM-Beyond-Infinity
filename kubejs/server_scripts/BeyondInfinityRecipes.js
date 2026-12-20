@@ -225,6 +225,11 @@ ServerEvents.recipes(event => {
   })
 })
 
+// 6. Blacklist Paulius Duhas from Modern Industrialization Replicator (UU-Matter duping)
+ServerEvents.tags('item', event => {
+  event.add('modern_industrialization:replicator_blacklist', 'beyond_infinity:paulius_duhas')
+})
+
 // 5. Modern Industrialization Quantum Upgrade (append 5x Singularity Star)
 ServerEvents.generateData('after_mods', event => {
   event.json(
