@@ -272,7 +272,7 @@ Object.keys(SURGE_MULTIPLIERS).forEach(surgeId => {
   BlockEvents.blockEntityTick(surgeId, event => {
     try {
       let level = event.level
-      if (level.isClientSide) return
+      if (level.isClientSide()) return
 
       let block = event.block
       let entity = block.entity
@@ -348,7 +348,7 @@ Object.keys(SURGE_MULTIPLIERS).forEach(surgeId => {
 
   BlockEvents.rightClicked(surgeId, event => {
     let level = event.level
-    if (level.isClientSide) return
+    if (level.isClientSide()) return
     if (String(event.hand) !== 'MAIN_HAND') return
     let player = event.player
     if (!player || !player.isShiftKeyDown() || !event.item.isEmpty()) return
