@@ -25,21 +25,8 @@ const SoulPipeBlock = Java.loadClass('com.buuz135.industrialforegoingsouls.block
 const SoulSurgeBlock = Java.loadClass('com.buuz135.industrialforegoingsouls.block.SoulSurgeBlock')
 const FacingUtil = Java.loadClass('com.hrznstudio.titanium.util.FacingUtil')
 const Sideness = Java.loadClass('com.hrznstudio.titanium.util.FacingUtil$Sideness')
-const JClass = Java.loadClass('java.lang.Class')
-
-const ClsWorkingTile = JClass.forName('com.buuz135.industrial.block.tile.IndustrialWorkingTile')
-const ClsSimBed = JClass.forName('com.buuz135.industrial.block.agriculturehusbandry.tile.SimulatedHydroponicBedTile')
-
-const fWorkingBar = ClsWorkingTile.getDeclaredField('workingBar')
-fWorkingBar.setAccessible(true)
-const fOutput = ClsSimBed.getDeclaredField('output')
-fOutput.setAccessible(true)
-const fSimSlot = ClsSimBed.getDeclaredField('simulation_slot')
-fSimSlot.setAccessible(true)
-const fSeed = ClsSimBed.getDeclaredField('seed')
-fSeed.setAccessible(true)
-const fSimulation = ClsSimBed.getDeclaredField('simulation')
-fSimulation.setAccessible(true)
+const IntArrayReferenceHolderAddon = Java.loadClass('com.hrznstudio.titanium.container.addon.IntArrayReferenceHolderAddon')
+const ProgressBarReferenceHolder = Java.loadClass('com.hrznstudio.titanium.container.referenceholder.ProgressBarReferenceHolder')
 
 const ALL_DIRECTIONS = [
   Direction.NORTH,
@@ -50,7 +37,7 @@ const ALL_DIRECTIONS = [
   Direction.DOWN
 ]
 
-// Tracks progress transitions per Simulated Hydroponic Bed: key -> { lastProgress: number, lastTick: number }
+// Tracks progress transitions per Simulated Hydroponic Bed: key -> { lastProgress: number, lastTick: number, barHolder: ProgressBarReferenceHolder }
 const bedProgressCache = new Map()
 const statePropsCache = new Map()
 
@@ -74,6 +61,38 @@ function getSurgeProps(state) {
   }
   statePropsCache.set(id, props)
   return props
+}
+
+function getBedBarHolder(bed) {
+  let factories = bed.getContainerAddons()
+  for (let i = 0; i < factories.size(); i++) {
+    let addon = factories.get(i).create()
+    if (addon instanceof IntArrayReferenceHolderAddon) {
+      let holders = addon.getIntArrayReferenceHolders()
+      for (let j = 0; j < holders.size(); j++) {
+        let holder = holders.get(j)
+        if (holder instanceof ProgressBarReferenceHolder) {
+          return holder
+        }
+      }
+    }
+  }
+  return null
+}
+
+function getBedInventories(bed) {
+  let invs = { output: null, simulation: null, seed: null }
+  let multiInv = bed.getMultiInventoryComponent()
+  if (multiInv == null) return invs
+  let it = multiInv.getInventoryHandlers().iterator()
+  while (it.hasNext()) {
+    let handler = it.next()
+    let name = String(handler.getName())
+    if (name === 'output') invs.output = handler
+    else if (name === 'simulation') invs.simulation = handler
+    else if (name === 'seed') invs.seed = handler
+  }
+  return invs
 }
 
 function canConnectPipe(level, neighborPos, fromDir) {
@@ -135,8 +154,8 @@ function updateSurgeVisualState(level, pos, state, active) {
 }
 
 function tryConsumeSoulForSurge(level, pos, entity) {
-  let cap = entity.attachments.get('soul')
-  if (cap != null && cap.applyAsInt(-1) > 0) {
+  let cap = entity.attachments ? entity.attachments.get('soul') : null
+  if (cap != null && cap.fill(-1, SoulAction.EXECUTE) > 0) {
     return true
   }
   // Fallback if directly touching a Soul Laser Base without pipes
@@ -185,23 +204,17 @@ function getBedTotalMultiplier(level, bedPos) {
 function insertMultipliedOutputs(level, bed, extraCycles) {
   if (extraCycles <= 0) return
 
-  let simSlot = fSimSlot.get(bed)
-  let seedSlot = fSeed.get(bed)
-  let outputInv = fOutput.get(bed)
-  if (simSlot == null || seedSlot == null || outputInv == null) return
+  let invs = getBedInventories(bed)
+  if (invs.simulation == null || invs.seed == null || invs.output == null) return
 
-  let simStack = simSlot.getStackInSlot(0)
-  let seedStack = seedSlot.getStackInSlot(0)
+  let simStack = invs.simulation.getStackInSlot(0)
+  let seedStack = invs.seed.getStackInSlot(0)
   if (seedStack.isEmpty() || simStack.isEmpty()) return
   if (!(simStack.getItem() instanceof HydroponicSimulationProcessorItem)) return
 
-  let sim = fSimulation.get(bed)
-  if (sim == null) {
-    let tag = simStack.get(IFAttachments.HYDROPONIC_SIMULATION_PROCESSOR.get())
-    if (tag == null) return
-    sim = new SimulationClass(tag)
-    fSimulation.set(bed, sim)
-  }
+  let tag = simStack.get(IFAttachments.HYDROPONIC_SIMULATION_PROCESSOR.get())
+  if (tag == null) return
+  let sim = new SimulationClass(tag)
 
   let crop = sim.getCrop()
   if (crop.isEmpty() || !ItemStack.isSameItem(seedStack, crop)) return
@@ -243,7 +256,7 @@ function insertMultipliedOutputs(level, bed, extraCycles) {
       let give = Math.min(whole, maxPerStack)
       let stackToInsert = baseStack.copy()
       stackToInsert.setCount(give)
-      let leftover = ItemHandlerHelper.insertItem(outputInv, stackToInsert, false)
+      let leftover = ItemHandlerHelper.insertItem(invs.output, stackToInsert, false)
       whole -= give
       if (!leftover.isEmpty()) break
     }
@@ -291,19 +304,23 @@ Object.keys(SURGE_MULTIPLIERS).forEach(surgeId => {
     let targetBE = level.getBlockEntity(targetPos)
     if (!(targetBE instanceof SimulatedHydroponicBedTile)) return
 
-    let bar = fWorkingBar.get(targetBE)
-    if (bar == null) return
-
-    let currProgress = bar.getProgress()
-    let maxProgress = bar.getMaxProgress()
     let gameTime = level.getGameTime()
     let bedKey = `${block.dimension}:${targetPos.asLong()}`
 
     let tracker = bedProgressCache.get(bedKey)
     if (!tracker) {
-      bedProgressCache.set(bedKey, { lastProgress: currProgress, lastTick: gameTime })
+      let barHolder = getBedBarHolder(targetBE)
+      if (barHolder == null) return
+      bedProgressCache.set(bedKey, {
+        lastProgress: barHolder.get(0),
+        lastTick: gameTime,
+        barHolder: barHolder
+      })
       return
     }
+
+    let currProgress = tracker.barHolder.get(0)
+    let maxProgress = tracker.barHolder.get(1)
 
     if (tracker.lastTick !== gameTime) {
       if (tracker.lastProgress > 0 && tracker.lastProgress < maxProgress && currProgress > tracker.lastProgress) {

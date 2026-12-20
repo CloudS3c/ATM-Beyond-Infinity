@@ -27,18 +27,8 @@ StartupEvents.registry('item', event => {
 })
 
 const SoulCapabilities = Java.loadClass('com.buuz135.industrialforegoingsouls.capabilities.SoulCapabilities')
+const ISoulHandler = Java.loadClass('com.buuz135.industrialforegoingsouls.capabilities.ISoulHandler')
 const BooleanProperty = Java.loadClass('net.minecraft.world.level.block.state.properties.BooleanProperty')
-const Proxy = Java.loadClass('java.lang.reflect.Proxy')
-const JArray = Java.loadClass('java.lang.reflect.Array')
-const JClass = Java.loadClass('java.lang.Class')
-const JInteger = Java.loadClass('java.lang.Integer')
-const JBoolean = Java.loadClass('java.lang.Boolean')
-
-const iSoulHandlerClass = JClass.forName('com.buuz135.industrialforegoingsouls.capabilities.ISoulHandler')
-const iIntUnaryOpClass = JClass.forName('java.util.function.IntUnaryOperator')
-const SOUL_HANDLER_INTERFACES = JArray.newInstance(JClass, 2)
-JArray.set(SOUL_HANDLER_INTERFACES, 0, iSoulHandlerClass)
-JArray.set(SOUL_HANDLER_INTERFACES, 1, iIntUnaryOpClass)
 
 const SURGE_PROP_ENABLED = BooleanProperty.create('enabled')
 const SURGE_PROP_TOP = BooleanProperty.create('top')
@@ -57,42 +47,37 @@ const SOUL_SURGES = [
 function createSurgeSoulHandler() {
   let souls = 0
   const maxSouls = 8
-  return Proxy.newProxyInstance(
-    iSoulHandlerClass.getClassLoader(),
-    SOUL_HANDLER_INTERFACES,
-    (proxy, method, args) => {
-      let name = method.getName()
-      if (name === 'getSoulTanks') return JInteger.valueOf(1)
-      if (name === 'getSoulInTank') return JInteger.valueOf(souls)
-      if (name === 'getTankCapacity') return JInteger.valueOf(maxSouls)
-      if (name === 'fill') {
-        let amt = args[0] | 0
-        let act = args[1]
-        if (amt <= 0) return JInteger.valueOf(0)
-        let accepted = Math.min(maxSouls - souls, amt)
-        if (accepted > 0 && act && act.execute()) {
-          souls += accepted
+  return Java.cast(ISoulHandler, {
+    getSoulTanks: function () {
+      return 1
+    },
+    getSoulInTank: function (tank) {
+      return souls
+    },
+    getTankCapacity: function (tank) {
+      return maxSouls
+    },
+    fill: function (amount, action) {
+      let amt = amount | 0
+      // Negative sentinel used internally by server tick to consume 1 buffered soul
+      if (amt < 0) {
+        if (action && action.execute() && souls > 0) {
+          souls -= 1
+          return 1
         }
-        return JInteger.valueOf(accepted)
+        return 0
       }
-      if (name === 'drain') return JInteger.valueOf(0)
-      if (name === 'applyAsInt') {
-        let op = args[0] | 0
-        if (op < 0) {
-          if (souls > 0) {
-            souls -= 1
-            return JInteger.valueOf(1)
-          }
-          return JInteger.valueOf(0)
-        }
-        return JInteger.valueOf(souls)
+      if (amt === 0) return 0
+      let accepted = Math.min(maxSouls - souls, amt)
+      if (accepted > 0 && action && action.execute()) {
+        souls += accepted
       }
-      if (name === 'toString') return 'BeyondInfinitySoulHandler(' + souls + '/' + maxSouls + ')'
-      if (name === 'hashCode') return JInteger.valueOf(0)
-      if (name === 'equals') return JBoolean.valueOf(proxy === args[0])
-      return null
+      return accepted
+    },
+    drain: function (amount, action) {
+      return 0
     }
-  )
+  })
 }
 
 StartupEvents.registry('block', event => {
