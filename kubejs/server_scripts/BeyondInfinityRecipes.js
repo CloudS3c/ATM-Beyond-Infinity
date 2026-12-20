@@ -208,4 +208,63 @@ ServerEvents.generateData('after_mods', event => {
       ],
     }
   )
+
+  // Output Multiplier Soul Surges (for Simulated Hydroponic Bed)
+  const surgeRecipes = [
+    {
+      id: 'verdant_soul_surge',
+      eu: 8,
+      duration: 200,
+      inputs: [
+        { item: 'industrialforegoingsouls:soul_surge', amount: 15 },
+        { item: 'minecraft:green_dye', amount: 1 },
+      ],
+    },
+    {
+      id: 'crimson_soul_surge',
+      eu: 16,
+      duration: 200,
+      inputs: [
+        { item: 'industrialforegoingsouls:soul_surge', amount: 30 },
+        { item: 'minecraft:red_dye', amount: 1 },
+      ],
+    },
+    {
+      id: 'umbral_soul_surge',
+      eu: 32,
+      duration: 200,
+      inputs: [
+        { item: 'industrialforegoingsouls:soul_surge', amount: 50 },
+        { item: 'minecraft:black_dye', amount: 1 },
+      ],
+    },
+    {
+      id: 'glitched_soul_surge',
+      eu: 64,
+      duration: 300,
+      inputs: [
+        { item: 'industrialforegoingsouls:soul_surge', amount: 64 },
+        { item: 'industrialforegoingsouls:soul_surge', amount: 36 },
+        { item: 'minecraft:cyan_dye', amount: 1 },
+        { item: 'minecraft:black_dye', amount: 1 },
+      ],
+    },
+  ]
+
+  surgeRecipes.forEach(recipe => {
+    event
+      .custom({
+        type: 'modern_industrialization:assembler',
+        eu: recipe.eu,
+        duration: recipe.duration,
+        item_inputs: recipe.inputs,
+        item_outputs: [
+          {
+            item: `beyond_infinity:${recipe.id}`,
+            amount: 1,
+          },
+        ],
+      })
+      .id(`beyond_infinity:assembler/${recipe.id}`)
+  })
 })

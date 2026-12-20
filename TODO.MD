@@ -27,6 +27,16 @@ The layout is provisional and may change during progression planning.
 | Sculk | Double Compressed Crafting Table | Sculk |
 | 20 × ATM Star Block | Sculk Catalyst | 20 × ATM Star Block |
 
+### Exclude Re-Avaritia Components from Other Mods (Mystical & Productive Bees)
+
+Goal: ensure Re-Avaritia materials (`avaritia:*` — e.g. Neutronium, Crystal Matrix, Infinity) must be crafted through Re-Avaritia progression and cannot be farmed via Mystical Agriculture/Agradditions, Productive Bees, or cross-mod compat.
+
+- [ ] Disable/remove **Neutronium Essence** & crop progression (`mysticalagradditions:neutronium` crop / `mysticalagriculture:neutronium_essence`):
+  - Disable `mysticalagradditions:neutronium` crop (and remove `mysticalagradditions:essence/neutron_nugget`, `mysticalagradditions:essence/neutronium_nugget`, `mysticalagradditions:neutronium_crux`, `mysticalagriculture:seed/*/neutronium`, and `botanypots:mysticalagriculture/crop/neutronium_seeds`).
+  - Check `kubejs/server_scripts/mods/MysticalAgriculture/cropInfo.json` (`"neutronium"` entry) and `config/mysticalagriculture*` / `mysticalcustomization` configs.
+- [ ] Audit Productive Bees (`productivebees`), Mystical Agriculture/Agradditions, and any other resource-generation compat in JEI/EMI for all `avaritia:*` items (`neutron_*`, `crystal_matrix*`, `diamond_lattice`, `infinity_*`) and block/remove any recipes or bee outputs producing them.
+- [ ] Check ProjectE EMC mappings / transmutation (`avaritia` ProjectE compat was seen in the mod JAR) so Re-Avaritia components cannot be duplicated via EMC if ProjectE is active.
+
 ## Relics & Curios — Balance Plan
 
 Goal: prevent overpowered Relic + Reliquified Artifacts combinations without breaking non-relic Curios integrations.
@@ -137,8 +147,9 @@ Goal: prevent `wyvern_chestpiece`, `draconic_chestpiece`, and `chaotic_chestpiec
   - `energyCapacity` (`500000`), `energyUsage` (`2048` RF/hit), `chargeSpeed` (`50000`), `lightningCostMultiplier` (`8`).
 - [ ] Since `oritech-startup.toml` doesn't expose raw attack damage or smash multiplier for `oritech:electric_mace`, balance its damage via KubeJS (`EntityEvents.beforeHurt` / item attribute modification / recipe gating) and copy finalized `config/oritech-startup.toml` to repo `config/` if changed.
 
-### Player Damage Scaling (`~1400` dmg/swing Mythic Unobtainium Sword)
+### Player Damage Scaling (`~1400` dmg/swing Mythic Unobtainium Sword) & Global Boss Scaling
 
-- [ ] Enforce `I:"Forced Level Cap"` in `config/apotheosis/enchantments.cfg` for overleveled enchants (observed at `tombstone:ruthless_strike XIII`, `tombstone:sanctified XIII`, `tombstone:incurable_wounds XIII`, `tombstone:magic_siphon XIII`, `minecraft:sharpness VIII`, `minecraft:smite X`, `reliquary:severing IX`), and review `tombstone-server.toml` enchanting table toggles.
-- [ ] Set `S:"Negative Armor Factor"=0.0` in `config/apotheosis/apothic_attributes.cfg` so excess Armor Pierce stops amplifying damage past `0` armor.
+- [x] Implemented tiered global boss HP scaling, `% maxHealth` anti-one-tap damage caps across all boss mods, and player-armor-scaled boss damage + MekaSuit/Draconic/Quantum/Infinity bleed-through in `kubejs/server_scripts/BeyondInfinityBalance.js` (review & tune multipliers in-game via `/reload`).
+- [ ] Enforce `I:"Forced Level Cap"` in `config/apotheosis/enchantments.cfg` for overleveled enchants (only if needed alongside boss scaling; observed at `tombstone:ruthless_strike XIII`, `tombstone:sanctified XIII`, `tombstone:incurable_wounds XIII`, `tombstone:magic_siphon XIII`, `minecraft:sharpness VIII`, `minecraft:smite X`, `reliquary:severing IX`), and review `tombstone-server.toml` enchanting table toggles.
+- [ ] Set `S:"Negative Armor Factor"=0.0` in `config/apotheosis/apothic_attributes.cfg` so excess Armor Pierce stops amplifying damage past `0` armor without limiting enchant levels.
 - [ ] Consider expanding `BeyondInfinityBalance.js` (`EntityEvents.beforeHurt`) with a soft diminishing-returns curve above a base damage threshold (beyond the existing Cataclysm boss cap).

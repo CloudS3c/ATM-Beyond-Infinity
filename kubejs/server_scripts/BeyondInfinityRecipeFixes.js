@@ -212,4 +212,20 @@ KubeJSTweaks.beforeRecipes(event => {
       json.addProperty('required_advancement', 'spectrum:lategame/collect_pure_resource')
     })
   })
+
+  // 11. Nerf Productive Bees Gobber hive output to 1% chance (applies on /reload without restarting)
+  event.getEntry(/^productivebees:bee_produce\/gobber\//).forEach(entry => {
+    biUnwrapTargets(entry.json()).forEach(json => {
+      if (json.has('results') && json.get('results').isJsonArray()) {
+        let res = json.getAsJsonArray('results')
+        for (let i = 0; i < res.size(); i++) {
+          let row = res.get(i).getAsJsonObject()
+          let itemStr = row.has('item') ? String(row.get('item').toString()) : ''
+          if (itemStr.indexOf('configurable_honeycomb') !== -1) {
+            row.addProperty('chance', 0.01)
+          }
+        }
+      }
+    })
+  })
 })
