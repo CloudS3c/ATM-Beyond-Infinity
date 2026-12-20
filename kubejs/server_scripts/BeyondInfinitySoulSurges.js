@@ -114,7 +114,7 @@ function canConnectPipe(level, neighborPos, fromDir) {
   return level.getCapability(SoulCapabilities.BLOCK, neighborPos, fromDir) != null
 }
 
-function updateSurgeVisualState(level, pos, state, active) {
+function updateSurgeVisualState(block, level, pos, state, active) {
   try {
     let props = getSurgeProps(state)
     let facing = state.getValue(props.facing)
@@ -154,14 +154,15 @@ function updateSurgeVisualState(level, pos, state, active) {
       toBool(state.getValue(props.east)) !== nextEast ||
       toBool(state.getValue(props.west)) !== nextWest
     ) {
-      let nextState = state
-        .setValue(props.enabled, Boolean(active))
-        .setValue(props.top, nextTop)
-        .setValue(props.up, nextUp)
-        .setValue(props.down, nextDown)
-        .setValue(props.east, nextEast)
-        .setValue(props.west, nextWest)
-      level.setBlock(pos, nextState, 3)
+      block.set(state.getBlock(), {
+        facing: String(facing.getName()),
+        enabled: Boolean(active),
+        top: nextTop,
+        up: nextUp,
+        down: nextDown,
+        east: nextEast,
+        west: nextWest
+      })
     }
   } catch (err) {
     logOnce(loggedErrors, `visual:${pos.asLong()}`, `[BeyondInfinitySoulSurges] visual state error: ${err}`, true)
@@ -281,7 +282,7 @@ Object.keys(SURGE_MULTIPLIERS).forEach(surgeId => {
       let active = !level.hasNeighborSignal(pos)
 
       if ((entity.tick % 5) === 0) {
-        updateSurgeVisualState(level, pos, state, active)
+        updateSurgeVisualState(block, level, pos, state, active)
       }
 
       if (!active) return
@@ -302,7 +303,7 @@ Object.keys(SURGE_MULTIPLIERS).forEach(surgeId => {
         return
       }
 
-      let gameTime = level.getGameTime()
+      let gameTime = Number(level.getTime())
       let bedKey = `${block.dimension}:${targetPos.asLong()}`
 
       let tracker = bedProgressCache.get(bedKey)
