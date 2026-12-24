@@ -1,0 +1,47 @@
+{
+	quest.08A4B538CAB8C8E5.quest_desc: ["Read the &aNuclear Radiation Guide&r and suit up in &eHazmat&r protection before building NuclearCraft's &7Alloy Smelter&r, &bChemical Reactor&r, and &6Decay Hastener&r."]
+	quest.08A4B538CAB8C8E5.quest_subtitle: "Radiation & Isotope Processing"
+	quest.08A4B538CAB8C8E5.title: "&eNuclear Safety & Machinery"
+	quest.0CD81EE638A662F5.quest_desc: ["Build &bLinear&r and &dRing Accelerators&r to synthesize &eXenorium-298 Fuel&r and the &5Quantum Upgrade&r."]
+	quest.0CD81EE638A662F5.quest_subtitle: "Accelerator Fuel Synthesis"
+	quest.0CD81EE638A662F5.title: "&bParticle Accelerators & Xenorium"
+	quest.174AAE8757D6A48D.quest_desc: ["Venture into the &2Nuclear Wasteland&r and hunt the mutated &cFeral Ghoul Boss&r for &dChaotic Heart Remnants&r."]
+	quest.174AAE8757D6A48D.quest_subtitle: "Drops Chaotic Heart Remnant"
+	quest.174AAE8757D6A48D.title: "&cNuclear Wasteland & Ghoul Boss"
+	quest.258756DAC7917308.quest_desc: ["Upgrade Mekanism Fusion using &cBetter Fusion Reactor&r and scale clean solar output to &eBig Singular Solar Generators&r."]
+	quest.258756DAC7917308.quest_subtitle: "Endgame Mekanism Power"
+	quest.258756DAC7917308.title: "&6BFR Fusion & Singular Solar"
+	quest.26770DC1C80CF1B0.quest_desc: ["Channel your &6Paulius Duhas&r, &bParticle Accelerators&r, &aNaquadah & Spectrum&r, &5Exoversal&r, &cBFR Fusion&r, and &bMeka-Tana&r into &aChapter 5&r's &eIndustrial Star&r and &fInfinity Star&r!"]
+	quest.26770DC1C80CF1B0.quest_subtitle: "Into Chapter 5 Stars"
+	quest.26770DC1C80CF1B0.title: "&eTarget: Industrial & Infinity Stars"
+	quest.2F1CC7FF411597CA.quest_desc: ["This chapter tracks the heavy scientific endgame of ATM Beyond Infinity: &aAlchemistry & Chemlib&r, &2NuclearCraft & Radiation&r, &eEvolved Mekanism&r, &dMekanism Extras&r, &cBetter Fusion Reactor&r, &6Advanced Solar&r, and &bMekaWeapons&r."]
+	quest.2F1CC7FF411597CA.quest_subtitle: "Path to Industrial & Infinity Stars"
+	quest.2F1CC7FF411597CA.title: "&bAtomic, Chemical & Hyper-Mek"
+	quest.3BF881BDD952AD08.quest_desc: ["Mine &aNaquadah Ore&r, process &aRadiance -> Thermonuclear -> Shining -> Spectrum Alloys&r, and construct the &2Naquadah Reactor&r and &dInfinite Induction Provider&r."]
+	quest.3BF881BDD952AD08.quest_subtitle: "Naquadah Power & Spectrum Alloys"
+	quest.3BF881BDD952AD08.title: "&aMekanism Extras & Naquadah"
+	quest.44C2AEA19287E05F.quest_desc: ["Forge the &dMultiversal Control Circuit&r, &eMultiversal Induction Provider&r, &5Black Hole QIO Drive&r, and &bMultiversal Lunar Generator&r."]
+	quest.44C2AEA19287E05F.quest_subtitle: "Peak Mekanism Storage & Power"
+	quest.44C2AEA19287E05F.title: "&5Black Hole QIO & Lunar Gen"
+	quest.48BFCA40FD1B9BAC.quest_desc: ["Assemble a &2Fission Reactor&r to breed &eCalifornium-249&r and scale into a &cNuclearCraft Fusion Reactor&r."]
+	quest.48BFCA40FD1B9BAC.quest_subtitle: "Californium Breeding"
+	quest.48BFCA40FD1B9BAC.title: "&2Fission & Tokamak Fusion"
+	quest.4A372EC9D9074233.quest_desc: ["Craft the modular &bMeka-Tana&r, &bMeka-Bow&r, and &bMeka-Gun&r. Note: MekaWeapons & MekaSuit absorption are rebalanced in ATM Beyond Infinity so bosses remain threatening."]
+	quest.4A372EC9D9074233.quest_subtitle: "Modular Mekanism Armaments"
+	quest.4A372EC9D9074233.title: "&bMekaWeapons Arsenal"
+	quest.5410FFE1FB52065D.quest_desc: ["Break down items into raw elements with the &aDissolver&r and rebuild rare isotopes with the &bCombiner&r, &eAtomizer&r, &6Compactor&r, and &3Liquifier&r."]
+	quest.5410FFE1FB52065D.quest_subtitle: "Molecular Deconstruction"
+	quest.5410FFE1FB52065D.title: "&aAlchemistry Apparatus"
+	quest.60F4D241A4414A2C.quest_desc: ["Construct Alchemistry's &eFission&r and &dFusion&r Chambers to synthesize heavier elements up the periodic table."]
+	quest.60F4D241A4414A2C.quest_subtitle: "Heavy Element Transmutation"
+	quest.60F4D241A4414A2C.title: "&dChemical Fission & Fusion"
+	quest.6A7C428FFF194B76.quest_desc: ["Synthesize massive blocks of &6Protactinium, Radium, Polonium, Thallium, Tantalum, Indium, Niobium, Barium, and Titanium&r for &6Paulius Duhas&r."]
+	quest.6A7C428FFF194B76.quest_subtitle: "Required for Paulius Duhas"
+	quest.6A7C428FFF194B76.title: "&eNine Rare Element Blocks"
+	quest.738C145D10D7DB69.quest_desc: ["Feed all nine rare-metal element batches into the &5Runic Star Altar&r to forge &6Paulius Duhas&r.\\n\\nNote: UU-Matter replication is strictly disabled for this alloy."]
+	quest.738C145D10D7DB69.quest_subtitle: "Chemlib Endgame Alloy"
+	quest.738C145D10D7DB69.title: "&6Paulius Duhas Alloy"
+	quest.7B230D7705E3ED16.quest_desc: ["Build the &eAlloyer&r and &bChemixer&r to climb past Atomic into &cHypercharged&r, &dSubatomic&r, &5Singular&r, &bExoversal&r, and &6Plaslitherite&r tiers, plus &bAPT&r chambers."]
+	quest.7B230D7705E3ED16.quest_subtitle: "Beyond Ultimate Mekanism"
+	quest.7B230D7705E3ED16.title: "&eEvolved Mekanism Tiers"
+}

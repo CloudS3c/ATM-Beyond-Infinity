@@ -1,0 +1,38 @@
+{
+	quest.01401D8D83D03E49.quest_desc: ["Claim the &dRose Crystal Block&r, &eAccess Card&r, and &bAncient Ship&r to complete &dAd Astra: Planets&r and unlock the &bGalactic Star&r."]
+	quest.01401D8D83D03E49.quest_subtitle: "Feeds Galactic Star"
+	quest.01401D8D83D03E49.title: "&dAncient Ship & Access Card"
+	quest.067CC316FDF80E73.quest_desc: ["Build &7Neutron Collectors&r (upgradeable to Dense/Densest) and &8Neutron Compressors&r to compress resources into &5Eternal Singularities&r and &dInfinity Catalysts&r."]
+	quest.067CC316FDF80E73.quest_subtitle: "No Bees, No Seeds - Pure Collectors"
+	quest.067CC316FDF80E73.title: "&7Neutronium & Singularities"
+	quest.26FC46EF1B819374.quest_desc: ["Compress &64x Condensed Star Cores&r (20 ATM Star Blocks each) to build the &3Sculk Crafting Table&r and enter &5Re-Avaritia&r.\\n\\nCrystal Matrix, Neutronium, and Infinity cannot be bypassed through Mystical Agriculture or Productive Bees."]
+	quest.26FC46EF1B819374.quest_subtitle: "80 ATM Star Blocks Total"
+	quest.26FC46EF1B819374.title: "&3Sculk Table (80x ATM Star Blocks)"
+	quest.3659951770C3FD64.quest_desc: ["Touch down on the outer planets (&9Jupiter&r, &eSaturn&r, &bUranus&r) to mine &3Abyssium&r, &9Azurane&r, and exotic space ores."]
+	quest.3659951770C3FD64.quest_subtitle: "Outer Solar System Mining"
+	quest.3659951770C3FD64.title: "&9Gas Giants & Outer Moons"
+	quest.384F24E7317F7030.quest_desc: ["Set up a &6Gun Bench&r, &7Macerator&r, and &8Stamping Press&r; process &7Anthralite&r and &bDiamond Steel&r to craft the &cAdvanced ExoSuit Core&r and &4Flayed God&r."]
+	quest.384F24E7317F7030.quest_subtitle: "Feeds Eldritch Star"
+	quest.384F24E7317F7030.title: "&6Scorched Guns Arsenal"
+	quest.4CFA0E13471BA4C0.quest_desc: ["Upgrade to the &bAdvanced NASA Workbench&r to build Tier 5, 6, and 7 rockets and push outward toward Jupiter, Saturn, Uranus, and their icy moons."]
+	quest.4CFA0E13471BA4C0.quest_subtitle: "Beyond Glacio"
+	quest.4CFA0E13471BA4C0.title: "&bAdvanced Rocketry (Tier 5-7)"
+	quest.4F4B451B7FF6614A.quest_desc: ["Mine Overworld, Nether, and End Gobber ores, craft the &6Dragon Star&r and &5Dragon Chestplate&r, and unlock dimensional utilities like the &dRing of the Void&r."]
+	quest.4F4B451B7FF6614A.quest_subtitle: "Feeds Pantheon Totem & Eldritch Star"
+	quest.4F4B451B7FF6614A.title: "&2Gobber & Dragon Tier"
+	quest.5642FD3273121496.quest_desc: ["Combine &7Neutron Ingots&r with &cCordium&r, &aNaquadah&r, &ePlaslitherite&r, &2Californium-249&r, and Boss Remnants to forge &bAstral Neutronium Ingots&r - bridging &bGalactic&r, &dSingularity&r, &fInfinity&r, and &dOmniversal&r Stars!"]
+	quest.5642FD3273121496.quest_subtitle: "Into Chapter 5 Stars"
+	quest.5642FD3273121496.title: "&bAstral Neutronium & Stars"
+	quest.5BF594A9AA1E01BB.quest_desc: ["Construct the &dStellar NASA Workbench&r, build the &5Tier 10 Rocket&r, reach &3Neptune&r, &5Pluto&r, and &dEris&r, and smelt &cCordium Ingots&r."]
+	quest.5BF594A9AA1E01BB.quest_subtitle: "Deep Kuipers & Cordium"
+	quest.5BF594A9AA1E01BB.title: "&dStellar Rockets (Tier 8-10)"
+	quest.65FD5ACCC7FA7963.quest_desc: ["Synthesize &bCrystal Matrix Ingots&r inside your Sculk Table, climb through the &4Nether&r and &5End&r Crafting Tables, and unlock the 9x9 &dExtreme Crafting Table&r."]
+	quest.65FD5ACCC7FA7963.quest_subtitle: "Re-Avaritia Tier I-IV"
+	quest.65FD5ACCC7FA7963.title: "&5Crystal Matrix & Extreme Table"
+	quest.725F36E28309E652.quest_desc: ["Forge &fInfinity Ingots&r and build the &dExtreme Smithing Table&r. Note: &fSword of the Cosmos&r and other bypass weapons remain strictly capped by Beyond Infinity boss protections!"]
+	quest.725F36E28309E652.quest_subtitle: "Feeds Infinity Star & Astral Neutronium"
+	quest.725F36E28309E652.title: "&fInfinity Ingot & Extreme Gear"
+	quest.7475881E8D156856.quest_desc: ["Beyond the Moon, Mars, Venus, and Glacio lie &b22 outer worlds and moons&r (&dAd Astra: Planets&r), along with &2Gobber&r, &6Scorched Guns&r, and the &5Re-Avaritia&r singularity endgame."]
+	quest.7475881E8D156856.quest_subtitle: "Path to Galactic, Singularity & Infinity Stars"
+	quest.7475881E8D156856.title: "&dCosmic Space & Re-Avaritia"
+}

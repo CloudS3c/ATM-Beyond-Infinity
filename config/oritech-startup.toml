@@ -159,14 +159,14 @@ energyCapacity = 500000
 #RF consumed per hit
 # Default: 2048
 # Range: > 0
-energyUsage = 2048
+energyUsage = 10240
 # Default: 50000
 # Range: > 0
 chargeSpeed = 50000
 #Lightning attack RF usage multiplier
 # Default: 8
 # Range: > 0
-lightningCostMultiplier = 8
+lightningCostMultiplier = 24
 
 [portableLaserConfig]
 # Default: 5000000
@@ -175,11 +175,11 @@ energyCapacity = 5000000
 #RF consumed per tick while firing
 # Default: 4096
 # Range: > 0
-energyPerTick = 4096
+energyPerTick = 6144
 #RF consumed per explosion
 # Default: 100000
 # Range: > 0
-energyPerBoom = 100000
+energyPerBoom = 150000
 #Block breaking speed multiplier
 # Default: 0.125
 # Range: 0.0 ~ 100.0
@@ -187,8 +187,8 @@ blockBreakSpeed = 0.125
 #Base damage to entities
 # Default: 4
 # Range: > 0
-damageBase = 4
+damageBase = 3
 #Explosion power
 # Default: 6
 # Range: > 0
-explosionStrength = 6
+explosionStrength = 3

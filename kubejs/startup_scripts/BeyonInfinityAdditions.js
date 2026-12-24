@@ -11,6 +11,15 @@ const STARS = [
   { id: 'eldritch_star', name: 'Eldritch Star', light: 0.5 },
   { id: 'singularity_star', name: 'Singularity Star', light: 0.4 },
   { id: 'infinity_star', name: 'Infinity Star', light: 1.0 },
+  { id: 'omniversal_star', name: 'Omniversal Star', light: 1.0 },
+]
+
+const BOSS_REMNANT_ITEMS = [
+  { id: 'withered_sovereign_core', name: 'Withered Sovereign Core', rarity: 'epic' },
+  { id: 'twilight_crown_shard', name: 'Twilight Crown Shard', rarity: 'rare' },
+  { id: 'cataclysmic_ember', name: 'Cataclysmic Ember', rarity: 'epic' },
+  { id: 'celestial_aegis_shard', name: 'Celestial Aegis Shard', rarity: 'rare' },
+  { id: 'chaos_heart_remnant', name: 'Chaotic Heart Remnant', rarity: 'epic' },
 ]
 
 StartupEvents.registry('item', event => {
@@ -21,6 +30,40 @@ StartupEvents.registry('item', event => {
       .fireResistant(true)
       .texture(`beyond_infinity:item/${star.id}`)
   })
+
+  BOSS_REMNANT_ITEMS.forEach(item => {
+    event.create(`beyond_infinity:${item.id}`)
+      .displayName(item.name)
+      .rarity(item.rarity)
+      .fireResistant(true)
+      .texture(`beyond_infinity:item/${item.id}`)
+  })
+
+  event.create('beyond_infinity:sovereign_boss_totem')
+    .displayName('Totem of the Awakened Pantheon')
+    .rarity('epic')
+    .fireResistant(true)
+    .texture('beyond_infinity:item/sovereign_boss_totem')
+
+  event.create('beyond_infinity:condensed_star_core')
+    .displayName('Condensed Star Core')
+    .rarity('epic')
+    .fireResistant(true)
+    .texture('beyond_infinity:item/condensed_star_core')
+
+  event.create('beyond_infinity:astral_neutron_ingot')
+    .displayName('Astral Neutronium Ingot')
+    .rarity('epic')
+    .fireResistant(true)
+    .texture('beyond_infinity:item/astral_neutron_ingot')
+    .tag('c:ingots')
+
+  event.create('beyond_infinity:eldritch_void_ingot')
+    .displayName('Eldritch Voidsteel Ingot')
+    .rarity('epic')
+    .fireResistant(true)
+    .texture('beyond_infinity:item/eldritch_void_ingot')
+    .tag('c:ingots')
 
   event.create('beyond_infinity:paulius_duhas')
     .displayName('Paulius Duhas')

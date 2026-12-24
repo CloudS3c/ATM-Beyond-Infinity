@@ -1,0 +1,41 @@
+{
+	quest.07BF3C05E8479F42.quest_desc: ["Prospect underground infinite veins with the &eVein Finder&r, then deploy the &6Drilling Machine&r and &3Fluid Well Extractor&r."]
+	quest.07BF3C05E8479F42.quest_subtitle: "Create: Ore Excavation"
+	quest.07BF3C05E8479F42.title: "&eOre & Fluid Excavation"
+	quest.0B4D6751893C4452.quest_desc: ["Melt &7Cast Iron&r, &6Bronze&r, and &4Nethersteel&r beneath a &8Basin Foundry Lid&r, and machine siege artillery barrels with a &7Cannon Builder&r."]
+	quest.0B4D6751893C4452.quest_subtitle: "Create Big Cannons"
+	quest.0B4D6751893C4452.title: "&7Big Cannons & Foundry"
+	quest.0D2D2A17695291DC.quest_desc: ["Harness &6Adjustable Burners&r and &dLevitite&r alongside the &bPhysics Assembler&r, &eNavigation Table&r, and &7Gyroscopic Mechanisms&r to build true airships."]
+	quest.0D2D2A17695291DC.quest_subtitle: "Create: Aeronautics"
+	quest.0D2D2A17695291DC.title: "&bAeronautics & Simulated Physics"
+	quest.10B8DBC52D5C701A.quest_desc: ["Smelt &bPlatinum Ingots&r, assemble &eVector Cores&r, and mount &6Thrusters&r and &bIon Thrusters&r for high-impulse flight."]
+	quest.10B8DBC52D5C701A.quest_subtitle: "Vector Thrusters -> Galactic Star"
+	quest.10B8DBC52D5C701A.title: "&3Create: Propulsion"
+	quest.10BBB00BB615824D.quest_desc: ["Pump crude oil with a &6Pumpjack Bearing&r, refine it in a &eDistillation Tower&r, and burn fuels in &cHuge Diesel Engines&r for massive rotational SU."]
+	quest.10BBB00BB615824D.quest_subtitle: "Create: Diesel Generators"
+	quest.10BBB00BB615824D.title: "&6Crude Oil & Distillation"
+	quest.19412FFD99AC9C19.quest_desc: ["With &cHuge Diesel&r, &eHigh-Voltage Capacitors&r, &fOptical Sources&r, &5Chorium&r, &bVector Cores&r, and &dQuantum Mechanisms&r mastered, return to &aChapter 5&r to forge the &dSingularity Star&r, &bGalactic Star&r, and &fInfinity Star&r!"]
+	quest.19412FFD99AC9C19.quest_subtitle: "Into Chapter 5 Stars"
+	quest.19412FFD99AC9C19.title: "&dKinetic Singularity Bridge"
+	quest.1BBFD704501EF614.quest_desc: ["Unlock extended casings, industrial presses, &5Chorium Ingots&r, and &dCreative Casing&r milestones."]
+	quest.1BBFD704501EF614.quest_subtitle: "Extended Brass & Chorium"
+	quest.1BBFD704501EF614.title: "&dCreate Encased & Chorium"
+	quest.1E1A78277A87D9E4.quest_desc: ["Synthesize &dQuantum Mechanisms&r and &5Quantum Casings&r for custom portals, item/entity teleporters, and &bPocket Dimension Remotes&r."]
+	quest.1E1A78277A87D9E4.quest_subtitle: "Feeds Singularity & Infinity Stars"
+	quest.1E1A78277A87D9E4.title: "&dCreate: Teleporters & Pocket"
+	quest.52FDDE8FBDAEF05F.quest_desc: ["Convert rotation to electricity with &6Generator Coils&r and &eNetherite Magnets&r, charge materials using the &bEnergiser&r, and scale up to Thorium reactors."]
+	quest.52FDDE8FBDAEF05F.quest_subtitle: "Magnets, Coils & Reactors"
+	quest.52FDDE8FBDAEF05F.title: "&cCreate: New Age"
+	quest.5E4839A984188EB6.quest_desc: ["Build high-voltage grids with &eAlternator Rotors&r, &6Transformers&r, &cHigh-Voltage Capacitors&r, and catenary transmission lines."]
+	quest.5E4839A984188EB6.quest_subtitle: "High-Voltage Power Grids"
+	quest.5E4839A984188EB6.title: "&eElectro Energetics"
+	quest.6F007180DE509653.quest_desc: ["Suit up with &6Brass Jetpacks&r, &eGrapplin Whisk&r, and &aHeap of Experience&r, and assemble a loyal &9Mechanical Wolf&r upgraded with a &bQuantum Drive&r."]
+	quest.6F007180DE509653.quest_subtitle: "Gear, Mobility & Robotic Companion"
+	quest.6F007180DE509653.title: "&bStuff 'N Additions & Companion"
+	quest.71A5AE17604B2528.quest_desc: ["ATM Beyond Infinity adds a full suite of mechanical, electrical, ballistic, optical, aeronautical, and quantum &6Create&r addons.\\n\\nProgress along the three branches below toward &dSingularity&r & &bGalactic&r endgame."]
+	quest.71A5AE17604B2528.quest_subtitle: "Create Addons Mastery"
+	quest.71A5AE17604B2528.title: "&6Kinetic Beyond: Create Expansion"
+	quest.7996AFFB192B650C.quest_desc: ["Project coherent light through &fOptical Sources&r, focus beams with the &bBeam Focuser&r, and capture optical energy at &eOptical Receptors&r."]
+	quest.7996AFFB192B650C.quest_subtitle: "Precision Light Transmission"
+	quest.7996AFFB192B650C.title: "&fCreate: Optical"
+}

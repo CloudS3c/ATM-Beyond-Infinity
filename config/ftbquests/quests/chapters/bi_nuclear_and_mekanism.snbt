@@ -1,0 +1,467 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "bi_nuclear_and_mekanism"
+	group: "0EC57C62B6D18185"
+	icon: {
+		id: "evolvedmekanism:alloy_exoversal"
+	}
+	id: "33719C1E06BC8CAA"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2F1CC7FF411597CA"
+			rewards: [
+				{
+					id: "3A1DE0C9B0BB1FF5"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3F926D1C83B8AAFA"
+					item: { count: 1, id: "chemlib:periodic_table" }
+					type: "item"
+				}
+			]
+			x: -8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2F1CC7FF411597CA"]
+			id: "5410FFE1FB52065D"
+			rewards: [
+				{
+					id: "42D63800C4E43BB6"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "265349D75E15E898"
+					item: { count: 1, id: "alchemistry:dissolver" }
+					type: "item"
+				}
+				{
+					id: "7EBD999041D39452"
+					item: { count: 1, id: "alchemistry:combiner" }
+					type: "item"
+				}
+				{
+					id: "233B705307B48828"
+					item: { count: 1, id: "alchemistry:compactor" }
+					type: "item"
+				}
+			]
+			x: -5.25d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5410FFE1FB52065D"]
+			id: "60F4D241A4414A2C"
+			rewards: [
+				{
+					id: "3893D6A51904342D"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3ABD520452A22F86"
+					item: { count: 1, id: "alchemistry:fission_chamber_controller" }
+					type: "item"
+				}
+				{
+					id: "0CBCB3D7B111AA34"
+					item: { count: 1, id: "alchemistry:fusion_chamber_controller" }
+					type: "item"
+				}
+			]
+			x: -2.25d
+			y: -3.0d
+		}
+		{
+			dependencies: ["60F4D241A4414A2C"]
+			id: "6A7C428FFF194B76"
+			rewards: [
+				{
+					id: "52A0EFC265D8BDF4"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 6L
+					id: "3092555AE4F130EC"
+					item: { count: 1, id: "chemlib:protactinium_metal_block" }
+					type: "item"
+				}
+				{
+					count: 7L
+					id: "093430FB6693FC51"
+					item: { count: 1, id: "chemlib:radium_metal_block" }
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "1F371D2560052B25"
+					item: { count: 1, id: "chemlib:polonium_metal_block" }
+					type: "item"
+				}
+			]
+			x: 0.75d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6A7C428FFF194B76"]
+			id: "738C145D10D7DB69"
+			rewards: [
+				{
+					id: "305DCA699F5E1BF9"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "12D201C5A1C0B7BB"
+					item: { count: 1, id: "beyond_infinity:paulius_duhas" }
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2F1CC7FF411597CA"]
+			id: "08A4B538CAB8C8E5"
+			rewards: [
+				{
+					id: "1B0AD65348EFCCE2"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "284CE49657359ED8"
+					item: { count: 1, id: "nuclear_radiation:guide_book" }
+					type: "item"
+				}
+				{
+					id: "192217A7B612992F"
+					item: { count: 1, id: "nuclear_radiation:hazmat_chestplate" }
+					type: "item"
+				}
+				{
+					id: "26BA136A5AE3A249"
+					item: { count: 1, id: "nuclearcraft:alloy_smelter" }
+					type: "item"
+				}
+				{
+					id: "3A9190C87E9417A6"
+					item: { count: 1, id: "nuclearcraft:decay_hastener" }
+					type: "item"
+				}
+			]
+			x: -5.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["08A4B538CAB8C8E5"]
+			id: "48BFCA40FD1B9BAC"
+			rewards: [
+				{
+					id: "39144095F4CAFF49"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "113B84EAA61F3363"
+					item: { count: 1, id: "nuclearcraft:fission_reactor_controller" }
+					type: "item"
+				}
+				{
+					id: "197EE9F86B78C008"
+					item: { count: 1, id: "nuclearcraft:fusion_reactor_core" }
+					type: "item"
+				}
+				{
+					id: "4413F98879857782"
+					item: { count: 1, id: "nuclearcraft:fuel_californium_lecf_249" }
+					type: "item"
+				}
+			]
+			x: -2.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["08A4B538CAB8C8E5"]
+			id: "174AAE8757D6A48D"
+			rewards: [
+				{
+					id: "58CE60F61A26ED62"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					dimension: "nuclearcraft:wasteland"
+					id: "053E92892F65912A"
+					type: "dimension"
+				}
+				{
+					entity: "nuclearcraft:feral_ghoul_boss"
+					id: "50661D6A38417806"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -2.25d
+			y: 1.75d
+		}
+		{
+			dependencies: ["48BFCA40FD1B9BAC"]
+			id: "0CD81EE638A662F5"
+			rewards: [
+				{
+					id: "4D0050EE560AF58E"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "7C712339E7DC774A"
+					item: { count: 1, id: "nuclearcraft:ring_accelerator_controller" }
+					type: "item"
+				}
+				{
+					id: "7FE03221D9057168"
+					item: { count: 1, id: "nuclearcraft:quantum_upgrade" }
+					type: "item"
+				}
+				{
+					id: "72C9AC6A09C00C64"
+					item: { count: 1, id: "nuclearcraft:fuel_xenorium_xen_298" }
+					type: "item"
+				}
+			]
+			x: 0.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2F1CC7FF411597CA"]
+			id: "7B230D7705E3ED16"
+			rewards: [
+				{
+					id: "6F89F892D2CDC1EA"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "607DD74DAEEBD4B8"
+					item: { count: 1, id: "evolvedmekanism:alloyer" }
+					type: "item"
+				}
+				{
+					id: "72AC981311867E72"
+					item: { count: 1, id: "evolvedmekanism:ingot_plaslitherite" }
+					type: "item"
+				}
+				{
+					id: "2FF39A0E07057520"
+					item: { count: 1, id: "evolvedmekanism:alloy_exoversal" }
+					type: "item"
+				}
+			]
+			x: -5.25d
+			y: 3.5d
+		}
+		{
+			dependencies: ["7B230D7705E3ED16"]
+			id: "3BF881BDD952AD08"
+			rewards: [
+				{
+					id: "5ABC58928756F0B1"
+					type: "xp_levels"
+					xp_levels: 18
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					count: 4L
+					id: "4F95373011D31935"
+					item: { count: 1, id: "mekanism_extras:ingot_naquadah" }
+					type: "item"
+				}
+				{
+					id: "7F41F79F7771B6E7"
+					item: { count: 1, id: "mekanism_extras:alloy_spectrum" }
+					type: "item"
+				}
+				{
+					id: "74021F9BCCCD1CA4"
+					item: { count: 1, id: "mekanism_extras:naquadah_reactor_controller" }
+					type: "item"
+				}
+				{
+					id: "743B7EE37A258E47"
+					item: { count: 1, id: "mekanism_extras:infinite_induction_provider" }
+					type: "item"
+				}
+			]
+			x: -2.25d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3BF881BDD952AD08"]
+			id: "258756DAC7917308"
+			rewards: [
+				{
+					id: "7777AA15BB722508"
+					type: "xp_levels"
+					xp_levels: 18
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "035D1178F2965B59"
+					item: { count: 1, id: "bfr:fusion_reactor_controller" }
+					type: "item"
+				}
+				{
+					id: "2510277965EADCCB"
+					item: { count: 1, id: "bfr:laser_focus_matrix" }
+					type: "item"
+				}
+				{
+					id: "0DEC2DE81F80A653"
+					item: { count: 1, id: "mekanismadvancedgenerators:big_singular_solar_generator" }
+					type: "item"
+				}
+			]
+			x: 0.75d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3BF881BDD952AD08"]
+			id: "4A372EC9D9074233"
+			rewards: [
+				{
+					id: "6E420566B6195728"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "5888672510C4BB9B"
+					item: { count: 1, id: "mekaweapons:meka_tana" }
+					type: "item"
+				}
+				{
+					id: "2BE425AC50FB0B50"
+					item: { count: 1, id: "mekaweapons:meka_bow" }
+					type: "item"
+				}
+				{
+					id: "577535F650B1D8B3"
+					item: { count: 1, id: "mekaweapons:meka_gun" }
+					type: "item"
+				}
+			]
+			x: 0.75d
+			y: 5.25d
+		}
+		{
+			dependencies: ["258756DAC7917308"]
+			id: "44C2AEA19287E05F"
+			rewards: [
+				{
+					id: "0D75830D6D92C429"
+					type: "xp_levels"
+					xp_levels: 22
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "5DDCF77DFACB572E"
+					item: { count: 1, id: "evolvedmekanism:multiversal_control_circuit" }
+					type: "item"
+				}
+				{
+					id: "1328A3B33A384C06"
+					item: { count: 1, id: "evolvedmekanism:multiversal_induction_provider" }
+					type: "item"
+				}
+				{
+					id: "352C73FE42B39E3E"
+					item: { count: 1, id: "evolvedmekanism:qio_drive_black_hole" }
+					type: "item"
+				}
+				{
+					id: "204394F23E74704D"
+					item: { count: 1, id: "evolvedmekanism:multiversal_lunar_generator" }
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["738C145D10D7DB69", "0CD81EE638A662F5", "44C2AEA19287E05F", "4A372EC9D9074233"]
+			id: "26770DC1C80CF1B0"
+			rewards: [
+				{
+					id: "6224FA582A519A76"
+					type: "xp_levels"
+					xp_levels: 40
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "117680E10766BEF8"
+					item: { count: 1, id: "beyond_infinity:industrial_star" }
+					type: "item"
+				}
+				{
+					id: "0FA2A14AC7C36495"
+					item: { count: 1, id: "beyond_infinity:infinity_star" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 1.5d
+		}
+	]
+}

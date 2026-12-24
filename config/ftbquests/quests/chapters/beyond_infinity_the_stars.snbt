@@ -1,0 +1,608 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "beyond_infinity_the_stars"
+	group: "2084F3F6FB861C5B"
+	icon: {
+		id: "beyond_infinity:omniversal_star"
+	}
+	id: "12E04B354DCFBC45"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2C18687F4F259907"
+			min_width: 280
+			rewards: [
+				{
+					id: "7C5BEF669A0E0DDC"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			shape: "octagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "510A70178FC6C947"
+					item: { count: 1, id: "allthetweaks:atm_star_block" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["2C18687F4F259907"]
+			id: "5F1318658F9D8EA6"
+			rewards: [
+				{
+					id: "26FC97267FF8AAB2"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "25AAC48D318721D4"
+					item: { count: 1, id: "beyond_infinity:withered_sovereign_core" }
+					type: "item"
+				}
+			]
+			x: -7.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2C18687F4F259907"]
+			id: "43D0E90ACD5AA9B7"
+			rewards: [
+				{
+					id: "29B2367CB841FC20"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "5492BE9C85074A78"
+					item: { count: 1, id: "beyond_infinity:twilight_crown_shard" }
+					type: "item"
+				}
+			]
+			x: -5.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2C18687F4F259907"]
+			id: "1D3F04806F413AAC"
+			rewards: [
+				{
+					id: "30D238F5CE2EE1A0"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "7E5F1CF6DA0959DB"
+					item: { count: 1, id: "beyond_infinity:cataclysmic_ember" }
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2C18687F4F259907"]
+			id: "68162630629162BB"
+			rewards: [
+				{
+					id: "2C3FF9E056136CE1"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "5B016AA6BD6C154A"
+					item: { count: 1, id: "beyond_infinity:celestial_aegis_shard" }
+					type: "item"
+				}
+			]
+			x: -6.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2C18687F4F259907"]
+			id: "52B5072DA3B9357E"
+			rewards: [
+				{
+					id: "1FCE5749F36B93D9"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "370A5365916E26E0"
+					item: { count: 1, id: "beyond_infinity:chaos_heart_remnant" }
+					type: "item"
+				}
+			]
+			x: -4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5F1318658F9D8EA6", "43D0E90ACD5AA9B7", "1D3F04806F413AAC", "68162630629162BB", "52B5072DA3B9357E"]
+			id: "0BFB5D1D5BD756E2"
+			rewards: [
+				{
+					id: "20BD2EA7FE047D2D"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "6F55184CA7EB5A11"
+					item: { count: 1, id: "beyond_infinity:sovereign_boss_totem" }
+					type: "item"
+				}
+			]
+			x: -5.5d
+			y: 0.25d
+		}
+		{
+			dependencies: ["2C18687F4F259907"]
+			id: "4ED805FB1CC64ECB"
+			rewards: [
+				{
+					id: "5E6B4AC55B871FCC"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					count: 4L
+					id: "39D1AB219A28FB04"
+					item: { count: 1, id: "beyond_infinity:condensed_star_core" }
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4ED805FB1CC64ECB"]
+			id: "0766030DFC8CE192"
+			rewards: [
+				{
+					id: "0BF7728E3B25713D"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [
+				{
+					id: "7D02C098AEAB3003"
+					item: { count: 1, id: "avaritia:sculk_crafting_table" }
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["0766030DFC8CE192"]
+			id: "2A328E60DED1FE0E"
+			rewards: [
+				{
+					id: "0CC02D27F6F2B836"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "4616640F4C277840"
+					item: { count: 1, id: "avaritia:extreme_crafting_table" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2A328E60DED1FE0E"]
+			id: "0EC931F016ECA9B6"
+			rewards: [
+				{
+					id: "239353CD958AE504"
+					type: "xp_levels"
+					xp_levels: 35
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					id: "3E264BCD143D72AE"
+					item: { count: 1, id: "avaritia:infinity_ingot" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2C18687F4F259907"]
+			id: "19B2A8E130FE951E"
+			rewards: [
+				{
+					id: "5F44D5AA74CC4846"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3FEC47D0C427A511"
+					item: { count: 1, id: "beyond_infinity:verdant_soul_surge" }
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: -1.25d
+		}
+		{
+			dependencies: ["19B2A8E130FE951E"]
+			id: "502D56B93FABF154"
+			rewards: [
+				{
+					id: "740EC718271CBCE1"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "425BA8C0A86B3F6B"
+					item: { count: 1, id: "beyond_infinity:crimson_soul_surge" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: -1.25d
+		}
+		{
+			dependencies: ["502D56B93FABF154"]
+			id: "712A98186B27DFEA"
+			rewards: [
+				{
+					id: "08C9CF27318CFD9D"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "181E19A6B00B1C61"
+					item: { count: 1, id: "beyond_infinity:umbral_soul_surge" }
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 0.25d
+		}
+		{
+			dependencies: ["712A98186B27DFEA"]
+			id: "6554F412AC0AE20C"
+			rewards: [
+				{
+					id: "0F42C2927DB1F314"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+			]
+			shape: "rsquare"
+			size: 1.1d
+			tasks: [
+				{
+					id: "43DCF70403790E7D"
+					item: { count: 1, id: "beyond_infinity:glitched_soul_surge" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 0.25d
+		}
+		{
+			dependencies: ["2C18687F4F259907"]
+			id: "334070622DC19949"
+			rewards: [
+				{
+					id: "0831C2385902771E"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "0312344D1E72C17F"
+					item: { count: 1, id: "beyond_infinity:paulius_duhas" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2C18687F4F259907", "5F1318658F9D8EA6", "43D0E90ACD5AA9B7"]
+			id: "45669AF3BB13C6FD"
+			rewards: [
+				{
+					id: "0F7C80B16BC39F20"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "3B956E759D5354E5"
+					item: { count: 1, id: "beyond_infinity:eldritch_void_ingot" }
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: -1.25d
+		}
+		{
+			dependencies: ["0EC931F016ECA9B6", "1D3F04806F413AAC", "68162630629162BB"]
+			id: "7AA3350EDE12DEBE"
+			rewards: [
+				{
+					id: "199AB502E2604CA9"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "7907BC02CC74CDD1"
+					item: { count: 1, id: "beyond_infinity:astral_neutron_ingot" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -1.25d
+		}
+		{
+			dependencies: ["1D3F04806F413AAC"]
+			id: "4F1C95886E73A8AA"
+			rewards: [
+				{
+					id: "10ED1156AAC5F4A8"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3E831CC729A7B377"
+					item: { count: 1, id: "beyond_infinity:industrial_star" }
+					type: "item"
+				}
+			]
+			x: -6.25d
+			y: 2.25d
+		}
+		{
+			dependencies: ["45669AF3BB13C6FD", "68162630629162BB"]
+			id: "48DCF6F81ABE9844"
+			rewards: [
+				{
+					id: "6EDD4B43BE648D94"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "613728077588CD3A"
+					item: { count: 1, id: "beyond_infinity:arcane_star" }
+					type: "item"
+				}
+			]
+			x: -3.75d
+			y: 2.25d
+		}
+		{
+			dependencies: ["68162630629162BB"]
+			id: "043E851F6E78B9BB"
+			rewards: [
+				{
+					id: "789FC2E0CB03E40B"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "33C7A5BEB6E8ACB2"
+					item: { count: 1, id: "beyond_infinity:galactic_star" }
+					type: "item"
+				}
+			]
+			x: -1.25d
+			y: 2.25d
+		}
+		{
+			dependencies: ["45669AF3BB13C6FD", "52B5072DA3B9357E"]
+			id: "5FCC11049EB7789F"
+			rewards: [
+				{
+					id: "0FF6CFCF5CDD8113"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "0D943BB37E47AC59"
+					item: { count: 1, id: "beyond_infinity:eldritch_star" }
+					type: "item"
+				}
+			]
+			x: 1.25d
+			y: 2.25d
+		}
+		{
+			dependencies: ["4ED805FB1CC64ECB", "0EC931F016ECA9B6", "5F1318658F9D8EA6"]
+			id: "02A1217F533FD0C3"
+			rewards: [
+				{
+					id: "765382B2B9BDE468"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "2B95F4C81D36FEB5"
+					item: { count: 1, id: "beyond_infinity:singularity_star" }
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 2.25d
+		}
+		{
+			dependencies: ["334070622DC19949", "7AA3350EDE12DEBE", "52B5072DA3B9357E"]
+			id: "75B587801C39DD39"
+			rewards: [
+				{
+					id: "22EF2D778EC5E98F"
+					type: "xp_levels"
+					xp_levels: 35
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "17E077483556D810"
+					item: { count: 1, id: "beyond_infinity:infinity_star" }
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 2.25d
+		}
+		{
+			dependencies: ["0BFB5D1D5BD756E2", "4F1C95886E73A8AA", "48DCF6F81ABE9844", "043E851F6E78B9BB", "5FCC11049EB7789F", "02A1217F533FD0C3", "75B587801C39DD39"]
+			id: "292362F9593D2C97"
+			min_width: 300
+			rewards: [
+				{
+					id: "4753E8D163F8D8D4"
+					type: "xp_levels"
+					xp_levels: 100
+				}
+			]
+			shape: "pentagon"
+			size: 2.25d
+			tasks: [
+				{
+					id: "1E69A6B4B120CC72"
+					item: { count: 1, id: "beyond_infinity:omniversal_star" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["292362F9593D2C97"]
+			id: "0E0FFFC7610C0402"
+			rewards: [
+				{
+					id: "31A58868EE2E4001"
+					type: "xp_levels"
+					xp_levels: 150
+				}
+			]
+			shape: "rsquare"
+			size: 1.75d
+			tasks: [
+				{
+					id: "1791F2C9CA5BFD7E"
+					item: { count: 1, id: "beyond_infinity:omniversal_star_block" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 7.25d
+		}
+		{
+			dependencies: ["02A1217F533FD0C3"]
+			id: "418AF093C28C74AD"
+			rewards: [
+				{
+					id: "7FD74A514A107004"
+					type: "xp_levels"
+					xp_levels: 40
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "2109255EDDB3BFD5"
+					item: { count: 1, id: "modern_industrialization:quantum_upgrade" }
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 5.0d
+		}
+	]
+}

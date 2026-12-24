@@ -1,0 +1,436 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "bi_arcane_and_eldritch"
+	group: "0EC57C62B6D18185"
+	icon: {
+		id: "malum:spirit_altar"
+	}
+	id: "2F91E1327F2E5406"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "548DBBB0CE823C0F"
+			rewards: [
+				{
+					id: "41C6D44FAA289408"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "2A08242B22CD0570"
+					item: { count: 1, id: "spectrum:guidebook" }
+					type: "item"
+				}
+			]
+			x: -8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["548DBBB0CE823C0F"]
+			id: "43F7FBBCFEAC9A40"
+			rewards: [
+				{
+					id: "3DE35E594CCF8093"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "54632350A7CD292B"
+					item: { count: 1, id: "spectrum:pedestal_all_basic" }
+					type: "item"
+				}
+				{
+					id: "524EBBD1A0CC7ECF"
+					item: { count: 1, id: "spectrum:fusion_shrine_basalt" }
+					type: "item"
+				}
+				{
+					id: "611F935192965514"
+					item: { count: 1, id: "spectrum:cinderhearth" }
+					type: "item"
+				}
+			]
+			x: -5.25d
+			y: -4.0d
+		}
+		{
+			dependencies: ["43F7FBBCFEAC9A40"]
+			id: "7ADACC170046C53E"
+			rewards: [
+				{
+					id: "7CC6B63FCA037C40"
+					type: "xp_levels"
+					xp_levels: 18
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "79592B9E106C811F"
+					item: { count: 1, id: "spectrum:spirit_instiller" }
+					type: "item"
+				}
+				{
+					dimension: "spectrum:deeper_down"
+					id: "4D0321545DB9B7DF"
+					type: "dimension"
+				}
+				{
+					count: 4L
+					id: "16684C6E1C0D5DFB"
+					item: { count: 1, id: "spectrum:bedrock_dust" }
+					type: "item"
+				}
+				{
+					id: "4F9194E6B3426118"
+					item: { count: 1, id: "spectrum:bedrock_anvil" }
+					type: "item"
+				}
+			]
+			x: -2.25d
+			y: -4.0d
+		}
+		{
+			dependencies: ["7ADACC170046C53E"]
+			id: "0DE073A7BEAB1904"
+			rewards: [
+				{
+					id: "5B26F0FF88BCD6E0"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					entity: "spectrum:monstrosity"
+					id: "1581518435C12A79"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 0.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["548DBBB0CE823C0F"]
+			id: "7A7E5BDC8AB37E7F"
+			rewards: [
+				{
+					id: "3261E0BE9A3890BF"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3AE28E702DA919CF"
+					item: { count: 1, id: "malum:encyclopedia_arcana" }
+					type: "item"
+				}
+				{
+					id: "45496A3897B04C95"
+					item: { count: 1, id: "malum:crude_scythe" }
+					type: "item"
+				}
+				{
+					id: "2EB0E90528BE1886"
+					item: { count: 1, id: "malum:spirit_altar" }
+					type: "item"
+				}
+				{
+					id: "631B63EB2559A112"
+					item: { count: 1, id: "malum:runic_workbench" }
+					type: "item"
+				}
+			]
+			x: -5.25d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7A7E5BDC8AB37E7F"]
+			id: "14CFB8EB57523521"
+			rewards: [
+				{
+					id: "6A30FC13329926D8"
+					type: "xp_levels"
+					xp_levels: 16
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "56D66DD4F91EBD80"
+					item: { count: 1, id: "malum:spirit_crucible" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6E828EC2A2A913A0"
+					item: { count: 1, id: "malum:malignant_pewter_ingot" }
+					type: "item"
+				}
+				{
+					id: "2DEDC983B7ABE17E"
+					item: { count: 1, id: "malum:necklace_of_the_narrow_edge" }
+					type: "item"
+				}
+			]
+			x: -2.25d
+			y: -1.5d
+		}
+		{
+			dependencies: ["548DBBB0CE823C0F"]
+			id: "5ACEA93926BDC5A8"
+			rewards: [
+				{
+					id: "792156488DF15BE5"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "4DE5BBFC2EC88C82"
+					item: { count: 1, id: "hextale:research_table" }
+					type: "item"
+				}
+				{
+					id: "52E14E7447BD6C1E"
+					item: { count: 1, id: "hextale:hexcore" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "67139F4B90965D16"
+					item: { count: 1, id: "hextale:radiant_alloy_ingot" }
+					type: "item"
+				}
+			]
+			x: -5.25d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5ACEA93926BDC5A8"]
+			id: "4016DE18CC7BF3B3"
+			rewards: [
+				{
+					id: "2012097E2EFC854D"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					dimension: "hextale:the_void"
+					id: "620251EF4CB237CB"
+					type: "dimension"
+				}
+				{
+					entity: "hextale:prosector"
+					id: "4F8A8786BC332604"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -2.25d
+			y: 1.0d
+		}
+		{
+			dependencies: ["548DBBB0CE823C0F"]
+			id: "77DA2826E3BBC916"
+			rewards: [
+				{
+					id: "599D51BB4CC16D30"
+					type: "xp_levels"
+					xp_levels: 18
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "2FCDD8DBE3B055C4"
+					item: { count: 1, id: "aquamirae:shell_horn" }
+					type: "item"
+				}
+				{
+					entity: "aquamirae:captain_cornelia"
+					id: "5EFEB0FB095898E0"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "04B08F8869BE7875"
+					item: { count: 1, id: "aquamirae:abyssal_upgrade_smithing_template" }
+					type: "item"
+				}
+				{
+					id: "64AF2345A223A23A"
+					item: { count: 1, id: "aquamirae:rune_of_the_storm" }
+					type: "item"
+				}
+			]
+			x: -5.25d
+			y: 3.5d
+		}
+		{
+			dependencies: ["548DBBB0CE823C0F"]
+			id: "07A91287A2F900BD"
+			rewards: [
+				{
+					id: "60BA1C557252D457"
+					type: "xp_levels"
+					xp_levels: 18
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 4L
+					id: "53F1937B9231BA93"
+					item: { count: 1, id: "born_in_chaos_v1:dark_metal_ingot" }
+					type: "item"
+				}
+				{
+					entity: "born_in_chaos_v1:lord_pumpkinhead"
+					id: "21F7561B5E8718A7"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "2A0F68CF4C54A299"
+					item: { count: 1, id: "born_in_chaos_v1:lord_pumpkinheads_hat_helmet" }
+					type: "item"
+				}
+			]
+			x: -2.25d
+			y: 3.5d
+		}
+		{
+			dependencies: ["07A91287A2F900BD"]
+			id: "609DA8CC52E93CFB"
+			rewards: [
+				{
+					id: "0C26E735091C9966"
+					type: "xp_levels"
+					xp_levels: 18
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 4L
+					id: "5FE81B414AE2965A"
+					item: { count: 1, id: "dimdoors:stable_fabric" }
+					type: "item"
+				}
+				{
+					dimension: "dimdoors:limbo"
+					id: "7D2C03C8F9760A24"
+					type: "dimension"
+				}
+				{
+					id: "3DCBB0E07F4ED209"
+					item: { count: 1, id: "dimdoors:rift_blade" }
+					type: "item"
+				}
+				{
+					id: "71808DF745524075"
+					item: { count: 1, id: "dimdoors:garment_of_reality_chestplate" }
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["548DBBB0CE823C0F"]
+			id: "7676378EBC7B4E03"
+			rewards: [
+				{
+					id: "423ACC0976949143"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "7DB928D77A6CD239"
+					item: { count: 1, id: "unusual_prehistory:transmogrifier" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "704AD1FDB4DA2416"
+					item: { count: 1, id: "unusual_prehistory:organic_ooze" }
+					type: "item"
+				}
+			]
+			x: -2.25d
+			y: 5.5d
+		}
+		{
+			dependencies: ["7ADACC170046C53E", "14CFB8EB57523521", "4016DE18CC7BF3B3", "77DA2826E3BBC916", "609DA8CC52E93CFB"]
+			id: "46EDEB9BCFF7513D"
+			rewards: [
+				{
+					id: "68471337CA111719"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+			]
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [
+				{
+					id: "7A4122E108D3BA9D"
+					item: { count: 1, id: "beyond_infinity:eldritch_void_ingot" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["46EDEB9BCFF7513D", "0DE073A7BEAB1904", "7676378EBC7B4E03"]
+			id: "4DBBB61757801A50"
+			rewards: [
+				{
+					id: "53301698B7644506"
+					type: "xp_levels"
+					xp_levels: 40
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "25B2E7C2139D836D"
+					item: { count: 1, id: "beyond_infinity:arcane_star" }
+					type: "item"
+				}
+				{
+					id: "1EF2152219016709"
+					item: { count: 1, id: "beyond_infinity:eldritch_star" }
+					type: "item"
+				}
+			]
+			x: 5.25d
+			y: 0.5d
+		}
+	]
+}

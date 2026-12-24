@@ -2,7 +2,8 @@
 // 1. Totem of Undying 2-minute (2400 ticks) cooldown after use
 // 2. Chorus Totem disabled from Curios equipping
 // 3. Global boss HP scaling & % max-HP per-hit damage caps (prevents one-tapping across all boss mods)
-// 4. Player-armor-scaled boss damage & shield/suit bleed-through (scales boss damage to armor/relics without limiting enchants)
+// 4. Player-armor-scaled boss damage, DE chestplate projectile rebalance (~10% reflect, 90% pierce), & Oritech weapon throttling
+// 5. Server-side Relics & Reliquified Artifacts combat stat balancing via ModifyRelicTemplateEvent
 
 const $LivingUseTotemEvent = Java.loadClass('net.neoforged.neoforge.event.entity.living.LivingUseTotemEvent')
 const $LivingIncomingDamageEvent = Java.loadClass('net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent')
@@ -12,16 +13,24 @@ const $CurioCanEquipEvent = Java.loadClass('top.theillusivec4.curios.api.event.C
 const $EventPriority = Java.loadClass('net.neoforged.bus.api.EventPriority')
 const $TriState = Java.loadClass('net.neoforged.neoforge.common.util.TriState')
 const $DamageTypeTags = Java.loadClass('net.minecraft.tags.DamageTypeTags')
+const $DamageTypes = Java.loadClass('net.minecraft.world.damagesource.DamageTypes')
 const $Attributes = Java.loadClass('net.minecraft.world.entity.ai.attributes.Attributes')
 const $AttributeModifier = Java.loadClass('net.minecraft.world.entity.ai.attributes.AttributeModifier')
 const $AttributeOperation = Java.loadClass('net.minecraft.world.entity.ai.attributes.AttributeModifier$Operation')
 const $MobEffects = Java.loadClass('net.minecraft.world.effect.MobEffects')
 const $ModifyRelicTemplateEvent = Java.loadClass('it.hurts.sskirillss.relics.api.events.relic.ModifyRelicTemplateEvent')
 const $RelicsCacheHandler = Java.loadClass('it.hurts.sskirillss.relics.handlers.CacheHandler')
+const $LivingDropsEvent = Java.loadClass('net.neoforged.neoforge.event.entity.living.LivingDropsEvent')
+const $ItemEntity = Java.loadClass('net.minecraft.world.entity.item.ItemEntity')
+const $FakePlayer = Java.loadClass('net.neoforged.neoforge.common.util.FakePlayer')
 const $ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
 const $TagKey = Java.loadClass('net.minecraft.tags.TagKey')
 const $Registries = Java.loadClass('net.minecraft.core.registries.Registries')
 const $BuiltInRegistries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
+const $IModularArmor = Java.loadClass('com.brandon3055.draconicevolution.items.equipment.IModularArmor')
+const $DECapabilities = Java.loadClass('com.brandon3055.draconicevolution.api.capability.DECapabilities')
+const $DEModuleTypes = Java.loadClass('com.brandon3055.draconicevolution.api.modules.ModuleTypes')
+const $DEDamage = Java.loadClass('com.brandon3055.draconicevolution.init.DEDamage')
 
 const TOTEM_COOLDOWN_TICKS = 2400 // 2 minutes (120s * 20 ticks)
 const BOSS_HP_MODIFIER_ID = $ResourceLocation.parse('beyond_infinity:boss_hp_scale')
@@ -36,6 +45,7 @@ const IGNORED_BOSSES = {
 const EXTRA_BOSS_ENTITIES = [
   'minecraft:wither',
   'minecraft:ender_dragon',
+  'minecraft:warden',
   'draconicevolution:draconic_guardian',
   'aquamirae:captain_cornelia',
   'born_in_chaos_v1:lord_pumpkinhead',
@@ -45,6 +55,17 @@ const EXTRA_BOSS_ENTITIES = [
   'born_in_chaos_v1:krampus',
   'deeperdarker:stalker',
   'nuclearcraft:feral_ghoul_boss',
+  'twilightforest:naga',
+  'twilightforest:lich',
+  'twilightforest:minoshroom',
+  'twilightforest:hydra',
+  'twilightforest:knight_phantom',
+  'twilightforest:ur_ghast',
+  'twilightforest:alpha_yeti',
+  'twilightforest:snow_queen',
+  'aether:slider',
+  'aether:valkyrie_queen',
+  'aether:sun_spirit',
 ]
 
 const EXTRA_BOSS_MAP = {}
@@ -64,29 +85,91 @@ const CATACLYSM_MAIN_BOSSES = {
 }
 
 const BOSS_TIER_OVERRIDES = {
-  // Tier 3 — Endgame bosses
-  'draconicevolution:draconic_guardian': { hpMult: 1.5, dmgMult: 2.0, meleeCapPct: 0.03, rangedCapPct: 0.015 },
-  'eternal_starlight:the_gatekeeper': { hpMult: 5.0, dmgMult: 1.75, meleeCapPct: 0.04, rangedCapPct: 0.02 },
-  'eternal_starlight:starlight_golem': { hpMult: 5.0, dmgMult: 1.75, meleeCapPct: 0.04, rangedCapPct: 0.02 },
-  'eternal_starlight:lunar_monstrosity': { hpMult: 5.0, dmgMult: 1.75, meleeCapPct: 0.04, rangedCapPct: 0.02 },
-  'eternal_starlight:solar_creeper': { hpMult: 5.0, dmgMult: 1.75, meleeCapPct: 0.04, rangedCapPct: 0.02 },
-  'irons_spellbooks:dead_king': { hpMult: 5.0, dmgMult: 1.75, meleeCapPct: 0.04, rangedCapPct: 0.02 },
-  'irons_spellbooks:fire_boss': { hpMult: 5.0, dmgMult: 1.85, meleeCapPct: 0.04, rangedCapPct: 0.02 },
-  'aquamirae:captain_cornelia': { hpMult: 5.0, dmgMult: 1.75, meleeCapPct: 0.04, rangedCapPct: 0.02 },
-  'spectrum:monstrosity': { hpMult: 4.0, dmgMult: 1.65, meleeCapPct: 0.04, rangedCapPct: 0.02 },
-  'hextale:prosector': { hpMult: 4.0, dmgMult: 1.65, meleeCapPct: 0.04, rangedCapPct: 0.02 },
-  'nuclearcraft:feral_ghoul_boss': { hpMult: 4.0, dmgMult: 1.65, meleeCapPct: 0.04, rangedCapPct: 0.02 },
+  // Tier 3 — Endgame & Beyond Infinity Apex bosses
+  'draconicevolution:draconic_guardian': { hpMult: 3.0, dmgMult: 2.5, meleeCapPct: 0.022, rangedCapPct: 0.011 },
+  'eternal_starlight:the_gatekeeper': { hpMult: 9.0, dmgMult: 2.1, meleeCapPct: 0.032, rangedCapPct: 0.016 },
+  'eternal_starlight:starlight_golem': { hpMult: 9.0, dmgMult: 2.0, meleeCapPct: 0.032, rangedCapPct: 0.016 },
+  'eternal_starlight:lunar_monstrosity': { hpMult: 9.0, dmgMult: 2.0, meleeCapPct: 0.032, rangedCapPct: 0.016 },
+  'irons_spellbooks:dead_king': { hpMult: 9.5, dmgMult: 2.1, meleeCapPct: 0.032, rangedCapPct: 0.016 },
+  'irons_spellbooks:fire_boss': { hpMult: 9.5, dmgMult: 2.2, meleeCapPct: 0.032, rangedCapPct: 0.016 },
+  'aquamirae:captain_cornelia': { hpMult: 9.0, dmgMult: 2.05, meleeCapPct: 0.032, rangedCapPct: 0.016 },
+  'spectrum:monstrosity': { hpMult: 7.5, dmgMult: 1.95, meleeCapPct: 0.035, rangedCapPct: 0.018 },
+  'hextale:prosector': { hpMult: 7.5, dmgMult: 1.95, meleeCapPct: 0.035, rangedCapPct: 0.018 },
+  'nuclearcraft:feral_ghoul_boss': { hpMult: 7.5, dmgMult: 1.95, meleeCapPct: 0.035, rangedCapPct: 0.018 },
+  'born_in_chaos_v1:lord_pumpkinhead': { hpMult: 8.0, dmgMult: 1.9, meleeCapPct: 0.035, rangedCapPct: 0.018 },
+  'born_in_chaos_v1:lord_pumpkinhead_withouta_horse': { hpMult: 8.0, dmgMult: 1.9, meleeCapPct: 0.035, rangedCapPct: 0.018 },
+  'born_in_chaos_v1:sir_pumpkinhead': { hpMult: 7.0, dmgMult: 1.85, meleeCapPct: 0.04, rangedCapPct: 0.02 },
+  'born_in_chaos_v1:krampus': { hpMult: 7.5, dmgMult: 1.9, meleeCapPct: 0.035, rangedCapPct: 0.018 },
 
-  // Tier 1/2 — Vanilla & mid-progression bosses
-  'minecraft:wither': { hpMult: 3.0, dmgMult: 1.5, meleeCapPct: 0.045, rangedCapPct: 0.025 },
-  'minecraft:ender_dragon': { hpMult: 4.0, dmgMult: 1.6, meleeCapPct: 0.045, rangedCapPct: 0.025 },
-  'ars_nouveau:wilden_boss': { hpMult: 4.0, dmgMult: 1.5, meleeCapPct: 0.045, rangedCapPct: 0.025 },
-  'deeperdarker:stalker': { hpMult: 3.0, dmgMult: 1.5, meleeCapPct: 0.045, rangedCapPct: 0.025 },
-  'undergarden:forgotten_guardian': { hpMult: 3.0, dmgMult: 1.4, meleeCapPct: 0.05, rangedCapPct: 0.025 },
+  // Tier 2 — Awakened Vanilla, Twilight Forest, Aether & Dimension Bosses
+  'minecraft:wither': { hpMult: 8.0, dmgMult: 1.9, meleeCapPct: 0.035, rangedCapPct: 0.018 },
+  'minecraft:ender_dragon': { hpMult: 9.0, dmgMult: 2.0, meleeCapPct: 0.035, rangedCapPct: 0.018 },
+  'minecraft:warden': { hpMult: 6.5, dmgMult: 1.85, meleeCapPct: 0.038, rangedCapPct: 0.019 },
+  'ars_nouveau:wilden_boss': { hpMult: 7.5, dmgMult: 1.85, meleeCapPct: 0.038, rangedCapPct: 0.019 },
+  'deeperdarker:stalker': { hpMult: 7.0, dmgMult: 1.85, meleeCapPct: 0.038, rangedCapPct: 0.019 },
+  'undergarden:forgotten_guardian': { hpMult: 7.0, dmgMult: 1.8, meleeCapPct: 0.04, rangedCapPct: 0.02 },
+  'twilightforest:naga': { hpMult: 6.0, dmgMult: 1.75, meleeCapPct: 0.042, rangedCapPct: 0.021 },
+  'twilightforest:lich': { hpMult: 7.5, dmgMult: 1.9, meleeCapPct: 0.038, rangedCapPct: 0.019 },
+  'twilightforest:minoshroom': { hpMult: 6.0, dmgMult: 1.8, meleeCapPct: 0.042, rangedCapPct: 0.021 },
+  'twilightforest:hydra': { hpMult: 8.5, dmgMult: 1.95, meleeCapPct: 0.035, rangedCapPct: 0.018 },
+  'twilightforest:knight_phantom': { hpMult: 6.5, dmgMult: 1.8, meleeCapPct: 0.042, rangedCapPct: 0.021 },
+  'twilightforest:ur_ghast': { hpMult: 8.5, dmgMult: 1.95, meleeCapPct: 0.035, rangedCapPct: 0.018 },
+  'twilightforest:alpha_yeti': { hpMult: 7.0, dmgMult: 1.85, meleeCapPct: 0.04, rangedCapPct: 0.02 },
+  'twilightforest:snow_queen': { hpMult: 9.0, dmgMult: 2.0, meleeCapPct: 0.035, rangedCapPct: 0.018 },
+  'aether:slider': { hpMult: 6.5, dmgMult: 1.8, meleeCapPct: 0.042, rangedCapPct: 0.021 },
+  'aether:valkyrie_queen': { hpMult: 7.5, dmgMult: 1.9, meleeCapPct: 0.038, rangedCapPct: 0.019 },
+  'aether:sun_spirit': { hpMult: 8.5, dmgMult: 2.0, meleeCapPct: 0.035, rangedCapPct: 0.018 },
 }
 
-const DEFAULT_BOSS_PROFILE = { hpMult: 3.0, dmgMult: 1.45, meleeCapPct: 0.045, rangedCapPct: 0.025 }
-const CATACLYSM_MAIN_PROFILE = { hpMult: 1.5, dmgMult: 1.85, flatMeleeCap: 25.0, flatRangedCap: 8.0 }
+const DEFAULT_BOSS_PROFILE = { hpMult: 6.0, dmgMult: 1.75, meleeCapPct: 0.038, rangedCapPct: 0.019 }
+const CATACLYSM_MAIN_PROFILE = { hpMult: 2.5, dmgMult: 2.25, flatMeleeCap: 25.0, flatRangedCap: 8.0 }
+
+// Deterministic player-slain drops to force revisiting awakened older & apex bosses
+const BOSS_REMNANT_DROPS = {
+  // Withered Sovereign Core
+  'minecraft:wither': { item: 'beyond_infinity:withered_sovereign_core', count: 1 },
+  'deeperdarker:stalker': { item: 'beyond_infinity:withered_sovereign_core', count: 1 },
+  'irons_spellbooks:dead_king': { item: 'beyond_infinity:withered_sovereign_core', count: 2 },
+  'irons_spellbooks:fire_boss': { item: 'beyond_infinity:withered_sovereign_core', count: 2 },
+  // Twilight Crown Shard
+  'twilightforest:naga': { item: 'beyond_infinity:twilight_crown_shard', count: 1 },
+  'twilightforest:lich': { item: 'beyond_infinity:twilight_crown_shard', count: 1 },
+  'twilightforest:minoshroom': { item: 'beyond_infinity:twilight_crown_shard', count: 1 },
+  'twilightforest:hydra': { item: 'beyond_infinity:twilight_crown_shard', count: 2 },
+  'twilightforest:knight_phantom': { item: 'beyond_infinity:twilight_crown_shard', count: 1 },
+  'twilightforest:ur_ghast': { item: 'beyond_infinity:twilight_crown_shard', count: 2 },
+  'twilightforest:alpha_yeti': { item: 'beyond_infinity:twilight_crown_shard', count: 1 },
+  'twilightforest:snow_queen': { item: 'beyond_infinity:twilight_crown_shard', count: 3 },
+  // Cataclysmic Ember
+  'cataclysm:ender_guardian': { item: 'beyond_infinity:cataclysmic_ember', count: 1 },
+  'cataclysm:netherite_monstrosity': { item: 'beyond_infinity:cataclysmic_ember', count: 1 },
+  'cataclysm:ignis': { item: 'beyond_infinity:cataclysmic_ember', count: 2 },
+  'cataclysm:the_harbinger': { item: 'beyond_infinity:cataclysmic_ember', count: 1 },
+  'cataclysm:the_leviathan': { item: 'beyond_infinity:cataclysmic_ember', count: 2 },
+  'cataclysm:ancient_remnant': { item: 'beyond_infinity:cataclysmic_ember', count: 2 },
+  'cataclysm:maledictus': { item: 'beyond_infinity:cataclysmic_ember', count: 2 },
+  'cataclysm:scylla': { item: 'beyond_infinity:cataclysmic_ember', count: 2 },
+  // Celestial Aegis Shard
+  'minecraft:ender_dragon': { item: 'beyond_infinity:celestial_aegis_shard', count: 1 },
+  'aether:slider': { item: 'beyond_infinity:celestial_aegis_shard', count: 1 },
+  'aether:valkyrie_queen': { item: 'beyond_infinity:celestial_aegis_shard', count: 2 },
+  'aether:sun_spirit': { item: 'beyond_infinity:celestial_aegis_shard', count: 2 },
+  'undergarden:forgotten_guardian': { item: 'beyond_infinity:celestial_aegis_shard', count: 1 },
+  'ars_nouveau:wilden_boss': { item: 'beyond_infinity:celestial_aegis_shard', count: 1 },
+  'eternal_starlight:the_gatekeeper': { item: 'beyond_infinity:celestial_aegis_shard', count: 2 },
+  'eternal_starlight:starlight_golem': { item: 'beyond_infinity:celestial_aegis_shard', count: 2 },
+  'eternal_starlight:lunar_monstrosity': { item: 'beyond_infinity:celestial_aegis_shard', count: 2 },
+  // Chaotic Heart Remnant
+  'draconicevolution:draconic_guardian': { item: 'beyond_infinity:chaos_heart_remnant', count: 3 },
+  'aquamirae:captain_cornelia': { item: 'beyond_infinity:chaos_heart_remnant', count: 2 },
+  'born_in_chaos_v1:lord_pumpkinhead': { item: 'beyond_infinity:chaos_heart_remnant', count: 2 },
+  'born_in_chaos_v1:lord_pumpkinhead_withouta_horse': { item: 'beyond_infinity:chaos_heart_remnant', count: 2 },
+  'born_in_chaos_v1:sir_pumpkinhead': { item: 'beyond_infinity:chaos_heart_remnant', count: 1 },
+  'born_in_chaos_v1:krampus': { item: 'beyond_infinity:chaos_heart_remnant', count: 1 },
+  'hextale:prosector': { item: 'beyond_infinity:chaos_heart_remnant', count: 2 },
+  'spectrum:monstrosity': { item: 'beyond_infinity:chaos_heart_remnant', count: 2 },
+  'nuclearcraft:feral_ghoul_boss': { item: 'beyond_infinity:chaos_heart_remnant', count: 1 },
+}
 
 // Cache entityTypeId -> boolean for #c:bosses checks
 let bossTagCache = {}
@@ -145,6 +228,43 @@ function countOpArmorPieces(player) {
   return count
 }
 
+// Per-player / per-hit combat tracking maps (cleaned periodically)
+let deProjCheckMap = {}
+let oritechLightningCooldowns = {}
+let oritechMaceSwings = {}
+
+function pruneMapIfLarge(map, maxSize) {
+  let keys = Object.keys(map)
+  if (keys.length > maxSize) {
+    for (let i = 0; i < keys.length; i++) {
+      delete map[keys[i]]
+    }
+  }
+}
+
+function getDeShieldPoints(entity) {
+  if (!entity || !entity.isAlive()) return -1
+  let armor = $IModularArmor.getArmor(entity)
+  if (!armor || armor.isEmpty()) return -1
+  let host = $DECapabilities.getHost(armor)
+  if (!host) return -1
+  try {
+    let shield = host.getEntitiesByType($DEModuleTypes.SHIELD_CONTROLLER).findFirst().orElse(null)
+    if (!shield || !shield.isShieldEnabled()) return -1
+    return shield.getShieldPoints()
+  } finally {
+    host.close()
+  }
+}
+
+function playerHoldsItem(player, targetId) {
+  let main = player.mainHandItem
+  if (main && !main.isEmpty() && String(main.id) == targetId) return true
+  let off = player.offHandItem
+  if (off && !off.isEmpty() && String(off.id) == targetId) return true
+  return false
+}
+
 // 1. Totem of Undying 2-minute cooldown
 NativeEvents.onEvent($LivingUseTotemEvent, event => {
   let entity = event.entity
@@ -192,7 +312,7 @@ NativeEvents.onEvent($CurioCanEquipEvent, event => {
   }
 })
 
-// 3. Upscale boss max health on spawn (server-side, idempotent via permanent modifier ID)
+// 3. Upscale boss max health on spawn (server-side, updates if multiplier changed)
 NativeEvents.onEvent($EntityJoinLevelEvent, event => {
   if (event.level.clientSide) return
 
@@ -203,40 +323,182 @@ NativeEvents.onEvent($EntityJoinLevelEvent, event => {
   if (profile.hpMult <= 1.0) return
 
   let hpAttr = entity.getAttribute($Attributes.MAX_HEALTH)
-  if (!hpAttr || hpAttr.getModifier(BOSS_HP_MODIFIER_ID) != null) return
+  if (!hpAttr) return
+
+  let targetBonus = profile.hpMult - 1.0
+  let existing = hpAttr.getModifier(BOSS_HP_MODIFIER_ID)
+  if (existing != null && Math.abs(existing.amount() - targetBonus) < 0.001) return
 
   let wasFull = entity.health >= entity.maxHealth - 0.5
+  let prevMax = Math.max(1.0, entity.maxHealth)
+  let pctHealth = Math.min(1.0, entity.health / prevMax)
   hpAttr.addOrReplacePermanentModifier(
-    new $AttributeModifier(BOSS_HP_MODIFIER_ID, profile.hpMult - 1.0, $AttributeOperation.ADD_MULTIPLIED_TOTAL)
+    new $AttributeModifier(BOSS_HP_MODIFIER_ID, targetBonus, $AttributeOperation.ADD_MULTIPLIED_TOTAL)
   )
   if (wasFull) {
     entity.setHealth(entity.maxHealth)
+  } else if (existing != null) {
+    entity.setHealth(Math.max(1.0, entity.maxHealth * pctHealth))
   }
 })
 
-// 4. Global boss anti-one-tap per-hit damage cap (post-armor/enchants)
+// 3b. Rate-limit Oritech Portable Laser & Electric Mace lightning spam (stops Feral Claws i-frame bypass + Power Glove abuse)
+NativeEvents.onEvent($EventPriority.HIGH, $LivingIncomingDamageEvent, event => {
+  let entity = event.entity
+  if (!entity || entity.level.clientSide || event.isCanceled() || entity.isPlayer()) return
+
+  let source = event.source
+  let attacker = source.entity || source.actual
+  if (!attacker || !attacker.isPlayer()) return
+
+  let now = entity.level.gameTime
+  let attackerId = String(attacker.uuid)
+  let isLightningBolt = source['is(net.minecraft.resources.ResourceKey)']($DamageTypes.LIGHTNING_BOLT)
+  let isExplosion = source['is(net.minecraft.tags.TagKey)']($DamageTypeTags.IS_EXPLOSION)
+
+  if (!isLightningBolt && !isExplosion && source.isDirect() && playerHoldsItem(attacker, 'oritech:electric_mace')) {
+    pruneMapIfLarge(oritechMaceSwings, 512)
+    oritechMaceSwings[attackerId] = now
+    return
+  }
+
+  if (!isLightningBolt && !isExplosion) return
+
+  let holdingLaser = playerHoldsItem(attacker, 'oritech:portable_laser')
+  let holdingMace = playerHoldsItem(attacker, 'oritech:electric_mace')
+  let recentMaceSwing = oritechMaceSwings[attackerId] != null && (now - oritechMaceSwings[attackerId]) <= 65
+
+  if (holdingLaser && (isLightningBolt || isExplosion)) {
+    pruneMapIfLarge(oritechLightningCooldowns, 1024)
+    let suffix = isExplosion ? 'laser_boom' : 'laser'
+    let key = `${attackerId}|${entity.uuid}|${suffix}`
+    let interval = isBossEntity(entity) ? 18 : 14
+    let lastTick = oritechLightningCooldowns[key]
+    if (lastTick != null && (now - lastTick) < interval) {
+      event.setCanceled(true)
+      return
+    }
+    oritechLightningCooldowns[key] = now
+  } else if (isLightningBolt && (holdingMace || recentMaceSwing)) {
+    pruneMapIfLarge(oritechLightningCooldowns, 1024)
+    let key = `${attackerId}|${entity.uuid}|mace`
+    let interval = isBossEntity(entity) ? 15 : 10
+    let lastTick = oritechLightningCooldowns[key]
+    if (lastTick != null && (now - lastTick) < interval) {
+      event.setCanceled(true)
+      return
+    }
+    oritechLightningCooldowns[key] = now
+  }
+})
+
+// 4. Soft diminishing returns on extreme hit spikes (+ Oritech clamps) + Global boss per-hit damage caps + DE shield projectile tracking
 NativeEvents.onEvent($EventPriority.NORMAL, $LivingDamagePre, event => {
   let entity = event.entity
   if (!entity || entity.level.clientSide) return
-  if (!isBossEntity(entity)) return
 
   let source = event.source
-  // Allow /kill and non-player void/admin damage, while still capping player endless/bypass weapons
-  if (source['is(net.minecraft.tags.TagKey)']($DamageTypeTags.BYPASSES_INVULNERABILITY) && source.entity == null) return
+  let attacker = source.entity || source.actual
 
-  let profile = getBossProfile(entity)
-  let isRanged = source['is(net.minecraft.tags.TagKey)']($DamageTypeTags.IS_PROJECTILE) || !source.isDirect()
-
-  let cap
-  if (profile.flatMeleeCap != null) {
-    cap = isRanged ? profile.flatRangedCap : profile.flatMeleeCap
-  } else {
-    let pct = isRanged ? profile.rangedCapPct : profile.meleeCapPct
-    cap = Math.max(isRanged ? 8.0 : 18.0, entity.maxHealth * pct)
+  // Soft diminishing-returns curve on player hit spikes above 40 dmg (+ Electric Mace / Portable Laser clamps)
+  if (attacker && attacker.isPlayer() && !entity.isPlayer()) {
+    let rawDmg = event.newDamage
+    let isElectricMace = playerHoldsItem(attacker, 'oritech:electric_mace')
+    let isPortableLaser = playerHoldsItem(attacker, 'oritech:portable_laser')
+    let attackerId = String(attacker.uuid)
+    let recentMaceSwing = oritechMaceSwings[attackerId] != null && (entity.level.gameTime - oritechMaceSwings[attackerId]) <= 65
+    let isLightning = source['is(net.minecraft.resources.ResourceKey)']($DamageTypes.LIGHTNING_BOLT)
+    if (isLightning && (isPortableLaser || isElectricMace || recentMaceSwing)) {
+      let maxLightningCap = isPortableLaser ? 55.0 : 35.0
+      if (rawDmg > 20.0) {
+        let lightningDamped = 20.0 + Math.pow(rawDmg - 20.0, 0.45) * 1.9
+        rawDmg = Math.min(rawDmg, Math.min(maxLightningCap, lightningDamped))
+        event.setNewDamage(rawDmg)
+      }
+    } else if (isPortableLaser) {
+      if (rawDmg > 24.0) {
+        let laserDamped = 24.0 + Math.pow(rawDmg - 24.0, 0.45) * 2.0
+        rawDmg = Math.min(rawDmg, Math.min(55.0, laserDamped))
+        event.setNewDamage(rawDmg)
+      }
+    } else if (isElectricMace) {
+      if (rawDmg > 28.0) {
+        let maceDamped = 28.0 + Math.pow(rawDmg - 28.0, 0.42) * 1.9
+        rawDmg = Math.min(rawDmg, Math.min(68.0, maceDamped))
+        event.setNewDamage(rawDmg)
+      }
+    } else if (rawDmg > 40.0) {
+      let softDmg = 40.0 + Math.pow(rawDmg - 40.0, 0.62) * 3.5
+      if (softDmg < rawDmg) {
+        event.setNewDamage(softDmg)
+      }
+    }
   }
 
-  if (event.newDamage > cap) {
-    event.setNewDamage(cap)
+  if (isBossEntity(entity)) {
+    // Allow /kill and non-player void/admin damage, while still capping player endless/bypass weapons
+    if (!(source['is(net.minecraft.tags.TagKey)']($DamageTypeTags.BYPASSES_INVULNERABILITY) && source.entity == null)) {
+      let profile = getBossProfile(entity)
+      let isRanged = source['is(net.minecraft.tags.TagKey)']($DamageTypeTags.IS_PROJECTILE) || !source.isDirect()
+
+      let cap
+      if (profile.flatMeleeCap != null) {
+        cap = isRanged ? profile.flatRangedCap : profile.flatMeleeCap
+      } else {
+        let pct = isRanged ? profile.rangedCapPct : profile.meleeCapPct
+        cap = Math.max(isRanged ? 8.0 : 18.0, entity.maxHealth * pct)
+      }
+
+      if (event.newDamage > cap) {
+        event.setNewDamage(cap)
+      }
+    }
+  }
+
+  // Snapshot post-armor/post-enchant damage before DE's LOW ShieldControlEntity.tryBlockDamage(Pre) zeroes it
+  if (entity.isPlayer()) {
+    let targetId = String(entity.uuid)
+    let entry = deProjCheckMap[targetId]
+    if (entry && entry.pierce && entry.tick == entity.level.gameTime) {
+      entry.postArmorDmg = event.newDamage
+    }
+  }
+})
+
+// 4a. Draconic Evolution chestplate projectile rebalance: allow 60% of post-armor damage through when reflection fails (90%)
+NativeEvents.onEvent($EventPriority.LOWEST, $LivingDamagePre, event => {
+  let entity = event.entity
+  if (!entity || !entity.isPlayer() || entity.level.clientSide) return
+
+  let targetId = String(entity.uuid)
+  let entry = deProjCheckMap[targetId]
+  if (!entry) return
+  delete deProjCheckMap[targetId]
+
+  if (!entry.pierce || entry.tick != entity.level.gameTime || entry.postArmorDmg <= 0) return
+
+  let minPierceDmg = entry.postArmorDmg * 0.6
+  if (event.newDamage < minPierceDmg) {
+    event.setNewDamage(minPierceDmg)
+  }
+})
+
+// 4b. Deterministic Boss Remnant drops for player-slain awakened bosses (blocks mob farm / FakePlayer automation)
+NativeEvents.onEvent($EventPriority.NORMAL, $LivingDropsEvent, event => {
+  let entity = event.entity
+  if (!entity || entity.level.clientSide) return
+
+  let rule = BOSS_REMNANT_DROPS[String(entity.type)]
+  if (!rule) return
+
+  let source = event.source
+  let directKiller = (source && (source.entity || source.actual)) || null
+  let killer = (directKiller && directKiller.isPlayer()) ? directKiller : entity.killCredit
+  if (!killer || !killer.isPlayer() || killer instanceof $FakePlayer) return
+
+  let stack = Item.of(rule.item, rule.count)
+  if (!stack.isEmpty()) {
+    event.drops.add(new $ItemEntity(entity.level, entity.x, entity.y + 0.5, entity.z, stack))
   }
 })
 
@@ -272,55 +534,270 @@ NativeEvents.onEvent($EventPriority.HIGHEST, $LivingIncomingDamageEvent, event =
   }
 })
 
+// 5b. Track DE shield points before ModularArmorEventHandler (LOW) handles projectiles
+NativeEvents.onEvent($EventPriority.NORMAL, $LivingIncomingDamageEvent, event => {
+  let target = event.entity
+  if (!target || !target.isPlayer() || target.level.clientSide || event.isCanceled()) return
+  if (target.isCreative() || target.isSpectator()) return
+
+  let source = event.source
+  if (!source['is(net.minecraft.tags.TagKey)']($DamageTypeTags.IS_PROJECTILE)) return
+  if (source['is(net.minecraft.resources.ResourceKey)']($DEDamage.KILL)) return
+
+  let beforeShield = getDeShieldPoints(target)
+  if (beforeShield > 0) {
+    pruneMapIfLarge(deProjCheckMap, 256)
+    deProjCheckMap[String(target.uuid)] = {
+      tick: target.level.gameTime,
+      shieldBefore: beforeShield,
+      pierce: false,
+      postArmorDmg: 0,
+    }
+  }
+})
+
+// 5c. Only allow Draconic Evolution shields to reflect/cancel 10% of incoming projectiles; 90% connect and pierce
+NativeEvents.onEvent($EventPriority.LOWEST, $LivingIncomingDamageEvent, event => {
+  let target = event.entity
+  if (!target || !target.isPlayer() || target.level.clientSide) return
+
+  let targetId = String(target.uuid)
+  let entry = deProjCheckMap[targetId]
+  if (!entry || entry.tick != target.level.gameTime) {
+    if (entry) delete deProjCheckMap[targetId]
+    return
+  }
+
+  if (!event.isCanceled()) {
+    delete deProjCheckMap[targetId]
+    return
+  }
+
+  let afterShield = getDeShieldPoints(target)
+  if (afterShield >= 0 && afterShield < entry.shieldBefore) {
+    if (Math.random() < 0.1) {
+      // 10% chance: shield cleanly deflects/reflects the projectile at 0 HP damage
+      delete deProjCheckMap[targetId]
+      return
+    }
+    // 90% chance: prevent projectile bounce-off and allow partial HP penetration in LivingDamageEvent$Pre
+    event.setCanceled(false)
+    entry.pierce = true
+  } else {
+    delete deProjCheckMap[targetId]
+  }
+})
+
 // 6. Secret server-side Relic & Reliquified Artifact stat nerfs (applies to existing maxed & stacked items on /reload)
 // Since Relics only stores quality roll + points on ItemStacks and computes live stats from RelicTemplate,
 // scaling InitialValue/ThresholdValue/TargetValue here weakens all existing maxed relics without client sync.
-const RELIC_BASELINES = global.biRelicBaselines || {}
+if (!global.biRelicBaselines) {
+  global.biRelicBaselines = {}
+}
+const RELIC_BASELINES = global.biRelicBaselines
 
 const RELIC_STAT_SCALES = {
+  // === RELICS ===
   'relics:ring_of_the_seven_deadly_sins': {
     'envy.outgoing_damage_multiplier': 0.05,
-    'gluttony.multiplier': 0.25,
-    'pride.multiplier': 0.35,
-    'wrath.early_multiplier': 0.35,
-    'sloth.immortality_duration': 0.0,
+    'envy.incoming_damage_multiplier': { initMin: 0.9, initMax: 0.85, target: 0.78 },
+    'pride.multiplier': 0.25,
+    'wrath.window': 0.6,
+    'wrath.early_multiplier': 0.25,
+    'gluttony.early_multiplier': 0.25,
+    'greed.luck': 0.3,
+    'greed.looting': 0.3,
+  },
+  'relics:midnight_mantle': {
+    'phase.attack_damage': 0.2,
+    'phase.attack_speed': 0.25,
+    'phase.max_health': 0.25,
+    'phase.health_regeneration': 0.3,
+    'phase.modifier': 0.4,
+    'invisibility.damage': 0.2,
+    'constellation.star_chance': 0.5,
+    'constellation.explosion_damage': 0.25,
+    'starfall.chance': 0.5,
+    'starfall.damage': 0.3,
+  },
+  'relics:hunting_belt': {
+    'pack.damage_modifier': 0.25,
+    'pack.resistance_per_pet': 0.5,
+  },
+  'relics:kinetic_belt': {
+    'gliding.damage': 0.2,
+    'gliding.resistance': 0.3,
+    'gliding.efficiency': 0.5,
+  },
+  'relics:roller_skate': {
+    'skating.speed': 0.4,
+    'skating.resistance': 0.25,
+    'skating.damage': 0.3,
+  },
+  'relics:springy_boot': {
+    'bounce.power': 0.6,
+    'bounce.damage_modifier': 0.25,
+    'bounce.damage': 0.25,
+  },
+  'relics:jellyfish_necklace': {
+    'regeneration.max_health': 0.25,
+    'regeneration.regeneration': 0.35,
+    'shock.rings': 0.4,
+    'shock.bounces': 0.35,
+    'shock.damage': 0.3,
+    'shock.damage_modifier': 0.2,
+  },
+  'relics:ghostly_mantle': {
+    'gaze.damage': 0.5,
+    'spectral_escape.damage': 0.3,
+  },
+  'relics:glitchy_mantle': {
+    'distortion.miss_chance': 0.4,
+    'glitch.phase_time': 0.5,
+  },
+  'relics:leafy_mantle': {
+    'camouflage.heal': 0.4,
+    'camouflage.absorption': 0.25,
+    'revival.heal': 0.4,
+    'revival.damage': 0.4,
   },
   'relics:reflective_necklace': {
-    'reflection.chance': 0.35,
+    'reflection.chance': 0.3,
     'reflection.damage': 0.25,
+    'reflection.piercings': 0.35,
+    'reflection.bounces': 0.3,
   },
   'relics:shield_of_retaliation': {
     'retaliation.window': 0.45,
-    'retaliation.projectile_damage': 0.3,
+    'retaliation.projectile_damage': 0.25,
+    'retaliation.extension': 0.4,
+  },
+  'relics:sphere_of_self_sacrifice': {
+    'sacrifice.stacks': 0.5,
+  },
+
+  // === RELIQUIFIED ARTIFACTS ===
+  'artifacts:feral_claws': {
+    'feral.max_charges': 0.6,
+    'feral.attack_speed_per_charge': 0.25,
+    'feral.invulnerability_reduction': 0.1,
+  },
+  'artifacts:power_glove': {
+    'power.hits_required': { initMin: 12.0, initMax: 14.0, target: 8.0 },
+    'power.power_damage_bonus': 0.18,
+    'power.armor_ignore': 0.2,
+  },
+  'artifacts:withered_bracelet': {
+    'withering.chance': 0.3,
+    'withering.wither_duration': 0.3,
+    'withering.wither_level': 0.4,
+    'withering.spread_radius': 0.35,
+  },
+  'artifacts:shock_pendant': {
+    'shock.chance': 0.4,
+    'shock.bounces': 0.4,
+    'shock.damage': 0.25,
+    'shock.damage_modifier': 0.25,
+  },
+  'artifacts:fire_gauntlet': {
+    'flame.fire_duration': 0.35,
+    'flame.burning_damage_bonus': 0.25,
+    'flame.spark_count': 0.4,
+    'flame.spark_damage': 0.25,
+  },
+  'artifacts:flame_pendant': {
+    'fire.chance': 0.5,
+    'fire.burning_damage_bonus': 0.25,
+    'fire.healing': 0.25,
+  },
+  'artifacts:thorn_pendant': {
+    'poison.reflect_damage': 0.25,
+    'poison.poison_duration': 0.35,
+    'poison.poison_level': 0.4,
+    'poison.poisoned_damage_bonus': 0.25,
+  },
+  'artifacts:night_vision_goggles': {
+    'vision.miss_chance': 0.3,
+    'vision.damage_bonus': 0.2,
+  },
+  'artifacts:scarf_of_invisibility': {
+    'invisibility.damage': 0.2,
+    'invisibility.stun': 0.4,
+    'invisibility.regeneration': 0.35,
+  },
+  'artifacts:bunny_hoppers': {
+    'jump.duration': 0.6,
+    'jump.impact_damage_bonus': 0.2,
+  },
+  'artifacts:helium_flamingo': {
+    'flying.time': 0.5,
+    'flying.speed_bonus': 0.5,
+    'flying.ranged_damage_bonus': 0.25,
+    'flying.resistance': 0.35,
+  },
+  'artifacts:pocket_piston': {
+    'piston.range_bonus': 0.5,
+    'piston.distance_bonus_per_block': 0.3,
+    'piston.stun_duration': 0.4,
   },
   'artifacts:crystal_heart': {
-    'heart.bonus_health': 0.35,
-    'heart.full_health_resistance': 0.3,
+    'heart.bonus_health': 0.3,
+    'heart.full_health_resistance': 0.25,
     'heart.low_health_heal_bonus': 0.3,
     'heart.immortality_duration': 0.0,
   },
   'artifacts:cross_necklace': {
     'protection.invulnerability': 0.25,
+    'protection.undead_damage': 0.2,
     'protection.survival_chance': 0.0,
   },
   'artifacts:vampiric_glove': {
-    'vampire.lifesteal': 0.25,
+    'vampire.lifesteal': 0.2,
     'vampire.streak_heal_bonus': 0.25,
-    'vampire.kill_heal': 0.35,
-    'vampire.overheal_absorption_cap': 0.25,
+    'vampire.kill_heal': 0.3,
+    'vampire.overheal_absorption_cap': 0.2,
   },
   'artifacts:antidote_vessel': {
     'antidote.duration_reduction': 0.35,
     'antidote.resistance_per_effect': 0.25,
     'antidote.immunity_duration': 0.25,
   },
-  'artifacts:power_glove': {
-    'power.power_damage_bonus': 0.3,
-    'power.armor_ignore': 0.3,
+  'artifacts:panic_necklace': {
+    'panic.max_movement': 0.5,
+    'panic.heal': 0.3,
+    'panic.resistance': 0.25,
+    'panic.attack_speed': 0.4,
   },
-  'artifacts:feral_claws': {
-    'feral.attack_speed_per_charge': 0.35,
-    'feral.invulnerability_reduction': 0.2,
+  'artifacts:kitty_slippers': {
+    'feline_aura.fall_damage_reduction': 0.5,
+    'nine_lives.survival_chance': 0.0,
+    'nine_lives.evasion_chance': 0.3,
+  },
+  'artifacts:obsidian_skull': {
+    'lava.damage_reduction': 0.3,
+  },
+  'artifacts:villager_hat': {
+    'golem_guard.damage_reduction_per_golem': 0.35,
+    'golem_guard.max_damage_reduction': 0.25,
+  },
+  'artifacts:charm_of_shrinking': {
+    'size.fall_reduction_per_size': 0.5,
+    'size.evasion_per_size': 0.25,
+  },
+  'artifacts:charm_of_sinking': {
+    'sinking.resistance_per_block': 0.3,
+    'sinking.immortality_delay': { initMin: 20.0, initMax: 25.0, target: 15.0 },
+  },
+  'artifacts:flippers': {
+    'swim.evasion': 0.3,
+  },
+  'artifacts:steadfast_spikes': {
+    'resistance.modifier': 0.25,
+    'wall_slide.damage_resistance': 0.3,
+  },
+  'artifacts:cowboy_hat': {
+    'riding.amount': 0.3,
+    'riding.absorption': 0.25,
   },
 }
 
@@ -352,8 +829,8 @@ NativeEvents.onEvent($ModifyRelicTemplateEvent, event => {
     while (stIt.hasNext()) {
       let stEntry = stIt.next()
       let stId = String(stEntry.getKey())
-      let scale = itemRules[`${abId}.${stId}`]
-      if (scale === undefined) continue
+      let rule = itemRules[`${abId}.${stId}`]
+      if (rule === undefined) continue
 
       let st = stEntry.getValue()
       let initVal = st.getInitialValue()
@@ -373,11 +850,21 @@ NativeEvents.onEvent($ModifyRelicTemplateEvent, event => {
         RELIC_BASELINES[baseKey] = base
       }
 
-      initVal.setMinValue(base.initMin * scale)
-      initVal.setMaxValue(base.initMax * scale)
-      threshVal.setMinValue(base.threshMin * scale)
-      threshVal.setMaxValue(base.threshMax * scale)
-      targetVal.setTargetValue(base.target * scale)
+      if (typeof rule === 'number') {
+        initVal.setMinValue(base.initMin * rule)
+        initVal.setMaxValue(base.initMax * rule)
+        if (Math.abs(base.threshMin) < 1e100) {
+          threshVal.setMinValue(base.threshMin * rule)
+        }
+        if (Math.abs(base.threshMax) < 1e100) {
+          threshVal.setMaxValue(base.threshMax * rule)
+        }
+        targetVal.setTargetValue(base.target * rule)
+      } else {
+        if (rule.initMin !== undefined) initVal.setMinValue(rule.initMin)
+        if (rule.initMax !== undefined) initVal.setMaxValue(rule.initMax)
+        if (rule.target !== undefined) targetVal.setTargetValue(rule.target)
+      }
     }
   }
 })

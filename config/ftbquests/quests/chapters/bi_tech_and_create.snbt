@@ -1,0 +1,401 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "bi_tech_and_create"
+	group: "0EC57C62B6D18185"
+	icon: {
+		id: "create_optical:optical_source"
+	}
+	id: "2DA51EC219471361"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "71A5AE17604B2528"
+			rewards: [
+				{
+					id: "390C22D03151B770"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "160F63BE0BD6BEB2"
+					item: { count: 1, id: "createcasing:brass_press" }
+					type: "item"
+				}
+			]
+			x: -8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["71A5AE17604B2528"]
+			id: "07BF3C05E8479F42"
+			rewards: [
+				{
+					id: "2489C504F0542A44"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "4540C82F4725985F"
+					item: { count: 1, id: "createoreexcavation:vein_finder" }
+					type: "item"
+				}
+				{
+					id: "74FBD0AE210A3596"
+					item: { count: 1, id: "createoreexcavation:drilling_machine" }
+					type: "item"
+				}
+				{
+					id: "1C99C95179607A35"
+					item: { count: 1, id: "createoreexcavation:extractor" }
+					type: "item"
+				}
+			]
+			x: -5.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["07BF3C05E8479F42"]
+			id: "10BBB00BB615824D"
+			rewards: [
+				{
+					id: "31740C15CB0D4259"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3CD2650B0A665869"
+					item: { count: 1, id: "createdieselgenerators:pumpjack_bearing" }
+					type: "item"
+				}
+				{
+					id: "71E7971B48B09953"
+					item: { count: 1, id: "createdieselgenerators:distillation_controller" }
+					type: "item"
+				}
+				{
+					id: "6AEE878FE3726ADE"
+					item: { count: 1, id: "createdieselgenerators:huge_diesel_engine" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["10BBB00BB615824D"]
+			id: "52FDDE8FBDAEF05F"
+			rewards: [
+				{
+					id: "01059594FA2C2E77"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "7D7A4BF17394D2EA"
+					item: { count: 1, id: "create_new_age:generator_coil" }
+					type: "item"
+				}
+				{
+					id: "74F8F82E215C552D"
+					item: { count: 1, id: "create_new_age:basic_energiser" }
+					type: "item"
+				}
+				{
+					id: "034F80D902685C32"
+					item: { count: 1, id: "create_new_age:netherite_magnet" }
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["52FDDE8FBDAEF05F"]
+			id: "5E4839A984188EB6"
+			rewards: [
+				{
+					id: "01E439CA756A7AD3"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "12B0032C76A5C868"
+					item: { count: 1, id: "electroenergetics:alternator_rotor" }
+					type: "item"
+				}
+				{
+					id: "10FB20724D37356C"
+					item: { count: 1, id: "electroenergetics:transformer" }
+					type: "item"
+				}
+				{
+					id: "753F8D84F816422D"
+					item: { count: 1, id: "electroenergetics:high_voltage_capacitor" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["71A5AE17604B2528"]
+			id: "6F007180DE509653"
+			rewards: [
+				{
+					id: "41619A69067353C7"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3D45C6D6871EDC59"
+					item: { count: 1, id: "create_sa:brass_jetpack_chestplate" }
+					type: "item"
+				}
+				{
+					id: "6F2F45AD92D16FCE"
+					item: { count: 1, id: "createmechanicalcompanion:mechanical_wolf_link" }
+					type: "item"
+				}
+				{
+					id: "695CAA2EA3BA14EE"
+					item: { count: 1, id: "createmechanicalcompanion:quantum_drive" }
+					type: "item"
+				}
+			]
+			x: -5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6F007180DE509653"]
+			id: "0B4D6751893C4452"
+			rewards: [
+				{
+					id: "6D7A5437D540A924"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3A7A98208C6272A8"
+					item: { count: 1, id: "createbigcannons:basin_foundry_lid" }
+					type: "item"
+				}
+				{
+					id: "1C23FF7DC5F42638"
+					item: { count: 1, id: "createbigcannons:cannon_builder" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4629DE36AD92DFC8"
+					item: { count: 1, id: "createbigcannons:nethersteel_ingot" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0B4D6751893C4452"]
+			id: "1BBFD704501EF614"
+			rewards: [
+				{
+					id: "17CEEAABBA3624DD"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "703CEFD8B744AE2E"
+					item: { count: 1, id: "createcasing:chorium_ingot" }
+					type: "item"
+				}
+				{
+					id: "07F9AEF6593FC938"
+					item: { count: 1, id: "createcasing:industrial_iron_press" }
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1BBFD704501EF614"]
+			id: "7996AFFB192B650C"
+			rewards: [
+				{
+					id: "12F6DFF21CC1325F"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3C55980AF3216170"
+					item: { count: 1, id: "create_optical:optical_source" }
+					type: "item"
+				}
+				{
+					id: "65E4518B89270FCA"
+					item: { count: 1, id: "create_optical:beam_focuser" }
+					type: "item"
+				}
+				{
+					id: "4B5851821D8129DB"
+					item: { count: 1, id: "create_optical:optical_receptor" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["71A5AE17604B2528"]
+			id: "0D2D2A17695291DC"
+			rewards: [
+				{
+					id: "0F567AD098C47E0F"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "65BFB16AD5932B16"
+					item: { count: 1, id: "aeronautics:adjustable_burner" }
+					type: "item"
+				}
+				{
+					id: "5A3C27DF4376DDFB"
+					item: { count: 1, id: "aeronautics:levitite" }
+					type: "item"
+				}
+				{
+					id: "1D9AA52C9A17E74F"
+					item: { count: 1, id: "simulated:physics_assembler" }
+					type: "item"
+				}
+				{
+					id: "584CF68AA5464ADE"
+					item: { count: 1, id: "simulated:navigation_table" }
+					type: "item"
+				}
+			]
+			x: -5.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0D2D2A17695291DC"]
+			id: "10B8DBC52D5C701A"
+			rewards: [
+				{
+					id: "68C1F261D5513AE0"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					count: 4L
+					id: "04E2BF53575AF225"
+					item: { count: 1, id: "createpropulsion:platinum_ingot" }
+					type: "item"
+				}
+				{
+					id: "72F5829FF496C63C"
+					item: { count: 1, id: "createpropulsion:vector_core" }
+					type: "item"
+				}
+				{
+					id: "6DD9A67DF31B2D6F"
+					item: { count: 1, id: "createpropulsion:ion_thruster" }
+					type: "item"
+				}
+			]
+			x: -1.75d
+			y: 3.0d
+		}
+		{
+			dependencies: ["10B8DBC52D5C701A"]
+			id: "1E1A78277A87D9E4"
+			rewards: [
+				{
+					id: "4B103370D3E4E62C"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "131320FB628A3C78"
+					item: { count: 1, id: "createteleporters:quantum_mechanism" }
+					type: "item"
+				}
+				{
+					id: "42036E457B4A69B2"
+					item: { count: 1, id: "createteleporters:quantum_casing" }
+					type: "item"
+				}
+				{
+					id: "3D5C2C4D7FE663C3"
+					item: { count: 1, id: "createteleporters:custom_portal_base" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5E4839A984188EB6", "7996AFFB192B650C", "1E1A78277A87D9E4"]
+			id: "19412FFD99AC9C19"
+			rewards: [
+				{
+					id: "17235E0629828CDA"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "02D7C38FAB659504"
+					item: { count: 1, id: "beyond_infinity:singularity_star" }
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 0.0d
+		}
+	]
+}
