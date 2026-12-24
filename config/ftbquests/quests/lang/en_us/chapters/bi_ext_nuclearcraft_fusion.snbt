@@ -1,0 +1,476 @@
+{
+	quest.0167F125337D8D68.quest_desc: ["&bDUmmy Turbine Blade&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0167F125337D8D68.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.0167F125337D8D68.title: "DUmmy Turbine Blade"
+	quest.0290942155D443B3.quest_desc: ["&bAccelerator Casing&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nRecipe ingredients include: &fAccelerator Casing Glass&r."]
+	quest.0290942155D443B3.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.0290942155D443B3.title: "Accelerator Casing"
+	quest.041B96978E5D2076.quest_desc: ["&bBasic Electromagnet Slope&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nRecipe ingredients include: &fBasic Electromagnet&r."]
+	quest.041B96978E5D2076.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.041B96978E5D2076.title: "Basic Electromagnet Slope"
+	quest.0440392914F874CA.quest_desc: ["&bHev Chestplate&r - part of the &eRadiation Shielding&r progression track.\\n\\nRecipe ingredients include: &fLithium Ion Cell&r, &fPlate Extreme&r, &fTough Chestplate&r."]
+	quest.0440392914F874CA.quest_subtitle: "Radiation Shielding"
+	quest.0440392914F874CA.title: "Hev Chestplate"
+	quest.04759199111C9E50.quest_desc: ["&bAccelerator Beam Port&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nRecipe ingredients include: &fParticle Beam&r, &fSteel Frame&r."]
+	quest.04759199111C9E50.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.04759199111C9E50.title: "Accelerator Beam Port"
+	quest.04FD48B6E3B85CBF.quest_desc: ["&bGas Scrubber&r - part of the &eRadiation Shielding&r progression track.\\n\\nRecipe ingredients include: &fMotor&r, &fPlate Elite&r."]
+	quest.04FD48B6E3B85CBF.quest_subtitle: "Radiation Shielding"
+	quest.04FD48B6E3B85CBF.title: "Gas Scrubber"
+	quest.05500578DB0FE29A.quest_desc: ["&bAluminum Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.05500578DB0FE29A.quest_subtitle: "NC Power \\& Storage"
+	quest.05500578DB0FE29A.title: "Aluminum Ingot"
+	quest.0620B484FFA91953.quest_desc: ["&bTurbine Aluminum Coil&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0620B484FFA91953.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.0620B484FFA91953.title: "Turbine Aluminum Coil"
+	quest.064B761C32C58AE6.quest_desc: ["&bSilver Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.064B761C32C58AE6.quest_subtitle: "NC Power \\& Storage"
+	quest.064B761C32C58AE6.title: "Silver Ingot"
+	quest.06A7F2CA377369A6.quest_desc: ["&bAdvanced Voltaic Pile&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nRecipe ingredients include: &fBasic Voltaic Pile&r, &fPlate Advanced&r."]
+	quest.06A7F2CA377369A6.quest_subtitle: "NC Power \\& Storage"
+	quest.06A7F2CA377369A6.title: "Advanced Voltaic Pile"
+	quest.072C6B0130CF57C4.quest_desc: ["&bHSLA Steel Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.072C6B0130CF57C4.quest_subtitle: "NC Power \\& Storage"
+	quest.072C6B0130CF57C4.title: "HSLA Steel Ingot"
+	quest.07ADBB75A48B6E3E.quest_desc: ["&bCarbon Manganese Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.07ADBB75A48B6E3E.quest_subtitle: "NC Power \\& Storage"
+	quest.07ADBB75A48B6E3E.title: "Carbon Manganese Ingot"
+	quest.07DC9985EA02FB0F.quest_desc: ["Protect yourself and your base from deadly ionizing radiation and RadAway emergencies."]
+	quest.07DC9985EA02FB0F.quest_subtitle: "Radiation Shielding"
+	quest.07DC9985EA02FB0F.title: "&aIV. Radiation Control \\& Nuclear Protection"
+	quest.083A738F437636CC.quest_desc: ["&bHazmat Fiber&r - part of the &eRadiation Shielding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.083A738F437636CC.quest_subtitle: "Radiation Shielding"
+	quest.083A738F437636CC.title: "Hazmat Fiber"
+	quest.09AC845FBE39412B.quest_desc: ["&bHafnium Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.09AC845FBE39412B.quest_subtitle: "NC Power \\& Storage"
+	quest.09AC845FBE39412B.title: "Hafnium Ingot"
+	quest.0A548DD89CA7A5BE.quest_desc: ["&bFusion Reactor Glass&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nRecipe ingredients include: &fFusion Reactor Casing&r."]
+	quest.0A548DD89CA7A5BE.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.0A548DD89CA7A5BE.title: "Fusion Reactor Glass"
+	quest.0A6C2E94E192C185.quest_desc: ["&bOsmium Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nRecipe ingredients include: &fIridium 192&r."]
+	quest.0A6C2E94E192C185.quest_subtitle: "NC Power \\& Storage"
+	quest.0A6C2E94E192C185.title: "Osmium Ingot"
+	quest.0B46C1C8327B506E.quest_desc: ["&bHev Leggings&r - part of the &eRadiation Shielding&r progression track.\\n\\nRecipe ingredients include: &fLithium Ion Cell&r, &fPlate Extreme&r, &fTough Leggings&r."]
+	quest.0B46C1C8327B506E.quest_subtitle: "Radiation Shielding"
+	quest.0B46C1C8327B506E.title: "Hev Leggings"
+	quest.0B5624F1FBBAAA69.quest_desc: ["&bMedium Radiation Shielding&r - part of the &eRadiation Shielding&r progression track.\\n\\nRecipe ingredients include: &fLight Radiation Shielding&r."]
+	quest.0B5624F1FBBAAA69.quest_subtitle: "Radiation Shielding"
+	quest.0B5624F1FBBAAA69.title: "Medium Radiation Shielding"
+	quest.0B68628855A5F0F5.quest_desc: ["&bPyrolitic Carbon Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0B68628855A5F0F5.quest_subtitle: "NC Power \\& Storage"
+	quest.0B68628855A5F0F5.title: "Pyrolitic Carbon Ingot"
+	quest.0B8F6530BE0A0F60.quest_desc: ["Long-duration Radioisotope Thermoelectric Generators and Voltaic cells."]
+	quest.0B8F6530BE0A0F60.quest_subtitle: "NC Power \\& Storage"
+	quest.0B8F6530BE0A0F60.title: "&6III. RTGs, Solar \\& Battery Storage"
+	quest.0D12C4959B3AB59F.quest_desc: ["&bCalcium Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0D12C4959B3AB59F.quest_subtitle: "NC Power \\& Storage"
+	quest.0D12C4959B3AB59F.title: "Calcium Ingot"
+	quest.0E6716CC5BC6F18F.quest_desc: ["&bPalladium Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0E6716CC5BC6F18F.quest_subtitle: "NC Power \\& Storage"
+	quest.0E6716CC5BC6F18F.title: "Palladium Ingot"
+	quest.0E7C1CAF1F7C881C.quest_desc: ["&bTurbine Casing&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nRecipe ingredients include: &fChassis&r."]
+	quest.0E7C1CAF1F7C881C.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.0E7C1CAF1F7C881C.title: "Turbine Casing"
+	quest.0F430B454A1D3BD5.quest_desc: ["&bTurbine Port&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0F430B454A1D3BD5.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.0F430B454A1D3BD5.title: "Turbine Port"
+	quest.136250410410BD52.quest_desc: ["&bPotassium Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.136250410410BD52.quest_subtitle: "NC Power \\& Storage"
+	quest.136250410410BD52.title: "Potassium Ingot"
+	quest.13707F799C6EE301.quest_desc: ["&bMSR Port&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nRecipe ingredients include: &fFission Reactor Casing&r, &fServo&r."]
+	quest.13707F799C6EE301.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.13707F799C6EE301.title: "MSR Port"
+	quest.1420DDA052836657.quest_desc: ["&bLead Platinum Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1420DDA052836657.quest_subtitle: "NC Power \\& Storage"
+	quest.1420DDA052836657.title: "Lead Platinum Ingot"
+	quest.14C0705124A9DB63.quest_desc: ["&bTurbine Silver Coil&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.14C0705124A9DB63.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.14C0705124A9DB63.title: "Turbine Silver Coil"
+	quest.1533E05AF5B6F8CF.quest_desc: ["&bIsotope Separator&r - part of the &eNC Processing Machines&r progression track.\\n\\nRecipe ingredients include: &fChassis&r, &fMotor&r, &fPlate Basic&r."]
+	quest.1533E05AF5B6F8CF.quest_subtitle: "NC Processing Machines"
+	quest.1533E05AF5B6F8CF.title: "Isotope Separator"
+	quest.15C108C600858AFE.quest_desc: ["&bHeat Exchanger Casing&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nRecipe ingredients include: &fChassis&r."]
+	quest.15C108C600858AFE.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.15C108C600858AFE.title: "Heat Exchanger Casing"
+	quest.169435E7FC683868.quest_desc: ["&bHev Helmet&r - part of the &eRadiation Shielding&r progression track.\\n\\nRecipe ingredients include: &fLithium Ion Cell&r, &fPlate Extreme&r, &fTough Helmet&r."]
+	quest.169435E7FC683868.quest_subtitle: "Radiation Shielding"
+	quest.169435E7FC683868.title: "Hev Helmet"
+	quest.169B7C3BF4E20A5C.quest_desc: ["&bSulfur Dust&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.169B7C3BF4E20A5C.quest_subtitle: "NC Power \\& Storage"
+	quest.169B7C3BF4E20A5C.title: "Sulfur Dust"
+	quest.172AAD0A95D53387.quest_desc: ["&bHard Carbon Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.172AAD0A95D53387.quest_subtitle: "NC Power \\& Storage"
+	quest.172AAD0A95D53387.title: "Hard Carbon Ingot"
+	quest.17680A6942CB7537.quest_desc: ["&bNiobium Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.17680A6942CB7537.quest_subtitle: "NC Power \\& Storage"
+	quest.17680A6942CB7537.title: "Niobium Ingot"
+	quest.185B4DDB6ED57150.quest_desc: ["&bTurbine Bearing&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.185B4DDB6ED57150.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.185B4DDB6ED57150.title: "Turbine Bearing"
+	quest.192F21C3FCBCBB9B.quest_desc: ["&bZinc Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.192F21C3FCBCBB9B.quest_subtitle: "NC Power \\& Storage"
+	quest.192F21C3FCBCBB9B.title: "Zinc Ingot"
+	quest.19A594199375AC44.quest_desc: ["&bYttrium Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.19A594199375AC44.quest_subtitle: "NC Power \\& Storage"
+	quest.19A594199375AC44.title: "Yttrium Ingot"
+	quest.1CD1945F49AA6F14.quest_desc: ["&bRad-Protection Potion&r - part of the &eRadiation Shielding&r progression track.\\n\\nRecipe ingredients include: &fIodine Pill&r, &fPrussian Blue&r."]
+	quest.1CD1945F49AA6F14.quest_subtitle: "Radiation Shielding"
+	quest.1CD1945F49AA6F14.title: "Rad-Protection Potion"
+	quest.1CDC034B5DA5A328.quest_desc: ["&bTurbine Beryllium Coil&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1CDC034B5DA5A328.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.1CDC034B5DA5A328.title: "Turbine Beryllium Coil"
+	quest.1CDCBCC59100CA19.quest_desc: ["&bGeiger Counter&r - part of the &eRadiation Shielding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1CDCBCC59100CA19.quest_subtitle: "Radiation Shielding"
+	quest.1CDCBCC59100CA19.title: "Geiger Counter"
+	quest.1D04170287C093CB.quest_desc: ["&bSilicon Gem&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nRecipe ingredients include: &fMagnesium 26&r."]
+	quest.1D04170287C093CB.quest_subtitle: "NC Power \\& Storage"
+	quest.1D04170287C093CB.title: "Silicon Gem"
+	quest.1DAFD1DF0119D757.quest_desc: ["&bHeat Exchanger&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nRecipe ingredients include: &fChassis&r."]
+	quest.1DAFD1DF0119D757.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.1DAFD1DF0119D757.title: "Heat Exchanger"
+	quest.1DDE4FD7D424F63B.quest_desc: ["&bCobalt Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1DDE4FD7D424F63B.quest_subtitle: "NC Power \\& Storage"
+	quest.1DDE4FD7D424F63B.title: "Cobalt Ingot"
+	quest.1E06389868A95BA5.quest_desc: ["&bDense Radiation Shielding&r - part of the &eRadiation Shielding&r progression track.\\n\\nRecipe ingredients include: &fHeavy Radiation Shielding&r."]
+	quest.1E06389868A95BA5.quest_subtitle: "Radiation Shielding"
+	quest.1E06389868A95BA5.title: "Dense Radiation Shielding"
+	quest.1E63CC9699CAC03A.quest_desc: ["&bThermoconducting Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1E63CC9699CAC03A.quest_subtitle: "NC Power \\& Storage"
+	quest.1E63CC9699CAC03A.title: "Thermoconducting Ingot"
+	quest.1F26BEBE4BB6EB8C.quest_desc: ["&bDosimeter&r - part of the &eRadiation Shielding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1F26BEBE4BB6EB8C.quest_subtitle: "Radiation Shielding"
+	quest.1F26BEBE4BB6EB8C.title: "Dosimeter"
+	quest.204CB6491344E41F.quest_desc: ["&bChemical Reactor&r - part of the &eNC Processing Machines&r progression track.\\n\\nRecipe ingredients include: &fChassis&r, &fMotor&r, &fPlate Advanced&r, &fServo&r."]
+	quest.204CB6491344E41F.quest_subtitle: "NC Processing Machines"
+	quest.204CB6491344E41F.title: "Chemical Reactor"
+	quest.207E51BBC95009C5.quest_desc: ["&bNickel Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.207E51BBC95009C5.quest_subtitle: "NC Power \\& Storage"
+	quest.207E51BBC95009C5.title: "Nickel Ingot"
+	quest.217A51975012EAF7.quest_desc: ["&bCorium Block&r - part of the &eRadiation Shielding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.217A51975012EAF7.quest_subtitle: "Radiation Shielding"
+	quest.217A51975012EAF7.title: "Corium Block"
+	quest.22837A953969ECF8.quest_desc: ["&bHeat Exchanger Radiator&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.22837A953969ECF8.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.22837A953969ECF8.title: "Heat Exchanger Radiator"
+	quest.24A724087EB52669.quest_desc: ["&bEuropium 155 Dust&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.24A724087EB52669.quest_subtitle: "NC Power \\& Storage"
+	quest.24A724087EB52669.title: "Europium 155 Dust"
+	quest.24ABE327A68C43E5.quest_desc: ["&bSic Sic Cmc Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.24ABE327A68C43E5.quest_subtitle: "NC Power \\& Storage"
+	quest.24ABE327A68C43E5.title: "Sic Sic Cmc Ingot"
+	quest.29D4F72A856312C1.quest_desc: ["&bZirconium Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.29D4F72A856312C1.quest_subtitle: "NC Power \\& Storage"
+	quest.29D4F72A856312C1.title: "Zirconium Ingot"
+	quest.2AEFA10FACFD11F1.quest_desc: ["&bPlate Basic&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2AEFA10FACFD11F1.quest_subtitle: "NC Power \\& Storage"
+	quest.2AEFA10FACFD11F1.title: "Plate Basic"
+	quest.2B17A8BA0FFDE09C.quest_desc: ["&bGraphite Dust&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nRecipe ingredients include: &fBoron 11&r, &fLithium 7&r."]
+	quest.2B17A8BA0FFDE09C.quest_subtitle: "NC Power \\& Storage"
+	quest.2B17A8BA0FFDE09C.title: "Graphite Dust"
+	quest.2B8937A7E07FF8EA.quest_desc: ["&bPolonium Dust&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2B8937A7E07FF8EA.quest_subtitle: "NC Power \\& Storage"
+	quest.2B8937A7E07FF8EA.title: "Polonium Dust"
+	quest.2BB0A8498AF95892.quest_desc: ["&bTin Silver Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2BB0A8498AF95892.quest_subtitle: "NC Power \\& Storage"
+	quest.2BB0A8498AF95892.title: "Tin Silver Ingot"
+	quest.2C02C9494041381B.quest_desc: ["&bIridium Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nRecipe ingredients include: &fIridium 192&r."]
+	quest.2C02C9494041381B.quest_subtitle: "NC Power \\& Storage"
+	quest.2C02C9494041381B.title: "Iridium Ingot"
+	quest.2C34650EB71FB83F.quest_desc: ["&bTurbine Sic Sic Cmc Rotor Blade&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2C34650EB71FB83F.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.2C34650EB71FB83F.title: "Turbine Sic Sic Cmc Rotor Blade"
+	quest.2C5032F4CAB1B8CE.quest_desc: ["Alloy smelters, isotope separators, fuel reprocessors, decay hasteners, and salt mixers."]
+	quest.2C5032F4CAB1B8CE.quest_subtitle: "NC Processing Machines"
+	quest.2C5032F4CAB1B8CE.title: "&eI. Chemical \\& Isotope Processors"
+	quest.2D07220FC18C16D6.quest_desc: ["&bHazmat Helmet&r - part of the &eRadiation Shielding&r progression track.\\n\\nRecipe ingredients include: &fHazmat Fiber&r."]
+	quest.2D07220FC18C16D6.quest_subtitle: "Radiation Shielding"
+	quest.2D07220FC18C16D6.title: "Hazmat Helmet"
+	quest.2DA01B72011F3C40.quest_desc: ["&bFluid Infuser&r - part of the &eNC Processing Machines&r progression track.\\n\\nRecipe ingredients include: &fChassis&r, &fPlate Advanced&r, &fServo&r."]
+	quest.2DA01B72011F3C40.quest_subtitle: "NC Processing Machines"
+	quest.2DA01B72011F3C40.title: "Fluid Infuser"
+	quest.3040137879E22F42.quest_desc: ["&bHev Boots&r - part of the &eRadiation Shielding&r progression track.\\n\\nRecipe ingredients include: &fLithium Ion Cell&r, &fPlate Extreme&r, &fTough Boots&r."]
+	quest.3040137879E22F42.quest_subtitle: "Radiation Shielding"
+	quest.3040137879E22F42.title: "Hev Boots"
+	quest.3114C8A3FDF02FEB.quest_desc: ["&bLead Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3114C8A3FDF02FEB.quest_subtitle: "NC Power \\& Storage"
+	quest.3114C8A3FDF02FEB.title: "Lead Ingot"
+	quest.3255F6843F5577FD.quest_desc: ["&bMagnesium Diboride Electromagnet&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nRecipe ingredients include: &fBasic Electromagnet&r, &fCoil Magnesium Diboride&r, &fMagnesium Diboride Electromagnet Slope&r."]
+	quest.3255F6843F5577FD.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.3255F6843F5577FD.title: "Magnesium Diboride Electromagnet"
+	quest.335051BA39642870.quest_desc: ["&bHeavy Radiation Shielding&r - part of the &eRadiation Shielding&r progression track.\\n\\nRecipe ingredients include: &fMedium Radiation Shielding&r."]
+	quest.335051BA39642870.quest_subtitle: "Radiation Shielding"
+	quest.335051BA39642870.title: "Heavy Radiation Shielding"
+	quest.33F964E36C2AC843.quest_desc: ["&bTough Boots&r - part of the &eRadiation Shielding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.33F964E36C2AC843.quest_subtitle: "Radiation Shielding"
+	quest.33F964E36C2AC843.title: "Tough Boots"
+	quest.344137C6AFE77357.quest_desc: ["&bMagnesium Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.344137C6AFE77357.quest_subtitle: "NC Power \\& Storage"
+	quest.344137C6AFE77357.title: "Magnesium Ingot"
+	quest.351982849C09A185.quest_desc: ["&bTin Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.351982849C09A185.quest_subtitle: "NC Power \\& Storage"
+	quest.351982849C09A185.title: "Tin Ingot"
+	quest.353861F8AFE48192.quest_desc: ["&bManufactory&r - part of the &eNC Processing Machines&r progression track.\\n\\nRecipe ingredients include: &fCoil Copper&r."]
+	quest.353861F8AFE48192.quest_subtitle: "NC Processing Machines"
+	quest.353861F8AFE48192.title: "Manufactory"
+	quest.359179F397283291.quest_desc: ["&bWire Gold Tungsten&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.359179F397283291.quest_subtitle: "NC Power \\& Storage"
+	quest.359179F397283291.title: "Wire Gold Tungsten"
+	quest.35991DD356F957B2.quest_desc: ["&bIrradiator&r - part of the &eNC Processing Machines&r progression track.\\n\\nRecipe ingredients include: &fChassis&r, &fCoil Magnesium Diboride&r, &fPlate Advanced&r."]
+	quest.35991DD356F957B2.quest_subtitle: "NC Processing Machines"
+	quest.35991DD356F957B2.title: "Irradiator"
+	quest.36298953D0CB119F.quest_desc: ["&bFusion Reactor Connector&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nRecipe ingredients include: &fBasic Electric Circuit&r, &fFusion Reactor Casing&r."]
+	quest.36298953D0CB119F.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.36298953D0CB119F.title: "Fusion Reactor Connector"
+	quest.37A80DEB90B8EB49.quest_desc: ["&bElectromagnet Yoke&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nRecipe ingredients include: &fSteel Frame&r."]
+	quest.37A80DEB90B8EB49.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.37A80DEB90B8EB49.title: "Electromagnet Yoke"
+	quest.38C3B9BD7614CC54.quest_desc: ["&bAssembler&r - part of the &eNC Processing Machines&r progression track.\\n\\nRecipe ingredients include: &fActuator&r, &fChassis&r, &fMotor&r, &fPlate Basic&r."]
+	quest.38C3B9BD7614CC54.quest_subtitle: "NC Processing Machines"
+	quest.38C3B9BD7614CC54.title: "Assembler"
+	quest.39186F225902B5B5.quest_desc: ["&bHazmat Boots&r - part of the &eRadiation Shielding&r progression track.\\n\\nRecipe ingredients include: &fHazmat Fiber&r."]
+	quest.39186F225902B5B5.quest_subtitle: "Radiation Shielding"
+	quest.39186F225902B5B5.title: "Hazmat Boots"
+	quest.3B68CB749CAF7CA1.quest_desc: ["&bBaratol Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3B68CB749CAF7CA1.quest_subtitle: "NC Power \\& Storage"
+	quest.3B68CB749CAF7CA1.title: "Baratol Ingot"
+	quest.3CC3CFCE8487AFFA.quest_desc: ["&bFusion Reactor Core Proxy&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3CC3CFCE8487AFFA.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.3CC3CFCE8487AFFA.title: "Fusion Reactor Core Proxy"
+	quest.3DF0F1A93F592199.quest_desc: ["&bFallout Dust&r - part of the &eRadiation Shielding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3DF0F1A93F592199.quest_subtitle: "Radiation Shielding"
+	quest.3DF0F1A93F592199.title: "Fallout Dust"
+	quest.3F1E221E3227C77B.quest_desc: ["&bAnti-Rad Injection&r - part of the &eRadiation Shielding&r progression track.\\n\\nRecipe ingredients include: &fPrussian Blue&r."]
+	quest.3F1E221E3227C77B.quest_subtitle: "Radiation Shielding"
+	quest.3F1E221E3227C77B.title: "Anti-Rad Injection"
+	quest.3F2B20B89DF3E451.quest_desc: ["&bNiobium Tin Electromagnet Slope&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nRecipe ingredients include: &fNiobium Tin Electromagnet&r."]
+	quest.3F2B20B89DF3E451.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.3F2B20B89DF3E451.title: "Niobium Tin Electromagnet Slope"
+	quest.3F66E4DF939A6D81.quest_desc: ["&bHazmat Leggings&r - part of the &eRadiation Shielding&r progression track.\\n\\nRecipe ingredients include: &fHazmat Fiber&r."]
+	quest.3F66E4DF939A6D81.quest_subtitle: "Radiation Shielding"
+	quest.3F66E4DF939A6D81.title: "Hazmat Leggings"
+	quest.3FC70C98669EC123.quest_desc: ["&bManganese Oxide Dust&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nRecipe ingredients include: &fRhodochrosite Dust&r."]
+	quest.3FC70C98669EC123.quest_subtitle: "NC Power \\& Storage"
+	quest.3FC70C98669EC123.title: "Manganese Oxide Dust"
+	quest.3FFFE628A465E953.quest_desc: ["&bBscco Electromagnet Slope&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nRecipe ingredients include: &fBscco Electromagnet&r."]
+	quest.3FFFE628A465E953.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.3FFFE628A465E953.title: "Bscco Electromagnet Slope"
+	quest.40F4108EF297BC97.quest_desc: ["&bSilicon Carbide Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.40F4108EF297BC97.quest_subtitle: "NC Power \\& Storage"
+	quest.40F4108EF297BC97.title: "Silicon Carbide Ingot"
+	quest.4168C4AA4F89A3A6.quest_desc: ["&bTurbine Extreme Rotor Blade&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4168C4AA4F89A3A6.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.4168C4AA4F89A3A6.title: "Turbine Extreme Rotor Blade"
+	quest.4276A7D8FA4FD36A.quest_desc: ["&bPrussian Blue&r - part of the &eRadiation Shielding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4276A7D8FA4FD36A.quest_subtitle: "Radiation Shielding"
+	quest.4276A7D8FA4FD36A.title: "Prussian Blue"
+	quest.432CED8CD3DE2852.quest_desc: ["&bTungsten Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.432CED8CD3DE2852.quest_subtitle: "NC Power \\& Storage"
+	quest.432CED8CD3DE2852.title: "Tungsten Ingot"
+	quest.438C8B8689AB43CA.quest_desc: ["&bAccelerator Ion Source Port&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nRecipe ingredients include: &fBasic Processor&r, &fLaser Assembly&r, &fPlate Elite&r, &fTungsten Filament&r."]
+	quest.438C8B8689AB43CA.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.438C8B8689AB43CA.title: "Accelerator Ion Source Port"
+	quest.43C6333D5A186986.quest_desc: ["&bShibuichi Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.43C6333D5A186986.quest_subtitle: "NC Power \\& Storage"
+	quest.43C6333D5A186986.title: "Shibuichi Ingot"
+	quest.45193F63F30C9542.quest_desc: ["&bRad-Protection Potion II&r - part of the &eRadiation Shielding&r progression track.\\n\\nRecipe ingredients include: &fRad-Protection Potion&r."]
+	quest.45193F63F30C9542.quest_subtitle: "Radiation Shielding"
+	quest.45193F63F30C9542.title: "Rad-Protection Potion II"
+	quest.4545A960D4D2E51A.quest_desc: ["&bBscco Electromagnet&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nRecipe ingredients include: &fBasic Electromagnet&r, &fBscco Electromagnet Slope&r, &fCoil Bscco&r."]
+	quest.4545A960D4D2E51A.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.4545A960D4D2E51A.title: "Bscco Electromagnet"
+	quest.45C9F2E245F2A750.quest_desc: ["&bBscco Dust&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.45C9F2E245F2A750.quest_subtitle: "NC Power \\& Storage"
+	quest.45C9F2E245F2A750.title: "Bscco Dust"
+	quest.462DF466320EED8A.quest_desc: ["&bSteel Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.462DF466320EED8A.quest_subtitle: "NC Power \\& Storage"
+	quest.462DF466320EED8A.title: "Steel Ingot"
+	quest.465386E03FEF72AB.quest_desc: ["&bNiobium Tin Electromagnet&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nRecipe ingredients include: &fBasic Electromagnet&r, &fNiobium Tin Electromagnet Slope&r."]
+	quest.465386E03FEF72AB.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.465386E03FEF72AB.title: "Niobium Tin Electromagnet"
+	quest.46F8EFD9210DA808.quest_desc: ["&bHeat Exchanger Controller&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nRecipe ingredients include: &fBasic Electric Circuit&r, &fHeat Exchanger Casing&r."]
+	quest.46F8EFD9210DA808.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.46F8EFD9210DA808.title: "Heat Exchanger Controller"
+	quest.47820700B6874F86.quest_desc: ["&bTurbine Controller&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nRecipe ingredients include: &fBasic Electric Circuit&r, &fTurbine Casing&r."]
+	quest.47820700B6874F86.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.47820700B6874F86.title: "Turbine Controller"
+	quest.47E53FFD38F9B4E9.quest_desc: ["&bCentrifuge&r - part of the &eNC Processing Machines&r progression track.\\n\\nRecipe ingredients include: &fChassis&r, &fMotor&r, &fPlate Advanced&r, &fServo&r."]
+	quest.47E53FFD38F9B4E9.quest_subtitle: "NC Processing Machines"
+	quest.47E53FFD38F9B4E9.title: "Centrifuge"
+	quest.4A3DAFBE467C5B2F.quest_desc: ["&bManganese Oxide Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4A3DAFBE467C5B2F.quest_subtitle: "NC Power \\& Storage"
+	quest.4A3DAFBE467C5B2F.title: "Manganese Oxide Ingot"
+	quest.4A440C00CAACBD79.quest_desc: ["&bFallout Dust Block&r - part of the &eRadiation Shielding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4A440C00CAACBD79.quest_subtitle: "Radiation Shielding"
+	quest.4A440C00CAACBD79.title: "Fallout Dust Block"
+	quest.4A5A66DD1AF1C776.quest_desc: ["&bFusion Reactor Casing&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nRecipe ingredients include: &fPlate Advanced&r."]
+	quest.4A5A66DD1AF1C776.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.4A5A66DD1AF1C776.title: "Fusion Reactor Casing"
+	quest.4A64CC6C091A0BC9.quest_desc: ["&bCoil Copper&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4A64CC6C091A0BC9.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.4A64CC6C091A0BC9.title: "Coil Copper"
+	quest.4A66234A45EF3740.quest_desc: ["&bLinear Accelerator Controller&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nRecipe ingredients include: &fAccelerator Casing&r, &fBasic Processor&r, &fPlate Elite&r."]
+	quest.4A66234A45EF3740.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.4A66234A45EF3740.title: "Linear Accelerator Controller"
+	quest.4AF7B41483514C95.quest_desc: ["&bBeryllium Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nRecipe ingredients include: &fBoron 11&r."]
+	quest.4AF7B41483514C95.quest_subtitle: "NC Power \\& Storage"
+	quest.4AF7B41483514C95.title: "Beryllium Ingot"
+	quest.4E15FECF5A0134AB.quest_desc: ["&bElectrum Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4E15FECF5A0134AB.quest_subtitle: "NC Power \\& Storage"
+	quest.4E15FECF5A0134AB.title: "Electrum Ingot"
+	quest.4F1D818112784B5A.quest_desc: ["&bAccelerator Casing Glass&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nRecipe ingredients include: &fAccelerator Casing&r."]
+	quest.4F1D818112784B5A.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.4F1D818112784B5A.title: "Accelerator Casing Glass"
+	quest.503D2172FA18AF74.quest_desc: ["&bTurbine Basic Rotor Blade&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.503D2172FA18AF74.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.503D2172FA18AF74.title: "Turbine Basic Rotor Blade"
+	quest.524C6A6229B990A6.quest_desc: ["&bLight Radiation Shielding&r - part of the &eRadiation Shielding&r progression track.\\n\\nRecipe ingredients include: &fHazmat Fiber&r."]
+	quest.524C6A6229B990A6.quest_subtitle: "Radiation Shielding"
+	quest.524C6A6229B990A6.title: "Light Radiation Shielding"
+	quest.544A4ACF12219A8C.quest_desc: ["&bCaesium 137 Dust&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.544A4ACF12219A8C.quest_subtitle: "NC Power \\& Storage"
+	quest.544A4ACF12219A8C.title: "Caesium 137 Dust"
+	quest.5453BD4F837DDE9A.quest_desc: ["&bExtreme Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5453BD4F837DDE9A.quest_subtitle: "NC Power \\& Storage"
+	quest.5453BD4F837DDE9A.title: "Extreme Ingot"
+	quest.551B0C64BF9831C0.quest_desc: ["&bZirconium Molybdenum Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.551B0C64BF9831C0.quest_subtitle: "NC Power \\& Storage"
+	quest.551B0C64BF9831C0.title: "Zirconium Molybdenum Ingot"
+	quest.5777DD4BB278E44F.quest_desc: ["&bTitanium Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5777DD4BB278E44F.quest_subtitle: "NC Power \\& Storage"
+	quest.5777DD4BB278E44F.title: "Titanium Ingot"
+	quest.595D034137362C44.quest_desc: ["&bChassis&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.595D034137362C44.quest_subtitle: "NC Power \\& Storage"
+	quest.595D034137362C44.title: "Chassis"
+	quest.5A9260183FDDBF80.quest_desc: ["Build NuclearCraft chemical \\& nuclear processors, steam turbines, fusion electromagnets, particle accelerators, and radiation armor."]
+	quest.5A9260183FDDBF80.quest_subtitle: "Accelerators, MSR, RTGs \\& Radiation Gear"
+	quest.5A9260183FDDBF80.title: "&bNuclearCraft: Processors, Fusion \\& Turbines"
+	quest.5B384928C2527134.quest_desc: ["&bTough Leggings&r - part of the &eRadiation Shielding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5B384928C2527134.quest_subtitle: "Radiation Shielding"
+	quest.5B384928C2527134.title: "Tough Leggings"
+	quest.5C085B6B7BF52E07.quest_desc: ["&bElectrolyzer&r - part of the &eNC Processing Machines&r progression track.\\n\\nRecipe ingredients include: &fChassis&r, &fCoil Copper&r, &fMotor&r, &fPlate Advanced&r."]
+	quest.5C085B6B7BF52E07.quest_subtitle: "NC Processing Machines"
+	quest.5C085B6B7BF52E07.title: "Electrolyzer"
+	quest.5D6E8407965DC503.quest_desc: ["Construct Tokamak Fusion Cores, electromagnets, steam turbines, and particle accelerators."]
+	quest.5D6E8407965DC503.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.5D6E8407965DC503.title: "&dII. Fusion Cores, Turbines \\& Accelerators"
+	quest.5DFBE834502FBD29.quest_desc: ["&bTurbine Gold Coil&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5DFBE834502FBD29.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.5DFBE834502FBD29.title: "Turbine Gold Coil"
+	quest.5E83164191778953.quest_desc: ["&bTurbine Steel Rotor Blade&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5E83164191778953.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.5E83164191778953.title: "Turbine Steel Rotor Blade"
+	quest.5FCC0532B8B52B3E.quest_desc: ["&bCoil Bscco&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5FCC0532B8B52B3E.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.5FCC0532B8B52B3E.title: "Coil Bscco"
+	quest.5FD90685C3D8D82E.quest_desc: ["&bSolar Panel Advanced&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nRecipe ingredients include: &fCoil Copper&r, &fPlate Advanced&r, &fSolar Panel Basic&r."]
+	quest.5FD90685C3D8D82E.quest_subtitle: "NC Power \\& Storage"
+	quest.5FD90685C3D8D82E.title: "Solar Panel Advanced"
+	quest.5FEBFBC99A4E0B5F.quest_desc: ["&bCrystallizer&r - part of the &eNC Processing Machines&r progression track.\\n\\nRecipe ingredients include: &fChassis&r, &fCoil Copper&r, &fPlate Advanced&r."]
+	quest.5FEBFBC99A4E0B5F.quest_subtitle: "NC Processing Machines"
+	quest.5FEBFBC99A4E0B5F.title: "Crystallizer"
+	quest.610BF51124AD4413.quest_desc: ["&bExtractor&r - part of the &eNC Processing Machines&r progression track.\\n\\nRecipe ingredients include: &fChassis&r, &fPlate Advanced&r, &fServo&r."]
+	quest.610BF51124AD4413.quest_subtitle: "NC Processing Machines"
+	quest.610BF51124AD4413.title: "Extractor"
+	quest.6169FB8029477518.quest_desc: ["&bGraphite Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6169FB8029477518.quest_subtitle: "NC Power \\& Storage"
+	quest.6169FB8029477518.title: "Graphite Ingot"
+	quest.621BF5FD11DB98FC.quest_desc: ["&bManganese Dioxide Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.621BF5FD11DB98FC.quest_subtitle: "NC Power \\& Storage"
+	quest.621BF5FD11DB98FC.title: "Manganese Dioxide Ingot"
+	quest.62471A9DA2543BBF.quest_desc: ["&bSteam Turbine&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nRecipe ingredients include: &fChassis&r, &fCoil Copper&r, &fPlate Advanced&r."]
+	quest.62471A9DA2543BBF.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.62471A9DA2543BBF.title: "Steam Turbine"
+	quest.65A6017F38170DAA.quest_desc: ["&bNiobium Titanium Electromagnet Slope&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nRecipe ingredients include: &fNiobium Titanium Electromagnet&r."]
+	quest.65A6017F38170DAA.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.65A6017F38170DAA.title: "Niobium Titanium Electromagnet Slope"
+	quest.65D910CFE1148919.quest_desc: ["&bTough Chestplate&r - part of the &eRadiation Shielding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.65D910CFE1148919.quest_subtitle: "Radiation Shielding"
+	quest.65D910CFE1148919.title: "Tough Chestplate"
+	quest.66AC5F5CF4AA43C8.quest_desc: ["&bAccelerator Port&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nRecipe ingredients include: &fServo&r, &fSteel Frame&r."]
+	quest.66AC5F5CF4AA43C8.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.66AC5F5CF4AA43C8.title: "Accelerator Port"
+	quest.67DC28F752DB8520.quest_desc: ["&bStrontium Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.67DC28F752DB8520.quest_subtitle: "NC Power \\& Storage"
+	quest.67DC28F752DB8520.title: "Strontium Ingot"
+	quest.692300A01F2B5E02.quest_desc: ["&bTurbine Magnesium Coil&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.692300A01F2B5E02.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.692300A01F2B5E02.title: "Turbine Magnesium Coil"
+	quest.6A1FD07D7044998E.quest_desc: ["&bManganese Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nRecipe ingredients include: &fManganese Oxide Ingot&r."]
+	quest.6A1FD07D7044998E.quest_subtitle: "NC Power \\& Storage"
+	quest.6A1FD07D7044998E.title: "Manganese Ingot"
+	quest.6AD2A4DC89019464.quest_desc: ["&bMSR Controller&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nRecipe ingredients include: &fChemical Reactor&r, &fDecay Hastener&r, &fFission Reactor Casing&r, &fPlate Advanced&r."]
+	quest.6AD2A4DC89019464.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.6AD2A4DC89019464.title: "MSR Controller"
+	quest.6B3C1D5CED5E6CBD.quest_desc: ["&bEnergy Upgrade&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6B3C1D5CED5E6CBD.quest_subtitle: "NC Power \\& Storage"
+	quest.6B3C1D5CED5E6CBD.title: "Energy Upgrade"
+	quest.6DBA3682AD69FF4D.quest_desc: ["&bChromium Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6DBA3682AD69FF4D.quest_subtitle: "NC Power \\& Storage"
+	quest.6DBA3682AD69FF4D.title: "Chromium Ingot"
+	quest.6F84A0E3FA45FF13.quest_desc: ["&bMagnesium Diboride Electromagnet Slope&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nRecipe ingredients include: &fMagnesium Diboride Electromagnet&r."]
+	quest.6F84A0E3FA45FF13.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.6F84A0E3FA45FF13.title: "Magnesium Diboride Electromagnet Slope"
+	quest.70DE0CBAF3B8445B.quest_desc: ["&bTough Alloy Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.70DE0CBAF3B8445B.quest_subtitle: "NC Power \\& Storage"
+	quest.70DE0CBAF3B8445B.title: "Tough Alloy Ingot"
+	quest.712C3689F1922EB5.quest_desc: ["&bBarium Nitrate Dust&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.712C3689F1922EB5.quest_subtitle: "NC Power \\& Storage"
+	quest.712C3689F1922EB5.title: "Barium Nitrate Dust"
+	quest.71D1C5D7403D5D0C.quest_desc: ["&bZircaloy Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.71D1C5D7403D5D0C.quest_subtitle: "NC Power \\& Storage"
+	quest.71D1C5D7403D5D0C.title: "Zircaloy Ingot"
+	quest.71E9CDE35247DC7A.quest_desc: ["&bNiobium Titanium Electromagnet&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nRecipe ingredients include: &fBasic Electromagnet&r, &fNiobium Titanium Electromagnet Slope&r."]
+	quest.71E9CDE35247DC7A.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.71E9CDE35247DC7A.title: "Niobium Titanium Electromagnet"
+	quest.7229DC463BBFB574.quest_desc: ["&bMelter&r - part of the &eNC Processing Machines&r progression track.\\n\\nRecipe ingredients include: &fChassis&r, &fPlate Advanced&r, &fServo&r."]
+	quest.7229DC463BBFB574.quest_subtitle: "NC Processing Machines"
+	quest.7229DC463BBFB574.title: "Melter"
+	quest.72483D7E2124D1CA.quest_desc: ["&bCoil Magnesium Diboride&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.72483D7E2124D1CA.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.72483D7E2124D1CA.title: "Coil Magnesium Diboride"
+	quest.73DFD10539E57B27.quest_desc: ["&bTurbine Copper Coil&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.73DFD10539E57B27.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.73DFD10539E57B27.title: "Turbine Copper Coil"
+	quest.75010DCBDFCC522C.quest_desc: ["&bRock Crusher&r - part of the &eNC Processing Machines&r progression track.\\n\\nRecipe ingredients include: &fActuator&r, &fChassis&r, &fMotor&r, &fPlate Advanced&r."]
+	quest.75010DCBDFCC522C.quest_subtitle: "NC Processing Machines"
+	quest.75010DCBDFCC522C.title: "Rock Crusher"
+	quest.761BE51849E7E373.quest_desc: ["&bBasic Electromagnet&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nRecipe ingredients include: &fBasic Electromagnet Slope&r, &fCoil Copper&r."]
+	quest.761BE51849E7E373.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.761BE51849E7E373.title: "Basic Electromagnet"
+	quest.7639A08D2EB89D01.quest_desc: ["&bIngot Former&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nRecipe ingredients include: &fChassis&r, &fPlate Basic&r."]
+	quest.7639A08D2EB89D01.quest_subtitle: "NC Power \\& Storage"
+	quest.7639A08D2EB89D01.title: "Ingot Former"
+	quest.7756C484072E226D.quest_desc: ["&bRadaway&r - part of the &eRadiation Shielding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7756C484072E226D.quest_subtitle: "Radiation Shielding"
+	quest.7756C484072E226D.title: "Radaway"
+	quest.780D82CF454115B6.quest_desc: ["&bIodine Pill&r - part of the &eRadiation Shielding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.780D82CF454115B6.quest_subtitle: "Radiation Shielding"
+	quest.780D82CF454115B6.title: "Iodine Pill"
+	quest.7A7EF59C0CD82858.quest_desc: ["&bBronze Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7A7EF59C0CD82858.quest_subtitle: "NC Power \\& Storage"
+	quest.7A7EF59C0CD82858.title: "Bronze Ingot"
+	quest.7B41CA87A80294D2.quest_desc: ["&bTurbine Rotor Shaft&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7B41CA87A80294D2.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.7B41CA87A80294D2.title: "Turbine Rotor Shaft"
+	quest.7C5E40209BAEE4AE.quest_desc: ["&bProtactinium 231 Dust&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7C5E40209BAEE4AE.quest_subtitle: "NC Power \\& Storage"
+	quest.7C5E40209BAEE4AE.title: "Protactinium 231 Dust"
+	quest.7C6A5EC12650C6E9.quest_desc: ["&bSodium Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7C6A5EC12650C6E9.quest_subtitle: "NC Power \\& Storage"
+	quest.7C6A5EC12650C6E9.title: "Sodium Ingot"
+	quest.7CA3196807616ADA.quest_desc: ["&bPlatinum Ingot&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7CA3196807616ADA.quest_subtitle: "NC Power \\& Storage"
+	quest.7CA3196807616ADA.title: "Platinum Ingot"
+	quest.7CBA77B8121147D7.quest_desc: ["&bSolar Panel Basic&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nRecipe ingredients include: &fCoil Copper&r."]
+	quest.7CBA77B8121147D7.quest_subtitle: "NC Power \\& Storage"
+	quest.7CBA77B8121147D7.title: "Solar Panel Basic"
+	quest.7D5E87A3BC87F8B3.quest_desc: ["&bTough Helmet&r - part of the &eRadiation Shielding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7D5E87A3BC87F8B3.quest_subtitle: "Radiation Shielding"
+	quest.7D5E87A3BC87F8B3.title: "Tough Helmet"
+	quest.7D70AFDC1A68A502.quest_desc: ["&bBasic Voltaic Pile&r - part of the &eNC Power \\& Storage&r progression track.\\n\\nRecipe ingredients include: &fCoil Copper&r, &fPlate Basic&r."]
+	quest.7D70AFDC1A68A502.quest_subtitle: "NC Power \\& Storage"
+	quest.7D70AFDC1A68A502.title: "Basic Voltaic Pile"
+	quest.7E54764A725A6EEE.quest_desc: ["&bTurbine Glass&r - part of the &eFusion \\& Particle Physics&r progression track.\\n\\nRecipe ingredients include: &fTurbine Casing&r."]
+	quest.7E54764A725A6EEE.quest_subtitle: "Fusion \\& Particle Physics"
+	quest.7E54764A725A6EEE.title: "Turbine Glass"
+}

@@ -1,0 +1,161 @@
+{
+	quest.00215DFFAD353E4F.quest_desc: ["&eSource Boss&r: Sun Spirit (aether:sun_spirit)\\n\\nDefeat the Gold Dungeon Sun Spirit.\\n\\n100% immune to Replicator UU-Matter cloning."]
+	quest.00215DFFAD353E4F.quest_subtitle: "9 Shards -> Celestial Aegis Core"
+	quest.00215DFFAD353E4F.title: "Sun Spirit Shard"
+	quest.0815918A7F681B2B.quest_desc: ["Every one of the &e37 Awakened Bosses&r drops its own &bunique Boss Shard&r on direct player kills (blacklisted from MI Replicator).\\n\\nBosses dynamically scale +75% HP \\& +25% DMG per extra combat player nearby, enforce per-hit %HP caps, shred stacked Resistance, and pierce passive armor."]
+	quest.0815918A7F681B2B.quest_subtitle: "37 Shards -> 5 Cores -> Sovereign Totem"
+	quest.0815918A7F681B2B.title: "&cAwakened Boss Shards \\& Cores"
+	quest.08DE8371AB051DD6.quest_desc: ["&eSource Boss&r: Lunar Monstrosity (eternal_starlight:lunar_monstrosity)\\n\\nDefeat the Lunar Monstrosity.\\n\\n100% immune to Replicator UU-Matter cloning."]
+	quest.08DE8371AB051DD6.quest_subtitle: "9 Shards -> Celestial Aegis Core"
+	quest.08DE8371AB051DD6.title: "Lunar Monstrosity Shard"
+	quest.1025D58DEF808527.quest_desc: ["Shaped 3x3: surround twilightforest:fiery_ingot with all 8 unique Twilight Boss Shards."]
+	quest.1025D58DEF808527.quest_subtitle: "Crafted Boss Core"
+	quest.1025D58DEF808527.title: "&aTwilight Crown Core"
+	quest.10911A72C7FC0888.quest_desc: ["&eSource Boss&r: Twilight Lich (twilightforest:lich)\\n\\nDropped by direct player kills of the Twilight Lich.\\n\\n100% immune to Replicator UU-Matter cloning."]
+	quest.10911A72C7FC0888.quest_subtitle: "8 Shards -> Twilight Crown Core"
+	quest.10911A72C7FC0888.title: "Twilight Lich Shard"
+	quest.10A5CD99877134EE.quest_desc: ["Shaped 3x3: surround Awakened Draconium Ingot with all 8 Apex Chaos \\& Eldritch Boss Shards."]
+	quest.10A5CD99877134EE.quest_subtitle: "Crafted Boss Core"
+	quest.10A5CD99877134EE.title: "&dChaotic Heart Core"
+	quest.10FC6056A0FAF22B.quest_desc: ["&eSource Boss&r: Valkyrie Queen (aether:valkyrie_queen)\\n\\nDefeat the Silver Dungeon Valkyrie Queen.\\n\\n100% immune to Replicator UU-Matter cloning."]
+	quest.10FC6056A0FAF22B.quest_subtitle: "9 Shards -> Celestial Aegis Core"
+	quest.10FC6056A0FAF22B.title: "Valkyrie Queen Shard"
+	quest.11A195D063674B09.quest_desc: ["&eSource Boss&r: The Harbinger (cataclysm:the_harbinger)\\n\\nDefeat the Ancient Factory Harbinger.\\n\\n100% immune to Replicator UU-Matter cloning."]
+	quest.11A195D063674B09.quest_subtitle: "8 Shards -> Cataclysmic Ember Core"
+	quest.11A195D063674B09.title: "Harbinger Core Shard"
+	quest.11FB471239DB877F.quest_desc: ["Conquer all 8 Twilight Forest bosses directly to craft the Twilight Crown Core around a Fiery Ingot."]
+	quest.11FB471239DB877F.quest_subtitle: "8 Shards -> Twilight Crown Core"
+	quest.11FB471239DB877F.title: "&aII. Twilight Crown Pantheon"
+	quest.130B316C0BB009CD.quest_desc: ["&eSource Boss&r: Maledictus (cataclysm:maledictus)\\n\\nDefeat Frosted Prison's Maledictus.\\n\\n100% immune to Replicator UU-Matter cloning."]
+	quest.130B316C0BB009CD.quest_subtitle: "8 Shards -> Cataclysmic Ember Core"
+	quest.130B316C0BB009CD.title: "Maledictus Cursed Shard"
+	quest.1392B9E330B2201F.quest_desc: ["&eSource Boss&r: Dead King (irons_spellbooks:dead_king)\\n\\nDropped by the awakened Dead King in Catacomb vaults.\\n\\n100% immune to Replicator UU-Matter cloning."]
+	quest.1392B9E330B2201F.quest_subtitle: "4 Shards -> Withered Sovereign Core"
+	quest.1392B9E330B2201F.title: "Dead King Shard"
+	quest.14223BC918AD08C0.quest_desc: ["Shaped 3x3: surround minecraft:netherite_ingot with all 8 unique Cataclysm Boss Shards."]
+	quest.14223BC918AD08C0.quest_subtitle: "Crafted Boss Core"
+	quest.14223BC918AD08C0.title: "&cCataclysmic Ember Core"
+	quest.14C60F36A7E7237D.quest_desc: ["&eSource Boss&r: Chaos Guardian (draconicevolution:draconic_guardian)\\n\\nDefeat Draconic Evolution's Chaos Guardian.\\n\\n100% immune to Replicator UU-Matter cloning."]
+	quest.14C60F36A7E7237D.quest_subtitle: "8 Shards -> Chaotic Heart Core"
+	quest.14C60F36A7E7237D.title: "Chaos Guardian Shard"
+	quest.1690B2260B9E7089.quest_desc: ["&eSource Boss&r: The Gatekeeper (eternal_starlight:the_gatekeeper)\\n\\nDefeat The Gatekeeper in Eternal Starlight.\\n\\n100% immune to Replicator UU-Matter cloning."]
+	quest.1690B2260B9E7089.quest_subtitle: "9 Shards -> Celestial Aegis Core"
+	quest.1690B2260B9E7089.title: "Gatekeeper Star Shard"
+	quest.174EEC3CE347B12B.quest_desc: ["&eSource Boss&r: Starlight Golem (eternal_starlight:starlight_golem)\\n\\nDefeat the Starlight Golem.\\n\\n100% immune to Replicator UU-Matter cloning."]
+	quest.174EEC3CE347B12B.quest_subtitle: "9 Shards -> Celestial Aegis Core"
+	quest.174EEC3CE347B12B.title: "Starlight Golem Shard"
+	quest.18C473AF4055D222.quest_desc: ["&eSource Boss&r: Alpha Yeti (twilightforest:alpha_yeti)\\n\\nDropped inside the Snowy Forest lair.\\n\\n100% immune to Replicator UU-Matter cloning."]
+	quest.18C473AF4055D222.quest_subtitle: "8 Shards -> Twilight Crown Core"
+	quest.18C473AF4055D222.title: "Alpha Yeti Shard"
+	quest.1943ECC14F66DD22.quest_desc: ["&eSource Boss&r: Ur-Ghast (twilightforest:ur_ghast)\\n\\nDropped atop the Dark Tower.\\n\\n100% immune to Replicator UU-Matter cloning."]
+	quest.1943ECC14F66DD22.quest_subtitle: "8 Shards -> Twilight Crown Core"
+	quest.1943ECC14F66DD22.title: "Ur-Ghast Carminite Shard"
+	quest.1C884DA3D853A2FE.quest_desc: ["Defeat all 8 Apex Eldritch \\& Chaos Bosses to forge the Chaotic Heart Core around Awakened Draconium."]
+	quest.1C884DA3D853A2FE.quest_subtitle: "8 Shards -> Chaotic Heart Core"
+	quest.1C884DA3D853A2FE.title: "&dV. Chaotic Heart Pantheon"
+	quest.201BA3BFAB7EF66A.quest_desc: ["Slay all 8 awakened Cataclysm Titans directly to craft the Cataclysmic Ember Core around a Netherite Ingot."]
+	quest.201BA3BFAB7EF66A.quest_subtitle: "8 Shards -> Cataclysmic Ember Core"
+	quest.201BA3BFAB7EF66A.title: "&cIII. Cataclysmic Ember Pantheon"
+	quest.21A269DEFB80451D.quest_desc: ["Shaped 3x3: combine all 9 unique Dimensional Boss Shards."]
+	quest.21A269DEFB80451D.quest_subtitle: "Crafted Boss Core"
+	quest.21A269DEFB80451D.title: "&bCelestial Aegis Core"
+	quest.2577E3A670D7A0E6.quest_desc: ["&eSource Boss&r: Captain Cornelia (aquamirae:captain_cornelia)\\n\\nSummon via Shell Horn and slay Captain Cornelia.\\n\\n100% immune to Replicator UU-Matter cloning."]
+	quest.2577E3A670D7A0E6.quest_subtitle: "8 Shards -> Chaotic Heart Core"
+	quest.2577E3A670D7A0E6.title: "Captain Cornelia Shard"
+	quest.2713EB5450FE9A9E.quest_desc: ["&eSource Boss&r: Sir Pumpkinhead (born_in_chaos_v1:sir_pumpkinhead*)\\n\\nSlay Sir Pumpkinhead (mounted or unmounted variant).\\n\\n100% immune to Replicator UU-Matter cloning."]
+	quest.2713EB5450FE9A9E.quest_subtitle: "8 Shards -> Chaotic Heart Core"
+	quest.2713EB5450FE9A9E.title: "Sir Pumpkinhead Shard"
+	quest.273A306B8E53FA15.quest_desc: ["&eSource Boss&r: Naga (twilightforest:naga)\\n\\nDropped by direct player kills of the Twilight Naga.\\n\\n100% immune to Replicator UU-Matter cloning."]
+	quest.273A306B8E53FA15.quest_subtitle: "8 Shards -> Twilight Crown Core"
+	quest.273A306B8E53FA15.title: "Naga Scale Shard"
+	quest.29AA822DC37F020E.quest_desc: ["&eSource Boss&r: Ignis (cataclysm:ignis)\\n\\nDefeat Ignis at the Burning Arena.\\n\\n100% immune to Replicator UU-Matter cloning."]
+	quest.29AA822DC37F020E.quest_subtitle: "8 Shards -> Cataclysmic Ember Core"
+	quest.29AA822DC37F020E.title: "Ignis Ember Shard"
+	quest.2D621D3DE215558C.quest_desc: ["Soulless Hydroponic Output Surge (15x per facing side).\\n\\nPlace directly adjacent facing a Simulated Hydroponic Bed - no Soul Pipes or Warden Soul storage needed."]
+	quest.2D621D3DE215558C.quest_subtitle: "15x Hydroponic Output"
+	quest.2D621D3DE215558C.title: "&aVerdant Soul Surge"
+	quest.3227B5245A484846.quest_desc: ["Soulless Hydroponic Output Surge (100x per facing side).\\n\\nPlace directly adjacent facing a Simulated Hydroponic Bed - no Soul Pipes or Warden Soul storage needed."]
+	quest.3227B5245A484846.quest_subtitle: "100x Hydroponic Output"
+	quest.3227B5245A484846.title: "&aGlitched Soul Surge"
+	quest.33B435F7F51413FE.quest_desc: ["&eSource Boss&r: Prosector (hextale:prosector)\\n\\nSlay HexTale's Prosector boss.\\n\\n100% immune to Replicator UU-Matter cloning."]
+	quest.33B435F7F51413FE.quest_subtitle: "8 Shards -> Chaotic Heart Core"
+	quest.33B435F7F51413FE.title: "Prosector Void Shard"
+	quest.38657CAE061D97C0.quest_desc: ["&eSource Boss&r: The Wither (minecraft:wither)\\n\\nDropped by direct player kills of The Wither.\\n\\n100% immune to Replicator UU-Matter cloning."]
+	quest.38657CAE061D97C0.quest_subtitle: "4 Shards -> Withered Sovereign Core"
+	quest.38657CAE061D97C0.title: "Wither Sovereign Shard"
+	quest.39DCEC634ADCA5B2.quest_desc: ["Slay all 9 Dimensional Guardians across The End, Aether, Undergarden, Ars Nouveau, and Eternal Starlight."]
+	quest.39DCEC634ADCA5B2.quest_subtitle: "9 Shards -> Celestial Aegis Core"
+	quest.39DCEC634ADCA5B2.title: "&bIV. Celestial Aegis Pantheon"
+	quest.3C837D05BC01A5FA.quest_desc: ["&eSource Boss&r: Wilden Chimera (ars_nouveau:wilden_boss)\\n\\nSummon and slay the Wilden Chimera.\\n\\n100% immune to Replicator UU-Matter cloning."]
+	quest.3C837D05BC01A5FA.quest_subtitle: "9 Shards -> Celestial Aegis Core"
+	quest.3C837D05BC01A5FA.title: "Wilden Chimera Shard"
+	quest.437FFC8CC5B1B6BE.quest_desc: ["&eSource Boss&r: Ender Guardian (cataclysm:ender_guardian)\\n\\nDefeat the Ruined Citadel's Ender Guardian.\\n\\n100% immune to Replicator UU-Matter cloning."]
+	quest.437FFC8CC5B1B6BE.quest_subtitle: "8 Shards -> Cataclysmic Ember Core"
+	quest.437FFC8CC5B1B6BE.title: "Ender Guardian Shard"
+	quest.47081A50DAF960CA.quest_desc: ["&eSource Boss&r: Forgotten Guardian (undergarden:forgotten_guardian)\\n\\nDefeat the Catacombs guardian in The Undergarden.\\n\\n100% immune to Replicator UU-Matter cloning."]
+	quest.47081A50DAF960CA.quest_subtitle: "9 Shards -> Celestial Aegis Core"
+	quest.47081A50DAF960CA.title: "Forgotten Guardian Shard"
+	quest.4B8D3BDDB3AA6640.quest_desc: ["&eSource Boss&r: Knight Phantom (twilightforest:knight_phantom)\\n\\nDropped by the Knight Phantom boss encounter.\\n\\n100% immune to Replicator UU-Matter cloning."]
+	quest.4B8D3BDDB3AA6640.quest_subtitle: "8 Shards -> Twilight Crown Core"
+	quest.4B8D3BDDB3AA6640.title: "Knight Phantom Shard"
+	quest.4CE654FA77A2D073.quest_desc: ["&eSource Boss&r: Chromatic Monstrosity (spectrum:monstrosity)\\n\\nSlay Spectrum's awakened boss encounter.\\n\\n100% immune to Replicator UU-Matter cloning."]
+	quest.4CE654FA77A2D073.quest_subtitle: "8 Shards -> Chaotic Heart Core"
+	quest.4CE654FA77A2D073.title: "Chromatic Monstrosity Shard"
+	quest.557FE3AE1C4DBDD8.quest_desc: ["&eSource Boss&r: The Leviathan (cataclysm:the_leviathan)\\n\\nDefeat the Sunken City Leviathan.\\n\\n100% immune to Replicator UU-Matter cloning."]
+	quest.557FE3AE1C4DBDD8.quest_subtitle: "8 Shards -> Cataclysmic Ember Core"
+	quest.557FE3AE1C4DBDD8.title: "Abyssal Leviathan Shard"
+	quest.56D25CA0358A1F1C.quest_desc: ["&eSource Boss&r: Lord Pumpkinhead (born_in_chaos_v1:lord_pumpkinhead*)\\n\\nSlay Born in Chaos's mounted or unmounted Lord Pumpkinhead.\\n\\n100% immune to Replicator UU-Matter cloning."]
+	quest.56D25CA0358A1F1C.quest_subtitle: "8 Shards -> Chaotic Heart Core"
+	quest.56D25CA0358A1F1C.title: "Lord Pumpkinhead Shard"
+	quest.57C5430A36C03BE7.quest_desc: ["Soulless Hydroponic Output Surge (50x per facing side).\\n\\nPlace directly adjacent facing a Simulated Hydroponic Bed - no Soul Pipes or Warden Soul storage needed."]
+	quest.57C5430A36C03BE7.quest_subtitle: "50x Hydroponic Output"
+	quest.57C5430A36C03BE7.title: "&aUmbral Soul Surge"
+	quest.5E4BC36AF18771C1.quest_desc: ["Soulless Hydroponic Output Surge (30x per facing side).\\n\\nPlace directly adjacent facing a Simulated Hydroponic Bed - no Soul Pipes or Warden Soul storage needed."]
+	quest.5E4BC36AF18771C1.quest_subtitle: "30x Hydroponic Output"
+	quest.5E4BC36AF18771C1.title: "&aCrimson Soul Surge"
+	quest.5F31FD1718A81D87.quest_desc: ["&eSource Boss&r: Hydra (twilightforest:hydra)\\n\\nDropped by the awakened Hydra in the Fire Swamp.\\n\\n100% immune to Replicator UU-Matter cloning."]
+	quest.5F31FD1718A81D87.quest_subtitle: "8 Shards -> Twilight Crown Core"
+	quest.5F31FD1718A81D87.title: "Hydra Flame Shard"
+	quest.61A5806C2EA30527.quest_desc: ["&eSource Boss&r: Ender Dragon (minecraft:ender_dragon)\\n\\nDirect kill of the Ender Dragon.\\n\\n100% immune to Replicator UU-Matter cloning."]
+	quest.61A5806C2EA30527.quest_subtitle: "9 Shards -> Celestial Aegis Core"
+	quest.61A5806C2EA30527.title: "Ender Dragon Shard"
+	quest.64697E0F02CA2689.quest_desc: ["&eSource Boss&r: Scylla (cataclysm:scylla)\\n\\nDefeat the Acropolis Storm Titan Scylla.\\n\\n100% immune to Replicator UU-Matter cloning."]
+	quest.64697E0F02CA2689.quest_subtitle: "8 Shards -> Cataclysmic Ember Core"
+	quest.64697E0F02CA2689.title: "Scylla Storm Shard"
+	quest.64DF57A6E169DCE0.quest_desc: ["&eSource Boss&r: Krampus (born_in_chaos_v1:krampus)\\n\\nSlay Krampus from Born in Chaos.\\n\\n100% immune to Replicator UU-Matter cloning."]
+	quest.64DF57A6E169DCE0.quest_subtitle: "8 Shards -> Chaotic Heart Core"
+	quest.64DF57A6E169DCE0.title: "Krampus Shard"
+	quest.6C718248A3C4E37A.quest_desc: ["&eSource Boss&r: Minoshroom (twilightforest:minoshroom)\\n\\nDropped in the Labyrinth's lower vault.\\n\\n100% immune to Replicator UU-Matter cloning."]
+	quest.6C718248A3C4E37A.quest_subtitle: "8 Shards -> Twilight Crown Core"
+	quest.6C718248A3C4E37A.title: "Minoshroom Shard"
+	quest.6D20504BC7085430.quest_desc: ["&eSource Boss&r: Stalker (deeperdarker:stalker)\\n\\nDropped by direct player kills of the Stalker in the Otherside.\\n\\n100% immune to Replicator UU-Matter cloning."]
+	quest.6D20504BC7085430.quest_subtitle: "4 Shards -> Withered Sovereign Core"
+	quest.6D20504BC7085430.title: "Deep Stalker Shard"
+	quest.709632FB2AE6846E.quest_desc: ["&eSource Boss&r: Netherite Monstrosity (cataclysm:netherite_monstrosity)\\n\\nDefeat the Soul Black Smith titan.\\n\\n100% immune to Replicator UU-Matter cloning."]
+	quest.709632FB2AE6846E.quest_subtitle: "8 Shards -> Cataclysmic Ember Core"
+	quest.709632FB2AE6846E.title: "Netherite Monstrosity Shard"
+	quest.744342985A9CB36A.quest_desc: ["&eSource Boss&r: Ancient Remnant (cataclysm:ancient_remnant)\\n\\nDefeat the Cursed Pyramid Ancient Remnant.\\n\\n100% immune to Replicator UU-Matter cloning."]
+	quest.744342985A9CB36A.quest_subtitle: "8 Shards -> Cataclysmic Ember Core"
+	quest.744342985A9CB36A.title: "Ancient Remnant Shard"
+	quest.74A915F13D3D680A.quest_desc: ["Shaped 3x3: surround minecraft:nether_star with all 4 Withered Sovereign Shards.\\n\\nKeep all boss kills direct (player-slain); scaled 3-player HP \\& armor-bleed caps apply!"]
+	quest.74A915F13D3D680A.quest_subtitle: "Crafted Boss Core"
+	quest.74A915F13D3D680A.title: "&3Withered Sovereign Core"
+	quest.76DB7BCA18BAE73E.quest_desc: ["&eSource Boss&r: Boss of the Wasteland (nuclearcraft:feral_ghoul_boss)\\n\\nSlay NuclearCraft's Wasteland boss encounter.\\n\\n100% immune to Replicator UU-Matter cloning."]
+	quest.76DB7BCA18BAE73E.quest_subtitle: "8 Shards -> Chaotic Heart Core"
+	quest.76DB7BCA18BAE73E.title: "Wasteland Ghoul Shard"
+	quest.7788422744CD8375.quest_desc: ["Combine all 5 Boss Cores inside the Runic Star Altar to forge the &6Totem of the Awakened Pantheon&r, required for the Omniversal Star."]
+	quest.7788422744CD8375.quest_subtitle: "All 37 Shards Conquered"
+	quest.7788422744CD8375.title: "&6Totem of the Awakened Pantheon"
+	quest.79C6542C0E97D762.quest_desc: ["Defeat all 4 Undead \\& Overworld bosses to earn their unique Shards, then assemble them around a Nether Star."]
+	quest.79C6542C0E97D762.quest_subtitle: "4 Shards -> Withered Sovereign Core"
+	quest.79C6542C0E97D762.title: "&3I. Withered Sovereign Pantheon"
+	quest.7A3709BB03085764.quest_desc: ["&eSource Boss&r: Slider (aether:slider)\\n\\nDefeat the Bronze Dungeon Slider in The Aether.\\n\\n100% immune to Replicator UU-Matter cloning."]
+	quest.7A3709BB03085764.quest_subtitle: "9 Shards -> Celestial Aegis Core"
+	quest.7A3709BB03085764.title: "Aether Slider Shard"
+	quest.7AD813CC981E7202.quest_desc: ["&eSource Boss&r: Echo of Tyros (irons_spellbooks:fire_boss)\\n\\nDropped by direct player kills of Echo of Tyros.\\n\\n100% immune to Replicator UU-Matter cloning."]
+	quest.7AD813CC981E7202.quest_subtitle: "4 Shards -> Withered Sovereign Core"
+	quest.7AD813CC981E7202.title: "Echo of Tyros Shard"
+	quest.7D7E12ED0759433B.quest_desc: ["&eSource Boss&r: Snow Queen (twilightforest:snow_queen)\\n\\nDropped atop the Aurora Palace.\\n\\n100% immune to Replicator UU-Matter cloning."]
+	quest.7D7E12ED0759433B.quest_subtitle: "8 Shards -> Twilight Crown Core"
+	quest.7D7E12ED0759433B.title: "Snow Queen Shard"
+}

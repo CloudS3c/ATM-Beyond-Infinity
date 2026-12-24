@@ -1,0 +1,857 @@
+{
+	quest.0171495323665B41.quest_desc: ["&bME Packing Tape&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0171495323665B41.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.0171495323665B41.title: "ME Packing Tape"
+	quest.017433342D547F37.quest_desc: ["&bConfig Modifier&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &fBlank Pattern&r, &fEngineering Processor&r."]
+	quest.017433342D547F37.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.017433342D547F37.title: "Config Modifier"
+	quest.01DE799C96A391EA.quest_desc: ["&bLimited %s%sCopper Barrel I&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fLimited %s%sBarrel I&r."]
+	quest.01DE799C96A391EA.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.01DE799C96A391EA.title: "Limited %s%sCopper Barrel I"
+	quest.02EE64D4167CFC47.quest_desc: ["Compacting drawers, void upgrades, netherite chests, and backpack upgrades."]
+	quest.02EE64D4167CFC47.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.02EE64D4167CFC47.title: "&6IV. Functional Storage \\& Sophisticated Vaults"
+	quest.03656A6AFC17B183.quest_desc: ["&b1024B Source Storage Part&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fImproved Processor&r, &f256B Source Storage Part&r."]
+	quest.03656A6AFC17B183.quest_subtitle: "RS2 Mega-Disks"
+	quest.03656A6AFC17B183.title: "1024B Source Storage Part"
+	quest.038CC76F306B5EC2.quest_desc: ["&b16k Crafting Storage&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &f16k ME Storage Component&r, &fCrafting Unit&r."]
+	quest.038CC76F306B5EC2.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.038CC76F306B5EC2.title: "16k Crafting Storage"
+	quest.041995EC85591790.quest_desc: ["&bAuto Complete Card&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Card&r, &fCrafting Card&r."]
+	quest.041995EC85591790.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.041995EC85591790.title: "Auto Complete Card"
+	quest.048775E84ED589DE.quest_desc: ["&bLight Blue Lumen Paint Ball&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fLight Blue Paint Ball&r."]
+	quest.048775E84ED589DE.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.048775E84ED589DE.title: "Light Blue Lumen Paint Ball"
+	quest.0493FA8A973F3F64.quest_desc: ["&bME Advanced IO Bus&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &fME Import Export Bus&r, &fQuantum Processor&r, &fME Stock Export Bus&r, &fAcceleration Card&r."]
+	quest.0493FA8A973F3F64.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.0493FA8A973F3F64.title: "ME Advanced IO Bus"
+	quest.0582691E81FA9DA4.quest_desc: ["&b1k Crafting Storage&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &f1k ME Storage Component&r, &fCrafting Unit&r."]
+	quest.0582691E81FA9DA4.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.0582691E81FA9DA4.title: "1k Crafting Storage"
+	quest.062A481612D74824.quest_desc: ["&bBlue Lumen Paint Ball&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fBlue Paint Ball&r."]
+	quest.062A481612D74824.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.062A481612D74824.title: "Blue Lumen Paint Ball"
+	quest.07BE9BCFCF5B38B5.quest_desc: ["&bSky Osmium Block&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fSky Osmium Block 1x&r."]
+	quest.07BE9BCFCF5B38B5.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.07BE9BCFCF5B38B5.title: "Sky Osmium Block"
+	quest.0848ECFC390A2A12.quest_desc: ["&b4096k Storage Disk&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fQuartz Enriched Iron&r, &fStorage Housing&r."]
+	quest.0848ECFC390A2A12.quest_subtitle: "RS2 Mega-Disks"
+	quest.0848ECFC390A2A12.title: "4096k Storage Disk"
+	quest.08F89FCFD951482E.quest_desc: ["&bIron Shulker Box&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fCopper Shulker Box&r, &f%s%sIron Chest&r, &fShulker Box&r."]
+	quest.08F89FCFD951482E.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.08F89FCFD951482E.title: "Iron Shulker Box"
+	quest.090275F3B7728623.quest_desc: ["&bGray Lumen Paint Ball&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fGray Paint Ball&r."]
+	quest.090275F3B7728623.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.090275F3B7728623.title: "Gray Lumen Paint Ball"
+	quest.0903E5967A451122.quest_desc: ["&bHarden Insulating Resin&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fInsulating Resin&r."]
+	quest.0903E5967A451122.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.0903E5967A451122.title: "Harden Insulating Resin"
+	quest.0A4869F0775974FA.quest_desc: ["&bQuartz Glass&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0A4869F0775974FA.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.0A4869F0775974FA.title: "Quartz Glass"
+	quest.0A80B4ADC3D81DE6.quest_desc: ["&b65536B Chemical Storage Disk&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Storage Housing&r, &fQuartz Enriched Iron&r."]
+	quest.0A80B4ADC3D81DE6.quest_subtitle: "RS2 Mega-Disks"
+	quest.0A80B4ADC3D81DE6.title: "65536B Chemical Storage Disk"
+	quest.0A8D36D57A186B13.quest_desc: ["&bBasic to Gold Tier Upgrade&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fBasic to Iron Tier Upgrade&r."]
+	quest.0A8D36D57A186B13.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.0A8D36D57A186B13.title: "Basic to Gold Tier Upgrade"
+	quest.0AF3BD15684724A8.quest_desc: ["&b2x Crafting Co-Processing Unit&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &fEngineering Processor&r, &fExpanded Crafting Unit&r."]
+	quest.0AF3BD15684724A8.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.0AF3BD15684724A8.title: "2x Crafting Co-Processing Unit"
+	quest.0B4E85FFD637C540.quest_desc: ["&bCertus Quartz Cutting Knife&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0B4E85FFD637C540.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.0B4E85FFD637C540.title: "Certus Quartz Cutting Knife"
+	quest.0BB1264C877FF038.quest_desc: ["&bAuto-blasting Upgrade&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fAuto-blasting Upgrade&r, &fAuto-smelting Upgrade&r, &fBlasting Upgrade&r."]
+	quest.0BB1264C877FF038.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.0BB1264C877FF038.title: "Auto-blasting Upgrade"
+	quest.0C4E3016230D6727.quest_desc: ["&bLimited %s%sGold Barrel I&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fLimited %s%sIron Barrel I&r."]
+	quest.0C4E3016230D6727.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.0C4E3016230D6727.title: "Limited %s%sGold Barrel I"
+	quest.0D81D0F30A78B14A.quest_desc: ["&b262m Storage Block&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Machine Casing&r, &fQuartz Enriched Iron&r."]
+	quest.0D81D0F30A78B14A.quest_subtitle: "RS2 Mega-Disks"
+	quest.0D81D0F30A78B14A.title: "262m Storage Block"
+	quest.0D8DC1E16FDBDBA4.quest_desc: ["&b1048kB Chemical Storage Block&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Machine Casing&r."]
+	quest.0D8DC1E16FDBDBA4.quest_subtitle: "RS2 Mega-Disks"
+	quest.0D8DC1E16FDBDBA4.title: "1048kB Chemical Storage Block"
+	quest.0DDAC2CDB00250AD.quest_desc: ["&bCyan Lumen Paint Ball&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fCyan Paint Ball&r."]
+	quest.0DDAC2CDB00250AD.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.0DDAC2CDB00250AD.title: "Cyan Lumen Paint Ball"
+	quest.0E648ED86E6BE1ED.quest_desc: ["&bBlue Paint Ball&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fMatter Ball&r."]
+	quest.0E648ED86E6BE1ED.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.0E648ED86E6BE1ED.title: "Blue Paint Ball"
+	quest.0EFCBB9D008A5DAF.quest_desc: ["&bInsulating Resin&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0EFCBB9D008A5DAF.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.0EFCBB9D008A5DAF.title: "Insulating Resin"
+	quest.10142902310C9DF5.quest_desc: ["&bNether Quartz Hoe&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.10142902310C9DF5.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.10142902310C9DF5.title: "Nether Quartz Hoe"
+	quest.10CC37EE62DE1F11.quest_desc: ["&b4096k Storage Block&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fMachine Casing&r, &fQuartz Enriched Iron&r."]
+	quest.10CC37EE62DE1F11.quest_subtitle: "RS2 Mega-Disks"
+	quest.10CC37EE62DE1F11.title: "4096k Storage Block"
+	quest.110D8CF7E3812AE3.quest_desc: ["&b16384k Storage Part&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Processor&r, &fQuartz Enriched Iron&r."]
+	quest.110D8CF7E3812AE3.quest_subtitle: "RS2 Mega-Disks"
+	quest.110D8CF7E3812AE3.title: "16384k Storage Part"
+	quest.122D8FE431847AFD.quest_desc: ["&bGray Paint Ball&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fMatter Ball&r."]
+	quest.122D8FE431847AFD.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.122D8FE431847AFD.title: "Gray Paint Ball"
+	quest.127C350B75D68204.quest_desc: ["&bGreen Paint Ball&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fMatter Ball&r."]
+	quest.127C350B75D68204.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.127C350B75D68204.title: "Green Paint Ball"
+	quest.12E54A4A82FA5E6B.quest_desc: ["&bME Extended Transmutation Interface&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &fME Extended Transmutation Interface&r."]
+	quest.12E54A4A82FA5E6B.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.12E54A4A82FA5E6B.title: "ME Extended Transmutation Interface"
+	quest.131934C2FBB2D429.quest_desc: ["&b262kB Fluid Storage Block&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Machine Casing&r, &fQuartz Enriched Iron&r."]
+	quest.131934C2FBB2D429.quest_subtitle: "RS2 Mega-Disks"
+	quest.131934C2FBB2D429.title: "262kB Fluid Storage Block"
+	quest.132F492AAF962E25.quest_desc: ["&b1024K Energy Storage Disk&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fStorage Housing&r, &f1024K Energy Storage Part&r."]
+	quest.132F492AAF962E25.quest_subtitle: "RS2 Mega-Disks"
+	quest.132F492AAF962E25.title: "1024K Energy Storage Disk"
+	quest.1357FACD8F8206A7.quest_desc: ["&bLimited %s%sIron Barrel I&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fLimited %s%sBarrel I&r, &fLimited %s%sCopper Barrel I&r."]
+	quest.1357FACD8F8206A7.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.1357FACD8F8206A7.title: "Limited %s%sIron Barrel I"
+	quest.13757BC26A18A1CF.quest_desc: ["&b1024B Source Storage Block&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fMachine Casing&r, &f1024B Source Storage Part&r."]
+	quest.13757BC26A18A1CF.quest_subtitle: "RS2 Mega-Disks"
+	quest.13757BC26A18A1CF.title: "1024B Source Storage Block"
+	quest.13D2A93235ABC17F.quest_desc: ["&bConcurrent Processor&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &fPrinted Silicon&r, &fPrinted Concurrent Circuit&r."]
+	quest.13D2A93235ABC17F.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.13D2A93235ABC17F.title: "Concurrent Processor"
+	quest.151B0503A78D28A4.quest_desc: ["&bStack Upgrade Conversion: Tier 1 to Tier 1 Plus&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.151B0503A78D28A4.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.151B0503A78D28A4.title: "Stack Upgrade Conversion: Tier 1 to Tier 1 Plus"
+	quest.1553F2A533711BFD.quest_desc: ["&bTransmutation Interface Upgrade&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1553F2A533711BFD.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.1553F2A533711BFD.title: "Transmutation Interface Upgrade"
+	quest.15F05DF748179076.quest_desc: ["&bME Throughput Monitor&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &fCalculation Processor&r, &fME Storage Monitor&r."]
+	quest.15F05DF748179076.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.15F05DF748179076.title: "ME Throughput Monitor"
+	quest.16DC7D72B3EFAAEC.quest_desc: ["&bRaw Basic Processor&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fProcessor Binding&r."]
+	quest.16DC7D72B3EFAAEC.quest_subtitle: "RS2 Mega-Disks"
+	quest.16DC7D72B3EFAAEC.title: "Raw Basic Processor"
+	quest.176E4BF16166C758.quest_desc: ["&b%s%sGold Barrel&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &f%s%sIron Barrel&r."]
+	quest.176E4BF16166C758.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.176E4BF16166C758.title: "%s%sGold Barrel"
+	quest.17A4206A4C0258C8.quest_desc: ["&bDark Illuminated Panel&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fBright Illuminated Panel&r."]
+	quest.17A4206A4C0258C8.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.17A4206A4C0258C8.title: "Dark Illuminated Panel"
+	quest.194FAECAC41DDB12.quest_desc: ["&bME Extended Pattern Provider&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &fME Extended Pattern Provider&r."]
+	quest.194FAECAC41DDB12.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.194FAECAC41DDB12.title: "ME Extended Pattern Provider"
+	quest.195B15AB6584BBB1.quest_desc: ["&bRaw Improved Processor&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fProcessor Binding&r."]
+	quest.195B15AB6584BBB1.quest_subtitle: "RS2 Mega-Disks"
+	quest.195B15AB6584BBB1.title: "Raw Improved Processor"
+	quest.19B5884E19CBA43F.quest_desc: ["&bME Inverted Toggle Bus&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fME Toggle Bus&r."]
+	quest.19B5884E19CBA43F.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.19B5884E19CBA43F.title: "ME Inverted Toggle Bus"
+	quest.19C24C08C8F06F42.quest_desc: ["&bExpanded Crafting Unit&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &fCrafting Unit&r, &fEngineering Processor&r, &fFluix ME Dense Smart Cable&r, &fLogic Processor&r, &fAccumulation Processor&r."]
+	quest.19C24C08C8F06F42.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.19C24C08C8F06F42.title: "Expanded Crafting Unit"
+	quest.1A655D245257AFBA.quest_desc: ["&bBasic Card&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fCalculation Processor&r."]
+	quest.1A655D245257AFBA.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.1A655D245257AFBA.title: "Basic Card"
+	quest.1AC919F18B7BB141.quest_desc: ["&b256x Crafting Co-Processing Unit&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &f128x Crafting Co-Processing Unit&r."]
+	quest.1AC919F18B7BB141.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.1AC919F18B7BB141.title: "256x Crafting Co-Processing Unit"
+	quest.1AF8B1E20A1B079A.quest_desc: ["&bStack Upgrade Conversion: Tier 1 to Tier 2&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fStack Upgrade Conversion: Tier 1 to Tier 1 Plus&r."]
+	quest.1AF8B1E20A1B079A.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.1AF8B1E20A1B079A.title: "Stack Upgrade Conversion: Tier 1 to Tier 2"
+	quest.1B656AA74CDF1302.quest_desc: ["&bWooden Crank&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1B656AA74CDF1302.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.1B656AA74CDF1302.title: "Wooden Crank"
+	quest.1C6B62E2A4F95084.quest_desc: ["&bRaw Advanced Processor&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fProcessor Binding&r."]
+	quest.1C6B62E2A4F95084.quest_subtitle: "RS2 Mega-Disks"
+	quest.1C6B62E2A4F95084.title: "Raw Advanced Processor"
+	quest.1CA6FB3CD6ECDA9B.quest_desc: ["&b262kB Chemical Storage Block&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Machine Casing&r."]
+	quest.1CA6FB3CD6ECDA9B.quest_subtitle: "RS2 Mega-Disks"
+	quest.1CA6FB3CD6ECDA9B.title: "262kB Chemical Storage Block"
+	quest.1CCA54D49E089F42.quest_desc: ["&bConstruction Core&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fBasic Processor&r."]
+	quest.1CCA54D49E089F42.quest_subtitle: "RS2 Mega-Disks"
+	quest.1CCA54D49E089F42.title: "Construction Core"
+	quest.1D1D8A937D43BF58.quest_desc: ["&bConfiguration Card&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fImproved Processor&r, &fQuartz Enriched Iron&r."]
+	quest.1D1D8A937D43BF58.quest_subtitle: "RS2 Mega-Disks"
+	quest.1D1D8A937D43BF58.title: "Configuration Card"
+	quest.1DB34436E493ED1F.quest_desc: ["&bME Cell Dock&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1DB34436E493ED1F.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.1DB34436E493ED1F.title: "ME Cell Dock"
+	quest.1DD8AAA0013BECDA.quest_desc: ["Ultra-dense storage disks, processors, and cross-dimensional drives."]
+	quest.1DD8AAA0013BECDA.quest_subtitle: "RS2 Mega-Disks"
+	quest.1DD8AAA0013BECDA.title: "&3III. Refined Storage, ExtraDisks \\& EnderDrives"
+	quest.1DFB8C9016FD0A94.quest_desc: ["&bAssembler Matrix Glass&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &fQuartz Glass&r."]
+	quest.1DFB8C9016FD0A94.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.1DFB8C9016FD0A94.title: "Assembler Matrix Glass"
+	quest.1E54EA03C991C0AF.quest_desc: ["&bBrown Paint Ball&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fMatter Ball&r."]
+	quest.1E54EA03C991C0AF.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.1E54EA03C991C0AF.title: "Brown Paint Ball"
+	quest.1F58A79429421E50.quest_desc: ["&bSky Stone Chest&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fSky Stone&r."]
+	quest.1F58A79429421E50.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.1F58A79429421E50.title: "Sky Stone Chest"
+	quest.1F734B9494E76A2F.quest_desc: ["&bFlawless Budding Certus Quartz&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1F734B9494E76A2F.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.1F734B9494E76A2F.title: "Flawless Budding Certus Quartz"
+	quest.1FE2633736BFE293.quest_desc: ["&bMEGA Crafting Co-Processing Unit&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fEngineering Processor&r, &fMEGA Crafting Unit&r."]
+	quest.1FE2633736BFE293.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.1FE2633736BFE293.title: "MEGA Crafting Co-Processing Unit"
+	quest.2018FF111C570B61.quest_desc: ["&b256K Crafting Co-Processing Unit&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &f128K Crafting Co-Processing Unit&r."]
+	quest.2018FF111C570B61.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.2018FF111C570B61.title: "256K Crafting Co-Processing Unit"
+	quest.204532CC40D27260.quest_desc: ["&bInscriber Logic Press&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.204532CC40D27260.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.204532CC40D27260.title: "Inscriber Logic Press"
+	quest.219CC5A4DA487140.quest_desc: ["&bAdvanced Feeding upgrade&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Feeding upgrade&r, &fFeeding upgrade&r."]
+	quest.219CC5A4DA487140.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.219CC5A4DA487140.title: "Advanced Feeding upgrade"
+	quest.222F77DC1AD5CDAD.quest_desc: ["&bStack Upgrade Tier 1&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fUpgrade Base&r."]
+	quest.222F77DC1AD5CDAD.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.222F77DC1AD5CDAD.title: "Stack Upgrade Tier 1"
+	quest.224CFA50F53789E3.quest_desc: ["&bBlack Paint Ball&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fMatter Ball&r."]
+	quest.224CFA50F53789E3.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.224CFA50F53789E3.title: "Black Paint Ball"
+	quest.22835526D0482AD7.quest_desc: ["&bEmerald Dust&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.22835526D0482AD7.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.22835526D0482AD7.title: "Emerald Dust"
+	quest.229A45192AA51359.quest_desc: ["&bSky Bronze Ingot&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fCharged Certus Quartz Crystal&r, &fSky Stone&r, &fSky Bronze Block&r."]
+	quest.229A45192AA51359.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.229A45192AA51359.title: "Sky Bronze Ingot"
+	quest.22DAE8FB29A33238.quest_desc: ["&b1048576B Source Storage Part&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Processor&r, &f262144B Source Storage Part&r."]
+	quest.22DAE8FB29A33238.quest_subtitle: "RS2 Mega-Disks"
+	quest.22DAE8FB29A33238.title: "1048576B Source Storage Part"
+	quest.22DB2BC1BF01B6E1.quest_desc: ["&bExtended Molecular Assembler&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.22DB2BC1BF01B6E1.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.22DB2BC1BF01B6E1.title: "Extended Molecular Assembler"
+	quest.22F6A61220571753.quest_desc: ["&b4M ME Energy Storage Component&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fEngineering Processor&r, &fVibrant Quartz Glass&r, &f1M ME Energy Storage Component&r."]
+	quest.22F6A61220571753.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.22F6A61220571753.title: "4M ME Energy Storage Component"
+	quest.23C74ED9A406F756.quest_desc: ["&b1k ME Energy Storage Component&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fLogic Processor&r, &fRedstone Crystal&r."]
+	quest.23C74ED9A406F756.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.23C74ED9A406F756.title: "1k ME Energy Storage Component"
+	quest.23FBFF0EE8956EF8.quest_desc: ["&bStack Upgrade Conversion: Tier 2 to Tier 3&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.23FBFF0EE8956EF8.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.23FBFF0EE8956EF8.title: "Stack Upgrade Conversion: Tier 2 to Tier 3"
+	quest.2427FEAB587A490D.quest_desc: ["&b128x Crafting Co-Processing Unit&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &f64x Crafting Co-Processing Unit&r."]
+	quest.2427FEAB587A490D.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.2427FEAB587A490D.title: "128x Crafting Co-Processing Unit"
+	quest.243C3334777389A6.quest_desc: ["&bAdvanced Pattern Provider Capacity Upgrade&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &fShattered Singularity&r, &fCapacity Card&r."]
+	quest.243C3334777389A6.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.243C3334777389A6.title: "Advanced Pattern Provider Capacity Upgrade"
+	quest.249FE295266DBE71.quest_desc: ["&bLimited %s%sGold Barrel IV&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fLimited %s%sIron Barrel IV&r."]
+	quest.249FE295266DBE71.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.249FE295266DBE71.title: "Limited %s%sGold Barrel IV"
+	quest.25212EDA95A35C6E.quest_desc: ["&bME Extended Import Bus&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.25212EDA95A35C6E.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.25212EDA95A35C6E.title: "ME Extended Import Bus"
+	quest.256349E12E061F89.quest_desc: ["&b1024K Energy Storage Part&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fImproved Processor&r, &f256K Energy Storage Part&r."]
+	quest.256349E12E061F89.quest_subtitle: "RS2 Mega-Disks"
+	quest.256349E12E061F89.title: "1024K Energy Storage Part"
+	quest.2583967A4C1399CF.quest_desc: ["&bChiseled Certus Quartz Block&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fCut Certus Quartz Block&r."]
+	quest.2583967A4C1399CF.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.2583967A4C1399CF.title: "Chiseled Certus Quartz Block"
+	quest.26C8CEBAD4FF346F.quest_desc: ["&bNether Quartz Wrench&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.26C8CEBAD4FF346F.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.26C8CEBAD4FF346F.title: "Nether Quartz Wrench"
+	quest.26CFC337FBE846C4.quest_desc: ["&bStack Downgrade Tier 2&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fStack Downgrade Tier 2&r, &fUpgrade Base&r."]
+	quest.26CFC337FBE846C4.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.26CFC337FBE846C4.title: "Stack Downgrade Tier 2"
+	quest.271DD1D9F2483B75.quest_desc: ["&bStack Downgrade Tier 1&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fStack Downgrade Tier 1&r, &fUpgrade Base&r."]
+	quest.271DD1D9F2483B75.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.271DD1D9F2483B75.title: "Stack Downgrade Tier 1"
+	quest.2743A06F09154A38.quest_desc: ["&b8K Crafting Co-Processing Unit&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &f4K Crafting Co-Processing Unit&r."]
+	quest.2743A06F09154A38.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.2743A06F09154A38.title: "8K Crafting Co-Processing Unit"
+	quest.27AC2F0E1BFF2FC3.quest_desc: ["&bME Extended Transmutation Import Bus&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.27AC2F0E1BFF2FC3.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.27AC2F0E1BFF2FC3.title: "ME Extended Transmutation Import Bus"
+	quest.28313947E8B5A535.quest_desc: ["&b256k Storage Block&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Machine Casing&r, &fQuartz Enriched Iron&r."]
+	quest.28313947E8B5A535.quest_subtitle: "RS2 Mega-Disks"
+	quest.28313947E8B5A535.title: "256k Storage Block"
+	quest.286834AB8F75BC81.quest_desc: ["&bCrafting Unit&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fCalculation Processor&r, &fFluix ME Glass Cable&r, &fLogic Processor&r."]
+	quest.286834AB8F75BC81.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.286834AB8F75BC81.title: "Crafting Unit"
+	quest.289A8D57A72C9CB3.quest_desc: ["Scale ME \\& Refined Storage networks to hundreds of millions of items, FE power storage, quantum bridges, and bulk Functional/Sophisticated storage."]
+	quest.289A8D57A72C9CB3.quest_subtitle: "MEGA Cells, ExtendedAE, AppliedFlux \\& RS2"
+	quest.289A8D57A72C9CB3.title: "&9Hyper-Storage \\& Digital Logistics"
+	quest.289CDD4EC380CAEE.quest_desc: ["&b64k ME Energy Storage Component&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fVibrant Quartz Glass&r, &f16k ME Energy Storage Component&r, &fEnergy Processor&r."]
+	quest.289CDD4EC380CAEE.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.289CDD4EC380CAEE.title: "64k ME Energy Storage Component"
+	quest.294D12771AD53A29.quest_desc: ["&b128K Crafting Co-Processing Unit&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &f64K Crafting Co-Processing Unit&r."]
+	quest.294D12771AD53A29.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.294D12771AD53A29.title: "128K Crafting Co-Processing Unit"
+	quest.29E6F01CA11473EF.quest_desc: ["&bSky Stone Small Brick&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fSky Stone Brick&r, &fSky Stone Block&r."]
+	quest.29E6F01CA11473EF.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.29E6F01CA11473EF.title: "Sky Stone Small Brick"
+	quest.2ADC60D8A6C08415.quest_desc: ["&bFormation Core&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fLogic Processor&r."]
+	quest.2ADC60D8A6C08415.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.2ADC60D8A6C08415.title: "Formation Core"
+	quest.2B523C58B409E2A2.quest_desc: ["&b16384k Storage Block&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fMachine Casing&r, &fQuartz Enriched Iron&r."]
+	quest.2B523C58B409E2A2.quest_subtitle: "RS2 Mega-Disks"
+	quest.2B523C58B409E2A2.title: "16384k Storage Block"
+	quest.2C3C1427F5A8BE9A.quest_desc: ["&b8388kB Chemical Storage Part&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fWithering Processor&r, &fAtomic Alloy&r."]
+	quest.2C3C1427F5A8BE9A.quest_subtitle: "RS2 Mega-Disks"
+	quest.2C3C1427F5A8BE9A.title: "8388kB Chemical Storage Part"
+	quest.2C87B3C3599BF700.quest_desc: ["&bSky Stone Block&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fSky Stone&r."]
+	quest.2C87B3C3599BF700.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.2C87B3C3599BF700.title: "Sky Stone Block"
+	quest.2D38DA2B6B6D5ABE.quest_desc: ["&b16M MEGA Crafting Storage&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &f16M MEGA Storage Component&r, &fMEGA Crafting Unit&r."]
+	quest.2D38DA2B6B6D5ABE.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.2D38DA2B6B6D5ABE.title: "16M MEGA Crafting Storage"
+	quest.2DB6AC2B3C0FB483.quest_desc: ["&bCompacting Upgrade&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fCompacting Upgrade&r, &fUpgrade Base&r."]
+	quest.2DB6AC2B3C0FB483.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.2DB6AC2B3C0FB483.title: "Compacting Upgrade"
+	quest.2E45CF4CE63EF6A6.quest_desc: ["&b1024k Storage Block&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fMachine Casing&r, &fQuartz Enriched Iron&r."]
+	quest.2E45CF4CE63EF6A6.quest_subtitle: "RS2 Mega-Disks"
+	quest.2E45CF4CE63EF6A6.title: "1024k Storage Block"
+	quest.2F3BBB78B2368F59.quest_desc: ["&bSky Stone Block Chest&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fSky Stone Block&r."]
+	quest.2F3BBB78B2368F59.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.2F3BBB78B2368F59.title: "Sky Stone Block Chest"
+	quest.2F79A93916378B1B.quest_desc: ["&bCyan Paint Ball&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fMatter Ball&r."]
+	quest.2F79A93916378B1B.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.2F79A93916378B1B.title: "Cyan Paint Ball"
+	quest.3024E0BEE040EE9C.quest_desc: ["&bEntro Infused Ingot&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3024E0BEE040EE9C.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.3024E0BEE040EE9C.title: "Entro Infused Ingot"
+	quest.302E735065CA4D9B.quest_desc: ["&b1M ME Energy Storage Component&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fEngineering Processor&r, &fVibrant Quartz Glass&r, &f256k ME Energy Storage Component&r."]
+	quest.302E735065CA4D9B.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.302E735065CA4D9B.title: "1M ME Energy Storage Component"
+	quest.3083B89C892A33FB.quest_desc: ["&bGreater Acceleration Card&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &fCalculation Processor&r, &fAcceleration Card&r."]
+	quest.3083B89C892A33FB.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.3083B89C892A33FB.title: "Greater Acceleration Card"
+	quest.3191EA35938A3DDF.quest_desc: ["&bGuide&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3191EA35938A3DDF.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.3191EA35938A3DDF.title: "Guide"
+	quest.323DFAE65FD40557.quest_desc: ["&bMEGA Soul Cell Housing&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.323DFAE65FD40557.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.323DFAE65FD40557.title: "MEGA Soul Cell Housing"
+	quest.33015F59D08D8CD4.quest_desc: ["&bBudding Mostly Entroized Fluix&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.33015F59D08D8CD4.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.33015F59D08D8CD4.title: "Budding Mostly Entroized Fluix"
+	quest.33D771F46EED3297.quest_desc: ["&bCopper to Iron Tier Upgrade&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.33D771F46EED3297.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.33D771F46EED3297.title: "Copper to Iron Tier Upgrade"
+	quest.3453FF7EC3A45916.quest_desc: ["&bDiamond Dust&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3453FF7EC3A45916.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.3453FF7EC3A45916.title: "Diamond Dust"
+	quest.34FAAF2E78CB7F06.quest_desc: ["&bSky Stone Brick&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fSky Stone Block&r."]
+	quest.34FAAF2E78CB7F06.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.34FAAF2E78CB7F06.title: "Sky Stone Brick"
+	quest.353A1C41CA2F1A0F.quest_desc: ["&b8x Crafting Co-Processing Unit&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &f4x Crafting Co-Processing Unit&r."]
+	quest.353A1C41CA2F1A0F.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.353A1C41CA2F1A0F.title: "8x Crafting Co-Processing Unit"
+	quest.354A88A7EBD77832.quest_desc: ["&bInscriber Energy Press&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.354A88A7EBD77832.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.354A88A7EBD77832.title: "Inscriber Energy Press"
+	quest.35669B93A82C3C51.quest_desc: ["&bEntro Dust&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.35669B93A82C3C51.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.35669B93A82C3C51.title: "Entro Dust"
+	quest.35A7DABFE8260824.quest_desc: ["&bFluix Pearl&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.35A7DABFE8260824.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.35A7DABFE8260824.title: "Fluix Pearl"
+	quest.35DA864CC7FF48AA.quest_desc: ["&bInscriber Concurrent Press&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.35DA864CC7FF48AA.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.35DA864CC7FF48AA.title: "Inscriber Concurrent Press"
+	quest.35E605344D81CB28.quest_desc: ["&bAdvanced Hopper Upgrade&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fHopper Upgrade&r."]
+	quest.35E605344D81CB28.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.35E605344D81CB28.title: "Advanced Hopper Upgrade"
+	quest.3629B40D091C13D4.quest_desc: ["&bME Mod Export Bus&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &fCalculation Processor&r, &fME Export Bus&r."]
+	quest.3629B40D091C13D4.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.3629B40D091C13D4.title: "ME Mod Export Bus"
+	quest.36A05429815A59B2.quest_desc: ["&bME Extended Pattern Provider&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &fME Extended Pattern Provider&r."]
+	quest.36A05429815A59B2.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.36A05429815A59B2.title: "ME Extended Pattern Provider"
+	quest.372B0EA7D65300FE.quest_desc: ["&b64x Crafting Co-Processing Unit&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &f32x Crafting Co-Processing Unit&r."]
+	quest.372B0EA7D65300FE.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.372B0EA7D65300FE.title: "64x Crafting Co-Processing Unit"
+	quest.380421BE5AFF0B4A.quest_desc: ["&bUpgrade&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fImproved Processor&r, &fQuartz Enriched Iron&r."]
+	quest.380421BE5AFF0B4A.quest_subtitle: "RS2 Mega-Disks"
+	quest.380421BE5AFF0B4A.title: "Upgrade"
+	quest.3850B7723E97AAA9.quest_desc: ["&b4k ME Energy Storage Component&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fVibrant Quartz Glass&r, &f1k ME Energy Storage Component&r, &fEnergy Processor&r."]
+	quest.3850B7723E97AAA9.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.3850B7723E97AAA9.title: "4k ME Energy Storage Component"
+	quest.385E1E6D57F50AEB.quest_desc: ["&bPattern Access Terminal Upgrade&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &fME Extended Pattern Access Terminal&r."]
+	quest.385E1E6D57F50AEB.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.385E1E6D57F50AEB.title: "Pattern Access Terminal Upgrade"
+	quest.397F89793F151CED.quest_desc: ["&bNetwork Energizer&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fInterface&r."]
+	quest.397F89793F151CED.quest_subtitle: "RS2 Mega-Disks"
+	quest.397F89793F151CED.title: "Network Energizer"
+	quest.39AAAFCB645ACC33.quest_desc: ["&bME Extended Interface&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &fME Extended Interface&r."]
+	quest.39AAAFCB645ACC33.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.39AAAFCB645ACC33.title: "ME Extended Interface"
+	quest.39CBB71E9ABF055D.quest_desc: ["&b16M ME Energy Storage Component&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fEngineering Processor&r, &fVibrant Quartz Glass&r, &f4M ME Energy Storage Component&r."]
+	quest.39CBB71E9ABF055D.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.39CBB71E9ABF055D.title: "16M ME Energy Storage Component"
+	quest.3A21A57FC01B8A83.quest_desc: ["&bNether Quartz Shovel&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3A21A57FC01B8A83.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.3A21A57FC01B8A83.title: "Nether Quartz Shovel"
+	quest.3A82D25FF3F8EB35.quest_desc: ["&bMEGA Crafting Monitor&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fME Storage Monitor&r, &fMEGA Crafting Unit&r."]
+	quest.3A82D25FF3F8EB35.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.3A82D25FF3F8EB35.title: "MEGA Crafting Monitor"
+	quest.3AB370F63D48620C.quest_desc: ["&bGold Autocrafter&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fIron Autocrafter&r, &fNeural Processor&r."]
+	quest.3AB370F63D48620C.quest_subtitle: "RS2 Mega-Disks"
+	quest.3AB370F63D48620C.title: "Gold Autocrafter"
+	quest.3AD37D64B393F203.quest_desc: ["&bME Oversize Interface&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &fME Oversize Interface&r."]
+	quest.3AD37D64B393F203.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.3AD37D64B393F203.title: "ME Oversize Interface"
+	quest.3BA3E31BA1B5B967.quest_desc: ["&b1048576B Source Storage Block&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fMachine Casing&r, &f1048576B Source Storage Part&r."]
+	quest.3BA3E31BA1B5B967.quest_subtitle: "RS2 Mega-Disks"
+	quest.3BA3E31BA1B5B967.title: "1048576B Source Storage Block"
+	quest.3D04BA50331B70C3.quest_desc: ["&b256k Storage Disk&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fQuartz Enriched Iron&r, &fStorage Housing&r."]
+	quest.3D04BA50331B70C3.quest_subtitle: "RS2 Mega-Disks"
+	quest.3D04BA50331B70C3.title: "256k Storage Disk"
+	quest.3D0CB6ECC742802C.quest_desc: ["&bLimited %s%sGold Barrel II&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fLimited %s%sIron Barrel II&r."]
+	quest.3D0CB6ECC742802C.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.3D0CB6ECC742802C.title: "Limited %s%sGold Barrel II"
+	quest.3D7010198A0F02E5.quest_desc: ["&bStack Downgrade Tier 2&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fUpgrade Base&r, &fStack Downgrade Tier 2&r."]
+	quest.3D7010198A0F02E5.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.3D7010198A0F02E5.title: "Stack Downgrade Tier 2"
+	quest.3DB92E00EC1CD0D5.quest_desc: ["&b256k ME Energy Storage Component&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fVibrant Quartz Glass&r, &f64k ME Energy Storage Component&r, &fEnergy Processor&r."]
+	quest.3DB92E00EC1CD0D5.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.3DB92E00EC1CD0D5.title: "256k ME Energy Storage Component"
+	quest.3DBB0E43E6CF47EA.quest_desc: ["&bAdvanced Importer&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fImporter&r, &fImproved Processor&r."]
+	quest.3DBB0E43E6CF47EA.quest_subtitle: "RS2 Mega-Disks"
+	quest.3DBB0E43E6CF47EA.title: "Advanced Importer"
+	quest.3E156719BFE938C9.quest_desc: ["&b16K Crafting Co-Processing Unit&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &f8K Crafting Co-Processing Unit&r."]
+	quest.3E156719BFE938C9.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.3E156719BFE938C9.title: "16K Crafting Co-Processing Unit"
+	quest.3E4EBC40686989BD.quest_desc: ["&b262kB Chemical Storage Part&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fAtomic Alloy&r, &fAdvanced Processor&r."]
+	quest.3E4EBC40686989BD.quest_subtitle: "RS2 Mega-Disks"
+	quest.3E4EBC40686989BD.title: "262kB Chemical Storage Part"
+	quest.3EC6D1B50590295A.quest_desc: ["&bCertus Quartz Wrench&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3EC6D1B50590295A.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.3EC6D1B50590295A.title: "Certus Quartz Wrench"
+	quest.3EEA053BC3A34C7A.quest_desc: ["&b256M MEGA Crafting Storage&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &f256M MEGA Storage Component&r, &fMEGA Crafting Unit&r."]
+	quest.3EEA053BC3A34C7A.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.3EEA053BC3A34C7A.title: "256M MEGA Crafting Storage"
+	quest.3EF42E3DAA2F5FD7.quest_desc: ["&bFramed Simple Compacting Drawer&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fSimple Compacting Drawer&r."]
+	quest.3EF42E3DAA2F5FD7.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.3EF42E3DAA2F5FD7.title: "Framed Simple Compacting Drawer"
+	quest.3EFDFE763A7C8B2A.quest_desc: ["&b1024B Source Storage Disk&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fStorage Housing&r, &f1024B Source Storage Part&r."]
+	quest.3EFDFE763A7C8B2A.quest_subtitle: "RS2 Mega-Disks"
+	quest.3EFDFE763A7C8B2A.title: "1024B Source Storage Disk"
+	quest.3F587E00FEEC8631.quest_desc: ["&bStack Downgrade Tier 3&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fUpgrade Base&r, &fStack Downgrade Tier 3&r."]
+	quest.3F587E00FEEC8631.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.3F587E00FEEC8631.title: "Stack Downgrade Tier 3"
+	quest.3F8D338D8FAD15C1.quest_desc: ["&bStack Upgrade Conversion: Tier 1 Plus to Tier 2&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3F8D338D8FAD15C1.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.3F8D338D8FAD15C1.title: "Stack Upgrade Conversion: Tier 1 Plus to Tier 2"
+	quest.3FFAAAF9F48C4491.quest_desc: ["&b64k Crafting Storage&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &f64k ME Storage Component&r, &fCrafting Unit&r."]
+	quest.3FFAAAF9F48C4491.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.3FFAAAF9F48C4491.title: "64k Crafting Storage"
+	quest.4008852CD346735D.quest_desc: ["&b16384B Fluid Storage Block&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Machine Casing&r, &fQuartz Enriched Iron&r."]
+	quest.4008852CD346735D.quest_subtitle: "RS2 Mega-Disks"
+	quest.4008852CD346735D.title: "16384B Fluid Storage Block"
+	quest.401E2739ADBD7170.quest_desc: ["&bAdvanced Pattern Provider&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Pattern Provider&r."]
+	quest.401E2739ADBD7170.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.401E2739ADBD7170.title: "Advanced Pattern Provider"
+	quest.40AAF2A713D0DA64.quest_desc: ["&bStack Upgrade Tier 2&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fStack Upgrade Tier 1&r, &fStack Upgrade Tier 1 Plus&r."]
+	quest.40AAF2A713D0DA64.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.40AAF2A713D0DA64.title: "Stack Upgrade Tier 2"
+	quest.416C5397713546AD.quest_desc: ["&b512K Crafting Co-Processing Unit&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &f256K Crafting Co-Processing Unit&r."]
+	quest.416C5397713546AD.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.416C5397713546AD.title: "512K Crafting Co-Processing Unit"
+	quest.4230C5811FCC2515.quest_desc: ["&b4x Crafting Co-Processing Unit&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &f2x Crafting Co-Processing Unit&r."]
+	quest.4230C5811FCC2515.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.4230C5811FCC2515.title: "4x Crafting Co-Processing Unit"
+	quest.426CD2233413C8E3.quest_desc: ["&bCamo Card&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &fQuantum Upgrade Base Card&r."]
+	quest.426CD2233413C8E3.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.426CD2233413C8E3.title: "Camo Card"
+	quest.4336EB3CCA3103E2.quest_desc: ["&bME Extended Export Bus&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4336EB3CCA3103E2.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.4336EB3CCA3103E2.title: "ME Extended Export Bus"
+	quest.4406553D95DCD4DA.quest_desc: ["&bPrinted Concurrent Circuit&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &fInscriber Concurrent Press&r."]
+	quest.4406553D95DCD4DA.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.4406553D95DCD4DA.title: "Printed Concurrent Circuit"
+	quest.445CB18F83031EA4.quest_desc: ["&b4M MEGA Crafting Storage&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &f4M MEGA Storage Component&r, &fMEGA Crafting Unit&r."]
+	quest.445CB18F83031EA4.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.445CB18F83031EA4.title: "4M MEGA Crafting Storage"
+	quest.44A2307CCBE1A12A.quest_desc: ["&b4096k Storage Part&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Processor&r, &fQuartz Enriched Iron&r."]
+	quest.44A2307CCBE1A12A.quest_subtitle: "RS2 Mega-Disks"
+	quest.44A2307CCBE1A12A.title: "4096k Storage Part"
+	quest.44A3FCDAC641EC02.quest_desc: ["&bStack Downgrade Tier 1&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fUpgrade Base&r, &fStack Downgrade Tier 1&r."]
+	quest.44A3FCDAC641EC02.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.44A3FCDAC641EC02.title: "Stack Downgrade Tier 1"
+	quest.44C5B397D6F25BB9.quest_desc: ["&bGreen Lumen Paint Ball&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fGreen Paint Ball&r."]
+	quest.44C5B397D6F25BB9.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.44C5B397D6F25BB9.title: "Green Lumen Paint Ball"
+	quest.456E795E5427A841.quest_desc: ["&bLimited %s%sIron Barrel IV&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fLimited %s%sBarrel IV&r, &fLimited %s%sCopper Barrel IV&r."]
+	quest.456E795E5427A841.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.456E795E5427A841.title: "Limited %s%sIron Barrel IV"
+	quest.4592E93E1F23500A.quest_desc: ["&bStonecutter Upgrade&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fStonecutter Upgrade&r, &fUpgrade Base&r."]
+	quest.4592E93E1F23500A.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.4592E93E1F23500A.title: "Stonecutter Upgrade"
+	quest.4652BA9CC9E492EA.quest_desc: ["&bCut Certus Quartz Block&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fCertus Quartz Block&r."]
+	quest.4652BA9CC9E492EA.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.4652BA9CC9E492EA.title: "Cut Certus Quartz Block"
+	quest.46643F8A705FC5D6.quest_desc: ["&bRedstone Crystal&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.46643F8A705FC5D6.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.46643F8A705FC5D6.title: "Redstone Crystal"
+	quest.466988F13482CEFE.quest_desc: ["&bQuartz Blend&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.466988F13482CEFE.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.466988F13482CEFE.title: "Quartz Blend"
+	quest.46DA7037DF110C00.quest_desc: ["&bAdvanced Compacting Upgrade&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Compacting Upgrade&r, &fCompacting Upgrade&r."]
+	quest.46DA7037DF110C00.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.46DA7037DF110C00.title: "Advanced Compacting Upgrade"
+	quest.475A2C5E2BAF282B.quest_desc: ["&bFallback Security Card&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fSecurity Card&r."]
+	quest.475A2C5E2BAF282B.quest_subtitle: "RS2 Mega-Disks"
+	quest.475A2C5E2BAF282B.title: "Fallback Security Card"
+	quest.4776E5E13EA49D9A.quest_desc: ["&b8388kB Chemical Storage Block&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Machine Casing&r."]
+	quest.4776E5E13EA49D9A.quest_subtitle: "RS2 Mega-Disks"
+	quest.4776E5E13EA49D9A.title: "8388kB Chemical Storage Block"
+	quest.479C8669D1FBE593.quest_desc: ["&bAdvanced Card&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fCalculation Processor&r."]
+	quest.479C8669D1FBE593.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.479C8669D1FBE593.title: "Advanced Card"
+	quest.47C283F835922327.quest_desc: ["&b8388kB Chemical Storage Disk&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Storage Housing&r, &fQuartz Enriched Iron&r."]
+	quest.47C283F835922327.quest_subtitle: "RS2 Mega-Disks"
+	quest.47C283F835922327.title: "8388kB Chemical Storage Disk"
+	quest.4819E3335FE9E32E.quest_desc: ["&bLight Blue Paint Ball&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fMatter Ball&r."]
+	quest.4819E3335FE9E32E.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.4819E3335FE9E32E.title: "Light Blue Paint Ball"
+	quest.4927900B057110C7.quest_desc: ["&b512x Crafting Co-Processing Unit&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &f256x Crafting Co-Processing Unit&r."]
+	quest.4927900B057110C7.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.4927900B057110C7.title: "512x Crafting Co-Processing Unit"
+	quest.4BC1E1D6DCC346EB.quest_desc: ["&bExtended Charger&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4BC1E1D6DCC346EB.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.4BC1E1D6DCC346EB.title: "Extended Charger"
+	quest.4CB8C1AD9B8B8931.quest_desc: ["&bEntro Block&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &fEntro Block 1x&r."]
+	quest.4CB8C1AD9B8B8931.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.4CB8C1AD9B8B8931.title: "Entro Block"
+	quest.4CC18A341418AB44.quest_desc: ["&bThroughput Monitor Configurator&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &fAcceleration Card&r."]
+	quest.4CC18A341418AB44.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.4CC18A341418AB44.title: "Throughput Monitor Configurator"
+	quest.4D3710DEA0766834.quest_desc: ["&b65536k Storage Block&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Machine Casing&r, &fQuartz Enriched Iron&r."]
+	quest.4D3710DEA0766834.quest_subtitle: "RS2 Mega-Disks"
+	quest.4D3710DEA0766834.title: "65536k Storage Block"
+	quest.4D45B5586B6C96EB.quest_desc: ["&bSky Stone Dust&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fSky Stone&r."]
+	quest.4D45B5586B6C96EB.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.4D45B5586B6C96EB.title: "Sky Stone Dust"
+	quest.4D99403E9D4C62BB.quest_desc: ["&b16384k Storage Block&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Machine Casing&r, &fQuartz Enriched Iron&r."]
+	quest.4D99403E9D4C62BB.quest_subtitle: "RS2 Mega-Disks"
+	quest.4D99403E9D4C62BB.title: "16384k Storage Block"
+	quest.4E2C03FE28798410.quest_desc: ["&bFishbig&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4E2C03FE28798410.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.4E2C03FE28798410.title: "Fishbig"
+	quest.4E3AA5CBA4473088.quest_desc: ["&bInscriber Calculation Press&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fCertus Quartz Crystal&r."]
+	quest.4E3AA5CBA4473088.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.4E3AA5CBA4473088.title: "Inscriber Calculation Press"
+	quest.4F2922BA2638F84D.quest_desc: ["&bInterface Upgrade&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4F2922BA2638F84D.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.4F2922BA2638F84D.title: "Interface Upgrade"
+	quest.507ACE0540538148.quest_desc: ["&bWithering Processor&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fRaw Withering Processor&r."]
+	quest.507ACE0540538148.quest_subtitle: "RS2 Mega-Disks"
+	quest.507ACE0540538148.title: "Withering Processor"
+	quest.507B9153F2761B9C.quest_desc: ["&b1K Crafting Co-Processing Unit&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &f512x Crafting Co-Processing Unit&r."]
+	quest.507B9153F2761B9C.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.507B9153F2761B9C.title: "1K Crafting Co-Processing Unit"
+	quest.507F8ACF82029165.quest_desc: ["&b256k Storage Block&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fMachine Casing&r, &fQuartz Enriched Iron&r."]
+	quest.507F8ACF82029165.quest_subtitle: "RS2 Mega-Disks"
+	quest.507F8ACF82029165.title: "256k Storage Block"
+	quest.50A1B7D5C9BF0274.quest_desc: ["&bProcessor Binding&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.50A1B7D5C9BF0274.quest_subtitle: "RS2 Mega-Disks"
+	quest.50A1B7D5C9BF0274.title: "Processor Binding"
+	quest.51037DEC841C0E7C.quest_desc: ["&bLimited %s%sGold Barrel III&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fLimited %s%sIron Barrel III&r."]
+	quest.51037DEC841C0E7C.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.51037DEC841C0E7C.title: "Limited %s%sGold Barrel III"
+	quest.51298D9F056D46EB.quest_desc: ["&bLimited %s%sCopper Barrel IV&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fLimited %s%sBarrel IV&r."]
+	quest.51298D9F056D46EB.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.51298D9F056D46EB.title: "Limited %s%sCopper Barrel IV"
+	quest.51D938BABC1DCE9B.quest_desc: ["&bCrafting Upgrade&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fCrafting Upgrade&r, &fUpgrade Base&r."]
+	quest.51D938BABC1DCE9B.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.51D938BABC1DCE9B.title: "Crafting Upgrade"
+	quest.51F0107C6F0C7813.quest_desc: ["&b32x Crafting Co-Processing Unit&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &f16x Crafting Co-Processing Unit&r."]
+	quest.51F0107C6F0C7813.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.51F0107C6F0C7813.title: "32x Crafting Co-Processing Unit"
+	quest.51FA50C47842F6AB.quest_desc: ["&bFramed Compacting Drawer&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fCompacting Drawer&r."]
+	quest.51FA50C47842F6AB.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.51FA50C47842F6AB.title: "Framed Compacting Drawer"
+	quest.52D4926F7997D235.quest_desc: ["&bAdvanced Extended Pattern Provider&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Extended Pattern Provider&r."]
+	quest.52D4926F7997D235.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.52D4926F7997D235.title: "Advanced Extended Pattern Provider"
+	quest.531745D1CE44AC84.quest_desc: ["&b1024k Storage Disk&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fQuartz Enriched Iron&r, &fStorage Housing&r."]
+	quest.531745D1CE44AC84.quest_subtitle: "RS2 Mega-Disks"
+	quest.531745D1CE44AC84.title: "1024k Storage Disk"
+	quest.53195F21ADE178A2.quest_desc: ["&bME Fluid Cell Housing&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fQuartz Glass&r."]
+	quest.53195F21ADE178A2.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.53195F21ADE178A2.title: "ME Fluid Cell Housing"
+	quest.532BEBBBC3C11138.quest_desc: ["&b1048kB Chemical Storage Part&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fAtomic Alloy&r, &fAdvanced Processor&r."]
+	quest.532BEBBBC3C11138.quest_subtitle: "RS2 Mega-Disks"
+	quest.532BEBBBC3C11138.title: "1048kB Chemical Storage Part"
+	quest.533F98E884301A6D.quest_desc: ["&bSmelting Upgrade&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fSmelting Upgrade&r, &fUpgrade Base&r."]
+	quest.533F98E884301A6D.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.533F98E884301A6D.title: "Smelting Upgrade"
+	quest.535AECEC707C86BA.quest_desc: ["&b64K Crafting Co-Processing Unit&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &f32K Crafting Co-Processing Unit&r."]
+	quest.535AECEC707C86BA.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.535AECEC707C86BA.title: "64K Crafting Co-Processing Unit"
+	quest.538E61775581050F.quest_desc: ["&bSky Stone Tank&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fQuartz Glass&r, &fSky Stone&r."]
+	quest.538E61775581050F.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.538E61775581050F.title: "Sky Stone Tank"
+	quest.53C3FB023C30496F.quest_desc: ["&bRaw Neural Processor&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fProcessor Binding&r, &fRaw Advanced Processor&r, &fRaw Improved Processor&r."]
+	quest.53C3FB023C30496F.quest_subtitle: "RS2 Mega-Disks"
+	quest.53C3FB023C30496F.title: "Raw Neural Processor"
+	quest.53DBF3C8CD51C4A6.quest_desc: ["&bCertus Quartz Hoe&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.53DBF3C8CD51C4A6.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.53DBF3C8CD51C4A6.title: "Certus Quartz Hoe"
+	quest.5455372932C21DC1.quest_desc: ["Craft massive MEGA storage components, Flux cells, and quantum spatial tech."]
+	quest.5455372932C21DC1.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.5455372932C21DC1.title: "&bI. AE2, MEGA Cells \\& AppliedFlux"
+	quest.54E950E979C84F79.quest_desc: ["&bBlasting Upgrade&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fBlasting Upgrade&r, &fSmelting Upgrade&r, &fUpgrade Base&r."]
+	quest.54E950E979C84F79.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.54E950E979C84F79.title: "Blasting Upgrade"
+	quest.55D2227FBE00D6F6.quest_desc: ["&bInscriber Engineering Press&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.55D2227FBE00D6F6.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.55D2227FBE00D6F6.title: "Inscriber Engineering Press"
+	quest.55FF422BE9FD9660.quest_desc: ["&bCopper Shulker Box&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &f%s%sCopper Chest&r, &fShulker Box&r."]
+	quest.55FF422BE9FD9660.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.55FF422BE9FD9660.title: "Copper Shulker Box"
+	quest.572EC2B4EABB1A0F.quest_desc: ["&bSilicon&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.572EC2B4EABB1A0F.quest_subtitle: "RS2 Mega-Disks"
+	quest.572EC2B4EABB1A0F.title: "Silicon"
+	quest.576FF5F73B7BF3F7.quest_desc: ["&b262kB Chemical Storage Disk&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Storage Housing&r, &fQuartz Enriched Iron&r."]
+	quest.576FF5F73B7BF3F7.quest_subtitle: "RS2 Mega-Disks"
+	quest.576FF5F73B7BF3F7.title: "262kB Chemical Storage Disk"
+	quest.578E21E0B1CDB39D.quest_desc: ["&b64M ME Energy Storage Component&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fEngineering Processor&r, &fVibrant Quartz Glass&r, &f16M ME Energy Storage Component&r."]
+	quest.578E21E0B1CDB39D.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.578E21E0B1CDB39D.title: "64M ME Energy Storage Component"
+	quest.57E77ACFC216CFEB.quest_desc: ["&bAdvanced Alchemy Upgrade&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Alchemy Upgrade&r, &fAlchemy Upgrade&r."]
+	quest.57E77ACFC216CFEB.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.57E77ACFC216CFEB.title: "Advanced Alchemy Upgrade"
+	quest.5831C5907BD12F3A.quest_desc: ["&b4K Crafting Co-Processing Unit&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &f2K Crafting Co-Processing Unit&r."]
+	quest.5831C5907BD12F3A.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.5831C5907BD12F3A.title: "4K Crafting Co-Processing Unit"
+	quest.5957E0F4F3A56A0A.quest_desc: ["&b4096k Storage Block&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Machine Casing&r, &fQuartz Enriched Iron&r."]
+	quest.5957E0F4F3A56A0A.quest_subtitle: "RS2 Mega-Disks"
+	quest.5957E0F4F3A56A0A.title: "4096k Storage Block"
+	quest.595C41C31F3F883C.quest_desc: ["&bAdvanced Jukebox Upgrade&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fJukebox Upgrade&r, &fAdvanced Jukebox Upgrade&r."]
+	quest.595C41C31F3F883C.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.595C41C31F3F883C.title: "Advanced Jukebox Upgrade"
+	quest.59D6E4146AFB2209.quest_desc: ["&bPattern Modifier&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &fBlank Pattern&r, &fLogic Processor&r."]
+	quest.59D6E4146AFB2209.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.59D6E4146AFB2209.title: "Pattern Modifier"
+	quest.59E3A0DB70361DAC.quest_desc: ["&bAdvanced Pattern Provider Upgrade&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &fLogic Processor&r."]
+	quest.59E3A0DB70361DAC.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.59E3A0DB70361DAC.title: "Advanced Pattern Provider Upgrade"
+	quest.5B3BC5CD3B41B972.quest_desc: ["&bMEGA Source Cell Housing&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5B3BC5CD3B41B972.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.5B3BC5CD3B41B972.title: "MEGA Source Cell Housing"
+	quest.5BCF4A265FA927C6.quest_desc: ["&bQuartz Enriched Copper&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5BCF4A265FA927C6.quest_subtitle: "RS2 Mega-Disks"
+	quest.5BCF4A265FA927C6.title: "Quartz Enriched Copper"
+	quest.5C608F12C7639E79.quest_desc: ["&bME Mod Storage Bus&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &fCalculation Processor&r, &fME Storage Bus&r."]
+	quest.5C608F12C7639E79.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.5C608F12C7639E79.title: "ME Mod Storage Bus"
+	quest.5D94EA9888EC87FE.quest_desc: ["&bMDDyue&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5D94EA9888EC87FE.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.5D94EA9888EC87FE.title: "MDDyue"
+	quest.5D993C15DFCD0FA3.quest_desc: ["&bExpanded Pattern Provider&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &fME Expanded Pattern Provider&r."]
+	quest.5D993C15DFCD0FA3.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.5D993C15DFCD0FA3.title: "Expanded Pattern Provider"
+	quest.5DE822C59AF8E9C9.quest_desc: ["&bBasic Processor&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fRaw Basic Processor&r."]
+	quest.5DE822C59AF8E9C9.quest_subtitle: "RS2 Mega-Disks"
+	quest.5DE822C59AF8E9C9.title: "Basic Processor"
+	quest.5E3F73232E840E7E.quest_desc: ["&b2K Crafting Co-Processing Unit&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &f1K Crafting Co-Processing Unit&r."]
+	quest.5E3F73232E840E7E.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.5E3F73232E840E7E.title: "2K Crafting Co-Processing Unit"
+	quest.5EA3966CFB2CFC98.quest_desc: ["&b1024K Energy Storage Block&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fMachine Casing&r, &f1024K Energy Storage Part&r."]
+	quest.5EA3966CFB2CFC98.quest_subtitle: "RS2 Mega-Disks"
+	quest.5EA3966CFB2CFC98.title: "1024K Energy Storage Block"
+	quest.5EBCF50187C93797.quest_desc: ["&bLimited %s%sIron Barrel II&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fLimited %s%sBarrel II&r, &fLimited %s%sCopper Barrel II&r."]
+	quest.5EBCF50187C93797.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.5EBCF50187C93797.title: "Limited %s%sIron Barrel II"
+	quest.5FBB6171BF51829D.quest_desc: ["&bNeural Processor&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fRaw Neural Processor&r."]
+	quest.5FBB6171BF51829D.quest_subtitle: "RS2 Mega-Disks"
+	quest.5FBB6171BF51829D.title: "Neural Processor"
+	quest.60337596BA98E363.quest_desc: ["&bLimited %s%sCopper Barrel III&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fLimited %s%sBarrel III&r."]
+	quest.60337596BA98E363.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.60337596BA98E363.title: "Limited %s%sCopper Barrel III"
+	quest.60AB23A6F3BD20F3.quest_desc: ["&b256M ME Energy Storage Component&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fEngineering Processor&r, &fVibrant Quartz Glass&r, &f64M ME Energy Storage Component&r."]
+	quest.60AB23A6F3BD20F3.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.60AB23A6F3BD20F3.title: "256M ME Energy Storage Component"
+	quest.614EE04A188E4263.quest_desc: ["&bME Extended Transmutation Export Bus&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.614EE04A188E4263.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.614EE04A188E4263.title: "ME Extended Transmutation Export Bus"
+	quest.616E2FEA638218CC.quest_desc: ["&bLimited %s%sCopper Barrel II&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fLimited %s%sBarrel II&r."]
+	quest.616E2FEA638218CC.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.616E2FEA638218CC.title: "Limited %s%sCopper Barrel II"
+	quest.61C59C4D9990B860.quest_desc: ["&bAnnihilation Core&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fLogic Processor&r."]
+	quest.61C59C4D9990B860.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.61C59C4D9990B860.title: "Annihilation Core"
+	quest.625DFF87F3561DBC.quest_desc: ["&bIron Autocrafter&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.625DFF87F3561DBC.quest_subtitle: "RS2 Mega-Disks"
+	quest.625DFF87F3561DBC.title: "Iron Autocrafter"
+	quest.6378A2451C886AC3.quest_desc: ["&bStack Upgrade Conversion: Tier 1 Plus to Tier 3&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fStack Upgrade Conversion: Tier 1 Plus to Tier 2&r."]
+	quest.6378A2451C886AC3.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.6378A2451C886AC3.title: "Stack Upgrade Conversion: Tier 1 Plus to Tier 3"
+	quest.6445702AD8EFBC51.quest_desc: ["&bRaw Withering Processor&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fProcessor Binding&r, &fSilicon&r."]
+	quest.6445702AD8EFBC51.quest_subtitle: "RS2 Mega-Disks"
+	quest.6445702AD8EFBC51.title: "Raw Withering Processor"
+	quest.667CA0DCFA4431EE.quest_desc: ["&b64M MEGA Crafting Storage&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &f64M MEGA Storage Component&r, &fMEGA Crafting Unit&r."]
+	quest.667CA0DCFA4431EE.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.667CA0DCFA4431EE.title: "64M MEGA Crafting Storage"
+	quest.6763B638A8012323.quest_desc: ["&bLight Detecting Fixture&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fCable Anchor&r."]
+	quest.6763B638A8012323.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.6763B638A8012323.title: "Light Detecting Fixture"
+	quest.6776AE3F2A114F56.quest_desc: ["&b1M MEGA Crafting Storage&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &f1M MEGA Storage Component&r, &fMEGA Crafting Unit&r."]
+	quest.6776AE3F2A114F56.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.6776AE3F2A114F56.title: "1M MEGA Crafting Storage"
+	quest.67B8FD1A4B7F581F.quest_desc: ["&b1048576B Source Storage Disk&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fStorage Housing&r, &f1048576B Source Storage Part&r."]
+	quest.67B8FD1A4B7F581F.quest_subtitle: "RS2 Mega-Disks"
+	quest.67B8FD1A4B7F581F.title: "1048576B Source Storage Disk"
+	quest.67BCB9A1CB6632D9.quest_desc: ["&bAdvanced Exporter&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fExporter&r, &fImproved Processor&r."]
+	quest.67BCB9A1CB6632D9.quest_subtitle: "RS2 Mega-Disks"
+	quest.67BCB9A1CB6632D9.title: "Advanced Exporter"
+	quest.67C58BA9B643C1B7.quest_desc: ["&bSky Bronze Block&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fSky Bronze Block 1x&r."]
+	quest.67C58BA9B643C1B7.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.67C58BA9B643C1B7.title: "Sky Bronze Block"
+	quest.6841D971C8D703C5.quest_desc: ["&bImproved Processor&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fRaw Improved Processor&r."]
+	quest.6841D971C8D703C5.quest_subtitle: "RS2 Mega-Disks"
+	quest.6841D971C8D703C5.title: "Improved Processor"
+	quest.691D450FAC19AAC5.quest_desc: ["&bME Extended Interface&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &fME Extended Interface&r."]
+	quest.691D450FAC19AAC5.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.691D450FAC19AAC5.title: "ME Extended Interface"
+	quest.6926A524D74836CB.quest_desc: ["&bAdvanced Mob Catcher Upgrade&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fMob Catcher Upgrade&r."]
+	quest.6926A524D74836CB.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.6926A524D74836CB.title: "Advanced Mob Catcher Upgrade"
+	quest.69476375A672B0D2.quest_desc: ["&bDestruction Core&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fBasic Processor&r."]
+	quest.69476375A672B0D2.quest_subtitle: "RS2 Mega-Disks"
+	quest.69476375A672B0D2.title: "Destruction Core"
+	quest.6A458D17AD23830E.quest_desc: ["&b%s%sCopper Barrel&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &f%s%sBarrel&r."]
+	quest.6A458D17AD23830E.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.6A458D17AD23830E.title: "%s%sCopper Barrel"
+	quest.6A64E3E2BA06F84C.quest_desc: ["&bAuto-smelting Upgrade&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fAuto-smelting Upgrade&r, &fSmelting Upgrade&r."]
+	quest.6A64E3E2BA06F84C.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.6A64E3E2BA06F84C.title: "Auto-smelting Upgrade"
+	quest.6A8268705FE4DB4E.quest_desc: ["&bStack Upgrade Conversion: Tier 1 to Tier 2&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6A8268705FE4DB4E.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.6A8268705FE4DB4E.title: "Stack Upgrade Conversion: Tier 1 to Tier 2"
+	quest.6CEFCAA16947278A.quest_desc: ["&bME Vacuum Interface&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6CEFCAA16947278A.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.6CEFCAA16947278A.title: "ME Vacuum Interface"
+	quest.6CF8E624915370C6.quest_desc: ["&bSky Steel Block&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fSky Steel Block 1x&r."]
+	quest.6CF8E624915370C6.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.6CF8E624915370C6.title: "Sky Steel Block"
+	quest.6D2E92CDE6FFE3CE.quest_desc: ["&bME Extended IO Port&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6D2E92CDE6FFE3CE.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.6D2E92CDE6FFE3CE.title: "ME Extended IO Port"
+	quest.6D9069F1A874DE97.quest_desc: ["&bGold Shulker Box&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &f%s%sGold Chest&r, &fIron Shulker Box&r."]
+	quest.6D9069F1A874DE97.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.6D9069F1A874DE97.title: "Gold Shulker Box"
+	quest.6D92DEDEBEB2FE62.quest_desc: ["&bME Extended Transmutation Interface&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &fME Extended Transmutation Interface&r."]
+	quest.6D92DEDEBEB2FE62.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.6D92DEDEBEB2FE62.title: "ME Extended Transmutation Interface"
+	quest.6F83E4457FEA3826.quest_desc: ["&bME Extended Drive&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6F83E4457FEA3826.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.6F83E4457FEA3826.title: "ME Extended Drive"
+	quest.6F9786F0448815D9.quest_desc: ["&bExtended Inscriber&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6F9786F0448815D9.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.6F9786F0448815D9.title: "Extended Inscriber"
+	quest.6FCAE999F6C7D953.quest_desc: ["&bStack Upgrade Conversion: Tier 2 to Tier 3&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6FCAE999F6C7D953.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.6FCAE999F6C7D953.title: "Stack Upgrade Conversion: Tier 2 to Tier 3"
+	quest.70C359752B21EE6B.quest_desc: ["&bCertus Quartz Shovel&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.70C359752B21EE6B.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.70C359752B21EE6B.title: "Certus Quartz Shovel"
+	quest.70E3651681B054E6.quest_desc: ["&bMEGA Crafting Unit&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fCrafting Unit&r, &fFluix ME Smart Cable&r, &fLogic Processor&r, &fAccumulation Processor&r."]
+	quest.70E3651681B054E6.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.70E3651681B054E6.title: "MEGA Crafting Unit"
+	quest.7110479747120DF5.quest_desc: ["&bCopper to Gold Tier Upgrade&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fCopper to Iron Tier Upgrade&r."]
+	quest.7110479747120DF5.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.7110479747120DF5.title: "Copper to Gold Tier Upgrade"
+	quest.714E1F23CF00CBE7.quest_desc: ["&b1048kB Chemical Storage Disk&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Storage Housing&r, &fQuartz Enriched Iron&r."]
+	quest.714E1F23CF00CBE7.quest_subtitle: "RS2 Mega-Disks"
+	quest.714E1F23CF00CBE7.title: "1048kB Chemical Storage Disk"
+	quest.71B00195A936CAE9.quest_desc: ["&bDrive Upgrade&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &fME Extended Drive&r."]
+	quest.71B00195A936CAE9.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.71B00195A936CAE9.title: "Drive Upgrade"
+	quest.73112B318D9D0A27.quest_desc: ["&bME Oversize Interface&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &fME Oversize Interface&r."]
+	quest.73112B318D9D0A27.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.73112B318D9D0A27.title: "ME Oversize Interface"
+	quest.757D2A4BCA2348A1.quest_desc: ["&b32K Crafting Co-Processing Unit&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &f16K Crafting Co-Processing Unit&r."]
+	quest.757D2A4BCA2348A1.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.757D2A4BCA2348A1.title: "32K Crafting Co-Processing Unit"
+	quest.7586F123CD11B8CB.quest_desc: ["&bNether Quartz Cutting Knife&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7586F123CD11B8CB.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.7586F123CD11B8CB.title: "Nether Quartz Cutting Knife"
+	quest.75E2793AF0315F47.quest_desc: ["&b16384k Storage Disk&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fQuartz Enriched Iron&r, &fStorage Housing&r."]
+	quest.75E2793AF0315F47.quest_subtitle: "RS2 Mega-Disks"
+	quest.75E2793AF0315F47.title: "16384k Storage Disk"
+	quest.763766FD0A8351EA.quest_desc: ["&bPattern Provider Upgrade&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.763766FD0A8351EA.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.763766FD0A8351EA.title: "Pattern Provider Upgrade"
+	quest.767EA5E52CCCD2F9.quest_desc: ["&bAdvanced Processor&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fRaw Advanced Processor&r."]
+	quest.767EA5E52CCCD2F9.quest_subtitle: "RS2 Mega-Disks"
+	quest.767EA5E52CCCD2F9.title: "Advanced Processor"
+	quest.76B983805734472C.quest_desc: ["&bStack Upgrade Tier 1 Plus&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fStack Upgrade Starter Tier&r, &fStack Upgrade Tier 1&r."]
+	quest.76B983805734472C.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.76B983805734472C.title: "Stack Upgrade Tier 1 Plus"
+	quest.7756B0E85E4A6A74.quest_desc: ["&bCrystal Resonance Generator&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fCharged Certus Quartz Crystal&r, &fFluix Block&r."]
+	quest.7756B0E85E4A6A74.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.7756B0E85E4A6A74.title: "Crystal Resonance Generator"
+	quest.776E34DE5715BCF5.quest_desc: ["&b1024k Storage Block&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Machine Casing&r, &fQuartz Enriched Iron&r."]
+	quest.776E34DE5715BCF5.quest_subtitle: "RS2 Mega-Disks"
+	quest.776E34DE5715BCF5.title: "1024k Storage Block"
+	quest.779DB91692DE6AD4.quest_desc: ["&b1048kB Fluid Storage Block&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Machine Casing&r, &fQuartz Enriched Iron&r."]
+	quest.779DB91692DE6AD4.quest_subtitle: "RS2 Mega-Disks"
+	quest.779DB91692DE6AD4.title: "1048kB Fluid Storage Block"
+	quest.7813E5FD32B5209F.quest_desc: ["&bBrown Lumen Paint Ball&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fBrown Paint Ball&r."]
+	quest.7813E5FD32B5209F.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.7813E5FD32B5209F.title: "Brown Lumen Paint Ball"
+	quest.78762ED77D73BA96.quest_desc: ["&bAdvanced Alchemy Upgrade&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fAlchemy Upgrade&r, &fAdvanced Alchemy Upgrade&r."]
+	quest.78762ED77D73BA96.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.78762ED77D73BA96.title: "Advanced Alchemy Upgrade"
+	quest.789B1B91E3521837.quest_desc: ["&b65536B Chemical Storage Block&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Machine Casing&r."]
+	quest.789B1B91E3521837.quest_subtitle: "RS2 Mega-Disks"
+	quest.789B1B91E3521837.title: "65536B Chemical Storage Block"
+	quest.78EBF2EF69DAF21A.quest_desc: ["&bLimited %s%sIron Barrel III&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fLimited %s%sBarrel III&r, &fLimited %s%sCopper Barrel III&r."]
+	quest.78EBF2EF69DAF21A.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.78EBF2EF69DAF21A.title: "Limited %s%sIron Barrel III"
+	quest.79004D0EE3F45CE4.quest_desc: ["&bBasic Tier Upgrade&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.79004D0EE3F45CE4.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.79004D0EE3F45CE4.title: "Basic Tier Upgrade"
+	quest.793B93A3187F8462.quest_desc: ["&b16k ME Energy Storage Component&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fVibrant Quartz Glass&r, &f4k ME Energy Storage Component&r, &fEnergy Processor&r."]
+	quest.793B93A3187F8462.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.793B93A3187F8462.title: "16k ME Energy Storage Component"
+	quest.7A21C2CBF637ECFC.quest_desc: ["Extended Pattern Providers, Assemblers, Quantum Crafters, and Wireless Grids."]
+	quest.7A21C2CBF637ECFC.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.7A21C2CBF637ECFC.title: "&9II. ExtendedAE, ExpandedAE \\& AdvancedAE"
+	quest.7A26BF46082FD2DF.quest_desc: ["&b4k Crafting Storage&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &f4k ME Storage Component&r, &fCrafting Unit&r."]
+	quest.7A26BF46082FD2DF.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.7A26BF46082FD2DF.title: "4k Crafting Storage"
+	quest.7AEE45F1FC7104DC.quest_desc: ["&bTransmutation Import/Export Bus Upgrade&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &fME Extended Transmutation Export Bus&r, &fME Extended Transmutation Import Bus&r."]
+	quest.7AEE45F1FC7104DC.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.7AEE45F1FC7104DC.title: "Transmutation Import/Export Bus Upgrade"
+	quest.7B022C32D64A2730.quest_desc: ["&b1024k Storage Part&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Processor&r, &fQuartz Enriched Iron&r."]
+	quest.7B022C32D64A2730.quest_subtitle: "RS2 Mega-Disks"
+	quest.7B022C32D64A2730.title: "1024k Storage Part"
+	quest.7B47958A4280EDA0.quest_desc: ["&bME Ingredient Buffer&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &f1k ME Storage Component&r, &fQuartz Glass&r."]
+	quest.7B47958A4280EDA0.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.7B47958A4280EDA0.title: "ME Ingredient Buffer"
+	quest.7B4EC5800C46391E.quest_desc: ["&b16x Crafting Co-Processing Unit&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &f8x Crafting Co-Processing Unit&r."]
+	quest.7B4EC5800C46391E.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.7B4EC5800C46391E.title: "16x Crafting Co-Processing Unit"
+	quest.7B523A232D530046.quest_desc: ["&b256k Crafting Storage&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &f256k ME Storage Component&r, &fCrafting Unit&r."]
+	quest.7B523A232D530046.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.7B523A232D530046.title: "256k Crafting Storage"
+	quest.7B61A51EEEBC71B2.quest_desc: ["&b1048m Storage Block&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Machine Casing&r, &fQuartz Enriched Iron&r."]
+	quest.7B61A51EEEBC71B2.quest_subtitle: "RS2 Mega-Disks"
+	quest.7B61A51EEEBC71B2.title: "1048m Storage Block"
+	quest.7BC52D076896E8E6.quest_desc: ["&b1M Crafting Co-Processing Unit&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &f512K Crafting Co-Processing Unit&r."]
+	quest.7BC52D076896E8E6.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.7BC52D076896E8E6.title: "1M Crafting Co-Processing Unit"
+	quest.7BE6AF9EAAF4887F.quest_desc: ["&bBlack Lumen Paint Ball&r - part of the &eME Storage \\& Power Cells&r progression track.\\n\\nRecipe ingredients include: &fBlack Paint Ball&r."]
+	quest.7BE6AF9EAAF4887F.quest_subtitle: "ME Storage \\& Power Cells"
+	quest.7BE6AF9EAAF4887F.title: "Black Lumen Paint Ball"
+	quest.7D06DADEDFCE451D.quest_desc: ["&bStack Upgrade Conversion: Tier 1 to Tier 3&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fStack Upgrade Conversion: Tier 1 to Tier 2&r."]
+	quest.7D06DADEDFCE451D.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.7D06DADEDFCE451D.title: "Stack Upgrade Conversion: Tier 1 to Tier 3"
+	quest.7D3F3F10FFD497A3.quest_desc: ["&bME Smart Annihilation Plane&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7D3F3F10FFD497A3.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.7D3F3F10FFD497A3.title: "ME Smart Annihilation Plane"
+	quest.7D63D4AF3788AEEC.quest_desc: ["&b%s%sIron Barrel&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &f%s%sBarrel&r, &f%s%sCopper Barrel&r."]
+	quest.7D63D4AF3788AEEC.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.7D63D4AF3788AEEC.title: "%s%sIron Barrel"
+	quest.7DEED0667B6382AF.quest_desc: ["&bStack Upgrade Conversion: Tier 1 to Tier 3&r - part of the &eDrawers, Barrels \\& Backpacks&r progression track.\\n\\nRecipe ingredients include: &fStack Upgrade Conversion: Tier 1 to Tier 2&r."]
+	quest.7DEED0667B6382AF.quest_subtitle: "Drawers, Barrels \\& Backpacks"
+	quest.7DEED0667B6382AF.title: "Stack Upgrade Conversion: Tier 1 to Tier 3"
+	quest.7E484993D57834DE.quest_desc: ["&bImport/Export Bus Upgrade&r - part of the &eSuper-Parallel Auto-Crafting&r progression track.\\n\\nRecipe ingredients include: &fME Extended Export Bus&r, &fME Extended Import Bus&r."]
+	quest.7E484993D57834DE.quest_subtitle: "Super-Parallel Auto-Crafting"
+	quest.7E484993D57834DE.title: "Import/Export Bus Upgrade"
+	quest.7EA50797CDBCD11D.quest_desc: ["&b65536B Fluid Storage Block&r - part of the &eRS2 Mega-Disks&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Machine Casing&r, &fQuartz Enriched Iron&r."]
+	quest.7EA50797CDBCD11D.quest_subtitle: "RS2 Mega-Disks"
+	quest.7EA50797CDBCD11D.title: "65536B Fluid Storage Block"
+}

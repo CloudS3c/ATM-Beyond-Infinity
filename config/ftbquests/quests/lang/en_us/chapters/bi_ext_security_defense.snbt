@@ -1,0 +1,674 @@
+{
+	quest.00040E678A5CCA52.quest_desc: ["&bMob Masher Upgrade Sharpness&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.00040E678A5CCA52.quest_subtitle: "Factory Utilities"
+	quest.00040E678A5CCA52.title: "Mob Masher Upgrade Sharpness"
+	quest.001057FCC74C43E7.quest_desc: ["&bGray Sharestone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.001057FCC74C43E7.quest_subtitle: "Instant Teleportation"
+	quest.001057FCC74C43E7.title: "Gray Sharestone"
+	quest.002F39FE7CD0623D.quest_desc: ["&bMining Gadget MK2&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.002F39FE7CD0623D.quest_subtitle: "Factory Utilities"
+	quest.002F39FE7CD0623D.title: "Mining Gadget MK2"
+	quest.002FE2B905F33696.quest_desc: ["&bPortal Scroll&r - part of the &eInstant Teleportation&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.002FE2B905F33696.quest_subtitle: "Instant Teleportation"
+	quest.002FE2B905F33696.title: "Portal Scroll"
+	quest.003C9FF051BEFEE7.quest_desc: ["&bReinforced Weathered Copper Bulb&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fReinforced Weathered Copper&r."]
+	quest.003C9FF051BEFEE7.quest_subtitle: "SecurityCraft Defense"
+	quest.003C9FF051BEFEE7.title: "Reinforced Weathered Copper Bulb"
+	quest.008AD3505EDD2FFC.quest_desc: ["&bReinforced Bamboo Planks&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.008AD3505EDD2FFC.quest_subtitle: "SecurityCraft Defense"
+	quest.008AD3505EDD2FFC.title: "Reinforced Bamboo Planks"
+	quest.00B1CE365236DAC8.quest_desc: ["&bMagenta Portstone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.00B1CE365236DAC8.quest_subtitle: "Instant Teleportation"
+	quest.00B1CE365236DAC8.title: "Magenta Portstone"
+	quest.015445C9DB4CD87B.quest_desc: ["&bWarp Stone&r - part of the &eInstant Teleportation&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.015445C9DB4CD87B.quest_subtitle: "Instant Teleportation"
+	quest.015445C9DB4CD87B.title: "Warp Stone"
+	quest.0173D9B510A25FA9.quest_desc: ["&bEntity Conveyor&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0173D9B510A25FA9.quest_subtitle: "Factory Utilities"
+	quest.0173D9B510A25FA9.title: "Entity Conveyor"
+	quest.01F59863385B9DA2.quest_desc: ["&bUpgrade: Range, Tier 2&r - part of the &eFactory Utilities&r progression track.\\n\\nRecipe ingredients include: &fUpgrade: Range, Tier 1&r."]
+	quest.01F59863385B9DA2.quest_subtitle: "Factory Utilities"
+	quest.01F59863385B9DA2.title: "Upgrade: Range, Tier 2"
+	quest.021129E7F37C444A.quest_desc: ["&bReinforced Light Gray Wool&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.021129E7F37C444A.quest_subtitle: "SecurityCraft Defense"
+	quest.021129E7F37C444A.title: "Reinforced Light Gray Wool"
+	quest.02C8DA5DB1B661CA.quest_desc: ["&bWorkstation&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fTime Steel&r."]
+	quest.02C8DA5DB1B661CA.quest_subtitle: "Instant Teleportation"
+	quest.02C8DA5DB1B661CA.title: "Workstation"
+	quest.02E93D254C763726.quest_desc: ["&bKnowledge Projector&r - part of the &eInstant Teleportation&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.02E93D254C763726.quest_subtitle: "Instant Teleportation"
+	quest.02E93D254C763726.title: "Knowledge Projector"
+	quest.02F4247089C61ADF.quest_desc: ["&bDeepslate Waystone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.02F4247089C61ADF.quest_subtitle: "Instant Teleportation"
+	quest.02F4247089C61ADF.title: "Deepslate Waystone"
+	quest.0317B32B2B0ABEF7.quest_desc: ["&bReinforced Cut Copper&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fReinforced Block of Copper&r."]
+	quest.0317B32B2B0ABEF7.quest_subtitle: "SecurityCraft Defense"
+	quest.0317B32B2B0ABEF7.title: "Reinforced Cut Copper"
+	quest.0333614287A09B63.quest_desc: ["&bPortstone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.0333614287A09B63.quest_subtitle: "Instant Teleportation"
+	quest.0333614287A09B63.title: "Portstone"
+	quest.03B7922681E0D8A4.quest_desc: ["&bCyan Sharestone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.03B7922681E0D8A4.quest_subtitle: "Instant Teleportation"
+	quest.03B7922681E0D8A4.title: "Cyan Sharestone"
+	quest.03C73774D3E1F6ED.quest_desc: ["&bUpgrade: 7x7&r - part of the &eFactory Utilities&r progression track.\\n\\nRecipe ingredients include: &fUpgrade: 5x5&r."]
+	quest.03C73774D3E1F6ED.quest_subtitle: "Factory Utilities"
+	quest.03C73774D3E1F6ED.title: "Upgrade: 7x7"
+	quest.06359199B9396C55.quest_desc: ["&bReinforced Exposed Copper Grate&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fReinforced Exposed Copper&r."]
+	quest.06359199B9396C55.quest_subtitle: "SecurityCraft Defense"
+	quest.06359199B9396C55.title: "Reinforced Exposed Copper Grate"
+	quest.06AF2E0A5B1134CF.quest_desc: ["&bLight Blue Sharestone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.06AF2E0A5B1134CF.quest_subtitle: "Instant Teleportation"
+	quest.06AF2E0A5B1134CF.title: "Light Blue Sharestone"
+	quest.06B3621A29F03032.quest_desc: ["&bOrange Portstone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.06B3621A29F03032.quest_subtitle: "Instant Teleportation"
+	quest.06B3621A29F03032.title: "Orange Portstone"
+	quest.0749F2FCB3791AC8.quest_desc: ["&bRedstone Clock&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0749F2FCB3791AC8.quest_subtitle: "Factory Utilities"
+	quest.0749F2FCB3791AC8.title: "Redstone Clock"
+	quest.07B643AA228F70F2.quest_desc: ["&bPink Portstone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.07B643AA228F70F2.quest_subtitle: "Instant Teleportation"
+	quest.07B643AA228F70F2.title: "Pink Portstone"
+	quest.084F677A69911720.quest_desc: ["&bGold Ore Mine&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fMine&r."]
+	quest.084F677A69911720.quest_subtitle: "SecurityCraft Defense"
+	quest.084F677A69911720.title: "Gold Ore Mine"
+	quest.08DCC649547BDD23.quest_desc: ["&bYellow Sharestone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.08DCC649547BDD23.quest_subtitle: "Instant Teleportation"
+	quest.08DCC649547BDD23.title: "Yellow Sharestone"
+	quest.09808A2F63EE37FE.quest_desc: ["&bReinforced Tinted Glass&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fReinforced Glass&r."]
+	quest.09808A2F63EE37FE.quest_subtitle: "SecurityCraft Defense"
+	quest.09808A2F63EE37FE.title: "Reinforced Tinted Glass"
+	quest.09916B017F0D8359.quest_desc: ["&bReinforced Oxidized Copper Grate&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fReinforced Oxidized Copper&r."]
+	quest.09916B017F0D8359.quest_subtitle: "SecurityCraft Defense"
+	quest.09916B017F0D8359.title: "Reinforced Oxidized Copper Grate"
+	quest.09ABCAF443BA2044.quest_desc: ["&bReinforced Green Wool&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.09ABCAF443BA2044.quest_subtitle: "SecurityCraft Defense"
+	quest.09ABCAF443BA2044.title: "Reinforced Green Wool"
+	quest.09D657D408CBC6CC.quest_desc: ["Secure bases with retina scanners, keycards, laser grids, Waystones, Tempads, Mob Grinding fans, and Mining Gadgets."]
+	quest.09D657D408CBC6CC.quest_subtitle: "Keycards, Cameras, Waystones, Tempads \\& Utilities"
+	quest.09D657D408CBC6CC.title: "&8SecurityCraft, Teleportation \\& Defense"
+	quest.09F199B13A009751.quest_desc: ["&bUpgrade: 3x3&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.09F199B13A009751.quest_subtitle: "Factory Utilities"
+	quest.09F199B13A009751.title: "Upgrade: 3x3"
+	quest.0A4EEC725224359F.quest_desc: ["&bUpgrade: Magnet&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0A4EEC725224359F.quest_subtitle: "Factory Utilities"
+	quest.0A4EEC725224359F.title: "Upgrade: Magnet"
+	quest.0A6C088865772FF8.quest_desc: ["&bLevel 1 Keycard&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0A6C088865772FF8.quest_subtitle: "SecurityCraft Defense"
+	quest.0A6C088865772FF8.title: "Level 1 Keycard"
+	quest.0B4BD8059EAFCB25.quest_desc: ["&bReinforced Crystal Quartz Pillar&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fReinforced Block of Crystal Quartz&r."]
+	quest.0B4BD8059EAFCB25.quest_subtitle: "SecurityCraft Defense"
+	quest.0B4BD8059EAFCB25.title: "Reinforced Crystal Quartz Pillar"
+	quest.0B5CF4B70B78B9AD.quest_desc: ["&bCobblestone Mine&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fMine&r."]
+	quest.0B5CF4B70B78B9AD.quest_subtitle: "SecurityCraft Defense"
+	quest.0B5CF4B70B78B9AD.title: "Cobblestone Mine"
+	quest.0B79B2A17DD1F3F1.quest_desc: ["&bUpgrade: Efficiency, Tier 3&r - part of the &eFactory Utilities&r progression track.\\n\\nRecipe ingredients include: &fUpgrade: Efficiency, Tier 2&r."]
+	quest.0B79B2A17DD1F3F1.quest_subtitle: "Factory Utilities"
+	quest.0B79B2A17DD1F3F1.title: "Upgrade: Efficiency, Tier 3"
+	quest.0BAE439C0201D34E.quest_desc: ["&bLevel 3 Keycard&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0BAE439C0201D34E.quest_subtitle: "SecurityCraft Defense"
+	quest.0BAE439C0201D34E.title: "Level 3 Keycard"
+	quest.0C6A2399436515DA.quest_desc: ["&bTPS Meter&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0C6A2399436515DA.quest_subtitle: "Factory Utilities"
+	quest.0C6A2399436515DA.title: "TPS Meter"
+	quest.0E2DE0647069C365.quest_desc: ["Cross-dimensional Waystones, Warp Stones, Tempads, and Chrono Tech."]
+	quest.0E2DE0647069C365.quest_subtitle: "Instant Teleportation"
+	quest.0E2DE0647069C365.title: "&bII. Waystones \\& Tempad Spatial Travel"
+	quest.109677F484D51B6D.quest_desc: ["&bTrowel&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.109677F484D51B6D.quest_subtitle: "Factory Utilities"
+	quest.109677F484D51B6D.title: "Trowel"
+	quest.10B3209363BED443.quest_desc: ["&bRedstone Module&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.10B3209363BED443.quest_subtitle: "SecurityCraft Defense"
+	quest.10B3209363BED443.title: "Redstone Module"
+	quest.1136D4CEE2418262.quest_desc: ["&bReinforced Bamboo Mosaic&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1136D4CEE2418262.quest_subtitle: "SecurityCraft Defense"
+	quest.1136D4CEE2418262.title: "Reinforced Bamboo Mosaic"
+	quest.12079051A0038CE5.quest_desc: ["&bReinforced Purple Wool&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.12079051A0038CE5.quest_subtitle: "SecurityCraft Defense"
+	quest.12079051A0038CE5.title: "Reinforced Purple Wool"
+	quest.121D025AE081A757.quest_desc: ["&bTiny Charcoal&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.121D025AE081A757.quest_subtitle: "Factory Utilities"
+	quest.121D025AE081A757.title: "Tiny Charcoal"
+	quest.149E18EE0094886C.quest_desc: ["&bReinforced Stone Bricks&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fReinforced Stone&r."]
+	quest.149E18EE0094886C.quest_subtitle: "SecurityCraft Defense"
+	quest.149E18EE0094886C.title: "Reinforced Stone Bricks"
+	quest.15C6B823A425B0FC.quest_desc: ["&bCopper Ore Mine&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fMine&r."]
+	quest.15C6B823A425B0FC.quest_subtitle: "SecurityCraft Defense"
+	quest.15C6B823A425B0FC.title: "Copper Ore Mine"
+	quest.167776A724B00F95.quest_desc: ["&bEnder Inhibitor Active&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.167776A724B00F95.quest_subtitle: "Factory Utilities"
+	quest.167776A724B00F95.title: "Ender Inhibitor Active"
+	quest.16C717A1EA047EA6.quest_desc: ["&bEnd Stone Mine&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fMine&r."]
+	quest.16C717A1EA047EA6.quest_subtitle: "SecurityCraft Defense"
+	quest.16C717A1EA047EA6.title: "End Stone Mine"
+	quest.16E331F5185A812E.quest_desc: ["&bReinforced Blue Wool&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.16E331F5185A812E.quest_subtitle: "SecurityCraft Defense"
+	quest.16E331F5185A812E.title: "Reinforced Blue Wool"
+	quest.176A48FE6066CE13.quest_desc: ["&bReinforced Pink Wool&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.176A48FE6066CE13.quest_subtitle: "SecurityCraft Defense"
+	quest.176A48FE6066CE13.title: "Reinforced Pink Wool"
+	quest.177DCC27CCE14360.quest_desc: ["&bPlayer Teleport Upgrade&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fLocation Broadcaster&r."]
+	quest.177DCC27CCE14360.quest_subtitle: "Instant Teleportation"
+	quest.177DCC27CCE14360.title: "Player Teleport Upgrade"
+	quest.17D1FA4F6B8396AA.quest_desc: ["&bSingularity Tank&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.17D1FA4F6B8396AA.quest_subtitle: "Factory Utilities"
+	quest.17D1FA4F6B8396AA.title: "Singularity Tank"
+	quest.17EB62BAA34B0CFA.quest_desc: ["&bChronon Cell&r - part of the &eInstant Teleportation&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.17EB62BAA34B0CFA.quest_subtitle: "Instant Teleportation"
+	quest.17EB62BAA34B0CFA.title: "Chronon Cell"
+	quest.187AA1C80DC14FFE.quest_desc: ["&bTiny Coal&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.187AA1C80DC14FFE.quest_subtitle: "Factory Utilities"
+	quest.187AA1C80DC14FFE.title: "Tiny Coal"
+	quest.188F62E7E8437D03.quest_desc: ["&bGray Portstone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.188F62E7E8437D03.quest_subtitle: "Instant Teleportation"
+	quest.188F62E7E8437D03.title: "Gray Portstone"
+	quest.18B040E28CD8B0EB.quest_desc: ["&bGreen Portstone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.18B040E28CD8B0EB.quest_subtitle: "Instant Teleportation"
+	quest.18B040E28CD8B0EB.title: "Green Portstone"
+	quest.195560AA249FA8A5.quest_desc: ["&bMining Gadget MK3&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.195560AA249FA8A5.quest_subtitle: "Factory Utilities"
+	quest.195560AA249FA8A5.title: "Mining Gadget MK3"
+	quest.19A8B4EF39301981.quest_desc: ["&bReinforced Copper Bulb&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fReinforced Block of Copper&r."]
+	quest.19A8B4EF39301981.quest_subtitle: "SecurityCraft Defense"
+	quest.19A8B4EF39301981.title: "Reinforced Copper Bulb"
+	quest.1A2043D765EC9964.quest_desc: ["&bReinforced End Stone Bricks&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fReinforced End Stone&r."]
+	quest.1A2043D765EC9964.quest_subtitle: "SecurityCraft Defense"
+	quest.1A2043D765EC9964.title: "Reinforced End Stone Bricks"
+	quest.1B97CFC763B6E71A.quest_desc: ["&bMob Masher Upgrade Fire&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1B97CFC763B6E71A.quest_subtitle: "Factory Utilities"
+	quest.1B97CFC763B6E71A.title: "Mob Masher Upgrade Fire"
+	quest.1BE026A160DEA890.quest_desc: ["&bUpgrade: Battery, Tier 2&r - part of the &eFactory Utilities&r progression track.\\n\\nRecipe ingredients include: &fUpgrade: Battery, Tier 1&r."]
+	quest.1BE026A160DEA890.quest_subtitle: "Factory Utilities"
+	quest.1BE026A160DEA890.title: "Upgrade: Battery, Tier 2"
+	quest.1CF4413B9200A8DD.quest_desc: ["&bMob Masher Upgrade Arthropods&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1CF4413B9200A8DD.quest_subtitle: "Factory Utilities"
+	quest.1CF4413B9200A8DD.title: "Mob Masher Upgrade Arthropods"
+	quest.1D28EF0EA8636630.quest_desc: ["&bReinforced Orange Wool&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1D28EF0EA8636630.quest_subtitle: "SecurityCraft Defense"
+	quest.1D28EF0EA8636630.title: "Reinforced Orange Wool"
+	quest.1EB4970A62277F6D.quest_desc: ["&bUpgrade: Battery, Tier 1&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1EB4970A62277F6D.quest_subtitle: "Factory Utilities"
+	quest.1EB4970A62277F6D.title: "Upgrade: Battery, Tier 1"
+	quest.1F0AED7784B80C1D.quest_desc: ["&bMining Gadget MK1&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1F0AED7784B80C1D.quest_subtitle: "Factory Utilities"
+	quest.1F0AED7784B80C1D.title: "Mining Gadget MK1"
+	quest.1F379A25D7776EB9.quest_desc: ["&bModification Table&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1F379A25D7776EB9.quest_subtitle: "Factory Utilities"
+	quest.1F379A25D7776EB9.title: "Modification Table"
+	quest.1FB19A042CFF90E3.quest_desc: ["&bMob Masher&r - part of the &eFactory Utilities&r progression track.\\n\\nRecipe ingredients include: &fIron Spikes&r."]
+	quest.1FB19A042CFF90E3.quest_subtitle: "Factory Utilities"
+	quest.1FB19A042CFF90E3.title: "Mob Masher"
+	quest.2082368118AFCBE7.quest_desc: ["&bAbsorption Radius Upgrade&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2082368118AFCBE7.quest_subtitle: "Factory Utilities"
+	quest.2082368118AFCBE7.title: "Absorption Radius Upgrade"
+	quest.2117C1FD671ED9AE.quest_desc: ["&bMine&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2117C1FD671ED9AE.quest_subtitle: "SecurityCraft Defense"
+	quest.2117C1FD671ED9AE.title: "Mine"
+	quest.21367C7E42822567.quest_desc: ["&bReinforced Mangrove Planks&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.21367C7E42822567.quest_subtitle: "SecurityCraft Defense"
+	quest.21367C7E42822567.title: "Reinforced Mangrove Planks"
+	quest.21E38C4DD32A4171.quest_desc: ["&bNether Waystone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.21E38C4DD32A4171.quest_subtitle: "Instant Teleportation"
+	quest.21E38C4DD32A4171.title: "Nether Waystone"
+	quest.22035D9679C810B7.quest_desc: ["&bReinforced Lever&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.22035D9679C810B7.quest_subtitle: "SecurityCraft Defense"
+	quest.22035D9679C810B7.title: "Reinforced Lever"
+	quest.22359ECBA6463A84.quest_desc: ["&bNutritious Chicken Feed&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.22359ECBA6463A84.quest_subtitle: "Factory Utilities"
+	quest.22359ECBA6463A84.title: "Nutritious Chicken Feed"
+	quest.223FF36D326CBFFE.quest_desc: ["&bMob Fan&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.223FF36D326CBFFE.quest_subtitle: "Factory Utilities"
+	quest.223FF36D326CBFFE.title: "Mob Fan"
+	quest.25520D1B0E26081A.quest_desc: ["&bEnder Dragon Death Muffler&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.25520D1B0E26081A.quest_subtitle: "Factory Utilities"
+	quest.25520D1B0E26081A.title: "Ender Dragon Death Muffler"
+	quest.25C65EF066E2769E.quest_desc: ["&bKnowledge Repository Upgrade&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fKnowledge Projector&r."]
+	quest.25C65EF066E2769E.quest_subtitle: "Instant Teleportation"
+	quest.25C65EF066E2769E.title: "Knowledge Repository Upgrade"
+	quest.26A148AE25AB2D14.quest_desc: ["&bRed Sharestone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.26A148AE25AB2D14.quest_subtitle: "Instant Teleportation"
+	quest.26A148AE25AB2D14.title: "Red Sharestone"
+	quest.26F4811AAEBC7739.quest_desc: ["&bReinforced Cherry Planks&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.26F4811AAEBC7739.quest_subtitle: "SecurityCraft Defense"
+	quest.26F4811AAEBC7739.title: "Reinforced Cherry Planks"
+	quest.27AAE2742B5472A8.quest_desc: ["&bDeepslate Gold Ore Mine&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fMine&r."]
+	quest.27AAE2742B5472A8.quest_subtitle: "SecurityCraft Defense"
+	quest.27AAE2742B5472A8.title: "Deepslate Gold Ore Mine"
+	quest.27DC43F7583DBFF3.quest_desc: ["&bBlack Sharestone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.27DC43F7583DBFF3.quest_subtitle: "Instant Teleportation"
+	quest.27DC43F7583DBFF3.title: "Black Sharestone"
+	quest.296C973294373EEE.quest_desc: ["&bMob Fan Height Upgrade&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.296C973294373EEE.quest_subtitle: "Factory Utilities"
+	quest.296C973294373EEE.title: "Mob Fan Height Upgrade"
+	quest.29CB8A342EE8731B.quest_desc: ["&bPurple Portstone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.29CB8A342EE8731B.quest_subtitle: "Instant Teleportation"
+	quest.29CB8A342EE8731B.title: "Purple Portstone"
+	quest.2A5C3DDAA4246862.quest_desc: ["&bReinforced Mossy Cobblestone&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fReinforced Cobblestone&r, &fReinforced Moss Block&r."]
+	quest.2A5C3DDAA4246862.quest_subtitle: "SecurityCraft Defense"
+	quest.2A5C3DDAA4246862.title: "Reinforced Mossy Cobblestone"
+	quest.2B8BEF68D70AF7B4.quest_desc: ["&bTimedoor Marker&r - part of the &eInstant Teleportation&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2B8BEF68D70AF7B4.quest_subtitle: "Instant Teleportation"
+	quest.2B8BEF68D70AF7B4.title: "Timedoor Marker"
+	quest.2B9617E8C7000328.quest_desc: ["&bDeepslate Iron Ore Mine&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fMine&r."]
+	quest.2B9617E8C7000328.quest_subtitle: "SecurityCraft Defense"
+	quest.2B9617E8C7000328.title: "Deepslate Iron Ore Mine"
+	quest.2BE0AA053739F59B.quest_desc: ["&bEnder Waystone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.2BE0AA053739F59B.quest_subtitle: "Instant Teleportation"
+	quest.2BE0AA053739F59B.title: "Ender Waystone"
+	quest.2C38F75E0B08136C.quest_desc: ["&bNether Gold Ore Mine&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fMine&r."]
+	quest.2C38F75E0B08136C.quest_subtitle: "SecurityCraft Defense"
+	quest.2C38F75E0B08136C.title: "Nether Gold Ore Mine"
+	quest.2CFF1DE74688A72C.quest_desc: ["&bUpgrade: Range, Tier 3&r - part of the &eFactory Utilities&r progression track.\\n\\nRecipe ingredients include: &fUpgrade: Range, Tier 2&r."]
+	quest.2CFF1DE74688A72C.quest_subtitle: "Factory Utilities"
+	quest.2CFF1DE74688A72C.title: "Upgrade: Range, Tier 3"
+	quest.2E77EC50A281E39E.quest_desc: ["&bWarp Scroll&r - part of the &eInstant Teleportation&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2E77EC50A281E39E.quest_subtitle: "Instant Teleportation"
+	quest.2E77EC50A281E39E.title: "Warp Scroll"
+	quest.2F0F82AD8AA3543F.quest_desc: ["&bReinforced Dark Oak Planks&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2F0F82AD8AA3543F.quest_subtitle: "SecurityCraft Defense"
+	quest.2F0F82AD8AA3543F.title: "Reinforced Dark Oak Planks"
+	quest.2F2C4008E9DD960F.quest_desc: ["&bDormant Shard&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Dust&r."]
+	quest.2F2C4008E9DD960F.quest_subtitle: "Instant Teleportation"
+	quest.2F2C4008E9DD960F.title: "Dormant Shard"
+	quest.2F3470744F8E4210.quest_desc: ["&bPurple Sharestone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.2F3470744F8E4210.quest_subtitle: "Instant Teleportation"
+	quest.2F3470744F8E4210.title: "Purple Sharestone"
+	quest.2F70560C6789D701.quest_desc: ["&bBrown Portstone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.2F70560C6789D701.quest_subtitle: "Instant Teleportation"
+	quest.2F70560C6789D701.title: "Brown Portstone"
+	quest.2FD378BD4C21FB44.quest_desc: ["&bBlue Portstone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.2FD378BD4C21FB44.quest_subtitle: "Instant Teleportation"
+	quest.2FD378BD4C21FB44.title: "Blue Portstone"
+	quest.3037273CB9EB5458.quest_desc: ["&bTimedoor Projector&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fChronon Cell&r."]
+	quest.3037273CB9EB5458.quest_subtitle: "Instant Teleportation"
+	quest.3037273CB9EB5458.title: "Timedoor Projector"
+	quest.3066569F54F18569.quest_desc: ["&bLight Blue Portstone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.3066569F54F18569.quest_subtitle: "Instant Teleportation"
+	quest.3066569F54F18569.title: "Light Blue Portstone"
+	quest.30B93074A55AEFFC.quest_desc: ["&bRedstone Ore Mine&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fMine&r."]
+	quest.30B93074A55AEFFC.quest_subtitle: "SecurityCraft Defense"
+	quest.30B93074A55AEFFC.title: "Redstone Ore Mine"
+	quest.322A42F850E02DE7.quest_desc: ["&bPurpur Waystone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.322A42F850E02DE7.quest_subtitle: "Instant Teleportation"
+	quest.322A42F850E02DE7.title: "Purpur Waystone"
+	quest.32BC788A21CDE6B4.quest_desc: ["&bUpgrade: Efficiency, Tier 4&r - part of the &eFactory Utilities&r progression track.\\n\\nRecipe ingredients include: &fUpgrade: Efficiency, Tier 3&r."]
+	quest.32BC788A21CDE6B4.quest_subtitle: "Factory Utilities"
+	quest.32BC788A21CDE6B4.title: "Upgrade: Efficiency, Tier 4"
+	quest.332ACE2856111EB1.quest_desc: ["&bUpgrade: Freezing&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.332ACE2856111EB1.quest_subtitle: "Factory Utilities"
+	quest.332ACE2856111EB1.title: "Upgrade: Freezing"
+	quest.33C5E5563A4C09DC.quest_desc: ["&bWaystone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.33C5E5563A4C09DC.quest_subtitle: "Instant Teleportation"
+	quest.33C5E5563A4C09DC.title: "Waystone"
+	quest.341A3D9353FF56EE.quest_desc: ["&bMob Masher Upgrade Beheading&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.341A3D9353FF56EE.quest_subtitle: "Factory Utilities"
+	quest.341A3D9353FF56EE.title: "Mob Masher Upgrade Beheading"
+	quest.34576AFF40280A02.quest_desc: ["&bLapis Lamp&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.34576AFF40280A02.quest_subtitle: "Factory Utilities"
+	quest.34576AFF40280A02.title: "Lapis Lamp"
+	quest.356CE97F3E87E20E.quest_desc: ["&bReinforced Glass&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.356CE97F3E87E20E.quest_subtitle: "SecurityCraft Defense"
+	quest.356CE97F3E87E20E.title: "Reinforced Glass"
+	quest.36BB7816F334AEFA.quest_desc: ["&bLight Gray Sharestone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.36BB7816F334AEFA.quest_subtitle: "Instant Teleportation"
+	quest.36BB7816F334AEFA.title: "Light Gray Sharestone"
+	quest.397AD341788AB285.quest_desc: ["&bReinforced Block of Crystal Quartz&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.397AD341788AB285.quest_subtitle: "SecurityCraft Defense"
+	quest.397AD341788AB285.title: "Reinforced Block of Crystal Quartz"
+	quest.399421D560F56FC1.quest_desc: ["&bReinforced Oak Planks&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.399421D560F56FC1.quest_subtitle: "SecurityCraft Defense"
+	quest.399421D560F56FC1.title: "Reinforced Oak Planks"
+	quest.3B717BD8AF952CA6.quest_desc: ["&bMob Fan Distance Upgrade&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3B717BD8AF952CA6.quest_subtitle: "Factory Utilities"
+	quest.3B717BD8AF952CA6.title: "Mob Fan Distance Upgrade"
+	quest.3BA8708C8B1C868E.quest_desc: ["&bGreen Sharestone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.3BA8708C8B1C868E.quest_subtitle: "Instant Teleportation"
+	quest.3BA8708C8B1C868E.title: "Green Sharestone"
+	quest.3BCD616AA675C7F6.quest_desc: ["&bUn-Name Tag&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3BCD616AA675C7F6.quest_subtitle: "Factory Utilities"
+	quest.3BCD616AA675C7F6.title: "Un-Name Tag"
+	quest.3BDA0DC7C41B062E.quest_desc: ["&bSandy Waystone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.3BDA0DC7C41B062E.quest_subtitle: "Instant Teleportation"
+	quest.3BDA0DC7C41B062E.title: "Sandy Waystone"
+	quest.3CD622E1A49E578F.quest_desc: ["&bGilded Blackstone Mine&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fMine&r."]
+	quest.3CD622E1A49E578F.quest_subtitle: "SecurityCraft Defense"
+	quest.3CD622E1A49E578F.title: "Gilded Blackstone Mine"
+	quest.3D010FBFB55E0FF4.quest_desc: ["&bUpgrade: 5x5&r - part of the &eFactory Utilities&r progression track.\\n\\nRecipe ingredients include: &fUpgrade: 3x3&r."]
+	quest.3D010FBFB55E0FF4.quest_subtitle: "Factory Utilities"
+	quest.3D010FBFB55E0FF4.title: "Upgrade: 5x5"
+	quest.3D2F1031C3C2118B.quest_desc: ["&bDeepslate Redstone Ore Mine&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fMine&r."]
+	quest.3D2F1031C3C2118B.quest_subtitle: "SecurityCraft Defense"
+	quest.3D2F1031C3C2118B.title: "Deepslate Redstone Ore Mine"
+	quest.3D9D1B0D15EC53FE.quest_desc: ["&bLight Gray Portstone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.3D9D1B0D15EC53FE.quest_subtitle: "Instant Teleportation"
+	quest.3D9D1B0D15EC53FE.title: "Light Gray Portstone"
+	quest.3E38FE22A5345582.quest_desc: ["&bXP Tap&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3E38FE22A5345582.quest_subtitle: "Factory Utilities"
+	quest.3E38FE22A5345582.title: "XP Tap"
+	quest.3EAE1849E946D343.quest_desc: ["&bKeycard Lock&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3EAE1849E946D343.quest_subtitle: "SecurityCraft Defense"
+	quest.3EAE1849E946D343.title: "Keycard Lock"
+	quest.3EB56B02C19F5607.quest_desc: ["&bRed Snad&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3EB56B02C19F5607.quest_subtitle: "Factory Utilities"
+	quest.3EB56B02C19F5607.title: "Red Snad"
+	quest.3F275A990781BDF4.quest_desc: ["&bLevel 2 Keycard&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3F275A990781BDF4.quest_subtitle: "SecurityCraft Defense"
+	quest.3F275A990781BDF4.title: "Level 2 Keycard"
+	quest.3F3C183AD4310106.quest_desc: ["&bDisguise Module&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3F3C183AD4310106.quest_subtitle: "SecurityCraft Defense"
+	quest.3F3C183AD4310106.title: "Disguise Module"
+	quest.3FC865D3C6CA5F65.quest_desc: ["&bWell Behaved Dropper&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3FC865D3C6CA5F65.quest_subtitle: "Factory Utilities"
+	quest.3FC865D3C6CA5F65.title: "Well Behaved Dropper"
+	quest.406277C3602C35D0.quest_desc: ["&bJumbo Tank&r - part of the &eFactory Utilities&r progression track.\\n\\nRecipe ingredients include: &fSingularity Tank&r."]
+	quest.406277C3602C35D0.quest_subtitle: "Factory Utilities"
+	quest.406277C3602C35D0.title: "Jumbo Tank"
+	quest.4290EAC58D3BF268.quest_desc: ["&bStone Mine&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fMine&r."]
+	quest.4290EAC58D3BF268.quest_subtitle: "SecurityCraft Defense"
+	quest.4290EAC58D3BF268.title: "Stone Mine"
+	quest.439D9BBF90951034.quest_desc: ["&bReinforced Cut Sandstone&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fReinforced Sandstone&r."]
+	quest.439D9BBF90951034.quest_subtitle: "SecurityCraft Defense"
+	quest.439D9BBF90951034.title: "Reinforced Cut Sandstone"
+	quest.43E266DC51D8C91A.quest_desc: ["&bReinforced Magenta Wool&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.43E266DC51D8C91A.quest_subtitle: "SecurityCraft Defense"
+	quest.43E266DC51D8C91A.title: "Reinforced Magenta Wool"
+	quest.445A97F5174D945F.quest_desc: ["&bReinforced Red Sandstone&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fReinforced Red Sand&r."]
+	quest.445A97F5174D945F.quest_subtitle: "SecurityCraft Defense"
+	quest.445A97F5174D945F.title: "Reinforced Red Sandstone"
+	quest.45C8DD9C6C43FAEE.quest_desc: ["&bXP Speed Upgrade&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.45C8DD9C6C43FAEE.quest_subtitle: "Factory Utilities"
+	quest.45C8DD9C6C43FAEE.title: "XP Speed Upgrade"
+	quest.467AA4E395209C56.quest_desc: ["&bLime Sharestone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.467AA4E395209C56.quest_subtitle: "Instant Teleportation"
+	quest.467AA4E395209C56.title: "Lime Sharestone"
+	quest.472282B6611B04D3.quest_desc: ["&bLimited Use Keycard&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.472282B6611B04D3.quest_subtitle: "SecurityCraft Defense"
+	quest.472282B6611B04D3.title: "Limited Use Keycard"
+	quest.4819F26930A8EB93.quest_desc: ["&bTinted Glass&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4819F26930A8EB93.quest_subtitle: "Factory Utilities"
+	quest.4819F26930A8EB93.title: "Tinted Glass"
+	quest.4858892828BEF6A3.quest_desc: ["&bReinforced Terracotta&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fReinforced Clay&r."]
+	quest.4858892828BEF6A3.quest_subtitle: "SecurityCraft Defense"
+	quest.4858892828BEF6A3.title: "Reinforced Terracotta"
+	quest.48616A537ED34EEE.quest_desc: ["&bMob Fan Width Upgrade&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.48616A537ED34EEE.quest_subtitle: "Factory Utilities"
+	quest.48616A537ED34EEE.title: "Mob Fan Width Upgrade"
+	quest.48BC25638DFB9E3D.quest_desc: ["&bWarp Dust&r - part of the &eInstant Teleportation&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.48BC25638DFB9E3D.quest_subtitle: "Instant Teleportation"
+	quest.48BC25638DFB9E3D.title: "Warp Dust"
+	quest.495743448A86EA97.quest_desc: ["&bUpgrade: Efficiency, Tier 1&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.495743448A86EA97.quest_subtitle: "Factory Utilities"
+	quest.495743448A86EA97.title: "Upgrade: Efficiency, Tier 1"
+	quest.49CEA66E14E042C8.quest_desc: ["&bPink Sharestone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.49CEA66E14E042C8.quest_subtitle: "Instant Teleportation"
+	quest.49CEA66E14E042C8.title: "Pink Sharestone"
+	quest.4A82208078822BF0.quest_desc: ["&bReinforced Exposed Cut Copper&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fReinforced Exposed Copper&r."]
+	quest.4A82208078822BF0.quest_subtitle: "SecurityCraft Defense"
+	quest.4A82208078822BF0.title: "Reinforced Exposed Cut Copper"
+	quest.4CAC62C6EB79F1DA.quest_desc: ["&bSnad&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4CAC62C6EB79F1DA.quest_subtitle: "Factory Utilities"
+	quest.4CAC62C6EB79F1DA.title: "Snad"
+	quest.4D28033D19F4D1D5.quest_desc: ["&bLaser Block&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4D28033D19F4D1D5.quest_subtitle: "SecurityCraft Defense"
+	quest.4D28033D19F4D1D5.title: "Laser Block"
+	quest.4E756A10FF9375E4.quest_desc: ["&bReinforced Smooth Red Sandstone&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fReinforced Red Sandstone&r."]
+	quest.4E756A10FF9375E4.quest_subtitle: "SecurityCraft Defense"
+	quest.4E756A10FF9375E4.title: "Reinforced Smooth Red Sandstone"
+	quest.4EAD2998CEA264FF.quest_desc: ["&bReinforced Mossy Stone Bricks&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fReinforced Moss Block&r, &fReinforced Stone Bricks&r."]
+	quest.4EAD2998CEA264FF.quest_subtitle: "SecurityCraft Defense"
+	quest.4EAD2998CEA264FF.title: "Reinforced Mossy Stone Bricks"
+	quest.50CFE9C58A11BBDE.quest_desc: ["&bLevel 4 Keycard&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.50CFE9C58A11BBDE.quest_subtitle: "SecurityCraft Defense"
+	quest.50CFE9C58A11BBDE.title: "Level 4 Keycard"
+	quest.510E5E0B9A3C54EC.quest_desc: ["&bAbsorption Hopper&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.510E5E0B9A3C54EC.quest_subtitle: "Factory Utilities"
+	quest.510E5E0B9A3C54EC.title: "Absorption Hopper"
+	quest.5148E0F7262B6418.quest_desc: ["&bReinforced Cracked Stone Bricks&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fReinforced Stone Bricks&r."]
+	quest.5148E0F7262B6418.quest_subtitle: "SecurityCraft Defense"
+	quest.5148E0F7262B6418.title: "Reinforced Cracked Stone Bricks"
+	quest.51B24B950E742105.quest_desc: ["&bReinforced Crystal Quartz Bricks&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fReinforced Block of Crystal Quartz&r."]
+	quest.51B24B950E742105.quest_subtitle: "SecurityCraft Defense"
+	quest.51B24B950E742105.title: "Reinforced Crystal Quartz Bricks"
+	quest.51BF099A964E931E.quest_desc: ["&bIron Ore Mine&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fMine&r."]
+	quest.51BF099A964E931E.quest_subtitle: "SecurityCraft Defense"
+	quest.51BF099A964E931E.title: "Iron Ore Mine"
+	quest.5228F1D373C7E4EF.quest_desc: ["&bReinforced Gray Wool&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5228F1D373C7E4EF.quest_subtitle: "SecurityCraft Defense"
+	quest.5228F1D373C7E4EF.title: "Reinforced Gray Wool"
+	quest.52963514D72021F1.quest_desc: ["&bEntity Spawner Height Upgrade&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.52963514D72021F1.quest_subtitle: "Factory Utilities"
+	quest.52963514D72021F1.title: "Entity Spawner Height Upgrade"
+	quest.52D57BF1AC41EF61.quest_desc: ["&bRaider Outpost Claim Block&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.52D57BF1AC41EF61.quest_subtitle: "Factory Utilities"
+	quest.52D57BF1AC41EF61.title: "Raider Outpost Claim Block"
+	quest.52EA6EA594B219B9.quest_desc: ["&bReinforced Stone&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fReinforced Cobblestone&r."]
+	quest.52EA6EA594B219B9.quest_subtitle: "SecurityCraft Defense"
+	quest.52EA6EA594B219B9.title: "Reinforced Stone"
+	quest.5387045D67C94599.quest_desc: ["Dreadful dirt, mob mashers, XP taps, laser mining gadgets, and Utilitarian blocks."]
+	quest.5387045D67C94599.quest_subtitle: "Factory Utilities"
+	quest.5387045D67C94599.title: "&aIII. Mob Grinding, Mining Gadgets \\& Utilities"
+	quest.53A08A5F517C64E5.quest_desc: ["&bLocation Card&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fTime Steel&r."]
+	quest.53A08A5F517C64E5.quest_subtitle: "Instant Teleportation"
+	quest.53A08A5F517C64E5.title: "Location Card"
+	quest.54A7A2E4BA45A0F5.quest_desc: ["&bChronomark&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fTime Steel&r."]
+	quest.54A7A2E4BA45A0F5.quest_subtitle: "Instant Teleportation"
+	quest.54A7A2E4BA45A0F5.title: "Chronomark"
+	quest.54CFF81AA5E6ABDC.quest_desc: ["&bNew Location Upgrade&r - part of the &eInstant Teleportation&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.54CFF81AA5E6ABDC.quest_subtitle: "Instant Teleportation"
+	quest.54CFF81AA5E6ABDC.title: "New Location Upgrade"
+	quest.54F833241C4F2BF8.quest_desc: ["&bReinforced Oxidized Cut Copper&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fReinforced Oxidized Copper&r."]
+	quest.54F833241C4F2BF8.quest_subtitle: "SecurityCraft Defense"
+	quest.54F833241C4F2BF8.title: "Reinforced Oxidized Cut Copper"
+	quest.559C0048AF370C21.quest_desc: ["&bReinforced Weathered Copper Grate&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fReinforced Weathered Copper&r."]
+	quest.559C0048AF370C21.quest_subtitle: "SecurityCraft Defense"
+	quest.559C0048AF370C21.title: "Reinforced Weathered Copper Grate"
+	quest.55B83F10CEB43D45.quest_desc: ["&bUpgrade: Battery, Tier 3&r - part of the &eFactory Utilities&r progression track.\\n\\nRecipe ingredients include: &fUpgrade: Battery, Tier 2&r."]
+	quest.55B83F10CEB43D45.quest_subtitle: "Factory Utilities"
+	quest.55B83F10CEB43D45.title: "Upgrade: Battery, Tier 3"
+	quest.55B90B84AB72D598.quest_desc: ["&bRetinal Scanner&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.55B90B84AB72D598.quest_subtitle: "SecurityCraft Defense"
+	quest.55B90B84AB72D598.title: "Retinal Scanner"
+	quest.55EBEC6FA6B979EC.quest_desc: ["&bReinforced Cut Red Sandstone&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fReinforced Red Sandstone&r."]
+	quest.55EBEC6FA6B979EC.quest_subtitle: "SecurityCraft Defense"
+	quest.55EBEC6FA6B979EC.title: "Reinforced Cut Red Sandstone"
+	quest.5605D38E89BD418B.quest_desc: ["&bMob Masher Upgrade Looting&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5605D38E89BD418B.quest_subtitle: "Factory Utilities"
+	quest.5605D38E89BD418B.title: "Mob Masher Upgrade Looting"
+	quest.566C99324E82895B.quest_desc: ["&bScreening Device&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fTime Steel&r."]
+	quest.566C99324E82895B.quest_subtitle: "Instant Teleportation"
+	quest.566C99324E82895B.title: "Screening Device"
+	quest.56A3EE67C8071D03.quest_desc: ["&bUpgrade: Fortune, Tier 2&r - part of the &eFactory Utilities&r progression track.\\n\\nRecipe ingredients include: &fUpgrade: Fortune, Tier 1&r."]
+	quest.56A3EE67C8071D03.quest_subtitle: "Factory Utilities"
+	quest.56A3EE67C8071D03.title: "Upgrade: Fortune, Tier 2"
+	quest.5740520757FFBEE3.quest_desc: ["&bUpgrade: Efficiency, Tier 2&r - part of the &eFactory Utilities&r progression track.\\n\\nRecipe ingredients include: &fUpgrade: Efficiency, Tier 1&r."]
+	quest.5740520757FFBEE3.quest_subtitle: "Factory Utilities"
+	quest.5740520757FFBEE3.title: "Upgrade: Efficiency, Tier 2"
+	quest.57E88A1D75F018F6.quest_desc: ["&bReinforced Redstone Lamp&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fReinforced Glowstone&r."]
+	quest.57E88A1D75F018F6.quest_subtitle: "SecurityCraft Defense"
+	quest.57E88A1D75F018F6.title: "Reinforced Redstone Lamp"
+	quest.58893C662C63F3B8.quest_desc: ["&bReinforced Sandstone&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fReinforced Sand&r."]
+	quest.58893C662C63F3B8.quest_subtitle: "SecurityCraft Defense"
+	quest.58893C662C63F3B8.title: "Reinforced Sandstone"
+	quest.58FDBE1E0ABD5A08.quest_desc: ["&bReinforced Smooth Stone&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fReinforced Stone&r."]
+	quest.58FDBE1E0ABD5A08.quest_subtitle: "SecurityCraft Defense"
+	quest.58FDBE1E0ABD5A08.title: "Reinforced Smooth Stone"
+	quest.593BC29960DAEB08.quest_desc: ["&bDenylist Module&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.593BC29960DAEB08.quest_subtitle: "SecurityCraft Defense"
+	quest.593BC29960DAEB08.title: "Denylist Module"
+	quest.59B181E132B30F8E.quest_desc: ["&bRestraining Order&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.59B181E132B30F8E.quest_subtitle: "Factory Utilities"
+	quest.59B181E132B30F8E.title: "Restraining Order"
+	quest.5A48580A3FE8C5F8.quest_desc: ["&bReinforced Weathered Cut Copper&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fReinforced Weathered Copper&r."]
+	quest.5A48580A3FE8C5F8.quest_subtitle: "SecurityCraft Defense"
+	quest.5A48580A3FE8C5F8.title: "Reinforced Weathered Cut Copper"
+	quest.5BC25BF904C8D750.quest_desc: ["&bReturn Scroll&r - part of the &eInstant Teleportation&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5BC25BF904C8D750.quest_subtitle: "Instant Teleportation"
+	quest.5BC25BF904C8D750.title: "Return Scroll"
+	quest.5C2CDCAA5EAF648A.quest_desc: ["&bEntity Spawner Width Upgrade&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5C2CDCAA5EAF648A.quest_subtitle: "Factory Utilities"
+	quest.5C2CDCAA5EAF648A.title: "Entity Spawner Width Upgrade"
+	quest.5C53A95B11EB676B.quest_desc: ["&bReinforced Birch Planks&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5C53A95B11EB676B.quest_subtitle: "SecurityCraft Defense"
+	quest.5C53A95B11EB676B.title: "Reinforced Birch Planks"
+	quest.5C8C8E4350C28F4E.quest_desc: ["&bEpitaph&r - part of the &eInstant Teleportation&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5C8C8E4350C28F4E.quest_subtitle: "Instant Teleportation"
+	quest.5C8C8E4350C28F4E.title: "Epitaph"
+	quest.5CA5AE02EB97A12C.quest_desc: ["&bTime Steel&r - part of the &eInstant Teleportation&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5CA5AE02EB97A12C.quest_subtitle: "Instant Teleportation"
+	quest.5CA5AE02EB97A12C.title: "Time Steel"
+	quest.5CB7C851678C6CB7.quest_desc: ["&bDrit&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5CB7C851678C6CB7.quest_subtitle: "Factory Utilities"
+	quest.5CB7C851678C6CB7.title: "Drit"
+	quest.5CF900E890DAFF18.quest_desc: ["&bBrown Sharestone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.5CF900E890DAFF18.quest_subtitle: "Instant Teleportation"
+	quest.5CF900E890DAFF18.title: "Brown Sharestone"
+	quest.5DEE0F37F2AA87EF.quest_desc: ["&bReinforced Acacia Planks&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5DEE0F37F2AA87EF.quest_subtitle: "SecurityCraft Defense"
+	quest.5DEE0F37F2AA87EF.title: "Reinforced Acacia Planks"
+	quest.5F913A4070768A0F.quest_desc: ["&bMob Masher Upgrade Smite&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5F913A4070768A0F.quest_subtitle: "Factory Utilities"
+	quest.5F913A4070768A0F.title: "Mob Masher Upgrade Smite"
+	quest.5F999F4074CA46B5.quest_desc: ["&bMuddy Waystone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.5F999F4074CA46B5.quest_subtitle: "Instant Teleportation"
+	quest.5F999F4074CA46B5.title: "Muddy Waystone"
+	quest.6065B8C0D5DC03A2.quest_desc: ["&bGM Chicken Feed Cursed&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6065B8C0D5DC03A2.quest_subtitle: "Factory Utilities"
+	quest.6065B8C0D5DC03A2.title: "GM Chicken Feed Cursed"
+	quest.618889DBFB643C78.quest_desc: ["&bReinforced Cyan Wool&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.618889DBFB643C78.quest_subtitle: "SecurityCraft Defense"
+	quest.618889DBFB643C78.title: "Reinforced Cyan Wool"
+	quest.61EDA9E52B471FFE.quest_desc: ["&bReinforced Brown Wool&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.61EDA9E52B471FFE.quest_subtitle: "SecurityCraft Defense"
+	quest.61EDA9E52B471FFE.title: "Reinforced Brown Wool"
+	quest.6242F916AD142822.quest_desc: ["&bReinforced Oxidized Copper Bulb&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fReinforced Oxidized Copper&r."]
+	quest.6242F916AD142822.quest_subtitle: "SecurityCraft Defense"
+	quest.6242F916AD142822.title: "Reinforced Oxidized Copper Bulb"
+	quest.63824AE329D5B69E.quest_desc: ["&bUpgrade: Silk touch&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.63824AE329D5B69E.quest_subtitle: "Factory Utilities"
+	quest.63824AE329D5B69E.title: "Upgrade: Silk touch"
+	quest.64110BB94C8781A6.quest_desc: ["&bReinforced Jungle Planks&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.64110BB94C8781A6.quest_subtitle: "SecurityCraft Defense"
+	quest.64110BB94C8781A6.title: "Reinforced Jungle Planks"
+	quest.6534962DCF21AAD6.quest_desc: ["&bPrismarine Waystone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.6534962DCF21AAD6.quest_subtitle: "Instant Teleportation"
+	quest.6534962DCF21AAD6.title: "Prismarine Waystone"
+	quest.660A391FE7BBC04E.quest_desc: ["&bLime Portstone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.660A391FE7BBC04E.quest_subtitle: "Instant Teleportation"
+	quest.660A391FE7BBC04E.title: "Lime Portstone"
+	quest.66FD610731B8B77D.quest_desc: ["&bSoul Snad&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.66FD610731B8B77D.quest_subtitle: "Factory Utilities"
+	quest.66FD610731B8B77D.title: "Soul Snad"
+	quest.6739443C7BC383D7.quest_desc: ["&bMagenta Sharestone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.6739443C7BC383D7.quest_subtitle: "Instant Teleportation"
+	quest.6739443C7BC383D7.title: "Magenta Sharestone"
+	quest.67EFCA5F2D379AB7.quest_desc: ["&bDeepslate Shard&r - part of the &eInstant Teleportation&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.67EFCA5F2D379AB7.quest_subtitle: "Instant Teleportation"
+	quest.67EFCA5F2D379AB7.title: "Deepslate Shard"
+	quest.687671E5009DD601.quest_desc: ["&bSolid XP&r - part of the &eFactory Utilities&r progression track.\\n\\nRecipe ingredients include: &fXP Jelly Baby&r."]
+	quest.687671E5009DD601.quest_subtitle: "Factory Utilities"
+	quest.687671E5009DD601.title: "Solid XP"
+	quest.68C48283B9C3F941.quest_desc: ["&bLocation Broadcaster&r - part of the &eInstant Teleportation&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.68C48283B9C3F941.quest_subtitle: "Instant Teleportation"
+	quest.68C48283B9C3F941.title: "Location Broadcaster"
+	quest.692C4BE11CF1A70D.quest_desc: ["&bReinforced Exposed Copper Bulb&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fReinforced Exposed Copper&r."]
+	quest.692C4BE11CF1A70D.quest_subtitle: "SecurityCraft Defense"
+	quest.692C4BE11CF1A70D.title: "Reinforced Exposed Copper Bulb"
+	quest.69AFB631903B33DC.quest_desc: ["&bReinforced Lime Wool&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.69AFB631903B33DC.quest_subtitle: "SecurityCraft Defense"
+	quest.69AFB631903B33DC.title: "Reinforced Lime Wool"
+	quest.6A22C41B03E6D045.quest_desc: ["&bReinforced Smooth Sandstone&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fReinforced Sandstone&r."]
+	quest.6A22C41B03E6D045.quest_subtitle: "SecurityCraft Defense"
+	quest.6A22C41B03E6D045.title: "Reinforced Smooth Sandstone"
+	quest.6AD164AF6D16C1A7.quest_desc: ["&bBlue Sharestone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.6AD164AF6D16C1A7.quest_subtitle: "Instant Teleportation"
+	quest.6AD164AF6D16C1A7.title: "Blue Sharestone"
+	quest.6AFE4FD9A066EE05.quest_desc: ["&bBlack Waystone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.6AFE4FD9A066EE05.quest_subtitle: "Instant Teleportation"
+	quest.6AFE4FD9A066EE05.title: "Black Waystone"
+	quest.6C58308B51D1F0A4.quest_desc: ["&bDeepslate Copper Ore Mine&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fMine&r."]
+	quest.6C58308B51D1F0A4.quest_subtitle: "SecurityCraft Defense"
+	quest.6C58308B51D1F0A4.title: "Deepslate Copper Ore Mine"
+	quest.6C90B2E92652F7EE.quest_desc: ["&bWither Boss Death Muffler&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6C90B2E92652F7EE.quest_subtitle: "Factory Utilities"
+	quest.6C90B2E92652F7EE.title: "Wither Boss Death Muffler"
+	quest.6DE4F101ADB5ECBD.quest_desc: ["&bSound Muffler&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6DE4F101ADB5ECBD.quest_subtitle: "Factory Utilities"
+	quest.6DE4F101ADB5ECBD.title: "Sound Muffler"
+	quest.6EE0450B32C02979.quest_desc: ["&bReinforced Smooth Crystal Quartz Block&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fReinforced Block of Crystal Quartz&r."]
+	quest.6EE0450B32C02979.quest_subtitle: "SecurityCraft Defense"
+	quest.6EE0450B32C02979.title: "Reinforced Smooth Crystal Quartz Block"
+	quest.6FBAD79DAFC88B7B.quest_desc: ["&bUpgrade: Fortune, Tier 1&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6FBAD79DAFC88B7B.quest_subtitle: "Factory Utilities"
+	quest.6FBAD79DAFC88B7B.title: "Upgrade: Fortune, Tier 1"
+	quest.700EAA0D8CA24EAF.quest_desc: ["&bReinforced Copper Grate&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nRecipe ingredients include: &fReinforced Block of Copper&r."]
+	quest.700EAA0D8CA24EAF.quest_subtitle: "SecurityCraft Defense"
+	quest.700EAA0D8CA24EAF.title: "Reinforced Copper Grate"
+	quest.703D1EEB1C9AC426.quest_desc: ["&bUpgrade: Efficiency, Tier 5&r - part of the &eFactory Utilities&r progression track.\\n\\nRecipe ingredients include: &fUpgrade: Efficiency, Tier 4&r."]
+	quest.703D1EEB1C9AC426.quest_subtitle: "Factory Utilities"
+	quest.703D1EEB1C9AC426.title: "Upgrade: Efficiency, Tier 5"
+	quest.7073B1A036333AF0.quest_desc: ["&bBlank Scroll&r - part of the &eInstant Teleportation&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7073B1A036333AF0.quest_subtitle: "Instant Teleportation"
+	quest.7073B1A036333AF0.title: "Blank Scroll"
+	quest.70EC0423EF2596E6.quest_desc: ["&bInverted Redstone Lamp&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.70EC0423EF2596E6.quest_subtitle: "Factory Utilities"
+	quest.70EC0423EF2596E6.title: "Inverted Redstone Lamp"
+	quest.713F6CA33728A0BE.quest_desc: ["&bRed Portstone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.713F6CA33728A0BE.quest_subtitle: "Instant Teleportation"
+	quest.713F6CA33728A0BE.title: "Red Portstone"
+	quest.71C4C83747F6624C.quest_desc: ["&bYellow Portstone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.71C4C83747F6624C.quest_subtitle: "Instant Teleportation"
+	quest.71C4C83747F6624C.title: "Yellow Portstone"
+	quest.71FFAB585F808B17.quest_desc: ["&bHarming Module&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.71FFAB585F808B17.quest_subtitle: "SecurityCraft Defense"
+	quest.71FFAB585F808B17.title: "Harming Module"
+	quest.728C90A74E94EA0A.quest_desc: ["&bTwinbound Feather&r - part of the &eInstant Teleportation&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.728C90A74E94EA0A.quest_subtitle: "Instant Teleportation"
+	quest.728C90A74E94EA0A.title: "Twinbound Feather"
+	quest.7293CED59D85BEB7.quest_desc: ["&bCyan Portstone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.7293CED59D85BEB7.quest_subtitle: "Instant Teleportation"
+	quest.7293CED59D85BEB7.title: "Cyan Portstone"
+	quest.72E911F7A2C797C6.quest_desc: ["&bReinforced Black Wool&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.72E911F7A2C797C6.quest_subtitle: "SecurityCraft Defense"
+	quest.72E911F7A2C797C6.title: "Reinforced Black Wool"
+	quest.734B3340A178330E.quest_desc: ["&bOrange Sharestone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.734B3340A178330E.quest_subtitle: "Instant Teleportation"
+	quest.734B3340A178330E.title: "Orange Sharestone"
+	quest.736B8DF9A52D3868.quest_desc: ["&bUpgrade: Light Placer&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.736B8DF9A52D3868.quest_subtitle: "Factory Utilities"
+	quest.736B8DF9A52D3868.title: "Upgrade: Light Placer"
+	quest.737DEC256ECF0C6D.quest_desc: ["&bUpgrade: Range, Tier 1&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.737DEC256ECF0C6D.quest_subtitle: "Factory Utilities"
+	quest.737DEC256ECF0C6D.title: "Upgrade: Range, Tier 1"
+	quest.744C58C24098BCF3.quest_desc: ["Retina scanners, inventory scanners, sentry turrets, and reinforced barriers."]
+	quest.744C58C24098BCF3.quest_subtitle: "SecurityCraft Defense"
+	quest.744C58C24098BCF3.title: "&8I. Security Scanners, Keypads \\& Mines"
+	quest.74C3A540A1BA1295.quest_desc: ["&bReinforced Crimson Planks&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.74C3A540A1BA1295.quest_subtitle: "SecurityCraft Defense"
+	quest.74C3A540A1BA1295.title: "Reinforced Crimson Planks"
+	quest.7737A7B4BC3880E7.quest_desc: ["&bLevel 5 Keycard&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7737A7B4BC3880E7.quest_subtitle: "SecurityCraft Defense"
+	quest.7737A7B4BC3880E7.title: "Level 5 Keycard"
+	quest.77543BCD3970B91B.quest_desc: ["&bReinforced Light Blue Wool&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.77543BCD3970B91B.quest_subtitle: "SecurityCraft Defense"
+	quest.77543BCD3970B91B.title: "Reinforced Light Blue Wool"
+	quest.78BCF4DE32506DC6.quest_desc: ["&bKey Panel&r - part of the &eSecurityCraft Defense&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.78BCF4DE32506DC6.quest_subtitle: "SecurityCraft Defense"
+	quest.78BCF4DE32506DC6.title: "Key Panel"
+	quest.7972B067F7ADA7FC.quest_desc: ["&bUpgrade: Void Junk&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7972B067F7ADA7FC.quest_subtitle: "Factory Utilities"
+	quest.7972B067F7ADA7FC.title: "Upgrade: Void Junk"
+	quest.79CC14D9FB5DDF0D.quest_desc: ["&bUpgrade: Fortune, Tier 3&r - part of the &eFactory Utilities&r progression track.\\n\\nRecipe ingredients include: &fUpgrade: Fortune, Tier 2&r."]
+	quest.79CC14D9FB5DDF0D.quest_subtitle: "Factory Utilities"
+	quest.79CC14D9FB5DDF0D.title: "Upgrade: Fortune, Tier 3"
+	quest.7A10E7571EADE752.quest_desc: ["&bBlock Magnet&r - part of the &eFactory Utilities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7A10E7571EADE752.quest_subtitle: "Factory Utilities"
+	quest.7A10E7571EADE752.title: "Block Magnet"
+	quest.7ACF98B643B94FCF.quest_desc: ["&bBlack Portstone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r."]
+	quest.7ACF98B643B94FCF.quest_subtitle: "Instant Teleportation"
+	quest.7ACF98B643B94FCF.title: "Black Portstone"
+	quest.7B70FE8AB97A31D1.quest_desc: ["&bCard Wallet&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fLocation Card&r."]
+	quest.7B70FE8AB97A31D1.quest_subtitle: "Instant Teleportation"
+	quest.7B70FE8AB97A31D1.title: "Card Wallet"
+	quest.7C9A9C77C5B88CE3.quest_desc: ["&bMossy Waystone&r - part of the &eInstant Teleportation&r progression track.\\n\\nRecipe ingredients include: &fWarp Stone&r, &fWaystone&r."]
+	quest.7C9A9C77C5B88CE3.quest_subtitle: "Instant Teleportation"
+	quest.7C9A9C77C5B88CE3.title: "Mossy Waystone"
+}

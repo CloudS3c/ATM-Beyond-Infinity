@@ -1,0 +1,5327 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "bi_ext_botanical_bees"
+	group: "7A01B10000000002"
+	icon: {
+		id: "mysticalagradditions:insanium_essence"
+	}
+	id: "1DF0E802989EAB1B"
+	images: [ ]
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			icon: { id: "mysticalagradditions:insanium_essence" }
+			id: "04D7799AB6ACDD19"
+			min_width: 280
+			rewards: [
+				{
+					id: "27235572E467E8F3"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "octagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "3C5CF2DD009F3ECC"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["04D7799AB6ACDD19"]
+			icon: { id: "modularbees:electrode_copper" }
+			id: "478987764557CEFC"
+			min_width: 250
+			rewards: [
+				{
+					id: "1EFEC48BEB3D6293"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "pentagon"
+			size: 1.35d
+			tasks: [
+				{
+					id: "755162E667B7164A"
+					type: "checkmark"
+				}
+			]
+			x: 2.5d
+			y: -11.25d
+		}
+		{
+			dependencies: ["478987764557CEFC"]
+			id: "5DB7C94A87D24596"
+			rewards: [
+				{
+					id: "0979D2A4BFA4CE1E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "24B5D1963782B09C"
+					item: { count: 1, id: "modularbees:electrode_copper" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -14.25d
+		}
+		{
+			dependencies: ["5DB7C94A87D24596"]
+			id: "1998BC0245DD16B7"
+			rewards: [
+				{
+					id: "540BA7C180C4C83D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "41CC4A2111E8A08F"
+					item: { count: 1, id: "productivebees:advanced_regions_unexplored_baobab_beehive" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -14.25d
+		}
+		{
+			dependencies: ["1998BC0245DD16B7"]
+			id: "566F9CC221DACD81"
+			rewards: [
+				{
+					id: "7D59BBF983B73412"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "65DFE853832E9CAA"
+					item: { count: 1, id: "productivebees:advanced_regions_unexplored_blackwood_beehive" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -14.25d
+		}
+		{
+			dependencies: ["566F9CC221DACD81"]
+			id: "1FD97ADE1B27AC66"
+			rewards: [
+				{
+					id: "5F24BE138CAD410E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0E3AA0F4BF26F38D"
+					item: { count: 1, id: "productivebees:advanced_regions_unexplored_blue_bioshroom_beehive" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -14.25d
+		}
+		{
+			dependencies: ["1FD97ADE1B27AC66"]
+			id: "5DC38D2AFE0DF5A6"
+			rewards: [
+				{
+					id: "1C653C735450FD63"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6EAD1466F55E09EE"
+					item: { count: 1, id: "productivebees:advanced_regions_unexplored_cobalt_beehive" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -14.25d
+		}
+		{
+			dependencies: ["5DC38D2AFE0DF5A6"]
+			id: "355037BF13BC1CBC"
+			rewards: [
+				{
+					id: "2653C5BAA4E8DE6F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "274BDCD8B4BA72B3"
+					item: { count: 1, id: "productivebees:advanced_regions_unexplored_cypress_beehive" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -14.25d
+		}
+		{
+			dependencies: ["355037BF13BC1CBC"]
+			id: "1F6D90744F792AD2"
+			rewards: [
+				{
+					id: "0ACED1F6EDFA8915"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0B8335A2011E3FE4"
+					item: { count: 1, id: "productivebees:advanced_regions_unexplored_dead_beehive" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -14.25d
+		}
+		{
+			dependencies: ["1F6D90744F792AD2"]
+			id: "2C1BAFDDE95EF5E5"
+			rewards: [
+				{
+					id: "7AD686A2AE9AB1B5"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7237AB51D009F391"
+					item: { count: 1, id: "productivebees:advanced_regions_unexplored_eucalyptus_beehive" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -14.25d
+		}
+		{
+			dependencies: ["2C1BAFDDE95EF5E5"]
+			id: "5F555FE1E5FBF065"
+			rewards: [
+				{
+					id: "42AE7695BE8BF510"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "61BC8079D99B74B2"
+					item: { count: 1, id: "productivebees:advanced_regions_unexplored_green_bioshroom_beehive" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -14.25d
+		}
+		{
+			dependencies: ["5F555FE1E5FBF065"]
+			id: "10789C502A71EF4D"
+			rewards: [
+				{
+					id: "66324E035C6FBE99"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4AE14E74CE6CA432"
+					item: { count: 1, id: "productivebees:advanced_regions_unexplored_joshua_beehive" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -14.25d
+		}
+		{
+			dependencies: ["10789C502A71EF4D"]
+			id: "2008CD0C3E702965"
+			rewards: [
+				{
+					id: "39C769ED4069C9D9"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "65F48B9B8EE2D431"
+					item: { count: 1, id: "productivebees:advanced_regions_unexplored_kapok_beehive" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -14.25d
+		}
+		{
+			dependencies: ["2008CD0C3E702965"]
+			id: "323C187AF38F68B5"
+			rewards: [
+				{
+					id: "7F4288480A414E93"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3A5B08B7046564F8"
+					item: { count: 1, id: "productivebees:advanced_regions_unexplored_larch_beehive" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -14.25d
+		}
+		{
+			dependencies: ["323C187AF38F68B5"]
+			id: "49157D1D300B5C89"
+			rewards: [
+				{
+					id: "640FD761DC753AA4"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5E74B5793B863EFD"
+					item: { count: 1, id: "productivebees:advanced_regions_unexplored_magnolia_beehive" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -14.25d
+		}
+		{
+			dependencies: ["49157D1D300B5C89"]
+			id: "261B11752D8DD8BD"
+			rewards: [
+				{
+					id: "17677206290BF517"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "36D01550A7055273"
+					item: { count: 1, id: "productivebees:advanced_regions_unexplored_maple_beehive" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -14.25d
+		}
+		{
+			dependencies: ["261B11752D8DD8BD"]
+			id: "07096E0C3A2CE987"
+			rewards: [
+				{
+					id: "1481BA081773F0D7"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "5E0C7AA90F14C346"
+					item: { count: 1, id: "productivebees:advanced_regions_unexplored_mauve_beehive" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -14.25d
+		}
+		{
+			dependencies: ["07096E0C3A2CE987"]
+			id: "75524D8132F71F1D"
+			rewards: [
+				{
+					id: "2EC2611B2CD6782D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "40E5CD7AF850DBBE"
+					item: { count: 1, id: "productivebees:advanced_regions_unexplored_palm_beehive" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -12.75d
+		}
+		{
+			dependencies: ["75524D8132F71F1D"]
+			id: "3E98E2358D96C000"
+			rewards: [
+				{
+					id: "0076EA0B72712570"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2C93215CD810A5B0"
+					item: { count: 1, id: "productivebees:advanced_regions_unexplored_pine_beehive" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -12.75d
+		}
+		{
+			dependencies: ["3E98E2358D96C000"]
+			id: "0E26AAF7FF18298F"
+			rewards: [
+				{
+					id: "16D0A208198B5C53"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "030FB5BF06314987"
+					item: { count: 1, id: "productivebees:advanced_regions_unexplored_pink_bioshroom_beehive" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -12.75d
+		}
+		{
+			dependencies: ["0E26AAF7FF18298F"]
+			id: "60B5FA3CA634F362"
+			rewards: [
+				{
+					id: "780D071066715A62"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3234832A8C11BBB3"
+					item: { count: 1, id: "productivebees:advanced_regions_unexplored_redwood_beehive" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -12.75d
+		}
+		{
+			dependencies: ["60B5FA3CA634F362"]
+			id: "734D671DAA887132"
+			rewards: [
+				{
+					id: "7E5810527F439E66"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0CB8130F10ED076D"
+					item: { count: 1, id: "productivebees:advanced_regions_unexplored_socotra_beehive" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -12.75d
+		}
+		{
+			dependencies: ["734D671DAA887132"]
+			id: "3A4B77066AF5113A"
+			rewards: [
+				{
+					id: "0000CBC63FB1F1E1"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0CC9C9D9104925BA"
+					item: { count: 1, id: "productivebees:advanced_regions_unexplored_willow_beehive" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -12.75d
+		}
+		{
+			dependencies: ["3A4B77066AF5113A"]
+			id: "18DB69047933507F"
+			rewards: [
+				{
+					id: "4E065F4D18B13ED6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "30ED73334D075718"
+					item: { count: 1, id: "productivebees:advanced_regions_unexplored_yellow_bioshroom_beehive" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -12.75d
+		}
+		{
+			dependencies: ["18DB69047933507F"]
+			id: "092149869C156170"
+			rewards: [
+				{
+					id: "74925726FE4EBDDC"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "16AACCDE9BFACF21"
+					item: { count: 1, id: "modularbees:modular_beehive_core" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -12.75d
+		}
+		{
+			dependencies: ["092149869C156170"]
+			id: "606B0AE92BDB5D7E"
+			rewards: [
+				{
+					id: "394B922300357E57"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7E7727EB1B653D7E"
+					item: { count: 1, id: "productivebees:expansion_box_regions_unexplored_baobab" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -12.75d
+		}
+		{
+			dependencies: ["606B0AE92BDB5D7E"]
+			id: "6F61AC5CAF4B6C61"
+			rewards: [
+				{
+					id: "6B70CBAB5C5CA5D8"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "426914CB4D40F1C7"
+					item: { count: 1, id: "productivebees:expansion_box_regions_unexplored_blackwood" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -12.75d
+		}
+		{
+			dependencies: ["6F61AC5CAF4B6C61"]
+			id: "3E5E5860728F0F81"
+			rewards: [
+				{
+					id: "5B625B2C544ACDDA"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "56A3F207A74BD257"
+					item: { count: 1, id: "productivebees:expansion_box_regions_unexplored_blue_bioshroom" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -12.75d
+		}
+		{
+			dependencies: ["3E5E5860728F0F81"]
+			id: "172C0F070A4E559E"
+			rewards: [
+				{
+					id: "36D25D7DB00DE3CE"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "32FE5F805573C51A"
+					item: { count: 1, id: "productivebees:expansion_box_regions_unexplored_cobalt" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -12.75d
+		}
+		{
+			dependencies: ["172C0F070A4E559E"]
+			id: "0B927502C7E14507"
+			rewards: [
+				{
+					id: "0310586D35C84105"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1C36E7035814C890"
+					item: { count: 1, id: "productivebees:expansion_box_regions_unexplored_cypress" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -12.75d
+		}
+		{
+			dependencies: ["0B927502C7E14507"]
+			id: "363DB7F28AFB7081"
+			rewards: [
+				{
+					id: "45BA61510F3BB7C3"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "20D34897C6FC5BDE"
+					item: { count: 1, id: "productivebees:expansion_box_regions_unexplored_dead" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -12.75d
+		}
+		{
+			dependencies: ["363DB7F28AFB7081"]
+			id: "3B653FBEE7778D9F"
+			rewards: [
+				{
+					id: "51A43EAC5343BF5C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1639BE7CEF51A419"
+					item: { count: 1, id: "productivebees:expansion_box_regions_unexplored_eucalyptus" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -12.75d
+		}
+		{
+			dependencies: ["3B653FBEE7778D9F"]
+			id: "453D151615E45657"
+			rewards: [
+				{
+					id: "0C11F0AF7153C11A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "570AE57195D8F7A8"
+					item: { count: 1, id: "productivebees:expansion_box_regions_unexplored_green_bioshroom" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -11.25d
+		}
+		{
+			dependencies: ["453D151615E45657"]
+			id: "3C0624F423017B3B"
+			rewards: [
+				{
+					id: "7F1F59035974AEAB"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1C956A3358D1B93F"
+					item: { count: 1, id: "productivebees:expansion_box_regions_unexplored_joshua" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -11.25d
+		}
+		{
+			dependencies: ["3C0624F423017B3B"]
+			id: "4147D33481706B18"
+			rewards: [
+				{
+					id: "40A3F709A97F28AF"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5DE71CAA59085C17"
+					item: { count: 1, id: "productivebees:expansion_box_regions_unexplored_kapok" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -11.25d
+		}
+		{
+			dependencies: ["4147D33481706B18"]
+			id: "72A7297C5A1BCAD3"
+			rewards: [
+				{
+					id: "7D52349F415DDAA2"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5391853F1FE7F771"
+					item: { count: 1, id: "productivebees:expansion_box_regions_unexplored_larch" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -11.25d
+		}
+		{
+			dependencies: ["72A7297C5A1BCAD3"]
+			id: "0565516468428933"
+			rewards: [
+				{
+					id: "1C3FCE086EFF77C7"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "676FCE83CBD1088F"
+					item: { count: 1, id: "productivebees:expansion_box_regions_unexplored_magnolia" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -11.25d
+		}
+		{
+			dependencies: ["0565516468428933"]
+			id: "412DBF57C07C350E"
+			rewards: [
+				{
+					id: "21D2ABE6CF2968FD"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "690F48DDDC086F46"
+					item: { count: 1, id: "productivebees:expansion_box_regions_unexplored_maple" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -11.25d
+		}
+		{
+			dependencies: ["412DBF57C07C350E"]
+			id: "5B75BDABF4E656B8"
+			rewards: [
+				{
+					id: "579615E8BE9CAF51"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4618A76EB3C922E8"
+					item: { count: 1, id: "productivebees:expansion_box_regions_unexplored_mauve" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -11.25d
+		}
+		{
+			dependencies: ["5B75BDABF4E656B8"]
+			id: "6B95FFD48F066DA7"
+			rewards: [
+				{
+					id: "5287CE4B28FE7055"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "54FAE6358E7E4262"
+					item: { count: 1, id: "productivebees:expansion_box_regions_unexplored_palm" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -11.25d
+		}
+		{
+			dependencies: ["6B95FFD48F066DA7"]
+			id: "4ADE5260A5F23F01"
+			rewards: [
+				{
+					id: "3F43673E191417B7"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "44AC06B509EEFDBA"
+					item: { count: 1, id: "productivebees:expansion_box_regions_unexplored_pine" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -11.25d
+		}
+		{
+			dependencies: ["4ADE5260A5F23F01"]
+			id: "3A9235335D774574"
+			rewards: [
+				{
+					id: "217DACF8B23509E3"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "59DBF4704FFA0219"
+					item: { count: 1, id: "productivebees:expansion_box_regions_unexplored_pink_bioshroom" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -11.25d
+		}
+		{
+			dependencies: ["3A9235335D774574"]
+			id: "6A99F1A1037FD2B8"
+			rewards: [
+				{
+					id: "12D851C2130231D1"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "561D5C634C682772"
+					item: { count: 1, id: "productivebees:expansion_box_regions_unexplored_redwood" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -11.25d
+		}
+		{
+			dependencies: ["6A99F1A1037FD2B8"]
+			id: "3D597A2A4896AB1C"
+			rewards: [
+				{
+					id: "79787D286C07E00A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1E1AF4808C17D075"
+					item: { count: 1, id: "productivebees:expansion_box_regions_unexplored_socotra" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -11.25d
+		}
+		{
+			dependencies: ["3D597A2A4896AB1C"]
+			id: "263DB500B974D605"
+			rewards: [
+				{
+					id: "1ADC8500379FB0FF"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0340D150EBB2C225"
+					item: { count: 1, id: "productivebees:expansion_box_regions_unexplored_willow" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -11.25d
+		}
+		{
+			dependencies: ["263DB500B974D605"]
+			id: "45497F3AD643DB0D"
+			rewards: [
+				{
+					id: "1681B8E3C4217026"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "581EDC3182A7C325"
+					item: { count: 1, id: "productivebees:expansion_box_regions_unexplored_yellow_bioshroom" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -11.25d
+		}
+		{
+			dependencies: ["45497F3AD643DB0D"]
+			id: "36B91A18E64077AD"
+			rewards: [
+				{
+					id: "6BE48C21AD80C4F1"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "7178E0FFBEDD8ED8"
+					item: { count: 1, id: "modularbees:modular_centrifuge_core" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -11.25d
+		}
+		{
+			dependencies: ["36B91A18E64077AD"]
+			id: "3C4B93FBE05E439B"
+			rewards: [
+				{
+					id: "1AD1CA61EF71323E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "409B3F4F26E52487"
+					item: { count: 1, id: "modularbees:electrode_iron" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -9.75d
+		}
+		{
+			dependencies: ["3C4B93FBE05E439B"]
+			id: "0A07D030C0D9ADBE"
+			rewards: [
+				{
+					id: "00C71FE5B504FB71"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5380C64A20B3EC9A"
+					item: { count: 1, id: "modularbees:electrode_gold" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -9.75d
+		}
+		{
+			dependencies: ["0A07D030C0D9ADBE"]
+			id: "3394268E606FE2AB"
+			rewards: [
+				{
+					id: "3FC9F841B5EDBF6B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2D6C76EC7FA93CB4"
+					item: { count: 1, id: "productivebees:advanced_acacia_beehive" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -9.75d
+		}
+		{
+			dependencies: ["3394268E606FE2AB"]
+			id: "782D92A20488ADB6"
+			rewards: [
+				{
+					id: "4738D016D6B93EB8"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6468B10949631E29"
+					item: { count: 1, id: "productivebees:advanced_aspen_canvas_beehive" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -9.75d
+		}
+		{
+			dependencies: ["782D92A20488ADB6"]
+			id: "4D836A7D13806914"
+			rewards: [
+				{
+					id: "494F2E844CA092DC"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "255D0B1A923D2DD6"
+					item: { count: 1, id: "productivebees:advanced_atmospheric_aspen_beehive" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -9.75d
+		}
+		{
+			dependencies: ["4D836A7D13806914"]
+			id: "68AF8E89053A2124"
+			rewards: [
+				{
+					id: "22F214256C1F6A7A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3098045FA9302174"
+					item: { count: 1, id: "productivebees:advanced_atmospheric_grimwood_beehive" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -9.75d
+		}
+		{
+			dependencies: ["68AF8E89053A2124"]
+			id: "1F3681712BA23078"
+			rewards: [
+				{
+					id: "669DA7DACE2891AF"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "75D7F2670B3D88E7"
+					item: { count: 1, id: "productivebees:advanced_atmospheric_kousa_beehive" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -9.75d
+		}
+		{
+			dependencies: ["1F3681712BA23078"]
+			id: "2DDE6F691CAAABBD"
+			rewards: [
+				{
+					id: "44B2F2C3406E8720"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "06DE02E18F55BBCD"
+					item: { count: 1, id: "productivebees:advanced_atmospheric_morado_beehive" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -9.75d
+		}
+		{
+			dependencies: ["2DDE6F691CAAABBD"]
+			id: "47328B2A12311ED5"
+			rewards: [
+				{
+					id: "55659621C9A76D14"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2F54FE2D664CAE8F"
+					item: { count: 1, id: "productivebees:advanced_atmospheric_rosewood_beehive" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -9.75d
+		}
+		{
+			dependencies: ["47328B2A12311ED5"]
+			id: "5A47C9643178EC82"
+			rewards: [
+				{
+					id: "133A4E3D1A803AAE"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5E9FCF1C0EC2B532"
+					item: { count: 1, id: "productivebees:advanced_atmospheric_yucca_beehive" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -9.75d
+		}
+		{
+			dependencies: ["5A47C9643178EC82"]
+			id: "02140C9E58DE8584"
+			rewards: [
+				{
+					id: "5147018B6394290C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "60033137AB944996"
+					item: { count: 1, id: "productivebees:advanced_autumnity_maple_beehive" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -9.75d
+		}
+		{
+			dependencies: ["02140C9E58DE8584"]
+			id: "495BAA3076949C0B"
+			rewards: [
+				{
+					id: "43AC27ED2FB0DD0C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "757BAA3EC90725BB"
+					item: { count: 1, id: "productivebees:advanced_bamboo_beehive" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -9.75d
+		}
+		{
+			dependencies: ["495BAA3076949C0B"]
+			id: "4B0C20663A87AA6A"
+			rewards: [
+				{
+					id: "6E9FEB981495629C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0C49CA98408D35DD"
+					item: { count: 1, id: "productivebees:advanced_biomesoplenty_dead_beehive" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -9.75d
+		}
+		{
+			dependencies: ["4B0C20663A87AA6A"]
+			id: "52A93BF059C44799"
+			rewards: [
+				{
+					id: "3F8701C590BBA69A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "797EBA73D2D28919"
+					item: { count: 1, id: "productivebees:advanced_biomesoplenty_fir_beehive" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -9.75d
+		}
+		{
+			dependencies: ["52A93BF059C44799"]
+			id: "3845F7B8C7AF2389"
+			rewards: [
+				{
+					id: "7DB232A0CAD949ED"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "6C2449EC459DFEC4"
+					item: { count: 1, id: "productivebees:advanced_biomesoplenty_hellbark_beehive" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -9.75d
+		}
+		{
+			dependencies: ["3845F7B8C7AF2389"]
+			id: "245D10123068AAFC"
+			rewards: [
+				{
+					id: "469FDE0070908683"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "40C6C059BD4310EF"
+					item: { count: 1, id: "productivebees:advanced_biomesoplenty_jacaranda_beehive" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -8.25d
+		}
+		{
+			dependencies: ["245D10123068AAFC"]
+			id: "728C172AA4C5FAB0"
+			rewards: [
+				{
+					id: "527A950D86D9A8D9"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "66FEB8CFC8F8F56A"
+					item: { count: 1, id: "productivebees:advanced_biomesoplenty_magic_beehive" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -8.25d
+		}
+		{
+			dependencies: ["728C172AA4C5FAB0"]
+			id: "5CC49C132663995A"
+			rewards: [
+				{
+					id: "53642D407FCDC7DB"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6B7F36A2C94A0FC8"
+					item: { count: 1, id: "productivebees:advanced_biomesoplenty_mahogany_beehive" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -8.25d
+		}
+		{
+			dependencies: ["5CC49C132663995A"]
+			id: "5F3F3765F110D1E7"
+			rewards: [
+				{
+					id: "2497093D4383BD6D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "22018D929CB6AABD"
+					item: { count: 1, id: "productivebees:advanced_biomesoplenty_palm_beehive" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -8.25d
+		}
+		{
+			dependencies: ["5F3F3765F110D1E7"]
+			id: "2024439201431AE1"
+			rewards: [
+				{
+					id: "1CAF99054C9CFC9F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3A7D59DA3E6C6DDE"
+					item: { count: 1, id: "productivebees:advanced_biomesoplenty_redwood_beehive" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -8.25d
+		}
+		{
+			dependencies: ["2024439201431AE1"]
+			id: "731C2E7A0B87B3E9"
+			rewards: [
+				{
+					id: "2DDEBF841AA309B2"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2832CB9903A7E71E"
+					item: { count: 1, id: "productivebees:advanced_biomesoplenty_umbran_beehive" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -8.25d
+		}
+		{
+			dependencies: ["731C2E7A0B87B3E9"]
+			id: "3BDBC1DF342A73B8"
+			rewards: [
+				{
+					id: "08F5C48E7358125E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "42E7C2D18D85F89B"
+					item: { count: 1, id: "productivebees:advanced_biomesoplenty_willow_beehive" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -8.25d
+		}
+		{
+			dependencies: ["3BDBC1DF342A73B8"]
+			id: "0F0FDF55F71FA1D2"
+			rewards: [
+				{
+					id: "1707774D6992A631"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5B6A594C7F45F276"
+					item: { count: 1, id: "productivebees:advanced_birch_beehive" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -8.25d
+		}
+		{
+			dependencies: ["0F0FDF55F71FA1D2"]
+			id: "22F79C96B49C7B32"
+			rewards: [
+				{
+					id: "58DDE602677176CE"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "394286FC05D3FFB9"
+					item: { count: 1, id: "productivebees:advanced_cherry_beehive" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -8.25d
+		}
+		{
+			dependencies: ["22F79C96B49C7B32"]
+			id: "5A7E0BC4C05F5A84"
+			rewards: [
+				{
+					id: "6A01B57CDE4F4FE9"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0C50FE471AB9D1C2"
+					item: { count: 1, id: "productivebees:advanced_comb_canvas_beehive" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -8.25d
+		}
+		{
+			dependencies: ["5A7E0BC4C05F5A84"]
+			id: "0DE11037DEBB0C92"
+			rewards: [
+				{
+					id: "73F09ED83FB02E87"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "295F8AF5A8CC66B8"
+					item: { count: 1, id: "productivebees:advanced_concrete_canvas_beehive" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -8.25d
+		}
+		{
+			dependencies: ["0DE11037DEBB0C92"]
+			id: "7DCBE30CF9C406A8"
+			rewards: [
+				{
+					id: "0BF3A5CFE5377D54"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "448A94297F3BDB7F"
+					item: { count: 1, id: "productivebees:advanced_crimson_beehive" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -8.25d
+		}
+		{
+			dependencies: ["7DCBE30CF9C406A8"]
+			id: "4A5783FCE89F3DB9"
+			rewards: [
+				{
+					id: "0AC2653BE2A98371"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "59597A0D45A7F0CB"
+					item: { count: 1, id: "productivebees:advanced_dark_oak_beehive" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -8.25d
+		}
+		{
+			dependencies: ["4A5783FCE89F3DB9"]
+			id: "5A11FF232FE65B5F"
+			rewards: [
+				{
+					id: "187858862875B3CA"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "26F88240DE78617A"
+					item: { count: 1, id: "productivebees:advanced_dead_canvas_beehive" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -8.25d
+		}
+		{
+			dependencies: ["5A11FF232FE65B5F"]
+			id: "2EA679D700267107"
+			rewards: [
+				{
+					id: "393D9DC5AB5F8616"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "rsquare"
+			size: 1.15d
+			tasks: [
+				{
+					id: "12E535DFBF22189C"
+					item: { count: 1, id: "productivebees:advanced_driftwood_canvas_beehive" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -8.25d
+		}
+		{
+			dependencies: ["04D7799AB6ACDD19"]
+			icon: { id: "productivetrees:advanced_copper_beech_beehive" }
+			id: "767CF5EAA79F575F"
+			min_width: 250
+			rewards: [
+				{
+					id: "774C98865CFFA08C"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "pentagon"
+			size: 1.35d
+			tasks: [
+				{
+					id: "08E426E735C74503"
+					type: "checkmark"
+				}
+			]
+			x: 2.5d
+			y: -1.25d
+		}
+		{
+			dependencies: ["767CF5EAA79F575F"]
+			id: "5A0FE4FAE8C860AD"
+			rewards: [
+				{
+					id: "300111BBE4888D2C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2DF19D34C6622269"
+					item: { count: 1, id: "productivetrees:advanced_copper_beech_beehive" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -5.75d
+		}
+		{
+			dependencies: ["5A0FE4FAE8C860AD"]
+			id: "647E00A8A7CDDF14"
+			rewards: [
+				{
+					id: "1FEF9E6E2035E80C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7CBF3BCB251BCD6E"
+					item: { count: 1, id: "productivetrees:advanced_sycamore_fig_beehive" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -5.75d
+		}
+		{
+			dependencies: ["647E00A8A7CDDF14"]
+			id: "2D672B16BA832523"
+			rewards: [
+				{
+					id: "23EDC1BE3BDEB1BB"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0C7F29D557B35651"
+					item: { count: 1, id: "productivetrees:silver_lime_planks" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -5.75d
+		}
+		{
+			dependencies: ["2D672B16BA832523"]
+			id: "7838A7935FBD96CE"
+			rewards: [
+				{
+					id: "71C8CE55D56CEE35"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "718396E06782A911"
+					item: { count: 1, id: "productivetrees:advanced_silver_fir_beehive" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -5.75d
+		}
+		{
+			dependencies: ["2D672B16BA832523"]
+			id: "65BA9D564E6300B2"
+			rewards: [
+				{
+					id: "3179F86C5F8A6927"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "36DB383C9E9EE388"
+					item: { count: 1, id: "productivetrees:advanced_silver_lime_beehive" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -5.75d
+		}
+		{
+			dependencies: ["2D672B16BA832523"]
+			id: "103EAF5E142AB712"
+			rewards: [
+				{
+					id: "38F6FBB86F54BDD0"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1B1EAF813A30B1AE"
+					item: { count: 1, id: "productivetrees:expansion_box_silver_lime" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -5.75d
+		}
+		{
+			dependencies: ["103EAF5E142AB712"]
+			id: "613CA3D338DD1CDA"
+			rewards: [
+				{
+					id: "5AFCFA122C38F221"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2E0354D5CDB769FA"
+					item: { count: 1, id: "productivetrees:silver_lime_wood" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -5.75d
+		}
+		{
+			dependencies: ["613CA3D338DD1CDA"]
+			id: "124BB0D5D3ADEECD"
+			rewards: [
+				{
+					id: "2138E1C6DC16523D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5BA719823AC68565"
+					item: { count: 1, id: "productivetrees:sycamore_fig_planks" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -5.75d
+		}
+		{
+			dependencies: ["124BB0D5D3ADEECD"]
+			id: "3D9D97E4EB53D893"
+			rewards: [
+				{
+					id: "6A00A9678DF2BE05"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "22F74CE869785684"
+					item: { count: 1, id: "productivetrees:expansion_box_sycamore_fig" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -5.75d
+		}
+		{
+			dependencies: ["3D9D97E4EB53D893"]
+			id: "781AA793EB892D32"
+			rewards: [
+				{
+					id: "3134F212E902FB35"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2A4D7618E175C394"
+					item: { count: 1, id: "productivetrees:sycamore_fig_wood" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -5.75d
+		}
+		{
+			dependencies: ["781AA793EB892D32"]
+			id: "271412B598EE4A29"
+			rewards: [
+				{
+					id: "4B3A55B0E596DC0F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1C348FE65C2FAC20"
+					item: { count: 1, id: "productivetrees:golden_delicious_apple_planks" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -5.75d
+		}
+		{
+			dependencies: ["271412B598EE4A29"]
+			id: "7CB7776A7E2CA057"
+			rewards: [
+				{
+					id: "40FCB41F524E2778"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4336140DE7AA3F16"
+					item: { count: 1, id: "productivetrees:advanced_golden_delicious_apple_beehive" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -5.75d
+		}
+		{
+			dependencies: ["271412B598EE4A29"]
+			id: "403A09C25ADE2D4B"
+			rewards: [
+				{
+					id: "2F2F8DB5E1760B31"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "13823C14D05E8870"
+					item: { count: 1, id: "productivetrees:expansion_box_golden_delicious_apple" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -5.75d
+		}
+		{
+			dependencies: ["403A09C25ADE2D4B"]
+			id: "08C3958EC8D6F071"
+			rewards: [
+				{
+					id: "7D0A871905C60301"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "76E01002732512DF"
+					item: { count: 1, id: "productivetrees:golden_delicious_apple_crate" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -5.75d
+		}
+		{
+			dependencies: ["08C3958EC8D6F071"]
+			id: "6D945759E68F8113"
+			rewards: [
+				{
+					id: "0A5170AD03269F69"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "244612B5D38EBA7C"
+					item: { count: 1, id: "productivetrees:golden_delicious_apple_wood" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -5.75d
+		}
+		{
+			dependencies: ["6D945759E68F8113"]
+			id: "7AC3610167EB3CAB"
+			rewards: [
+				{
+					id: "30A1913222F65AAA"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "13C687ED3B387FC2"
+					item: { count: 1, id: "productivetrees:advanced_alder_beehive" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -4.25d
+		}
+		{
+			dependencies: ["7AC3610167EB3CAB"]
+			id: "5DBB66C3307342B3"
+			rewards: [
+				{
+					id: "16288434C852AD00"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2CEB8969271662FD"
+					item: { count: 1, id: "productivetrees:advanced_allspice_beehive" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -4.25d
+		}
+		{
+			dependencies: ["5DBB66C3307342B3"]
+			id: "7BC78ECF47101E9D"
+			rewards: [
+				{
+					id: "3EDFC2E55F52C9BE"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "68FEA4525D09E54E"
+					item: { count: 1, id: "productivetrees:advanced_almond_beehive" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -4.25d
+		}
+		{
+			dependencies: ["7BC78ECF47101E9D"]
+			id: "7289551A270ECDC7"
+			rewards: [
+				{
+					id: "40AA8B921AA5EA1E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "63CE76A048903EA1"
+					item: { count: 1, id: "productivetrees:advanced_apricot_beehive" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -4.25d
+		}
+		{
+			dependencies: ["7289551A270ECDC7"]
+			id: "3115B6962953F256"
+			rewards: [
+				{
+					id: "660B57383884E5D2"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2EC1B7C43451FD18"
+					item: { count: 1, id: "productivetrees:advanced_aquilaria_beehive" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -4.25d
+		}
+		{
+			dependencies: ["3115B6962953F256"]
+			id: "4713FEAD2CF2FBC8"
+			rewards: [
+				{
+					id: "2336FE18EE67094F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5CEBBA341AE550C4"
+					item: { count: 1, id: "productivetrees:advanced_asai_palm_beehive" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -4.25d
+		}
+		{
+			dependencies: ["4713FEAD2CF2FBC8"]
+			id: "333B4DEE279E2489"
+			rewards: [
+				{
+					id: "4C55EFDAB1221104"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5C0C06D34A7E833C"
+					item: { count: 1, id: "productivetrees:advanced_ash_beehive" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -4.25d
+		}
+		{
+			dependencies: ["333B4DEE279E2489"]
+			id: "7D465B71B124E319"
+			rewards: [
+				{
+					id: "0A96B67395E26705"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4FE5F7EB1319D7DC"
+					item: { count: 1, id: "productivetrees:advanced_aspen_beehive" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -4.25d
+		}
+		{
+			dependencies: ["7D465B71B124E319"]
+			id: "10A25A017D4CB023"
+			rewards: [
+				{
+					id: "62F7002CFB40E2E6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "40F4855AE712103F"
+					item: { count: 1, id: "productivetrees:advanced_avocado_beehive" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -4.25d
+		}
+		{
+			dependencies: ["10A25A017D4CB023"]
+			id: "211702926290CA0B"
+			rewards: [
+				{
+					id: "454484320E227EF2"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "65D34CE9EBD8AF2A"
+					item: { count: 1, id: "productivetrees:advanced_balsa_beehive" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -4.25d
+		}
+		{
+			dependencies: ["211702926290CA0B"]
+			id: "1FF67AFFA18F25FE"
+			rewards: [
+				{
+					id: "3AB901066C511361"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "25FC43E18C72014C"
+					item: { count: 1, id: "productivetrees:advanced_balsam_fir_beehive" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -4.25d
+		}
+		{
+			dependencies: ["1FF67AFFA18F25FE"]
+			id: "10C013646A780E93"
+			rewards: [
+				{
+					id: "4C39B0C7EE8C6DBC"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6328E9394202DF37"
+					item: { count: 1, id: "productivetrees:advanced_banana_beehive" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -4.25d
+		}
+		{
+			dependencies: ["10C013646A780E93"]
+			id: "3113C12AD94011E2"
+			rewards: [
+				{
+					id: "67E3BFBF5C372A32"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "21FCE629CABBDB43"
+					item: { count: 1, id: "productivetrees:advanced_bay_leaf_beehive" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -4.25d
+		}
+		{
+			dependencies: ["3113C12AD94011E2"]
+			id: "611EA013F18B5673"
+			rewards: [
+				{
+					id: "0E7E56BB037DAD21"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "70870DCB89205453"
+					item: { count: 1, id: "productivetrees:advanced_beech_beehive" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -4.25d
+		}
+		{
+			dependencies: ["611EA013F18B5673"]
+			id: "69FCC61BC1860751"
+			rewards: [
+				{
+					id: "56117B1062C9B553"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "6B44638BF2A6EA68"
+					item: { count: 1, id: "productivetrees:advanced_beliy_naliv_apple_beehive" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -4.25d
+		}
+		{
+			dependencies: ["69FCC61BC1860751"]
+			id: "1D7C8A7BD0649851"
+			rewards: [
+				{
+					id: "56502FA9FE67A6D2"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4AB0A1E9A7BC1FD7"
+					item: { count: 1, id: "productivetrees:advanced_black_cherry_beehive" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -2.75d
+		}
+		{
+			dependencies: ["1D7C8A7BD0649851"]
+			id: "11C2126173B56464"
+			rewards: [
+				{
+					id: "6CA7ABA501E0C19F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7922B20D657D152A"
+					item: { count: 1, id: "productivetrees:advanced_black_ember_beehive" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -2.75d
+		}
+		{
+			dependencies: ["11C2126173B56464"]
+			id: "44E2B1AD532DDBE6"
+			rewards: [
+				{
+					id: "63F0C4EB32520721"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "07EC9641A145779F"
+					item: { count: 1, id: "productivetrees:advanced_black_locust_beehive" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -2.75d
+		}
+		{
+			dependencies: ["44E2B1AD532DDBE6"]
+			id: "30D70DDAA92E7E77"
+			rewards: [
+				{
+					id: "1080638C0B132E12"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "405A0558742746A1"
+					item: { count: 1, id: "productivetrees:advanced_blackthorn_beehive" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -2.75d
+		}
+		{
+			dependencies: ["30D70DDAA92E7E77"]
+			id: "1D9BBE2387D0FD5F"
+			rewards: [
+				{
+					id: "7F6201CB24DB513C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "11B8A5D0F0447162"
+					item: { count: 1, id: "productivetrees:advanced_blue_mahoe_beehive" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -2.75d
+		}
+		{
+			dependencies: ["1D9BBE2387D0FD5F"]
+			id: "0ADDE4931E6BA996"
+			rewards: [
+				{
+					id: "003053AB58068724"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4C632A5272871770"
+					item: { count: 1, id: "productivetrees:advanced_blue_yonder_beehive" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -2.75d
+		}
+		{
+			dependencies: ["0ADDE4931E6BA996"]
+			id: "1FDAC62D6A5F6811"
+			rewards: [
+				{
+					id: "4EF5619FD61A2EB4"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2764079969B7C80E"
+					item: { count: 1, id: "productivetrees:advanced_boxwood_beehive" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -2.75d
+		}
+		{
+			dependencies: ["1FDAC62D6A5F6811"]
+			id: "1CAC7E3E745FD0CF"
+			rewards: [
+				{
+					id: "6E93426BCC74A047"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "44D29FB18DF72AF8"
+					item: { count: 1, id: "productivetrees:advanced_brazil_nut_beehive" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -2.75d
+		}
+		{
+			dependencies: ["1CAC7E3E745FD0CF"]
+			id: "4237813B3CF015A7"
+			rewards: [
+				{
+					id: "5DE014F48D769FFC"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "28DBFC9CA4DFF5A1"
+					item: { count: 1, id: "productivetrees:advanced_brazilwood_beehive" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -2.75d
+		}
+		{
+			dependencies: ["4237813B3CF015A7"]
+			id: "6020C8B25AE03228"
+			rewards: [
+				{
+					id: "16A26618497FE9F9"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3863E250CFE88611"
+					item: { count: 1, id: "productivetrees:advanced_breadfruit_beehive" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -2.75d
+		}
+		{
+			dependencies: ["6020C8B25AE03228"]
+			id: "203697BC85ECB3A7"
+			rewards: [
+				{
+					id: "4013435A7492ECDC"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6EA8EE8D380427A4"
+					item: { count: 1, id: "productivetrees:advanced_brown_amber_beehive" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -2.75d
+		}
+		{
+			dependencies: ["203697BC85ECB3A7"]
+			id: "1E18089D13EBAB12"
+			rewards: [
+				{
+					id: "11DB2BAD05BBBD4E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1CFC342D220B3C5E"
+					item: { count: 1, id: "productivetrees:advanced_buddhas_hand_beehive" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -2.75d
+		}
+		{
+			dependencies: ["1E18089D13EBAB12"]
+			id: "133DCB4597823A51"
+			rewards: [
+				{
+					id: "37F64888792E2050"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6B9256765CDDA2A3"
+					item: { count: 1, id: "productivetrees:advanced_bull_pine_beehive" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -2.75d
+		}
+		{
+			dependencies: ["133DCB4597823A51"]
+			id: "3BF7128AA15E7260"
+			rewards: [
+				{
+					id: "29EC453827F626F1"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "60CF06A02366E417"
+					item: { count: 1, id: "productivetrees:advanced_butternut_beehive" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -2.75d
+		}
+		{
+			dependencies: ["3BF7128AA15E7260"]
+			id: "760075B92037B6A1"
+			rewards: [
+				{
+					id: "6E19FAB924A4E814"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "6CCF96ECECA18745"
+					item: { count: 1, id: "productivetrees:advanced_cacao_beehive" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -2.75d
+		}
+		{
+			dependencies: ["760075B92037B6A1"]
+			id: "32C57DCE46229774"
+			rewards: [
+				{
+					id: "30528C4021F188E9"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4F631D1FD4338FB7"
+					item: { count: 1, id: "productivetrees:advanced_candlenut_beehive" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -1.25d
+		}
+		{
+			dependencies: ["32C57DCE46229774"]
+			id: "4FA75676DC721683"
+			rewards: [
+				{
+					id: "68F2EAACFEACB1CD"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "75BA0E24F9DC6C4C"
+					item: { count: 1, id: "productivetrees:advanced_carob_beehive" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -1.25d
+		}
+		{
+			dependencies: ["4FA75676DC721683"]
+			id: "0B4CAB77C113AB36"
+			rewards: [
+				{
+					id: "5852BE647A1469C2"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6DB1CE28531E9879"
+					item: { count: 1, id: "productivetrees:advanced_cashew_beehive" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -1.25d
+		}
+		{
+			dependencies: ["0B4CAB77C113AB36"]
+			id: "2D860C6F8F084F65"
+			rewards: [
+				{
+					id: "4D9EB4E9A16EAD42"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3FECAFB102F61C05"
+					item: { count: 1, id: "productivetrees:advanced_cave_dweller_beehive" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -1.25d
+		}
+		{
+			dependencies: ["2D860C6F8F084F65"]
+			id: "186CF2ED879F60B6"
+			rewards: [
+				{
+					id: "077793973B10937E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "538EC6A3E2B520A8"
+					item: { count: 1, id: "productivetrees:advanced_cedar_beehive" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -1.25d
+		}
+		{
+			dependencies: ["186CF2ED879F60B6"]
+			id: "182E87E3884497B6"
+			rewards: [
+				{
+					id: "1C87BA9AB26C5A6D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "215AB139E55517D7"
+					item: { count: 1, id: "productivetrees:advanced_cempedak_beehive" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -1.25d
+		}
+		{
+			dependencies: ["182E87E3884497B6"]
+			id: "7BA0B2B3549490BB"
+			rewards: [
+				{
+					id: "6528087E9F44576C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5DA5D1B2C60979FC"
+					item: { count: 1, id: "productivetrees:advanced_ceylon_ebony_beehive" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -1.25d
+		}
+		{
+			dependencies: ["7BA0B2B3549490BB"]
+			id: "47BD6BF2F7156054"
+			rewards: [
+				{
+					id: "2CFA11E82D6369EE"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "08E77E71ECE35103"
+					item: { count: 1, id: "productivetrees:advanced_cherry_plum_beehive" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -1.25d
+		}
+		{
+			dependencies: ["47BD6BF2F7156054"]
+			id: "32601E2981AAF5A5"
+			rewards: [
+				{
+					id: "0BAC4BC2DA532000"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1B0BC28677DBB84E"
+					item: { count: 1, id: "productivetrees:advanced_cinnamon_beehive" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -1.25d
+		}
+		{
+			dependencies: ["32601E2981AAF5A5"]
+			id: "2723E40F570D354B"
+			rewards: [
+				{
+					id: "3E35A1628016570F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "09EE4E043CBB95FA"
+					item: { count: 1, id: "productivetrees:advanced_citron_beehive" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -1.25d
+		}
+		{
+			dependencies: ["2723E40F570D354B"]
+			id: "21F27664AF4F9ADA"
+			rewards: [
+				{
+					id: "2ED9034A23D970FA"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "16183152A8353D47"
+					item: { count: 1, id: "productivetrees:advanced_clove_beehive" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -1.25d
+		}
+		{
+			dependencies: ["21F27664AF4F9ADA"]
+			id: "77A7A1C3789912A6"
+			rewards: [
+				{
+					id: "0931226BE49F8B28"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "56AEB49E2B342811"
+					item: { count: 1, id: "productivetrees:advanced_cocobolo_beehive" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -1.25d
+		}
+		{
+			dependencies: ["77A7A1C3789912A6"]
+			id: "2C0954F02A6F7B6B"
+			rewards: [
+				{
+					id: "6FB6FDBCCB1360BB"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "235589D582F587C1"
+					item: { count: 1, id: "productivetrees:advanced_coconut_beehive" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -1.25d
+		}
+		{
+			dependencies: ["2C0954F02A6F7B6B"]
+			id: "008E8A9724C6F7E6"
+			rewards: [
+				{
+					id: "6F0CEBB23E52A67B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "36FDED1CD333274B"
+					item: { count: 1, id: "productivetrees:advanced_coffea_beehive" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -1.25d
+		}
+		{
+			dependencies: ["008E8A9724C6F7E6"]
+			id: "769475E1FC47A61B"
+			rewards: [
+				{
+					id: "3984656FD2EC5B60"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "743DF033D77E826F"
+					item: { count: 1, id: "productivetrees:advanced_copoazu_beehive" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -1.25d
+		}
+		{
+			dependencies: ["769475E1FC47A61B"]
+			id: "48EE7D74A3617A22"
+			rewards: [
+				{
+					id: "6D379CF623741FA3"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "62E416BC698ACD28"
+					item: { count: 1, id: "productivetrees:advanced_cork_oak_beehive" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.25d
+		}
+		{
+			dependencies: ["48EE7D74A3617A22"]
+			id: "4D93AF83D4728EBB"
+			rewards: [
+				{
+					id: "51B613F27D653E1E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "63F34ABEFC1F0AF3"
+					item: { count: 1, id: "productivetrees:advanced_cultivated_pear_beehive" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.25d
+		}
+		{
+			dependencies: ["4D93AF83D4728EBB"]
+			id: "75BB51913F463B14"
+			rewards: [
+				{
+					id: "147196957FCEDB85"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "64C28BE95E45F504"
+					item: { count: 1, id: "productivetrees:advanced_date_palm_beehive" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 0.25d
+		}
+		{
+			dependencies: ["75BB51913F463B14"]
+			id: "1C907899E48449D5"
+			rewards: [
+				{
+					id: "22FC9C61D20A3518"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "242F68940D66127B"
+					item: { count: 1, id: "productivetrees:advanced_dogwood_beehive" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 0.25d
+		}
+		{
+			dependencies: ["1C907899E48449D5"]
+			id: "2071E1D6C59FD24B"
+			rewards: [
+				{
+					id: "5D996F2C8501D15D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3589AE39F6D9D595"
+					item: { count: 1, id: "productivetrees:advanced_douglas_fir_beehive" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 0.25d
+		}
+		{
+			dependencies: ["2071E1D6C59FD24B"]
+			id: "58A32092E9FBD1CB"
+			rewards: [
+				{
+					id: "722EF2C201A65089"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "44E8AE5A2FD06FA7"
+					item: { count: 1, id: "productivetrees:advanced_elm_beehive" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.25d
+		}
+		{
+			dependencies: ["58A32092E9FBD1CB"]
+			id: "5FC44003F57E9F7C"
+			rewards: [
+				{
+					id: "591F27518A8CD578"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "43FB645A42E084FE"
+					item: { count: 1, id: "productivetrees:advanced_european_larch_beehive" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 0.25d
+		}
+		{
+			dependencies: ["5FC44003F57E9F7C"]
+			id: "2C82D975FAA655AA"
+			rewards: [
+				{
+					id: "3FEC376D7DD76A39"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "53E0C46027FDC64D"
+					item: { count: 1, id: "productivetrees:advanced_finger_lime_beehive" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 0.25d
+		}
+		{
+			dependencies: ["2C82D975FAA655AA"]
+			id: "30EAA3E8A3A72FBC"
+			rewards: [
+				{
+					id: "3EF520A526AB1E7E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7033BBD7A6186016"
+					item: { count: 1, id: "productivetrees:advanced_firecracker_beehive" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 0.25d
+		}
+		{
+			dependencies: ["30EAA3E8A3A72FBC"]
+			id: "6FCED92229702874"
+			rewards: [
+				{
+					id: "1B629E70A90DC324"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6B883D27B8EF9F82"
+					item: { count: 1, id: "productivetrees:advanced_flickering_sun_beehive" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 0.25d
+		}
+		{
+			dependencies: ["6FCED92229702874"]
+			id: "55CB0EFCD72CA499"
+			rewards: [
+				{
+					id: "228D21869FAF424D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "09F447F5FC33C81A"
+					item: { count: 1, id: "productivetrees:advanced_flowering_crabapple_beehive" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 0.25d
+		}
+		{
+			dependencies: ["55CB0EFCD72CA499"]
+			id: "1900A1FD422FDAB1"
+			rewards: [
+				{
+					id: "3CD1D1021CBDD58D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6A6325605D528DD6"
+					item: { count: 1, id: "productivetrees:advanced_foggy_blast_beehive" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 0.25d
+		}
+		{
+			dependencies: ["1900A1FD422FDAB1"]
+			id: "1F1F5F4911BB6750"
+			rewards: [
+				{
+					id: "2B05B8FF243AD6A2"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "210D356591ABDBF7"
+					item: { count: 1, id: "productivetrees:advanced_ginkgo_beehive" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 0.25d
+		}
+		{
+			dependencies: ["1F1F5F4911BB6750"]
+			id: "2B0FAA76D4B71FF9"
+			rewards: [
+				{
+					id: "02ED7E9E603BA46E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7A3EF6FBDED62F13"
+					item: { count: 1, id: "productivetrees:advanced_grandidiers_baobab_beehive" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 0.25d
+		}
+		{
+			dependencies: ["2B0FAA76D4B71FF9"]
+			id: "0B6359CA88EA5250"
+			rewards: [
+				{
+					id: "544E7CDB92C2E1B2"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "4B0B331B22B68681"
+					item: { count: 1, id: "productivetrees:advanced_granny_smith_apple_beehive" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 0.25d
+		}
+		{
+			dependencies: ["0B6359CA88EA5250"]
+			id: "5AA6A2B36181860F"
+			rewards: [
+				{
+					id: "335BD3DE8CA8191C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "30E138FC09EA5EF6"
+					item: { count: 1, id: "productivetrees:advanced_grapefruit_beehive" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5AA6A2B36181860F"]
+			id: "5628C4568756EEDF"
+			rewards: [
+				{
+					id: "62E82C7D07D72D03"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6E48ADF12FF70E99"
+					item: { count: 1, id: "productivetrees:advanced_great_sallow_beehive" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5628C4568756EEDF"]
+			id: "47E3A3A3F02A5329"
+			rewards: [
+				{
+					id: "1C7981D54F8ABFB8"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "761854206A54228C"
+					item: { count: 1, id: "productivetrees:advanced_hawthorn_beehive" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["47E3A3A3F02A5329"]
+			id: "502821B35902AAC1"
+			rewards: [
+				{
+					id: "36D5A212D6AEA19F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "246D3FCC27942DD5"
+					item: { count: 1, id: "productivetrees:advanced_hazel_beehive" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["502821B35902AAC1"]
+			id: "15FD96C50D0E6896"
+			rewards: [
+				{
+					id: "0FCEC4A692871144"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "348AB1E8F1C19744"
+					item: { count: 1, id: "productivetrees:advanced_holly_beehive" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["15FD96C50D0E6896"]
+			id: "31E317B2FD39445F"
+			rewards: [
+				{
+					id: "4BA7A46D7E04A87F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7C5C75344739F98D"
+					item: { count: 1, id: "productivetrees:advanced_hornbeam_beehive" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["31E317B2FD39445F"]
+			id: "00C559AD241A884B"
+			rewards: [
+				{
+					id: "2E716ED1D655DEF5"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7EA7A76595694B4D"
+					item: { count: 1, id: "productivetrees:advanced_ipe_beehive" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["00C559AD241A884B"]
+			id: "52793CEFF8327902"
+			rewards: [
+				{
+					id: "5E517E923F380C29"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0CC678459A5E2128"
+					item: { count: 1, id: "productivetrees:advanced_iroko_beehive" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["52793CEFF8327902"]
+			id: "0A2270B31EE607FD"
+			rewards: [
+				{
+					id: "7B0B0DB63C821692"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6E1DBAEEF5281F2F"
+					item: { count: 1, id: "productivetrees:advanced_jackfruit_beehive" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["0A2270B31EE607FD"]
+			id: "0599E3C4F48FECA0"
+			rewards: [
+				{
+					id: "1FE4112F5FA1902E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4D95251290AFC0C8"
+					item: { count: 1, id: "productivetrees:advanced_juniper_beehive" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["0599E3C4F48FECA0"]
+			id: "515C67CAF56FB2CF"
+			rewards: [
+				{
+					id: "69977E193CCDF929"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2132E7B36E81893D"
+					item: { count: 1, id: "productivetrees:advanced_kapok_beehive" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["515C67CAF56FB2CF"]
+			id: "2CA19D64A988EA22"
+			rewards: [
+				{
+					id: "7BC32BB415CA3BF6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "069B690162585531"
+					item: { count: 1, id: "productivetrees:advanced_key_lime_beehive" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2CA19D64A988EA22"]
+			id: "48320E5757C9CE21"
+			rewards: [
+				{
+					id: "1F5BB71D7F37D15A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "02137A29EC110F8F"
+					item: { count: 1, id: "productivetrees:advanced_kumquat_beehive" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["48320E5757C9CE21"]
+			id: "6E68A69BA36B207E"
+			rewards: [
+				{
+					id: "5E152AA21F70E372"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "252B2A5A76F7815D"
+					item: { count: 1, id: "productivetrees:advanced_lawson_cypress_beehive" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["6E68A69BA36B207E"]
+			id: "257B43C1E50B7247"
+			rewards: [
+				{
+					id: "3BD69C6C63A4767B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "0EA2E6AE124F3092"
+					item: { count: 1, id: "productivetrees:advanced_lemon_beehive" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["257B43C1E50B7247"]
+			id: "0D4157480DB05BDA"
+			rewards: [
+				{
+					id: "160F8ED29E2E1C34"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0315EC1224EA5BBF"
+					item: { count: 1, id: "productivetrees:advanced_lime_beehive" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 3.25d
+		}
+		{
+			dependencies: ["0D4157480DB05BDA"]
+			id: "3E18C812838CA690"
+			rewards: [
+				{
+					id: "52C287362DA9A0BB"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5D3A8DBE2041D6A8"
+					item: { count: 1, id: "productivetrees:advanced_loblolly_pine_beehive" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 3.25d
+		}
+		{
+			dependencies: ["3E18C812838CA690"]
+			id: "1A295FF9C99C9EF3"
+			rewards: [
+				{
+					id: "38A87C162D838A07"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0F1413551CB85505"
+					item: { count: 1, id: "productivetrees:advanced_logwood_beehive" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 3.25d
+		}
+		{
+			dependencies: ["1A295FF9C99C9EF3"]
+			id: "1AF163ED1E13D39E"
+			rewards: [
+				{
+					id: "5F229D382F873A7B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "51D53068CEE54362"
+					item: { count: 1, id: "productivetrees:advanced_mahogany_beehive" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 3.25d
+		}
+		{
+			dependencies: ["1AF163ED1E13D39E"]
+			id: "2684CD4B00C5B258"
+			rewards: [
+				{
+					id: "2E3F116032813016"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "rsquare"
+			size: 1.15d
+			tasks: [
+				{
+					id: "194792B1EBEEAD01"
+					item: { count: 1, id: "productivetrees:advanced_mandarin_beehive" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 3.25d
+		}
+		{
+			dependencies: ["04D7799AB6ACDD19"]
+			icon: { id: "mysticalagriculture:imperium_gemstone_block" }
+			id: "337F53F9285477D0"
+			min_width: 250
+			rewards: [
+				{
+					id: "0C143467B24B6139"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "pentagon"
+			size: 1.35d
+			tasks: [
+				{
+					id: "5222E8EAC629DB02"
+					type: "checkmark"
+				}
+			]
+			x: 2.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["337F53F9285477D0"]
+			id: "56788E382544EC73"
+			rewards: [
+				{
+					id: "0DE6F48F5B3D61D1"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "17AC5AEF74EE9AAE"
+					item: { count: 1, id: "mysticalagriculture:imperium_gemstone_block" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 5.75d
+		}
+		{
+			dependencies: ["56788E382544EC73"]
+			id: "5FFE9E3FB3BC35C2"
+			rewards: [
+				{
+					id: "2E39FC2A0F9041A6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "62EF5EE84572D570"
+					item: { count: 1, id: "mysticalagriculture:inferium_gemstone_block" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 5.75d
+		}
+		{
+			dependencies: ["5FFE9E3FB3BC35C2"]
+			id: "72457E951090EBB1"
+			rewards: [
+				{
+					id: "5950E4E2A3B596E3"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1F1E88E2E8B88132"
+					item: { count: 1, id: "mysticalagriculture:prosperity_gemstone_block" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 5.75d
+		}
+		{
+			dependencies: ["72457E951090EBB1"]
+			id: "64ABDA72D58544D6"
+			rewards: [
+				{
+					id: "09AB0F4D4EA39C42"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "11DA0E56400D6ECF"
+					item: { count: 1, id: "mysticalagriculture:prudentium_gemstone_block" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 5.75d
+		}
+		{
+			dependencies: ["64ABDA72D58544D6"]
+			id: "43F50A2EB47094D1"
+			rewards: [
+				{
+					id: "18F53D051EE014E1"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "489EFBD9ED8CA01F"
+					item: { count: 1, id: "mysticalagriculture:soulium_gemstone_block" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 5.75d
+		}
+		{
+			dependencies: ["43F50A2EB47094D1"]
+			id: "096430EC581340C2"
+			rewards: [
+				{
+					id: "7AA321FB967CD4C3"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4E0BCBB029A01C65"
+					item: { count: 1, id: "mysticalagriculture:supremium_gemstone_block" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 5.75d
+		}
+		{
+			dependencies: ["096430EC581340C2"]
+			id: "72452EB51946FB08"
+			rewards: [
+				{
+					id: "679EA62B8672C9CC"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4EB0278254CEBC1D"
+					item: { count: 1, id: "mysticalagriculture:tertium_gemstone_block" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 5.75d
+		}
+		{
+			dependencies: ["72457E951090EBB1"]
+			id: "31D79492F7C5A0D9"
+			rewards: [
+				{
+					id: "0510501F30064118"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6134BA6606BE9C34"
+					item: { count: 1, id: "mysticalagriculture:prosperity_gemstone" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 5.75d
+		}
+		{
+			dependencies: ["31D79492F7C5A0D9"]
+			id: "716D9C436D1890E0"
+			rewards: [
+				{
+					id: "7FCD5D2C1C98AD65"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "690B8D7D38CB2346"
+					item: { count: 1, id: "mysticalagradditions:insanium_gemstone" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 5.75d
+		}
+		{
+			dependencies: ["56788E382544EC73"]
+			id: "04FBE8B8CB039958"
+			rewards: [
+				{
+					id: "5639D677F1B213DD"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "692A26FAE597868D"
+					item: { count: 1, id: "mysticalagriculture:imperium_gemstone" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 5.75d
+		}
+		{
+			dependencies: ["5FFE9E3FB3BC35C2"]
+			id: "1931DAAA0D3FD164"
+			rewards: [
+				{
+					id: "37FAF1E44ED49492"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5747211D86BADA3A"
+					item: { count: 1, id: "mysticalagriculture:inferium_gemstone" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 5.75d
+		}
+		{
+			dependencies: ["31D79492F7C5A0D9"]
+			id: "67177E54ADD9766E"
+			rewards: [
+				{
+					id: "6A8D4A97C2F64397"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "353E7401F86BFE64"
+					item: { count: 1, id: "mysticalagriculture:prudentium_gemstone" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 5.75d
+		}
+		{
+			dependencies: ["31D79492F7C5A0D9"]
+			id: "5D214D6D58F1DD1F"
+			rewards: [
+				{
+					id: "5E7A9760F7D23EAB"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3A1E936A655E359B"
+					item: { count: 1, id: "mysticalagriculture:soulium_gemstone" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 5.75d
+		}
+		{
+			dependencies: ["31D79492F7C5A0D9"]
+			id: "3374C27814422511"
+			rewards: [
+				{
+					id: "7CBB4367F993FD73"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0A1D82A4F65E457D"
+					item: { count: 1, id: "mysticalagriculture:supremium_gemstone" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 5.75d
+		}
+		{
+			dependencies: ["31D79492F7C5A0D9"]
+			id: "04256B9F1BA6D731"
+			rewards: [
+				{
+					id: "31B61FFD3945AAE6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3D55E05C220ED4BA"
+					item: { count: 1, id: "mysticalagriculture:tertium_gemstone" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 5.75d
+		}
+		{
+			dependencies: ["04256B9F1BA6D731"]
+			id: "34AEEC74CFB01C13"
+			rewards: [
+				{
+					id: "7963F34B66515DDD"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7B817B535DCC66DC"
+					item: { count: 1, id: "mysticalagriculture:soulstone" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 7.25d
+		}
+		{
+			dependencies: ["34AEEC74CFB01C13"]
+			id: "7F83E7E8BB246E86"
+			rewards: [
+				{
+					id: "1201F4A3793F46D6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7027BD4B2BC73475"
+					item: { count: 1, id: "mysticalagriculture:soulstone_bricks" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 7.25d
+		}
+		{
+			dependencies: ["7F83E7E8BB246E86"]
+			id: "1FADF1A9D1E11DC9"
+			rewards: [
+				{
+					id: "4F86892B189E1878"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "153704F4AAB82916"
+					item: { count: 1, id: "mysticalagriculture:soulstone_cracked_bricks" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 7.25d
+		}
+		{
+			dependencies: ["34AEEC74CFB01C13"]
+			id: "3E34B26CD6B69DF9"
+			rewards: [
+				{
+					id: "29DC93F031AF1FD5"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "26FEEF5B2F8A76BA"
+					item: { count: 1, id: "mysticalagriculture:soulstone_smooth" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 7.25d
+		}
+		{
+			dependencies: ["3E34B26CD6B69DF9"]
+			id: "3DCB15C250A706E1"
+			rewards: [
+				{
+					id: "50DCEC91FCE75ABD"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7AA4A3C2D984BAB3"
+					item: { count: 1, id: "mysticalagradditions:nether_star_shard" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 7.25d
+		}
+		{
+			dependencies: ["3E34B26CD6B69DF9"]
+			id: "3F16078AE197836E"
+			rewards: [
+				{
+					id: "16DDB687F758BE50"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "43418E0E87AAE8D4"
+					item: { count: 1, id: "mysticalagriculture:soul_dust" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 7.25d
+		}
+		{
+			dependencies: ["3F16078AE197836E"]
+			id: "27AB25A249D44911"
+			rewards: [
+				{
+					id: "481A08F917119D80"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "53EA890FCEEB35AF"
+					item: { count: 1, id: "mysticalagriculture:soulium_seed_base" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 7.25d
+		}
+		{
+			dependencies: ["27AB25A249D44911"]
+			id: "2A4B973E08100079"
+			rewards: [
+				{
+					id: "1EE8472FCAE5F8DB"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7F6BB4C9AC221BD3"
+					item: { count: 1, id: "mysticalagradditions:insanium_ingot_block" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 7.25d
+		}
+		{
+			dependencies: ["2A4B973E08100079"]
+			id: "305D6067B36040C8"
+			rewards: [
+				{
+					id: "304D368CCF731606"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3A8B4F855F806228"
+					item: { count: 1, id: "mysticalagriculture:imperium_ingot_block" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 7.25d
+		}
+		{
+			dependencies: ["305D6067B36040C8"]
+			id: "24947C968AA1AEFA"
+			rewards: [
+				{
+					id: "22864FAA80D14F53"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "24C45E2364376A3B"
+					item: { count: 1, id: "mysticalagriculture:inferium_ingot_block" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 7.25d
+		}
+		{
+			dependencies: ["24947C968AA1AEFA"]
+			id: "5F14882E43A058FA"
+			rewards: [
+				{
+					id: "1DFCD178C2B93974"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "37664A2F0B9ACBEC"
+					item: { count: 1, id: "mysticalagriculture:prosperity_ingot_block" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 7.25d
+		}
+		{
+			dependencies: ["5F14882E43A058FA"]
+			id: "28089FC61A52AE7B"
+			rewards: [
+				{
+					id: "3A77DD6E1A51DC60"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "355CDC28A9841BF7"
+					item: { count: 1, id: "mysticalagriculture:prudentium_ingot_block" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 7.25d
+		}
+		{
+			dependencies: ["28089FC61A52AE7B"]
+			id: "01B84E52EDFA51CD"
+			rewards: [
+				{
+					id: "20221D9A1CE823F8"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0ADD454F641DEBD5"
+					item: { count: 1, id: "mysticalagriculture:soulium_ingot_block" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 7.25d
+		}
+		{
+			dependencies: ["01B84E52EDFA51CD"]
+			id: "6AA171700FE92379"
+			rewards: [
+				{
+					id: "17C0358241377E8A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "64B7EFDDFC9E8954"
+					item: { count: 1, id: "mysticalagriculture:supremium_ingot_block" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 7.25d
+		}
+		{
+			dependencies: ["6AA171700FE92379"]
+			id: "4A94F9870FB2CB37"
+			rewards: [
+				{
+					id: "2362CD93B702DF5A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "0EC6EDFACA727A89"
+					item: { count: 1, id: "mysticalagriculture:tertium_ingot_block" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 7.25d
+		}
+		{
+			dependencies: ["5F14882E43A058FA"]
+			id: "61F627A5B1927533"
+			rewards: [
+				{
+					id: "5B0867EE2C980ADB"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4D50744572CAA5EF"
+					item: { count: 1, id: "mysticalagriculture:prosperity_ingot" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 8.75d
+		}
+		{
+			dependencies: ["2A4B973E08100079"]
+			id: "3E9324092505AA9C"
+			rewards: [
+				{
+					id: "55FB6DC781C4F07D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6ED4D5DF837A26C2"
+					item: { count: 1, id: "mysticalagradditions:insanium_ingot" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 8.75d
+		}
+		{
+			dependencies: ["305D6067B36040C8"]
+			id: "3CDCE1A6B51EE566"
+			rewards: [
+				{
+					id: "4E68A65A53CD2ABE"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "41E9BC30C693E586"
+					item: { count: 1, id: "mysticalagriculture:imperium_ingot" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 8.75d
+		}
+		{
+			dependencies: ["24947C968AA1AEFA"]
+			id: "08A298575253627D"
+			rewards: [
+				{
+					id: "4518078423283AB8"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "47AF7F4435F80A75"
+					item: { count: 1, id: "mysticalagriculture:inferium_ingot" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 8.75d
+		}
+		{
+			dependencies: ["61F627A5B1927533"]
+			id: "1691B38AA8557F12"
+			rewards: [
+				{
+					id: "2B607DAA00C39D81"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "28B02A2FE4A3179C"
+					item: { count: 1, id: "mysticalagriculture:prudentium_ingot" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 8.75d
+		}
+		{
+			dependencies: ["61F627A5B1927533"]
+			id: "4B16092D2A195551"
+			rewards: [
+				{
+					id: "1F153A5CA72ADAF2"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7257E40E3D4FDBDC"
+					item: { count: 1, id: "mysticalagriculture:supremium_ingot" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 8.75d
+		}
+		{
+			dependencies: ["61F627A5B1927533"]
+			id: "07011C3F34E52DC4"
+			rewards: [
+				{
+					id: "2ACB9BE625DBD381"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "373DA6BD1E94F23D"
+					item: { count: 1, id: "mysticalagriculture:tertium_ingot" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 8.75d
+		}
+		{
+			dependencies: ["07011C3F34E52DC4"]
+			id: "71A17D4A2E468F1A"
+			rewards: [
+				{
+					id: "7000168F6D88A888"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "32754A40411168B0"
+					item: { count: 1, id: "mysticalagradditions:dragon_egg_chunk" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 8.75d
+		}
+		{
+			dependencies: ["71A17D4A2E468F1A"]
+			id: "5AC556C44E706078"
+			rewards: [
+				{
+					id: "39FB090806C9D6C2"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "25D73E9C47EA07F2"
+					item: { count: 1, id: "mysticalagriculture:air_agglomeratio" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 8.75d
+		}
+		{
+			dependencies: ["5AC556C44E706078"]
+			id: "4BB8DFC17C25ABD1"
+			rewards: [
+				{
+					id: "41F4E54F30D13865"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "670A5CFE73EDFD27"
+					item: { count: 1, id: "mysticalagriculture:blank_record" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 8.75d
+		}
+		{
+			dependencies: ["4BB8DFC17C25ABD1"]
+			id: "4F8C6DB90299F6E4"
+			rewards: [
+				{
+					id: "26633488E2C9257C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0D7019FA95DB20D7"
+					item: { count: 1, id: "mysticalagriculture:coral_agglomeratio" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 8.75d
+		}
+		{
+			dependencies: ["4F8C6DB90299F6E4"]
+			id: "37940B3A17548104"
+			rewards: [
+				{
+					id: "7F682D3F2A223CCE"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3E6D0F9B8A9BB016"
+					item: { count: 1, id: "mysticalagriculture:dye_agglomeratio" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 8.75d
+		}
+		{
+			dependencies: ["37940B3A17548104"]
+			id: "7C2E0528E903119F"
+			rewards: [
+				{
+					id: "644B729C0DD475EC"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "320723A44DD0FD47"
+					item: { count: 1, id: "mysticalagriculture:earth_agglomeratio" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 8.75d
+		}
+		{
+			dependencies: ["7C2E0528E903119F"]
+			id: "2A145F7BCC1A6426"
+			rewards: [
+				{
+					id: "36B03ADC2AEED2E2"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "19847D383B660A53"
+					item: { count: 1, id: "mysticalagriculture:end_agglomeratio" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 8.75d
+		}
+		{
+			dependencies: ["2A145F7BCC1A6426"]
+			id: "7CF29C4E2CF46A4C"
+			rewards: [
+				{
+					id: "1735EF3FEAC33DFA"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "763750415C520EF7"
+					item: { count: 1, id: "mysticalagriculture:experience_droplet" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 8.75d
+		}
+		{
+			dependencies: ["7CF29C4E2CF46A4C"]
+			id: "07F4062D58E7422F"
+			rewards: [
+				{
+					id: "0EA26A8DC51A2DAC"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "25470F13D5CE9057"
+					item: { count: 1, id: "mysticalagriculture:fire_agglomeratio" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 10.25d
+		}
+		{
+			dependencies: ["07F4062D58E7422F"]
+			id: "4418CB15EAF66E86"
+			rewards: [
+				{
+					id: "5608F338FD73B79B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "228939E27D388C79"
+					item: { count: 1, id: "mysticalagriculture:honey_agglomeratio" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 10.25d
+		}
+		{
+			dependencies: ["4418CB15EAF66E86"]
+			id: "5507531A97B5A43A"
+			rewards: [
+				{
+					id: "2A87432401DC25FA"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0877D78D04D44249"
+					item: { count: 1, id: "mysticalagriculture:mystical_flower_agglomeratio" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 10.25d
+		}
+		{
+			dependencies: ["5507531A97B5A43A"]
+			id: "0D86695C6BCF3058"
+			rewards: [
+				{
+					id: "7E063655EE3D0520"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3D42FD8ABCD3F39E"
+					item: { count: 1, id: "mysticalagriculture:nature_agglomeratio" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 10.25d
+		}
+		{
+			dependencies: ["0D86695C6BCF3058"]
+			id: "2A2EB6DEB2B60D5C"
+			rewards: [
+				{
+					id: "1DCD277AD3489F1B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6D7639A46184697D"
+					item: { count: 1, id: "mysticalagriculture:nether_agglomeratio" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 10.25d
+		}
+		{
+			dependencies: ["2A2EB6DEB2B60D5C"]
+			id: "1C05F20D560CDB01"
+			rewards: [
+				{
+					id: "2E8A7A60DF3BF6B7"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0CDDE3A03F6865B5"
+					item: { count: 1, id: "mysticalagriculture:prismarine_agglomeratio" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 10.25d
+		}
+		{
+			dependencies: ["1C05F20D560CDB01"]
+			id: "7196AEBDBF32D92E"
+			rewards: [
+				{
+					id: "60F9632747A62137"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "02FBD07400B1354F"
+					item: { count: 1, id: "mysticalagriculture:water_agglomeratio" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 10.25d
+		}
+		{
+			dependencies: ["7196AEBDBF32D92E"]
+			id: "67B990F4DCC4F066"
+			rewards: [
+				{
+					id: "4074ABF19D3DF5E5"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4F8068921B8DD109"
+					item: { count: 1, id: "mysticalagradditions:gaia_spirit_crux" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 10.25d
+		}
+		{
+			dependencies: ["67B990F4DCC4F066"]
+			id: "17405AB4B357FA95"
+			rewards: [
+				{
+					id: "497135E55A83FD00"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4AD61EC12830655C"
+					item: { count: 1, id: "mysticalagradditions:imperium_coal_block" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 10.25d
+		}
+		{
+			dependencies: ["17405AB4B357FA95"]
+			id: "7B1C89364B603145"
+			rewards: [
+				{
+					id: "7DEC8832822F7331"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7AB09BF85925BF06"
+					item: { count: 1, id: "mysticalagradditions:inferium_coal_block" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 10.25d
+		}
+		{
+			dependencies: ["7B1C89364B603145"]
+			id: "56FC7FBF2B69B2D8"
+			rewards: [
+				{
+					id: "7F198EEE04770B44"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "15FFA2D91D9C40C8"
+					item: { count: 1, id: "mysticalagradditions:insanium_nugget" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 10.25d
+		}
+		{
+			dependencies: ["56FC7FBF2B69B2D8"]
+			id: "4FC6E7A1BC44F0FC"
+			rewards: [
+				{
+					id: "24462B2A05B98C53"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "779E98F0D8E4DCF7"
+					item: { count: 1, id: "mysticalagradditions:prudentium_coal_block" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 10.25d
+		}
+		{
+			dependencies: ["4FC6E7A1BC44F0FC"]
+			id: "617CB9E21F1E1AA5"
+			rewards: [
+				{
+					id: "21E31C6549A1D652"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3CA5F9D944D2CB02"
+					item: { count: 1, id: "mysticalagradditions:supremium_coal_block" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 10.25d
+		}
+		{
+			dependencies: ["617CB9E21F1E1AA5"]
+			id: "73E59A3EBE2A18BF"
+			rewards: [
+				{
+					id: "7B2A1DF0264D8C0E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5DEA03F60C2644D7"
+					item: { count: 1, id: "mysticalagradditions:tertium_coal_block" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 10.25d
+		}
+		{
+			dependencies: ["73E59A3EBE2A18BF"]
+			id: "16E02DBCC3EB3737"
+			rewards: [
+				{
+					id: "2B4A773825A39FFC"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "08B5B5EB99818742"
+					item: { count: 1, id: "mysticalagriculture:blank_skull" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 10.25d
+		}
+		{
+			dependencies: ["16E02DBCC3EB3737"]
+			id: "79B65162FFD504E7"
+			rewards: [
+				{
+					id: "67A03F2222D951A2"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "117DB42497F16270"
+					item: { count: 1, id: "mysticalagriculture:imperium_nugget" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 11.75d
+		}
+		{
+			dependencies: ["79B65162FFD504E7"]
+			id: "51894F56B37AF280"
+			rewards: [
+				{
+					id: "33FDA498FCAE3740"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "01942FAAABF9ACD1"
+					item: { count: 1, id: "mysticalagriculture:inferium_nugget" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 11.75d
+		}
+		{
+			dependencies: ["51894F56B37AF280"]
+			id: "06F41249674283FD"
+			rewards: [
+				{
+					id: "14B3052D704FABA6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0430A14696E653C8"
+					item: { count: 1, id: "mysticalagriculture:prosperity_block" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 11.75d
+		}
+		{
+			dependencies: ["06F41249674283FD"]
+			id: "246CE14418245947"
+			rewards: [
+				{
+					id: "5A30BABE7E9E6046"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "76DF7A5888AEE74A"
+					item: { count: 1, id: "mysticalagriculture:prosperity_nugget" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 11.75d
+		}
+		{
+			dependencies: ["246CE14418245947"]
+			id: "7B48CCAC147E28C2"
+			rewards: [
+				{
+					id: "59AA6EE844BA9F97"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2564AB2ADDABC973"
+					item: { count: 1, id: "mysticalagriculture:prudentium_nugget" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 11.75d
+		}
+		{
+			dependencies: ["7B48CCAC147E28C2"]
+			id: "4857038253F88056"
+			rewards: [
+				{
+					id: "5F2567402131CB07"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1CB33994FBD62541"
+					item: { count: 1, id: "mysticalagriculture:soul_glass" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 11.75d
+		}
+		{
+			dependencies: ["4857038253F88056"]
+			id: "78567EA1266D208B"
+			rewards: [
+				{
+					id: "3A27D53B93625BF6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "00FE9D1AB4B198DA"
+					item: { count: 1, id: "mysticalagriculture:soulium_block" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 11.75d
+		}
+		{
+			dependencies: ["78567EA1266D208B"]
+			id: "350CF982AFBD2AE0"
+			rewards: [
+				{
+					id: "643AD663E8EEFC58"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "12B20F33FA4142C5"
+					item: { count: 1, id: "mysticalagriculture:soulium_nugget" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 11.75d
+		}
+		{
+			dependencies: ["350CF982AFBD2AE0"]
+			id: "16C306E4C42E43B2"
+			rewards: [
+				{
+					id: "49AFDC9790DFB4B8"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "29EFFDED15FCB654"
+					item: { count: 1, id: "mysticalagriculture:supremium_nugget" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 11.75d
+		}
+		{
+			dependencies: ["16C306E4C42E43B2"]
+			id: "2471D090B0D06186"
+			rewards: [
+				{
+					id: "73B364046B5C54C0"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3E445ED060125ECC"
+					item: { count: 1, id: "mysticalagriculture:tertium_nugget" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 11.75d
+		}
+		{
+			dependencies: ["2471D090B0D06186"]
+			id: "40FC7A4EA7F1D157"
+			rewards: [
+				{
+					id: "6ACCC13A07B5DD4A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6E75078BC63C53CF"
+					item: { count: 1, id: "mysticalagriculture:witherproof_block" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 11.75d
+		}
+		{
+			dependencies: ["4857038253F88056"]
+			id: "37F2846EECCE2FA1"
+			rewards: [
+				{
+					id: "4F2917DDDE730CA7"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2B86DDCA250AB957"
+					item: { count: 1, id: "mysticalagriculture:witherproof_glass" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 11.75d
+		}
+		{
+			dependencies: ["37F2846EECCE2FA1"]
+			id: "74931CE44D9825A2"
+			rewards: [
+				{
+					id: "65ADB110CE335952"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7EE0D42FD959835D"
+					item: { count: 1, id: "mysticalagradditions:imperium_coal" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 11.75d
+		}
+		{
+			dependencies: ["74931CE44D9825A2"]
+			id: "487551F26EA156BF"
+			rewards: [
+				{
+					id: "6911018C6BD8AD20"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6D616160866AE8A3"
+					item: { count: 1, id: "mysticalagradditions:inferium_coal" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 11.75d
+		}
+		{
+			dependencies: ["4FC6E7A1BC44F0FC"]
+			id: "3A98AFE9AFFB1425"
+			rewards: [
+				{
+					id: "5AD75D214082F617"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3F434CB589F1A136"
+					item: { count: 1, id: "mysticalagradditions:prudentium_coal" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 11.75d
+		}
+		{
+			dependencies: ["617CB9E21F1E1AA5"]
+			id: "618EC2D224E3D96B"
+			rewards: [
+				{
+					id: "1D4DC664A4A21A41"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5D968D1A1B0E731C"
+					item: { count: 1, id: "mysticalagradditions:supremium_coal" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 13.25d
+		}
+		{
+			dependencies: ["73E59A3EBE2A18BF"]
+			id: "0EAB5D12B44BD607"
+			rewards: [
+				{
+					id: "4BA73EEB36C5795A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "155A079F4F29D9B6"
+					item: { count: 1, id: "mysticalagradditions:tertium_coal" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 13.25d
+		}
+		{
+			dependencies: ["0EAB5D12B44BD607"]
+			id: "3390C632F4F4A1C4"
+			rewards: [
+				{
+					id: "1B5155C66C90BF7F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "48E58B974386BADF"
+					item: { count: 1, id: "mysticalagriculture:inferium_hoe" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 13.25d
+		}
+		{
+			dependencies: ["3390C632F4F4A1C4"]
+			id: "3EEDBD34C494240A"
+			rewards: [
+				{
+					id: "742B4A6E09B2A967"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "03BC92971BFFEBB3"
+					item: { count: 1, id: "mysticalagriculture:inferium_scythe" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 13.25d
+		}
+		{
+			dependencies: ["3EEDBD34C494240A"]
+			id: "1F1109E15E45D789"
+			rewards: [
+				{
+					id: "4104D7CF4C5B6148"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "33A3C5E0DCC65FAB"
+					item: { count: 1, id: "mysticalagriculture:inferium_shears" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 13.25d
+		}
+		{
+			dependencies: ["1F1109E15E45D789"]
+			id: "74DD731EFEEF382A"
+			rewards: [
+				{
+					id: "299FD182E6A58B75"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0F462B4DBBDDC303"
+					item: { count: 1, id: "mysticalagriculture:inferium_shovel" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 13.25d
+		}
+		{
+			dependencies: ["74DD731EFEEF382A"]
+			id: "0A31A83DE0CC9C2F"
+			rewards: [
+				{
+					id: "0E74F5AF385510D4"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "21820804BEB54C29"
+					item: { count: 1, id: "mysticalagriculture:inferium_sickle" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 13.25d
+		}
+		{
+			dependencies: ["0A31A83DE0CC9C2F"]
+			id: "3664B8D68FE9A89D"
+			rewards: [
+				{
+					id: "7A917CE0AE6B8081"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "18C651CE85CA7EF4"
+					item: { count: 1, id: "mysticalagriculture:inferium_watering_can" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 13.25d
+		}
+		{
+			dependencies: ["3664B8D68FE9A89D"]
+			id: "23CBF5C9793EB088"
+			rewards: [
+				{
+					id: "3AB597EFFFFE67E6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "06CDBCE58837CD57"
+					item: { count: 1, id: "mysticalagriculture:upgrade_base" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 13.25d
+		}
+		{
+			dependencies: ["23CBF5C9793EB088"]
+			id: "7EC1E75CE5BD3C17"
+			rewards: [
+				{
+					id: "721652FF11A8CA2A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "10DFCB8564816C8A"
+					item: { count: 1, id: "mysticalagriculture:imperium_block" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 13.25d
+		}
+		{
+			dependencies: ["7EC1E75CE5BD3C17"]
+			id: "65A26E56A2B5DBC2"
+			rewards: [
+				{
+					id: "5A7E2C32027CEACC"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7BD5C47B0DA89815"
+					item: { count: 1, id: "mysticalagriculture:imperium_hoe" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 13.25d
+		}
+		{
+			dependencies: ["65A26E56A2B5DBC2"]
+			id: "421477259CC9DE47"
+			rewards: [
+				{
+					id: "4C1A52A161742D98"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4C715A5A14B9D44B"
+					item: { count: 1, id: "mysticalagriculture:imperium_scythe" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 13.25d
+		}
+		{
+			dependencies: ["421477259CC9DE47"]
+			id: "7849F9308697D3A4"
+			rewards: [
+				{
+					id: "60B60A5FD33F31CC"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "51B11EC0CC4E7B9D"
+					item: { count: 1, id: "mysticalagriculture:imperium_shears" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 13.25d
+		}
+		{
+			dependencies: ["7849F9308697D3A4"]
+			id: "00FD33D47A0098C3"
+			rewards: [
+				{
+					id: "61ECD22D315D1270"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "57A6E82BFAD4573B"
+					item: { count: 1, id: "mysticalagriculture:imperium_shovel" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 13.25d
+		}
+		{
+			dependencies: ["00FD33D47A0098C3"]
+			id: "1C64D51F958665EF"
+			rewards: [
+				{
+					id: "3A63AF30D8DE83CE"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "rsquare"
+			size: 1.15d
+			tasks: [
+				{
+					id: "374FEC42E8ABD8A7"
+					item: { count: 1, id: "mysticalagriculture:imperium_sickle" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 13.25d
+		}
+	]
+}

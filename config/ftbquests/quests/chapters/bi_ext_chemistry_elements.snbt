@@ -1,0 +1,5729 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "bi_ext_chemistry_elements"
+	group: "7A01B10000000001"
+	icon: {
+		id: "chemlib:platinum_ingot"
+	}
+	id: "17C9ED18F65724C3"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			icon: { id: "chemlib:platinum_ingot" }
+			id: "034BF21D8B1E16D0"
+			min_width: 280
+			rewards: [
+				{
+					id: "21B08143DB6CECD4"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "octagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "3B71F9EAA6651758"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["034BF21D8B1E16D0"]
+			icon: { id: "chemlib:copper" }
+			id: "71C3ABDD34E3D38E"
+			min_width: 250
+			rewards: [
+				{
+					id: "43256A95A47C3A58"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "pentagon"
+			size: 1.35d
+			tasks: [
+				{
+					id: "31F93D8EBD95C83A"
+					type: "checkmark"
+				}
+			]
+			x: 2.5d
+			y: -12.0d
+		}
+		{
+			dependencies: ["71C3ABDD34E3D38E"]
+			id: "7B40C255243BED30"
+			rewards: [
+				{
+					id: "785C7AEF9F6CE9C4"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3001A90CBF5BBC6B"
+					item: { count: 1, id: "chemlib:copper" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -15.75d
+		}
+		{
+			dependencies: ["7B40C255243BED30"]
+			id: "01B8005BE1C7CF9F"
+			rewards: [
+				{
+					id: "336D1346F42D04C4"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7E19407E7C6176F1"
+					item: { count: 1, id: "chemlib:copper_carbonate" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -15.75d
+		}
+		{
+			dependencies: ["01B8005BE1C7CF9F"]
+			id: "1AA3F7BD003B6A94"
+			rewards: [
+				{
+					id: "5CF8131279EDCE61"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "18566ECAFBC3F657"
+					item: { count: 1, id: "chemlib:copper_chloride" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -15.75d
+		}
+		{
+			dependencies: ["1AA3F7BD003B6A94"]
+			id: "1F0033C289CA9084"
+			rewards: [
+				{
+					id: "44222FCB8AE1BD02"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0CE42B6CE1CDE62D"
+					item: { count: 1, id: "chemlib:copper_i_oxide" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -15.75d
+		}
+		{
+			dependencies: ["1F0033C289CA9084"]
+			id: "0C01024309759C16"
+			rewards: [
+				{
+					id: "59359148A6FCC27E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3AE36529148DF2B3"
+					item: { count: 1, id: "chemlib:copper_i_sulfide" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -15.75d
+		}
+		{
+			dependencies: ["0C01024309759C16"]
+			id: "7D2265A068B0D927"
+			rewards: [
+				{
+					id: "33A78E2097A79EDF"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "62545344D53C03E0"
+					item: { count: 1, id: "chemlib:copper_ii_hydroxide" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -15.75d
+		}
+		{
+			dependencies: ["7D2265A068B0D927"]
+			id: "2848F5DC62092F3B"
+			rewards: [
+				{
+					id: "2284AB8A43136DCE"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0652BEF88D5E3872"
+					item: { count: 1, id: "chemlib:copper_ii_sulfate" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -15.75d
+		}
+		{
+			dependencies: ["2848F5DC62092F3B"]
+			id: "09542665CA554899"
+			rewards: [
+				{
+					id: "1453252BD3E46529"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "38B329A3FBD124CD"
+					item: { count: 1, id: "chemlib:copper_nitrate" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -15.75d
+		}
+		{
+			dependencies: ["09542665CA554899"]
+			id: "572F09F3317B0001"
+			rewards: [
+				{
+					id: "571ABEB7CF008B96"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4E8C9EC77CC104AE"
+					item: { count: 1, id: "chemlib:actinium" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -15.75d
+		}
+		{
+			dependencies: ["572F09F3317B0001"]
+			id: "59EA009542E00E0B"
+			rewards: [
+				{
+					id: "43E9E3E24231D7FE"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "634360FBC675B485"
+					item: { count: 1, id: "chemlib:astatine" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -15.75d
+		}
+		{
+			dependencies: ["59EA009542E00E0B"]
+			id: "23D8C813FC2FC954"
+			rewards: [
+				{
+					id: "192858ED5EE23115"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1E4842FDF3D8BF81"
+					item: { count: 1, id: "chemlib:chitin" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -15.75d
+		}
+		{
+			dependencies: ["23D8C813FC2FC954"]
+			id: "5ED843611B14CC04"
+			rewards: [
+				{
+					id: "76C99A4C1B024D66"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3699179E789D2EC4"
+					item: { count: 1, id: "chemlib:keratin" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -15.75d
+		}
+		{
+			dependencies: ["5ED843611B14CC04"]
+			id: "0753FDA07EBB8C59"
+			rewards: [
+				{
+					id: "3CDC58853BBF3C0D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2E7728CC43B18E60"
+					item: { count: 1, id: "chemlib:platinum" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -15.75d
+		}
+		{
+			dependencies: ["0753FDA07EBB8C59"]
+			id: "6819719C7AB88529"
+			rewards: [
+				{
+					id: "3E341646F69C5811"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5551E72E34BF08B3"
+					item: { count: 1, id: "chemlib:protactinium" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -15.75d
+		}
+		{
+			dependencies: ["6819719C7AB88529"]
+			id: "01081A056CBE6A2D"
+			rewards: [
+				{
+					id: "6C646B1B337C11F4"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3775F438361282AD"
+					item: { count: 1, id: "chemlib:tin" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -15.75d
+		}
+		{
+			dependencies: ["01081A056CBE6A2D"]
+			id: "58F4D9E5E76CF6E6"
+			rewards: [
+				{
+					id: "5B9D64FA839BE355"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0C51DDA5AB412C17"
+					item: { count: 1, id: "chemlib:tin_oxide" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -14.25d
+		}
+		{
+			dependencies: ["58F4D9E5E76CF6E6"]
+			id: "6782825362AB8028"
+			rewards: [
+				{
+					id: "614F8139377CFB31"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "530773F02E1C47DD"
+					item: { count: 1, id: "chemlib:tin_sulfate" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -14.25d
+		}
+		{
+			dependencies: ["6782825362AB8028"]
+			id: "0115845490D5FB13"
+			rewards: [
+				{
+					id: "6816B15E75A9DCDD"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "17F6D0F9571DD9BB"
+					item: { count: 1, id: "chemlib:iron" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -14.25d
+		}
+		{
+			dependencies: ["0115845490D5FB13"]
+			id: "06E44241174F6418"
+			rewards: [
+				{
+					id: "7D2B176450EB4F27"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "06976075449E83C0"
+					item: { count: 1, id: "chemlib:iron_carbonate" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -14.25d
+		}
+		{
+			dependencies: ["06E44241174F6418"]
+			id: "1A1719160238DE3D"
+			rewards: [
+				{
+					id: "0F43C89B3E49ECF1"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2DEA286A782C44BD"
+					item: { count: 1, id: "chemlib:iron_disulfide" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -14.25d
+		}
+		{
+			dependencies: ["1A1719160238DE3D"]
+			id: "6621F4A3CF6DBA9E"
+			rewards: [
+				{
+					id: "22FED0B252128F6D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "559DDA607C7F44ED"
+					item: { count: 1, id: "chemlib:iron_ii_oxide" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -14.25d
+		}
+		{
+			dependencies: ["6621F4A3CF6DBA9E"]
+			id: "2BCD059627238FB5"
+			rewards: [
+				{
+					id: "66D6F38194B01F9B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "255D7802EE4A02A1"
+					item: { count: 1, id: "chemlib:iron_ii_sulfate" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -14.25d
+		}
+		{
+			dependencies: ["2BCD059627238FB5"]
+			id: "08F0F3C21C11D77E"
+			rewards: [
+				{
+					id: "3001545752D4C6CC"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1E97ED1E49EDAF5D"
+					item: { count: 1, id: "chemlib:iron_iii_nitrate" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -14.25d
+		}
+		{
+			dependencies: ["08F0F3C21C11D77E"]
+			id: "2B5645698FC3B760"
+			rewards: [
+				{
+					id: "2A21B363F668049F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "372AB1D43BB8C50A"
+					item: { count: 1, id: "chemlib:iron_oxide" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -14.25d
+		}
+		{
+			dependencies: ["2B5645698FC3B760"]
+			id: "699E5EA69F85DE83"
+			rewards: [
+				{
+					id: "3E4999CF642D6880"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7555C3B55FC9B65A"
+					item: { count: 1, id: "chemlib:lead" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -14.25d
+		}
+		{
+			dependencies: ["699E5EA69F85DE83"]
+			id: "006D93B2B6955339"
+			rewards: [
+				{
+					id: "636239FEBA02C28E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "329DE45EFC3A48DC"
+					item: { count: 1, id: "chemlib:lead_carbonate" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -14.25d
+		}
+		{
+			dependencies: ["006D93B2B6955339"]
+			id: "03C0A48F95FB12E1"
+			rewards: [
+				{
+					id: "4D2E1B635FE591CB"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "53616BC592E1F45B"
+					item: { count: 1, id: "chemlib:lead_iodide" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -14.25d
+		}
+		{
+			dependencies: ["03C0A48F95FB12E1"]
+			id: "1036DC8FF933088C"
+			rewards: [
+				{
+					id: "1DB7395DD81019B4"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "46C16D424AE2AA1F"
+					item: { count: 1, id: "chemlib:lead_nitrate" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -14.25d
+		}
+		{
+			dependencies: ["1036DC8FF933088C"]
+			id: "6B21937327B1D629"
+			rewards: [
+				{
+					id: "59129A7DECCD13F1"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "58745626055E9F1B"
+					item: { count: 1, id: "chemlib:lead_oxide" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -14.25d
+		}
+		{
+			dependencies: ["6B21937327B1D629"]
+			id: "2B9E9C0FE04F5B7C"
+			rewards: [
+				{
+					id: "3BE3E1EAAEC5029D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "656C61EA17076744"
+					item: { count: 1, id: "chemlib:lead_sulfate" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -14.25d
+		}
+		{
+			dependencies: ["2B9E9C0FE04F5B7C"]
+			id: "23A823E4BCA029D8"
+			rewards: [
+				{
+					id: "081CF78190D4142C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4F3B9CEE60DD756E"
+					item: { count: 1, id: "chemlib:lead_sulfide" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -12.75d
+		}
+		{
+			dependencies: ["23A823E4BCA029D8"]
+			id: "155AE263334B7557"
+			rewards: [
+				{
+					id: "3694D50882FB0DFF"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1ACDEBA6022745E2"
+					item: { count: 1, id: "chemlib:silver" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -12.75d
+		}
+		{
+			dependencies: ["155AE263334B7557"]
+			id: "65E812ED562D8678"
+			rewards: [
+				{
+					id: "49A41F856E802844"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "00F373DF3A55A539"
+					item: { count: 1, id: "chemlib:gold" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -12.75d
+		}
+		{
+			dependencies: ["65E812ED562D8678"]
+			id: "0D075E2CA1C3D0C4"
+			rewards: [
+				{
+					id: "7087C9ED2DA997E2"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "24B60AE18F6A1CCC"
+					item: { count: 1, id: "chemlib:aluminum" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -12.75d
+		}
+		{
+			dependencies: ["0D075E2CA1C3D0C4"]
+			id: "6BC17593CCED7CFB"
+			rewards: [
+				{
+					id: "551C8E91EA1251CC"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7B45BBDDAF9E142A"
+					item: { count: 1, id: "chemlib:aluminum_hydroxide" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -12.75d
+		}
+		{
+			dependencies: ["6BC17593CCED7CFB"]
+			id: "1DD631352D065171"
+			rewards: [
+				{
+					id: "773DA6677B7C1DA0"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3CACB77D46613F61"
+					item: { count: 1, id: "chemlib:aluminum_nitrate" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -12.75d
+		}
+		{
+			dependencies: ["1DD631352D065171"]
+			id: "2EBB3993E4C36058"
+			rewards: [
+				{
+					id: "395FEAA1C02BFA2D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "70D8B8E1F48517EC"
+					item: { count: 1, id: "chemlib:aluminum_oxide" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -12.75d
+		}
+		{
+			dependencies: ["2EBB3993E4C36058"]
+			id: "173F6A19A050A59D"
+			rewards: [
+				{
+					id: "39C0E07218063D13"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "238813ACC41B64E3"
+					item: { count: 1, id: "chemlib:osmium" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -12.75d
+		}
+		{
+			dependencies: ["173F6A19A050A59D"]
+			id: "4228F87F7FF13104"
+			rewards: [
+				{
+					id: "7421B31FA34018BF"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "48096DFAA726ED17"
+					item: { count: 1, id: "chemlib:acetic_acid" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -12.75d
+		}
+		{
+			dependencies: ["4228F87F7FF13104"]
+			id: "6E58BD58CA306FA2"
+			rewards: [
+				{
+					id: "1D7BF26D957A31B2"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7D8478DA99094CE4"
+					item: { count: 1, id: "chemlib:acetylene" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -12.75d
+		}
+		{
+			dependencies: ["6E58BD58CA306FA2"]
+			id: "54D92ED26BEAEB2F"
+			rewards: [
+				{
+					id: "3666F3248A34C179"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6EFF9E8F547AD865"
+					item: { count: 1, id: "chemlib:acetylsalicylic_acid" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -12.75d
+		}
+		{
+			dependencies: ["54D92ED26BEAEB2F"]
+			id: "57C68E2A77FB485E"
+			rewards: [
+				{
+					id: "319DDE4A3095B66C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "683970DCA1BDF51F"
+					item: { count: 1, id: "chemlib:americium" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -12.75d
+		}
+		{
+			dependencies: ["57C68E2A77FB485E"]
+			id: "047DA71D8D05FC23"
+			rewards: [
+				{
+					id: "0DC83A4DE9D25791"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2D1CC48F31FB16BA"
+					item: { count: 1, id: "chemlib:amide" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -12.75d
+		}
+		{
+			dependencies: ["047DA71D8D05FC23"]
+			id: "137E989227B1BBBD"
+			rewards: [
+				{
+					id: "3F9647BB555F606F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "52095072FCC4666F"
+					item: { count: 1, id: "chemlib:ammonia" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -12.75d
+		}
+		{
+			dependencies: ["137E989227B1BBBD"]
+			id: "0BB3C89970A6D7C3"
+			rewards: [
+				{
+					id: "01337A6EFD495DCB"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "5812C47C007617F6"
+					item: { count: 1, id: "chemlib:ammonium" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -12.75d
+		}
+		{
+			dependencies: ["0BB3C89970A6D7C3"]
+			id: "4483ACA24C8F8AC2"
+			rewards: [
+				{
+					id: "02B1D155961ACEC3"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1EFCED196A3EEA6C"
+					item: { count: 1, id: "chemlib:ammonium_chloride" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -11.25d
+		}
+		{
+			dependencies: ["4483ACA24C8F8AC2"]
+			id: "0B9F2CBEA92F06B0"
+			rewards: [
+				{
+					id: "0A53DD004FE1CACD"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6BCAB3351C8B2118"
+					item: { count: 1, id: "chemlib:antimony" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -11.25d
+		}
+		{
+			dependencies: ["0B9F2CBEA92F06B0"]
+			id: "795AA5D04C76A55A"
+			rewards: [
+				{
+					id: "4169CC8D24FEA6CE"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "044D926B0245DDAE"
+					item: { count: 1, id: "chemlib:antimony_trioxide" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -11.25d
+		}
+		{
+			dependencies: ["795AA5D04C76A55A"]
+			id: "432CB1DFE5B3746F"
+			rewards: [
+				{
+					id: "589E573C3E192F11"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "334CF89B8D325F4C"
+					item: { count: 1, id: "chemlib:antimony_trisulfide" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -11.25d
+		}
+		{
+			dependencies: ["432CB1DFE5B3746F"]
+			id: "2883C4222DF19451"
+			rewards: [
+				{
+					id: "6EFA329F2CA25FB8"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2304125108B07FF5"
+					item: { count: 1, id: "chemlib:argon" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -11.25d
+		}
+		{
+			dependencies: ["2883C4222DF19451"]
+			id: "6444215DD1A3FA4D"
+			rewards: [
+				{
+					id: "24C3C5FD3647602F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "04230EA524A54A59"
+					item: { count: 1, id: "chemlib:arsenic" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -11.25d
+		}
+		{
+			dependencies: ["6444215DD1A3FA4D"]
+			id: "525AADDA3FFFFDC7"
+			rewards: [
+				{
+					id: "37983AAD323B701A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "48CBCBB85A39B701"
+					item: { count: 1, id: "chemlib:arsenic_sulfide" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -11.25d
+		}
+		{
+			dependencies: ["525AADDA3FFFFDC7"]
+			id: "65CAC44478AE24EB"
+			rewards: [
+				{
+					id: "59F18385A2C72088"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3A97CC3710568334"
+					item: { count: 1, id: "chemlib:barium" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -11.25d
+		}
+		{
+			dependencies: ["65CAC44478AE24EB"]
+			id: "27DF149228DAE638"
+			rewards: [
+				{
+					id: "65FB0F8C46EA2C1F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "16E951BA9E3DF8E9"
+					item: { count: 1, id: "chemlib:barium_carbonate" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -11.25d
+		}
+		{
+			dependencies: ["27DF149228DAE638"]
+			id: "4EA9F5922BE401B5"
+			rewards: [
+				{
+					id: "0797953D9E1ECF79"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3368579E6E30F340"
+					item: { count: 1, id: "chemlib:barium_chloride" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -11.25d
+		}
+		{
+			dependencies: ["4EA9F5922BE401B5"]
+			id: "0155DB1910244875"
+			rewards: [
+				{
+					id: "41526AB2E75CBFF1"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "37E68B77C780EEFD"
+					item: { count: 1, id: "chemlib:barium_hydroxide" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -11.25d
+		}
+		{
+			dependencies: ["0155DB1910244875"]
+			id: "12E0B7D88D3B6899"
+			rewards: [
+				{
+					id: "2E35ED80743FC051"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "38580D499E26821E"
+					item: { count: 1, id: "chemlib:barium_nitrate" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -11.25d
+		}
+		{
+			dependencies: ["12E0B7D88D3B6899"]
+			id: "5759326CF29C7881"
+			rewards: [
+				{
+					id: "5ED3B637E7E1AC47"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "527E394E6D6C6B7F"
+					item: { count: 1, id: "chemlib:barium_oxide" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -11.25d
+		}
+		{
+			dependencies: ["5759326CF29C7881"]
+			id: "14923B637A43404C"
+			rewards: [
+				{
+					id: "4799F62A681DDE80"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "10AC492059072B2B"
+					item: { count: 1, id: "chemlib:barium_sulfate" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -11.25d
+		}
+		{
+			dependencies: ["14923B637A43404C"]
+			id: "6B11E65081E4A78E"
+			rewards: [
+				{
+					id: "79610EA8D642B342"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "5DDEE8DA634788BA"
+					item: { count: 1, id: "chemlib:barium_sulfide" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -11.25d
+		}
+		{
+			dependencies: ["6B11E65081E4A78E"]
+			id: "1AC57A6F8F3952E2"
+			rewards: [
+				{
+					id: "0F1BC5A09E85AFE8"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "76F88008B90BB0BC"
+					item: { count: 1, id: "chemlib:berkelium" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -9.75d
+		}
+		{
+			dependencies: ["1AC57A6F8F3952E2"]
+			id: "041884EA406ADCD5"
+			rewards: [
+				{
+					id: "29F0450A5177605F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6178D777FE5AE435"
+					item: { count: 1, id: "chemlib:beryl" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -9.75d
+		}
+		{
+			dependencies: ["041884EA406ADCD5"]
+			id: "4C9A654816205A57"
+			rewards: [
+				{
+					id: "2AA67545DAC5D473"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "789D0F50D99FB49F"
+					item: { count: 1, id: "chemlib:beryllium" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -9.75d
+		}
+		{
+			dependencies: ["4C9A654816205A57"]
+			id: "4274790BA7AA381D"
+			rewards: [
+				{
+					id: "3C14386A8F24F610"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3EAD997838B6FC03"
+					item: { count: 1, id: "chemlib:beryllium_carbonate" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -9.75d
+		}
+		{
+			dependencies: ["4274790BA7AA381D"]
+			id: "180F6E302370B2E7"
+			rewards: [
+				{
+					id: "007E44192BFDD87A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "243CCC195224CE95"
+					item: { count: 1, id: "chemlib:beryllium_chloride" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -9.75d
+		}
+		{
+			dependencies: ["180F6E302370B2E7"]
+			id: "3C280404EEEE35F2"
+			rewards: [
+				{
+					id: "2824684820DFE0D3"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1DF7AB75366EBBC5"
+					item: { count: 1, id: "chemlib:beryllium_hydroxide" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -9.75d
+		}
+		{
+			dependencies: ["3C280404EEEE35F2"]
+			id: "734D893568727DB5"
+			rewards: [
+				{
+					id: "726F46C1098B1DAD"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7DF620D288B58A40"
+					item: { count: 1, id: "chemlib:beryllium_nitrate" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -9.75d
+		}
+		{
+			dependencies: ["734D893568727DB5"]
+			id: "6048FB49D4A3889F"
+			rewards: [
+				{
+					id: "169BEF485A097EF5"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "409D59F5BCD208FC"
+					item: { count: 1, id: "chemlib:beryllium_oxide" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -9.75d
+		}
+		{
+			dependencies: ["6048FB49D4A3889F"]
+			id: "41A723C947D5DDE3"
+			rewards: [
+				{
+					id: "4350CE575B60376F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4471CA44188DA398"
+					item: { count: 1, id: "chemlib:beryllium_sulfate" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -9.75d
+		}
+		{
+			dependencies: ["41A723C947D5DDE3"]
+			id: "6D74D518FEB0B762"
+			rewards: [
+				{
+					id: "1DF29F9A67ABB3D3"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "685E7B0D2F113805"
+					item: { count: 1, id: "chemlib:beta_carotene" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -9.75d
+		}
+		{
+			dependencies: ["6D74D518FEB0B762"]
+			id: "1E81671FDED25219"
+			rewards: [
+				{
+					id: "6E2F486864A6AAAF"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "08FD35515D8C134E"
+					item: { count: 1, id: "chemlib:bismuth" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -9.75d
+		}
+		{
+			dependencies: ["1E81671FDED25219"]
+			id: "03445B0E8562C537"
+			rewards: [
+				{
+					id: "0864E6484D2FE0C6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "529B23D23DF203F1"
+					item: { count: 1, id: "chemlib:bohrium" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -9.75d
+		}
+		{
+			dependencies: ["03445B0E8562C537"]
+			id: "76FE1135C61AE32D"
+			rewards: [
+				{
+					id: "1233B851DE680114"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4926B3C371073557"
+					item: { count: 1, id: "chemlib:boron" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -9.75d
+		}
+		{
+			dependencies: ["76FE1135C61AE32D"]
+			id: "1A17390C56632E66"
+			rewards: [
+				{
+					id: "5B5BFD79D53FE980"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "47187F46C951B422"
+					item: { count: 1, id: "chemlib:bromine" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -9.75d
+		}
+		{
+			dependencies: ["1A17390C56632E66"]
+			id: "1AE9851AABED5F01"
+			rewards: [
+				{
+					id: "04271BC82481CF0C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "675F16B67F398F5A"
+					item: { count: 1, id: "chemlib:butane" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -9.75d
+		}
+		{
+			dependencies: ["1AE9851AABED5F01"]
+			id: "2A9F93271363421D"
+			rewards: [
+				{
+					id: "5086D2FE4A10CF3F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4747B8BBE8485DAB"
+					item: { count: 1, id: "chemlib:cadmium" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -8.25d
+		}
+		{
+			dependencies: ["2A9F93271363421D"]
+			id: "559FC68781079941"
+			rewards: [
+				{
+					id: "53B06C8FCC9D0ED6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2B5641A85DB5F1A1"
+					item: { count: 1, id: "chemlib:cadmium_carbonate" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -8.25d
+		}
+		{
+			dependencies: ["559FC68781079941"]
+			id: "14E004CF0ADC80C2"
+			rewards: [
+				{
+					id: "225A8412C7216F1E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1F3574A1D4C0A800"
+					item: { count: 1, id: "chemlib:cadmium_hydroxide" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -8.25d
+		}
+		{
+			dependencies: ["14E004CF0ADC80C2"]
+			id: "041F9A9FE3E1A9FE"
+			rewards: [
+				{
+					id: "217324DCD0635853"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "59E8B1ED080285CA"
+					item: { count: 1, id: "chemlib:cadmium_nitrate" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -8.25d
+		}
+		{
+			dependencies: ["041F9A9FE3E1A9FE"]
+			id: "29520D7392CB6C97"
+			rewards: [
+				{
+					id: "2660466DBA7E5685"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0F2C155E8A43B302"
+					item: { count: 1, id: "chemlib:cadmium_sulfate" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -8.25d
+		}
+		{
+			dependencies: ["29520D7392CB6C97"]
+			id: "5C2D2CAE25722240"
+			rewards: [
+				{
+					id: "16342552AB98909A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "621F3B3069ED715B"
+					item: { count: 1, id: "chemlib:cadmium_sulfide" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -8.25d
+		}
+		{
+			dependencies: ["5C2D2CAE25722240"]
+			id: "6CB363CADB06BA80"
+			rewards: [
+				{
+					id: "639A7891A2239C0B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6E760BC380468675"
+					item: { count: 1, id: "chemlib:caffeine" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -8.25d
+		}
+		{
+			dependencies: ["6CB363CADB06BA80"]
+			id: "24D1483B6361925F"
+			rewards: [
+				{
+					id: "74B1894B49EE78C4"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1690FC932E185937"
+					item: { count: 1, id: "chemlib:calcium" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -8.25d
+		}
+		{
+			dependencies: ["24D1483B6361925F"]
+			id: "4F1EE0F3B3A1F6A0"
+			rewards: [
+				{
+					id: "7E7308348C2E21D4"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7E4064CA97B40F83"
+					item: { count: 1, id: "chemlib:calcium_carbonate" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -8.25d
+		}
+		{
+			dependencies: ["4F1EE0F3B3A1F6A0"]
+			id: "3B6A5A330B275F04"
+			rewards: [
+				{
+					id: "1780EDCF2262E649"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "61C3128AD0292BDE"
+					item: { count: 1, id: "chemlib:calcium_chloride" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -8.25d
+		}
+		{
+			dependencies: ["3B6A5A330B275F04"]
+			id: "3EF729CC6541C108"
+			rewards: [
+				{
+					id: "6489418FD3DF0019"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0ED40AFCA9D3EC27"
+					item: { count: 1, id: "chemlib:calcium_hydroxide" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -8.25d
+		}
+		{
+			dependencies: ["3EF729CC6541C108"]
+			id: "3D512EC13983C4FA"
+			rewards: [
+				{
+					id: "6BA4A6129CCCCA4F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "209A02295AF6EA08"
+					item: { count: 1, id: "chemlib:calcium_nitrate" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -8.25d
+		}
+		{
+			dependencies: ["3D512EC13983C4FA"]
+			id: "72E95BC38FCB090D"
+			rewards: [
+				{
+					id: "135AC03BD73450FC"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2791DBF6165CA067"
+					item: { count: 1, id: "chemlib:calcium_oxide" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -8.25d
+		}
+		{
+			dependencies: ["72E95BC38FCB090D"]
+			id: "093D9B76925491CA"
+			rewards: [
+				{
+					id: "66F3047332069ECD"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1B21E83A173F27B8"
+					item: { count: 1, id: "chemlib:calcium_sulfate" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -8.25d
+		}
+		{
+			dependencies: ["093D9B76925491CA"]
+			id: "29A2B926C605116D"
+			rewards: [
+				{
+					id: "3F273BEA5A638899"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "rsquare"
+			size: 1.15d
+			tasks: [
+				{
+					id: "5DB39D3A8BC989EE"
+					item: { count: 1, id: "chemlib:calcium_sulfide" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -8.25d
+		}
+		{
+			dependencies: ["034BF21D8B1E16D0"]
+			icon: { id: "chemlib:copper_carbonate_dust" }
+			id: "1D4F17CB97E1337F"
+			min_width: 250
+			rewards: [
+				{
+					id: "762A106FF14A0617"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "pentagon"
+			size: 1.35d
+			tasks: [
+				{
+					id: "79D7FD96090141F5"
+					type: "checkmark"
+				}
+			]
+			x: 2.5d
+			y: -1.25d
+		}
+		{
+			dependencies: ["1D4F17CB97E1337F"]
+			id: "3CDA71255C9AA034"
+			rewards: [
+				{
+					id: "273C039FC0334FF0"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "62B8332169E43970"
+					item: { count: 1, id: "chemlib:copper_carbonate_dust" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -5.75d
+		}
+		{
+			dependencies: ["3CDA71255C9AA034"]
+			id: "78328CA18F43232F"
+			rewards: [
+				{
+					id: "1A8459AA796DC39B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "58045DC94AE16BDD"
+					item: { count: 1, id: "chemlib:copper_dust" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -5.75d
+		}
+		{
+			dependencies: ["78328CA18F43232F"]
+			id: "3E0A99BCEAB3F22B"
+			rewards: [
+				{
+					id: "4886069EBC4A1F56"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "36EA197F67C60E68"
+					item: { count: 1, id: "chemlib:copper_i_oxide_dust" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -5.75d
+		}
+		{
+			dependencies: ["3E0A99BCEAB3F22B"]
+			id: "797AF3CF3B70EFCC"
+			rewards: [
+				{
+					id: "531879809F9C78D5"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "51211666FD8723D5"
+					item: { count: 1, id: "chemlib:copper_i_sulfide_dust" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -5.75d
+		}
+		{
+			dependencies: ["797AF3CF3B70EFCC"]
+			id: "6E2E9FB95BAC1061"
+			rewards: [
+				{
+					id: "3BD15216D31424AA"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7B4500599579387F"
+					item: { count: 1, id: "chemlib:copper_ii_hydroxide_dust" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -5.75d
+		}
+		{
+			dependencies: ["6E2E9FB95BAC1061"]
+			id: "00ED7D8CD7646AAE"
+			rewards: [
+				{
+					id: "147E72DEB90BE37D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7C0BB146CC2710FF"
+					item: { count: 1, id: "chemlib:copper_ii_sulfate_dust" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -5.75d
+		}
+		{
+			dependencies: ["00ED7D8CD7646AAE"]
+			id: "7333B11AE5B9CBF8"
+			rewards: [
+				{
+					id: "51B3DB3A2DAA28F5"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "61E1C6479F1E366C"
+					item: { count: 1, id: "chemlib:copper_nitrate_dust" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -5.75d
+		}
+		{
+			dependencies: ["7333B11AE5B9CBF8"]
+			id: "5272140643CA7F98"
+			rewards: [
+				{
+					id: "5C377E330509134A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2CA0C8123425B752"
+					item: { count: 1, id: "chemlib:actinium_dust" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -5.75d
+		}
+		{
+			dependencies: ["5272140643CA7F98"]
+			id: "16C73C40E3117A14"
+			rewards: [
+				{
+					id: "6FCCCF64F569F0FE"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5E09A9F08D8C4DBF"
+					item: { count: 1, id: "chemlib:chitin_dust" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -5.75d
+		}
+		{
+			dependencies: ["16C73C40E3117A14"]
+			id: "301CAA7B1DCF1A6F"
+			rewards: [
+				{
+					id: "40363C452CA7F1F0"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3F18AE8E5A39A94D"
+					item: { count: 1, id: "chemlib:keratin_dust" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -5.75d
+		}
+		{
+			dependencies: ["301CAA7B1DCF1A6F"]
+			id: "08C1F5705470F9A6"
+			rewards: [
+				{
+					id: "53AEC76C248CCB24"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0DF4D25894F15619"
+					item: { count: 1, id: "chemlib:platinum_dust" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -5.75d
+		}
+		{
+			dependencies: ["08C1F5705470F9A6"]
+			id: "4E0D97F3E3C168E9"
+			rewards: [
+				{
+					id: "69F7C7FE1C9090D2"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "754512B37650074C"
+					item: { count: 1, id: "chemlib:protactinium_dust" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -5.75d
+		}
+		{
+			dependencies: ["4E0D97F3E3C168E9"]
+			id: "0532628D1B43DF13"
+			rewards: [
+				{
+					id: "4BBFF5F84E465DE4"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "727F64297EE22284"
+					item: { count: 1, id: "chemlib:tin_dust" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -5.75d
+		}
+		{
+			dependencies: ["0532628D1B43DF13"]
+			id: "60337924799BBAC4"
+			rewards: [
+				{
+					id: "5D7128C203ED3A21"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0C22944F861D67ED"
+					item: { count: 1, id: "chemlib:tin_oxide_dust" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -5.75d
+		}
+		{
+			dependencies: ["60337924799BBAC4"]
+			id: "22C40FD5A1D0EBB6"
+			rewards: [
+				{
+					id: "0362539352CEDEFC"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "245914C427731416"
+					item: { count: 1, id: "chemlib:tin_sulfate_dust" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -5.75d
+		}
+		{
+			dependencies: ["22C40FD5A1D0EBB6"]
+			id: "13E82E1D053F3BF1"
+			rewards: [
+				{
+					id: "38836DD6CB0761E9"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0ED5836E255CED74"
+					item: { count: 1, id: "chemlib:iron_carbonate_dust" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -4.25d
+		}
+		{
+			dependencies: ["13E82E1D053F3BF1"]
+			id: "5D296A2329C5B116"
+			rewards: [
+				{
+					id: "52AA079355CF7DF1"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4D1091E6BDC58DDE"
+					item: { count: 1, id: "chemlib:iron_disulfide_dust" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -4.25d
+		}
+		{
+			dependencies: ["5D296A2329C5B116"]
+			id: "0CB544D2A0B64FC3"
+			rewards: [
+				{
+					id: "48C2299E54D16047"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5C04172F17304FB2"
+					item: { count: 1, id: "chemlib:iron_dust" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -4.25d
+		}
+		{
+			dependencies: ["0CB544D2A0B64FC3"]
+			id: "3B09689A26B5AD36"
+			rewards: [
+				{
+					id: "6A050DC4288A640C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3C38DF4EAFD83484"
+					item: { count: 1, id: "chemlib:iron_ii_oxide_dust" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -4.25d
+		}
+		{
+			dependencies: ["3B09689A26B5AD36"]
+			id: "4558474E1A0EB731"
+			rewards: [
+				{
+					id: "458F074C2BF271AA"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3FF94A12653DC3C7"
+					item: { count: 1, id: "chemlib:iron_ii_sulfate_dust" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -4.25d
+		}
+		{
+			dependencies: ["4558474E1A0EB731"]
+			id: "0BE8752869BD377C"
+			rewards: [
+				{
+					id: "49E965845DFAA961"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "654922A51D269232"
+					item: { count: 1, id: "chemlib:iron_iii_nitrate_dust" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -4.25d
+		}
+		{
+			dependencies: ["0BE8752869BD377C"]
+			id: "531A19B963329275"
+			rewards: [
+				{
+					id: "69C1DEFF744BE5C5"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "14FA8834AD8A1BFF"
+					item: { count: 1, id: "chemlib:iron_oxide_dust" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -4.25d
+		}
+		{
+			dependencies: ["531A19B963329275"]
+			id: "63B3CC1F8BA4C8CA"
+			rewards: [
+				{
+					id: "2917A8BB9A7A6E82"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3124C4CD52B9532C"
+					item: { count: 1, id: "chemlib:lead_carbonate_dust" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -4.25d
+		}
+		{
+			dependencies: ["63B3CC1F8BA4C8CA"]
+			id: "3F052631B4BA77E8"
+			rewards: [
+				{
+					id: "5BB94FAD392A6C42"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5C293907F452F09C"
+					item: { count: 1, id: "chemlib:lead_dust" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -4.25d
+		}
+		{
+			dependencies: ["3F052631B4BA77E8"]
+			id: "0E38887E91248012"
+			rewards: [
+				{
+					id: "162D69E4195CD7E0"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "66B7C66AFC2A9E63"
+					item: { count: 1, id: "chemlib:lead_nitrate_dust" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -4.25d
+		}
+		{
+			dependencies: ["0E38887E91248012"]
+			id: "2731DAEC399181F5"
+			rewards: [
+				{
+					id: "0DF81FAF83F9FE74"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2CB5A823E39C34A9"
+					item: { count: 1, id: "chemlib:lead_oxide_dust" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -4.25d
+		}
+		{
+			dependencies: ["2731DAEC399181F5"]
+			id: "6676ABB262D5B5AE"
+			rewards: [
+				{
+					id: "1CB51D89D258B94E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "411C50D1174F55DD"
+					item: { count: 1, id: "chemlib:lead_sulfate_dust" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -4.25d
+		}
+		{
+			dependencies: ["6676ABB262D5B5AE"]
+			id: "0747EBBCE93BA336"
+			rewards: [
+				{
+					id: "233DB5699EAD8EEC"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2FEAE4DC4957EC66"
+					item: { count: 1, id: "chemlib:lead_sulfide_dust" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -4.25d
+		}
+		{
+			dependencies: ["0747EBBCE93BA336"]
+			id: "777FD14B0B84B819"
+			rewards: [
+				{
+					id: "4DA6AD0B5B9CE8FA"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "073E2A22FA5B03F6"
+					item: { count: 1, id: "chemlib:actinium_ingot" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -4.25d
+		}
+		{
+			dependencies: ["777FD14B0B84B819"]
+			id: "07AA63272B20E067"
+			rewards: [
+				{
+					id: "250D6B80DAD12183"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3186273D07DD59F6"
+					item: { count: 1, id: "chemlib:platinum_ingot" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -4.25d
+		}
+		{
+			dependencies: ["07AA63272B20E067"]
+			id: "477014C312E33162"
+			rewards: [
+				{
+					id: "3CA263C19B991030"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "763DC3C8FEBCB13D"
+					item: { count: 1, id: "chemlib:protactinium_ingot" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -2.75d
+		}
+		{
+			dependencies: ["477014C312E33162"]
+			id: "3886B0408C267B0D"
+			rewards: [
+				{
+					id: "70FB6B0AA388DCB3"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5DCEE4968CC8D635"
+					item: { count: 1, id: "chemlib:tin_ingot" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -2.75d
+		}
+		{
+			dependencies: ["3886B0408C267B0D"]
+			id: "0AD2DAF2ED7EFCDF"
+			rewards: [
+				{
+					id: "306C4ECFF4A4AAC3"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "025485A8EC6F5148"
+					item: { count: 1, id: "chemlib:silver_dust" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -2.75d
+		}
+		{
+			dependencies: ["0AD2DAF2ED7EFCDF"]
+			id: "44FAC5471BAB560E"
+			rewards: [
+				{
+					id: "32EDFF6B1781A2C6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "02043708F1F7039A"
+					item: { count: 1, id: "chemlib:gold_dust" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -2.75d
+		}
+		{
+			dependencies: ["44FAC5471BAB560E"]
+			id: "6DE0A1E6945F8232"
+			rewards: [
+				{
+					id: "1A3DFAC8C54AF211"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1C4D12B19DC8EEB2"
+					item: { count: 1, id: "chemlib:aluminum_dust" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -2.75d
+		}
+		{
+			dependencies: ["6DE0A1E6945F8232"]
+			id: "7059401A31147364"
+			rewards: [
+				{
+					id: "2984A6EAFD63E22B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6F979322B78CB578"
+					item: { count: 1, id: "chemlib:aluminum_hydroxide_dust" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -2.75d
+		}
+		{
+			dependencies: ["7059401A31147364"]
+			id: "0C3373B5DC8650BE"
+			rewards: [
+				{
+					id: "3312BB478B87E132"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3FED5BDD9031DFA4"
+					item: { count: 1, id: "chemlib:aluminum_nitrate_dust" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -2.75d
+		}
+		{
+			dependencies: ["0C3373B5DC8650BE"]
+			id: "4CC4C94137111A4E"
+			rewards: [
+				{
+					id: "1011B8E06079BE13"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "465D04BD131204C4"
+					item: { count: 1, id: "chemlib:aluminum_oxide_dust" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -2.75d
+		}
+		{
+			dependencies: ["4CC4C94137111A4E"]
+			id: "1DD1EE4375869E0D"
+			rewards: [
+				{
+					id: "61B46919885ECBC9"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "181E8111B0E559EE"
+					item: { count: 1, id: "chemlib:osmium_dust" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -2.75d
+		}
+		{
+			dependencies: ["3F052631B4BA77E8"]
+			id: "2F15386A3A1DFF50"
+			rewards: [
+				{
+					id: "6A47B97BF54241CA"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "31BB0EB4BD242C19"
+					item: { count: 1, id: "chemlib:lead_ingot" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -2.75d
+		}
+		{
+			dependencies: ["0AD2DAF2ED7EFCDF"]
+			id: "2E2371B5579F021D"
+			rewards: [
+				{
+					id: "1272D935A1253B23"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "05B020182F70A93D"
+					item: { count: 1, id: "chemlib:silver_ingot" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -2.75d
+		}
+		{
+			dependencies: ["6DE0A1E6945F8232"]
+			id: "3B77F9955092CD25"
+			rewards: [
+				{
+					id: "26AE1C037EA18794"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "30D815BDDBD92497"
+					item: { count: 1, id: "chemlib:aluminum_ingot" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -2.75d
+		}
+		{
+			dependencies: ["3B77F9955092CD25"]
+			id: "6920C2D39DF1EF9C"
+			rewards: [
+				{
+					id: "52C82F67AE6E2810"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "66351B05B9B26B9B"
+					item: { count: 1, id: "chemlib:acetylsalicylic_acid_dust" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -2.75d
+		}
+		{
+			dependencies: ["6920C2D39DF1EF9C"]
+			id: "774F58859EC41C9F"
+			rewards: [
+				{
+					id: "05E7B75DF75DD651"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "63980B9DEFCD43FE"
+					item: { count: 1, id: "chemlib:amide_dust" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -2.75d
+		}
+		{
+			dependencies: ["774F58859EC41C9F"]
+			id: "7737AC44021F4D36"
+			rewards: [
+				{
+					id: "3BACC3AA87B746BB"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "34ACB27DBA56FBFE"
+					item: { count: 1, id: "chemlib:ammonium_chloride_dust" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -2.75d
+		}
+		{
+			dependencies: ["7737AC44021F4D36"]
+			id: "3F09BF8B2875991C"
+			rewards: [
+				{
+					id: "64CA2F4859C838CE"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "350BD196C6BB8B9D"
+					item: { count: 1, id: "chemlib:antimony_trioxide_dust" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -1.25d
+		}
+		{
+			dependencies: ["3F09BF8B2875991C"]
+			id: "43F8B98C2226292E"
+			rewards: [
+				{
+					id: "35D45F3629EBDDDA"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "71993D6BF6B0CAD8"
+					item: { count: 1, id: "chemlib:antimony_trisulfide_dust" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -1.25d
+		}
+		{
+			dependencies: ["43F8B98C2226292E"]
+			id: "122258D4A50B51E8"
+			rewards: [
+				{
+					id: "43BFD4EC6E6018AD"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "10024ADF8F62C3B6"
+					item: { count: 1, id: "chemlib:barium_carbonate_dust" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -1.25d
+		}
+		{
+			dependencies: ["122258D4A50B51E8"]
+			id: "32C8D67C663FA916"
+			rewards: [
+				{
+					id: "5FD4955B1010B210"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "12C007CF42C82A86"
+					item: { count: 1, id: "chemlib:barium_chloride_dust" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -1.25d
+		}
+		{
+			dependencies: ["32C8D67C663FA916"]
+			id: "2D08F28107A2C09B"
+			rewards: [
+				{
+					id: "701B3C242A3C02CE"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5D97697BCBE0CF4D"
+					item: { count: 1, id: "chemlib:barium_dust" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -1.25d
+		}
+		{
+			dependencies: ["2D08F28107A2C09B"]
+			id: "7D916251F3F19ACB"
+			rewards: [
+				{
+					id: "7C6F9701393D0D87"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6C643F82E9169613"
+					item: { count: 1, id: "chemlib:barium_hydroxide_dust" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -1.25d
+		}
+		{
+			dependencies: ["7D916251F3F19ACB"]
+			id: "797FC918F1589CC6"
+			rewards: [
+				{
+					id: "034107243500F99F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1405F8E282062C83"
+					item: { count: 1, id: "chemlib:barium_nitrate_dust" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -1.25d
+		}
+		{
+			dependencies: ["797FC918F1589CC6"]
+			id: "7B2F0B0E43E3CA56"
+			rewards: [
+				{
+					id: "6A274E2A62A46869"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "037650B073C69877"
+					item: { count: 1, id: "chemlib:barium_oxide_dust" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -1.25d
+		}
+		{
+			dependencies: ["7B2F0B0E43E3CA56"]
+			id: "043A4401A5FA1743"
+			rewards: [
+				{
+					id: "3D3A00E68BD58537"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5202EC0721B2D998"
+					item: { count: 1, id: "chemlib:barium_sulfide_dust" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -1.25d
+		}
+		{
+			dependencies: ["043A4401A5FA1743"]
+			id: "15E3DD80BE7B3256"
+			rewards: [
+				{
+					id: "5A7F3228EF2A850C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "230CCB1E21CB5BE9"
+					item: { count: 1, id: "chemlib:beryl_dust" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -1.25d
+		}
+		{
+			dependencies: ["15E3DD80BE7B3256"]
+			id: "60C7BA695AA304F9"
+			rewards: [
+				{
+					id: "1F7E97BC7F6B87D3"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7C5E7235CD506869"
+					item: { count: 1, id: "chemlib:beryllium_carbonate_dust" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -1.25d
+		}
+		{
+			dependencies: ["60C7BA695AA304F9"]
+			id: "42E858C6B44618B6"
+			rewards: [
+				{
+					id: "27A66C8FB90F9F09"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "05CD97D6096096CA"
+					item: { count: 1, id: "chemlib:beryllium_chloride_dust" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -1.25d
+		}
+		{
+			dependencies: ["42E858C6B44618B6"]
+			id: "57EE7629BEF56BEA"
+			rewards: [
+				{
+					id: "49B5CE2BE95955EE"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "046C8576D270E49E"
+					item: { count: 1, id: "chemlib:beryllium_dust" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -1.25d
+		}
+		{
+			dependencies: ["57EE7629BEF56BEA"]
+			id: "4F47A93C3742AB74"
+			rewards: [
+				{
+					id: "35FC67B9E2FFCED9"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1F13EB65FE7BB410"
+					item: { count: 1, id: "chemlib:beryllium_hydroxide_dust" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -1.25d
+		}
+		{
+			dependencies: ["4F47A93C3742AB74"]
+			id: "1E97C50D74D9E689"
+			rewards: [
+				{
+					id: "2ED87C167714E006"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3CF851378D72A98C"
+					item: { count: 1, id: "chemlib:beryllium_nitrate_dust" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -1.25d
+		}
+		{
+			dependencies: ["1E97C50D74D9E689"]
+			id: "0A5A95D7804D630B"
+			rewards: [
+				{
+					id: "6741E5307973AE12"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4B9B5A7B975C4C8C"
+					item: { count: 1, id: "chemlib:beryllium_oxide_dust" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.25d
+		}
+		{
+			dependencies: ["0A5A95D7804D630B"]
+			id: "33CA2458AC4E8995"
+			rewards: [
+				{
+					id: "34D31B028551F5B4"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "79CD89C4C58ACB30"
+					item: { count: 1, id: "chemlib:beryllium_sulfate_dust" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.25d
+		}
+		{
+			dependencies: ["33CA2458AC4E8995"]
+			id: "686D93A0D6FBA0DD"
+			rewards: [
+				{
+					id: "257EC658B0E8F68F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "73EDDB8688AD1B54"
+					item: { count: 1, id: "chemlib:beta_carotene_dust" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 0.25d
+		}
+		{
+			dependencies: ["686D93A0D6FBA0DD"]
+			id: "760E29A2602A147D"
+			rewards: [
+				{
+					id: "04E1EAB4BD729DC0"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "56F633A68D42E7DE"
+					item: { count: 1, id: "chemlib:bismuth_dust" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 0.25d
+		}
+		{
+			dependencies: ["760E29A2602A147D"]
+			id: "0146A4931115EC09"
+			rewards: [
+				{
+					id: "7DAECEA4743CE690"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7B4BF0CDB31E33A8"
+					item: { count: 1, id: "chemlib:cadmium_carbonate_dust" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 0.25d
+		}
+		{
+			dependencies: ["0146A4931115EC09"]
+			id: "134D6566F556AC7D"
+			rewards: [
+				{
+					id: "40BC85066766808E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "317C334148DDD4C3"
+					item: { count: 1, id: "chemlib:cadmium_dust" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.25d
+		}
+		{
+			dependencies: ["134D6566F556AC7D"]
+			id: "20BE49B3FEF36E7B"
+			rewards: [
+				{
+					id: "64B8E47E1FF2D284"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "59CD05998B344B90"
+					item: { count: 1, id: "chemlib:cadmium_hydroxide_dust" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 0.25d
+		}
+		{
+			dependencies: ["20BE49B3FEF36E7B"]
+			id: "37255B160D2CEED0"
+			rewards: [
+				{
+					id: "77DD55E37EF069F9"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0D29A4E68AB079D5"
+					item: { count: 1, id: "chemlib:cadmium_nitrate_dust" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 0.25d
+		}
+		{
+			dependencies: ["37255B160D2CEED0"]
+			id: "169F6A4BCA4BE315"
+			rewards: [
+				{
+					id: "082DABB8F4CFF9EE"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "31C51F3DCC08DED9"
+					item: { count: 1, id: "chemlib:cadmium_sulfate_dust" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 0.25d
+		}
+		{
+			dependencies: ["169F6A4BCA4BE315"]
+			id: "7397AC2EE398C74A"
+			rewards: [
+				{
+					id: "1105DFF4442D0C02"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "331739EB2C6930E3"
+					item: { count: 1, id: "chemlib:cadmium_sulfide_dust" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 0.25d
+		}
+		{
+			dependencies: ["7397AC2EE398C74A"]
+			id: "3C619F286FC2A49E"
+			rewards: [
+				{
+					id: "26F80DD06176AC81"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6796CE6DFDF5E2AF"
+					item: { count: 1, id: "chemlib:caffeine_dust" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 0.25d
+		}
+		{
+			dependencies: ["3C619F286FC2A49E"]
+			id: "72D0BC5551CBBA7A"
+			rewards: [
+				{
+					id: "454FEF289132E46F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5C3AE198F4175B68"
+					item: { count: 1, id: "chemlib:calcium_carbonate_dust" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 0.25d
+		}
+		{
+			dependencies: ["72D0BC5551CBBA7A"]
+			id: "1534F4CCCE325A29"
+			rewards: [
+				{
+					id: "45216FB92FA36EDC"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3959CCF551BE05D6"
+					item: { count: 1, id: "chemlib:calcium_chloride_dust" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 0.25d
+		}
+		{
+			dependencies: ["1534F4CCCE325A29"]
+			id: "407F5BE011F0CB6D"
+			rewards: [
+				{
+					id: "2DCB7BE63B501FFD"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "32556101AEA34AD6"
+					item: { count: 1, id: "chemlib:calcium_dust" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 0.25d
+		}
+		{
+			dependencies: ["407F5BE011F0CB6D"]
+			id: "17A77E3A60EE16FC"
+			rewards: [
+				{
+					id: "3A816C275A5A6FDD"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "0941BAC1937E3AB8"
+					item: { count: 1, id: "chemlib:calcium_hydroxide_dust" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 0.25d
+		}
+		{
+			dependencies: ["17A77E3A60EE16FC"]
+			id: "4BC5FAB7609BDC6C"
+			rewards: [
+				{
+					id: "4AC5CE4007A47852"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3146DD7585D0C574"
+					item: { count: 1, id: "chemlib:calcium_nitrate_dust" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["4BC5FAB7609BDC6C"]
+			id: "2D59EE7B7A1001C3"
+			rewards: [
+				{
+					id: "22B1E315705A75FA"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "321F8AD230F0D174"
+					item: { count: 1, id: "chemlib:calcium_oxide_dust" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2D59EE7B7A1001C3"]
+			id: "201D7BBFEB691E67"
+			rewards: [
+				{
+					id: "4A7FE1879A5C0A6B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3A107706C0E2FCFA"
+					item: { count: 1, id: "chemlib:calcium_sulfate_dust" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["201D7BBFEB691E67"]
+			id: "003673FA4262881B"
+			rewards: [
+				{
+					id: "2F144AD8ED253B8C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "51D3B90C94762197"
+					item: { count: 1, id: "chemlib:carbonate_dust" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["003673FA4262881B"]
+			id: "784CA1E58886245C"
+			rewards: [
+				{
+					id: "54A2CFDC93F79A35"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "24FA82686CF26B31"
+					item: { count: 1, id: "chemlib:cellulose_dust" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["784CA1E58886245C"]
+			id: "0D250829FABE5B2E"
+			rewards: [
+				{
+					id: "65BC205A5158F81B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "32AA3533A513D6F2"
+					item: { count: 1, id: "chemlib:cerium_dust" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["0D250829FABE5B2E"]
+			id: "5F24F2BF83925FB9"
+			rewards: [
+				{
+					id: "1DF54254D72BE9C3"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1114C3BCE32535D1"
+					item: { count: 1, id: "chemlib:cesium_carbonate_dust" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5F24F2BF83925FB9"]
+			id: "6315281CAA75D9AA"
+			rewards: [
+				{
+					id: "209B76DCD1CE4D40"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "04EA62E1FF08409A"
+					item: { count: 1, id: "chemlib:cesium_chloride_dust" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["6315281CAA75D9AA"]
+			id: "13A4216EBDF6F45A"
+			rewards: [
+				{
+					id: "617CF8762942B705"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "15DE6A62A2B42DC7"
+					item: { count: 1, id: "chemlib:cesium_dust" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["13A4216EBDF6F45A"]
+			id: "6B04D16EBD053CE4"
+			rewards: [
+				{
+					id: "6E706AFEFFC1404E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "439BAE30045BE67E"
+					item: { count: 1, id: "chemlib:cesium_hydroxide_dust" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["6B04D16EBD053CE4"]
+			id: "5A1CD52D045429AA"
+			rewards: [
+				{
+					id: "2299A55C33592E45"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7AB08F690884005F"
+					item: { count: 1, id: "chemlib:cesium_nitrate_dust" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5A1CD52D045429AA"]
+			id: "59C012D81839DD77"
+			rewards: [
+				{
+					id: "5BDEE17D89A01750"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "26F6ECBD7789F206"
+					item: { count: 1, id: "chemlib:cesium_sulfate_dust" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["59C012D81839DD77"]
+			id: "7902D7B6FB548427"
+			rewards: [
+				{
+					id: "4E7E5D5F56D1E37C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1542F5454697D712"
+					item: { count: 1, id: "chemlib:chromium_dust" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["7902D7B6FB548427"]
+			id: "450D6C6B25260618"
+			rewards: [
+				{
+					id: "329956AC2D162BC6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5356349DB56F2E55"
+					item: { count: 1, id: "chemlib:chromium_oxide_dust" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["450D6C6B25260618"]
+			id: "17BFA531943D7EE6"
+			rewards: [
+				{
+					id: "7E0609D9B852FDFF"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "249C01EB51CB523A"
+					item: { count: 1, id: "chemlib:cobalt_aluminate_dust" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["17BFA531943D7EE6"]
+			id: "3B7DF4EC8E2B8DD7"
+			rewards: [
+				{
+					id: "022D745160D1AE2F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7FE6D7D3EFEF9867"
+					item: { count: 1, id: "chemlib:cobalt_carbonate_dust" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 3.25d
+		}
+		{
+			dependencies: ["3B7DF4EC8E2B8DD7"]
+			id: "148A586CEA84B082"
+			rewards: [
+				{
+					id: "6CA454C0A2AE963D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7933A063F6F529D8"
+					item: { count: 1, id: "chemlib:cobalt_dust" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 3.25d
+		}
+		{
+			dependencies: ["148A586CEA84B082"]
+			id: "4FAD4BFD4AB87653"
+			rewards: [
+				{
+					id: "79E4C1D74C64EAFE"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7403EF8DE0B1C552"
+					item: { count: 1, id: "chemlib:cobalt_nitrate_dust" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 3.25d
+		}
+		{
+			dependencies: ["4FAD4BFD4AB87653"]
+			id: "78E71E3B8FE47FEB"
+			rewards: [
+				{
+					id: "3EEB93650006DC2C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6CA14C6E2B400AD5"
+					item: { count: 1, id: "chemlib:cobalt_sulfate_dust" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 3.25d
+		}
+		{
+			dependencies: ["78E71E3B8FE47FEB"]
+			id: "0F42F0EC38F38CB3"
+			rewards: [
+				{
+					id: "6DADDE8BA03D4A67"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "rsquare"
+			size: 1.15d
+			tasks: [
+				{
+					id: "195D6CB7AB396840"
+					item: { count: 1, id: "chemlib:cucurbitacin_dust" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 3.25d
+		}
+		{
+			dependencies: ["034BF21D8B1E16D0"]
+			icon: { id: "chemlib:actinium_metal_block" }
+			id: "55AC026932DBF4F9"
+			min_width: 250
+			rewards: [
+				{
+					id: "29F228EA052F7D01"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "pentagon"
+			size: 1.35d
+			tasks: [
+				{
+					id: "11ACCA0119D6870A"
+					type: "checkmark"
+				}
+			]
+			x: 2.5d
+			y: 10.25d
+		}
+		{
+			dependencies: ["55AC026932DBF4F9"]
+			id: "0605E5F6B0AB9E52"
+			rewards: [
+				{
+					id: "72F480BCBED2C8A0"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6FDBBB0E2B4DCF51"
+					item: { count: 1, id: "chemlib:actinium_metal_block" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 5.75d
+		}
+		{
+			dependencies: ["0605E5F6B0AB9E52"]
+			id: "26D76A039AFDBA35"
+			rewards: [
+				{
+					id: "245BE80C71AA015A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "23FDF927F49E48C1"
+					item: { count: 1, id: "chemlib:actinium_nugget" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 5.75d
+		}
+		{
+			dependencies: ["26D76A039AFDBA35"]
+			id: "203FDD232F966B30"
+			rewards: [
+				{
+					id: "11B4FA375AF25406"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "150FEE29C1FF3453"
+					item: { count: 1, id: "chemlib:platinum_metal_block" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 5.75d
+		}
+		{
+			dependencies: ["203FDD232F966B30"]
+			id: "3B2A66E092A8CF78"
+			rewards: [
+				{
+					id: "38AF1CAA56F4B40A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4B86B013E3C7C499"
+					item: { count: 1, id: "chemlib:platinum_nugget" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 5.75d
+		}
+		{
+			dependencies: ["3B2A66E092A8CF78"]
+			id: "5D75AAF75DD53590"
+			rewards: [
+				{
+					id: "59F8CFCB93DB35ED"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "624E5E82C1074463"
+					item: { count: 1, id: "chemlib:protactinium_nugget" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 5.75d
+		}
+		{
+			dependencies: ["5D75AAF75DD53590"]
+			id: "1963AE7EF351C1BB"
+			rewards: [
+				{
+					id: "3BE2496C28672B0E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "524582C93640113F"
+					item: { count: 1, id: "chemlib:tin_metal_block" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 5.75d
+		}
+		{
+			dependencies: ["1963AE7EF351C1BB"]
+			id: "7D356060E445BA9D"
+			rewards: [
+				{
+					id: "2D2B0D5E19621B52"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "47545404C57AAF99"
+					item: { count: 1, id: "chemlib:tin_nugget" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 5.75d
+		}
+		{
+			dependencies: ["7D356060E445BA9D"]
+			id: "44A64B24C81A4011"
+			rewards: [
+				{
+					id: "60E85C51D420D379"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7EE9DD05851E73A4"
+					item: { count: 1, id: "chemlib:lead_metal_block" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 5.75d
+		}
+		{
+			dependencies: ["44A64B24C81A4011"]
+			id: "04511ABE5348D20E"
+			rewards: [
+				{
+					id: "3B4D5389D59543D4"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "78C055EE8628B80E"
+					item: { count: 1, id: "chemlib:lead_nugget" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 5.75d
+		}
+		{
+			dependencies: ["04511ABE5348D20E"]
+			id: "345D9798C3AA8F7B"
+			rewards: [
+				{
+					id: "50C20B73DBAB4665"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "402B0F64972CB214"
+					item: { count: 1, id: "chemlib:silver_metal_block" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 5.75d
+		}
+		{
+			dependencies: ["345D9798C3AA8F7B"]
+			id: "0A2A54F116A5ABCC"
+			rewards: [
+				{
+					id: "00FB77FA1681E06E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "33F35F080F375BBC"
+					item: { count: 1, id: "chemlib:silver_nugget" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 5.75d
+		}
+		{
+			dependencies: ["0A2A54F116A5ABCC"]
+			id: "278AEDD742870E52"
+			rewards: [
+				{
+					id: "07D339E0B49ADF2F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7E57C5BE580DE34B"
+					item: { count: 1, id: "chemlib:aluminum_metal_block" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 5.75d
+		}
+		{
+			dependencies: ["278AEDD742870E52"]
+			id: "1C3579877FA1A9B8"
+			rewards: [
+				{
+					id: "5E4A567B72291684"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "29789165582150D3"
+					item: { count: 1, id: "chemlib:aluminum_nugget" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 5.75d
+		}
+		{
+			dependencies: ["1C3579877FA1A9B8"]
+			id: "5202355B4BB21B2B"
+			rewards: [
+				{
+					id: "52F5AC57A140B4C6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "04AF8EA1F5F18975"
+					item: { count: 1, id: "chemlib:osmium_metal_block" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 5.75d
+		}
+		{
+			dependencies: ["5202355B4BB21B2B"]
+			id: "2391CACB6CDBC7F5"
+			rewards: [
+				{
+					id: "021913F7B3D6579E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "00D39B1EED0DC022"
+					item: { count: 1, id: "chemlib:osmium_nugget" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 5.75d
+		}
+		{
+			dependencies: ["2391CACB6CDBC7F5"]
+			id: "4E078465ABBD4C62"
+			rewards: [
+				{
+					id: "7436B479C7772940"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3A9492BF91093CC1"
+					item: { count: 1, id: "chemlib:barium_metal_block" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 7.25d
+		}
+		{
+			dependencies: ["4E078465ABBD4C62"]
+			id: "3E253B0CBFB605C8"
+			rewards: [
+				{
+					id: "20189380183BB3DE"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "768BF978B1900E61"
+					item: { count: 1, id: "chemlib:barium_nugget" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 7.25d
+		}
+		{
+			dependencies: ["3E253B0CBFB605C8"]
+			id: "372672B9DEF17FFD"
+			rewards: [
+				{
+					id: "3BB2C0BA84E499D6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "52822EB3293AF9B8"
+					item: { count: 1, id: "chemlib:beryllium_metal_block" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 7.25d
+		}
+		{
+			dependencies: ["372672B9DEF17FFD"]
+			id: "19BE076F59B1421C"
+			rewards: [
+				{
+					id: "373A7F660BB8F1C9"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0060DF1D16AAB9A3"
+					item: { count: 1, id: "chemlib:beryllium_nugget" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 7.25d
+		}
+		{
+			dependencies: ["19BE076F59B1421C"]
+			id: "68A47D1D5B267AB2"
+			rewards: [
+				{
+					id: "637A244E94B9F38B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7459D7337D31C1B8"
+					item: { count: 1, id: "chemlib:bismuth_metal_block" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 7.25d
+		}
+		{
+			dependencies: ["68A47D1D5B267AB2"]
+			id: "6E929AFC115F66E4"
+			rewards: [
+				{
+					id: "4CE276EF73E74702"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2FBDB266BFEAC0DC"
+					item: { count: 1, id: "chemlib:bismuth_nugget" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 7.25d
+		}
+		{
+			dependencies: ["6E929AFC115F66E4"]
+			id: "6162BB39FFCC855D"
+			rewards: [
+				{
+					id: "6C403F04348ABD98"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "41AC19ABA1CE486A"
+					item: { count: 1, id: "chemlib:cadmium_metal_block" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 7.25d
+		}
+		{
+			dependencies: ["6162BB39FFCC855D"]
+			id: "241282437CFF22EF"
+			rewards: [
+				{
+					id: "35E2FBA880AF1E0E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "06A8B76CD3523B57"
+					item: { count: 1, id: "chemlib:cadmium_nugget" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 7.25d
+		}
+		{
+			dependencies: ["241282437CFF22EF"]
+			id: "190D77D68D53CE03"
+			rewards: [
+				{
+					id: "58E3364E58A4CCD2"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "373034406D522241"
+					item: { count: 1, id: "chemlib:calcium_metal_block" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 7.25d
+		}
+		{
+			dependencies: ["190D77D68D53CE03"]
+			id: "3168DB4CA19A6D2A"
+			rewards: [
+				{
+					id: "6DCBCE996E318C15"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1C4EA7F03305C812"
+					item: { count: 1, id: "chemlib:calcium_nugget" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 7.25d
+		}
+		{
+			dependencies: ["3168DB4CA19A6D2A"]
+			id: "26DF564128CCD8D3"
+			rewards: [
+				{
+					id: "22743A906143D1FA"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6AF163DA294CD017"
+					item: { count: 1, id: "chemlib:cerium_metal_block" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 7.25d
+		}
+		{
+			dependencies: ["26DF564128CCD8D3"]
+			id: "5CD699FAAC50A54A"
+			rewards: [
+				{
+					id: "4B9C384189C78952"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0654559DB83B4F1F"
+					item: { count: 1, id: "chemlib:cerium_nugget" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 7.25d
+		}
+		{
+			dependencies: ["5CD699FAAC50A54A"]
+			id: "1C493FE89564E503"
+			rewards: [
+				{
+					id: "772CDDD7D49986AF"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "22066D7C6602AF0C"
+					item: { count: 1, id: "chemlib:cesium_metal_block" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 7.25d
+		}
+		{
+			dependencies: ["1C493FE89564E503"]
+			id: "5A9F0F1A048B82C4"
+			rewards: [
+				{
+					id: "725751EB1C067FA7"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0261E1CC83D94DF6"
+					item: { count: 1, id: "chemlib:cesium_nugget" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 7.25d
+		}
+		{
+			dependencies: ["5A9F0F1A048B82C4"]
+			id: "3BFC9DD248F74A49"
+			rewards: [
+				{
+					id: "3D86995B0815CD8D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "5331088D343CA92F"
+					item: { count: 1, id: "chemlib:chromium_metal_block" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 7.25d
+		}
+		{
+			dependencies: ["3BFC9DD248F74A49"]
+			id: "5CC303159FBA328B"
+			rewards: [
+				{
+					id: "17E4D3CF038E308D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6EB3B86D75614437"
+					item: { count: 1, id: "chemlib:chromium_nugget" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 8.75d
+		}
+		{
+			dependencies: ["5CC303159FBA328B"]
+			id: "1CEDD6E663B374E4"
+			rewards: [
+				{
+					id: "4CA319BCD60127FC"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "70B908234E4A109D"
+					item: { count: 1, id: "chemlib:cobalt_metal_block" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 8.75d
+		}
+		{
+			dependencies: ["1CEDD6E663B374E4"]
+			id: "325E317268563292"
+			rewards: [
+				{
+					id: "67A1CC6A3E93D8F6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1A6DF8DA539F4043"
+					item: { count: 1, id: "chemlib:cobalt_nugget" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 8.75d
+		}
+		{
+			dependencies: ["325E317268563292"]
+			id: "45E5AD94C850710B"
+			rewards: [
+				{
+					id: "3FE953E5ABE96566"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "57BEEE36F2D40BB2"
+					item: { count: 1, id: "chemlib:dysprosium_metal_block" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 8.75d
+		}
+		{
+			dependencies: ["45E5AD94C850710B"]
+			id: "773670D5E4746512"
+			rewards: [
+				{
+					id: "5BCF039040B47003"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "69863DF3139549B4"
+					item: { count: 1, id: "chemlib:dysprosium_nugget" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 8.75d
+		}
+		{
+			dependencies: ["773670D5E4746512"]
+			id: "3E84CC174F8ED349"
+			rewards: [
+				{
+					id: "0F8A345B5E92F335"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "41ABFFA912565E51"
+					item: { count: 1, id: "chemlib:erbium_metal_block" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 8.75d
+		}
+		{
+			dependencies: ["3E84CC174F8ED349"]
+			id: "770A6A1F0FB52B36"
+			rewards: [
+				{
+					id: "026C155FB5043604"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "76589AEAFF05707D"
+					item: { count: 1, id: "chemlib:erbium_nugget" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 8.75d
+		}
+		{
+			dependencies: ["770A6A1F0FB52B36"]
+			id: "71FB8CFF98685802"
+			rewards: [
+				{
+					id: "6361E391AF98B3DF"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "12492EDF8727758A"
+					item: { count: 1, id: "chemlib:europium_metal_block" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 8.75d
+		}
+		{
+			dependencies: ["71FB8CFF98685802"]
+			id: "64673D76243E1648"
+			rewards: [
+				{
+					id: "4E7B5C532838DD31"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0CAFDF82CB131327"
+					item: { count: 1, id: "chemlib:europium_nugget" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 8.75d
+		}
+		{
+			dependencies: ["64673D76243E1648"]
+			id: "47DF0E73102B0E08"
+			rewards: [
+				{
+					id: "30D0B652CD642504"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6A6D89580593C038"
+					item: { count: 1, id: "chemlib:francium_metal_block" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 8.75d
+		}
+		{
+			dependencies: ["47DF0E73102B0E08"]
+			id: "45821F71591B0D68"
+			rewards: [
+				{
+					id: "7842CED1BEB08A84"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "22B56A2234CC721D"
+					item: { count: 1, id: "chemlib:francium_nugget" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 8.75d
+		}
+		{
+			dependencies: ["45821F71591B0D68"]
+			id: "123EDA7DBB80478D"
+			rewards: [
+				{
+					id: "55889ED525D4405B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7AC93D10AD10B58F"
+					item: { count: 1, id: "chemlib:gadolinium_metal_block" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 8.75d
+		}
+		{
+			dependencies: ["123EDA7DBB80478D"]
+			id: "4349A07A1DF5DFFF"
+			rewards: [
+				{
+					id: "7CD5F03169DA5934"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0B71E29D67DA88A4"
+					item: { count: 1, id: "chemlib:gadolinium_nugget" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 8.75d
+		}
+		{
+			dependencies: ["4349A07A1DF5DFFF"]
+			id: "75F0B00B4D87888C"
+			rewards: [
+				{
+					id: "196A4B94F0374B99"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1020F270EC6E0E4B"
+					item: { count: 1, id: "chemlib:gallium_metal_block" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 8.75d
+		}
+		{
+			dependencies: ["75F0B00B4D87888C"]
+			id: "254DF0161BBE1138"
+			rewards: [
+				{
+					id: "308FB0B32F00D91B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "5B4DCA9033F61E35"
+					item: { count: 1, id: "chemlib:gallium_nugget" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 8.75d
+		}
+		{
+			dependencies: ["254DF0161BBE1138"]
+			id: "19B6D46B0176FF84"
+			rewards: [
+				{
+					id: "43065CF01379B424"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "615CA254AEDF5425"
+					item: { count: 1, id: "chemlib:hafnium_metal_block" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 10.25d
+		}
+		{
+			dependencies: ["19B6D46B0176FF84"]
+			id: "37FB9804DA6985CB"
+			rewards: [
+				{
+					id: "304CBD164C2AC6A3"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6D0FBF218D26E35D"
+					item: { count: 1, id: "chemlib:hafnium_nugget" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 10.25d
+		}
+		{
+			dependencies: ["37FB9804DA6985CB"]
+			id: "7AC8DB85947947A8"
+			rewards: [
+				{
+					id: "326D4864FFB1B2F6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3B16815BA102BAF4"
+					item: { count: 1, id: "chemlib:holmium_metal_block" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 10.25d
+		}
+		{
+			dependencies: ["7AC8DB85947947A8"]
+			id: "3CEE70C4C4AF5EFF"
+			rewards: [
+				{
+					id: "7292CA23A0A62E90"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "57208B53D9D9F62C"
+					item: { count: 1, id: "chemlib:holmium_nugget" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 10.25d
+		}
+		{
+			dependencies: ["3CEE70C4C4AF5EFF"]
+			id: "17D47187FC2FC4B1"
+			rewards: [
+				{
+					id: "6AD8B2B82C15EFF5"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "688A6F4EAB263C25"
+					item: { count: 1, id: "chemlib:indium_metal_block" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 10.25d
+		}
+		{
+			dependencies: ["17D47187FC2FC4B1"]
+			id: "11E78790A5468A1E"
+			rewards: [
+				{
+					id: "7D5B93246DA91210"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4D3FFEE085EB3872"
+					item: { count: 1, id: "chemlib:indium_nugget" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 10.25d
+		}
+		{
+			dependencies: ["11E78790A5468A1E"]
+			id: "2BEE8E00B09F5A99"
+			rewards: [
+				{
+					id: "4114D1831CFC2EC8"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1CFC286597A94695"
+					item: { count: 1, id: "chemlib:iridium_metal_block" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 10.25d
+		}
+		{
+			dependencies: ["2BEE8E00B09F5A99"]
+			id: "62316723B50FC2BD"
+			rewards: [
+				{
+					id: "099DC07233AC7134"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "58969793AE5F2B7F"
+					item: { count: 1, id: "chemlib:iridium_nugget" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 10.25d
+		}
+		{
+			dependencies: ["62316723B50FC2BD"]
+			id: "132B986F0209A1D1"
+			rewards: [
+				{
+					id: "261B21311DE31722"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "504DB8F6D801BE92"
+					item: { count: 1, id: "chemlib:lanthanum_metal_block" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 10.25d
+		}
+		{
+			dependencies: ["132B986F0209A1D1"]
+			id: "569221B483B27270"
+			rewards: [
+				{
+					id: "47C1AFDE224B58A4"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "486280F08D6EF08F"
+					item: { count: 1, id: "chemlib:lanthanum_nugget" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 10.25d
+		}
+		{
+			dependencies: ["569221B483B27270"]
+			id: "0AEA4C02E2A4A271"
+			rewards: [
+				{
+					id: "5A7E3DEC97FA5D7F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4499E6182390C674"
+					item: { count: 1, id: "chemlib:lithium_metal_block" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 10.25d
+		}
+		{
+			dependencies: ["0AEA4C02E2A4A271"]
+			id: "600DF4BB64EA01BE"
+			rewards: [
+				{
+					id: "45835CC5BC283B08"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "08539B5BC7386E17"
+					item: { count: 1, id: "chemlib:lithium_nugget" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 10.25d
+		}
+		{
+			dependencies: ["600DF4BB64EA01BE"]
+			id: "6966227FA370C1DB"
+			rewards: [
+				{
+					id: "7407E31BBDA54F50"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1225CE2A9C4A2DB7"
+					item: { count: 1, id: "chemlib:lutetium_metal_block" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 10.25d
+		}
+		{
+			dependencies: ["6966227FA370C1DB"]
+			id: "31E22C518D5024E7"
+			rewards: [
+				{
+					id: "6D0720E61F83F8E0"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6A31567E69CBBBC0"
+					item: { count: 1, id: "chemlib:lutetium_nugget" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 10.25d
+		}
+		{
+			dependencies: ["31E22C518D5024E7"]
+			id: "5D170AD3B82659BC"
+			rewards: [
+				{
+					id: "23F4873B4111CA19"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "7F7D1DCB978F610C"
+					item: { count: 1, id: "chemlib:magnesium_metal_block" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 10.25d
+		}
+		{
+			dependencies: ["5D170AD3B82659BC"]
+			id: "3ECA2AFDD5B36F24"
+			rewards: [
+				{
+					id: "502ED45EE766283A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "25CEE1D958B60D00"
+					item: { count: 1, id: "chemlib:magnesium_nugget" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 11.75d
+		}
+		{
+			dependencies: ["3ECA2AFDD5B36F24"]
+			id: "61C8D477B3E0E2CF"
+			rewards: [
+				{
+					id: "787FA9906355F062"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "153D21F49A179233"
+					item: { count: 1, id: "chemlib:manganese_metal_block" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 11.75d
+		}
+		{
+			dependencies: ["61C8D477B3E0E2CF"]
+			id: "5C8CFADD5684E330"
+			rewards: [
+				{
+					id: "1ED612768FC10C2A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "55B92CE8CC438E10"
+					item: { count: 1, id: "chemlib:manganese_nugget" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 11.75d
+		}
+		{
+			dependencies: ["5C8CFADD5684E330"]
+			id: "5B5CAC9DCF8750D7"
+			rewards: [
+				{
+					id: "0327A7757C71AF9D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7F3B67CA38B4C1B7"
+					item: { count: 1, id: "chemlib:molybdenum_metal_block" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 11.75d
+		}
+		{
+			dependencies: ["5B5CAC9DCF8750D7"]
+			id: "7F2F3175BE506D13"
+			rewards: [
+				{
+					id: "4A6AEF82599FF961"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3FAC77B83F56953A"
+					item: { count: 1, id: "chemlib:molybdenum_nugget" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 11.75d
+		}
+		{
+			dependencies: ["7F2F3175BE506D13"]
+			id: "1489EBA4F93DDABC"
+			rewards: [
+				{
+					id: "4B3400E371447BC1"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4CAA0EE904B6F63A"
+					item: { count: 1, id: "chemlib:neodymium_metal_block" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 11.75d
+		}
+		{
+			dependencies: ["1489EBA4F93DDABC"]
+			id: "2647E8F31C4AB6B6"
+			rewards: [
+				{
+					id: "5461571B5E4A3197"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "12B68DB3E3C46D1D"
+					item: { count: 1, id: "chemlib:neodymium_nugget" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 11.75d
+		}
+		{
+			dependencies: ["2647E8F31C4AB6B6"]
+			id: "0FB49D02A5269DB9"
+			rewards: [
+				{
+					id: "31DEA7A76C8F2E91"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0552B37D6BC290ED"
+					item: { count: 1, id: "chemlib:nickel_metal_block" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 11.75d
+		}
+		{
+			dependencies: ["0FB49D02A5269DB9"]
+			id: "4F24F5E2F5BEA2E8"
+			rewards: [
+				{
+					id: "36E88B12287AFA90"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3272318967A263BC"
+					item: { count: 1, id: "chemlib:nickel_nugget" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 11.75d
+		}
+		{
+			dependencies: ["4F24F5E2F5BEA2E8"]
+			id: "6B039C9E39403602"
+			rewards: [
+				{
+					id: "5F7A27B4BB2F1D65"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7E4175CA10760A55"
+					item: { count: 1, id: "chemlib:niobium_metal_block" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 11.75d
+		}
+		{
+			dependencies: ["6B039C9E39403602"]
+			id: "321C45827ED4C384"
+			rewards: [
+				{
+					id: "23ECF5AAFBED0607"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3D65003D286DFAD8"
+					item: { count: 1, id: "chemlib:niobium_nugget" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 11.75d
+		}
+		{
+			dependencies: ["321C45827ED4C384"]
+			id: "72E4FD0C66908827"
+			rewards: [
+				{
+					id: "57633A44C78DA38E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "46FEF480779525F7"
+					item: { count: 1, id: "chemlib:palladium_metal_block" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 11.75d
+		}
+		{
+			dependencies: ["72E4FD0C66908827"]
+			id: "7DABF26B24CFD31B"
+			rewards: [
+				{
+					id: "5B3C5C7E83C7FC3F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "435136D02BAD3017"
+					item: { count: 1, id: "chemlib:palladium_nugget" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 11.75d
+		}
+		{
+			dependencies: ["7DABF26B24CFD31B"]
+			id: "4AE3AB5E5C5603DA"
+			rewards: [
+				{
+					id: "4C8F1DCA3B47FB9C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0217B06417CF1D8C"
+					item: { count: 1, id: "chemlib:polonium_nugget" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 11.75d
+		}
+		{
+			dependencies: ["4AE3AB5E5C5603DA"]
+			id: "6FF933C717FBDA3D"
+			rewards: [
+				{
+					id: "7B77575EFAE3B80B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "610E7AE3ACFB9EF5"
+					item: { count: 1, id: "chemlib:potassium_metal_block" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 11.75d
+		}
+		{
+			dependencies: ["6FF933C717FBDA3D"]
+			id: "0C931FD672AF03CA"
+			rewards: [
+				{
+					id: "6C1E8FD1EB571800"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2EA2C4CDED1A5CEF"
+					item: { count: 1, id: "chemlib:potassium_nugget" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 13.25d
+		}
+		{
+			dependencies: ["0C931FD672AF03CA"]
+			id: "253D87B38A8E117E"
+			rewards: [
+				{
+					id: "495864BE7011A408"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "260E3264A1E96336"
+					item: { count: 1, id: "chemlib:praseodymium_metal_block" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 13.25d
+		}
+		{
+			dependencies: ["253D87B38A8E117E"]
+			id: "1836E08C5DEE14E4"
+			rewards: [
+				{
+					id: "0487C726BD2F3C5E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "247116409B01042E"
+					item: { count: 1, id: "chemlib:praseodymium_nugget" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 13.25d
+		}
+		{
+			dependencies: ["1836E08C5DEE14E4"]
+			id: "6DA514BB22A5EA0B"
+			rewards: [
+				{
+					id: "198DBC2777162328"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "30F356F21EFF9DC0"
+					item: { count: 1, id: "chemlib:radium_nugget" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 13.25d
+		}
+		{
+			dependencies: ["6DA514BB22A5EA0B"]
+			id: "40BFC26C32A60461"
+			rewards: [
+				{
+					id: "16EC0C3A65843134"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "06803EC26A3FF3B0"
+					item: { count: 1, id: "chemlib:rhenium_metal_block" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 13.25d
+		}
+		{
+			dependencies: ["40BFC26C32A60461"]
+			id: "1067D5787CC351F9"
+			rewards: [
+				{
+					id: "17BF9A7C6B956C39"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5C07A1E207D88CD4"
+					item: { count: 1, id: "chemlib:rhenium_nugget" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 13.25d
+		}
+		{
+			dependencies: ["1067D5787CC351F9"]
+			id: "06318618022DF9D9"
+			rewards: [
+				{
+					id: "558E7659CB845E24"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6F257207AB73BB41"
+					item: { count: 1, id: "chemlib:rhodium_metal_block" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 13.25d
+		}
+		{
+			dependencies: ["06318618022DF9D9"]
+			id: "4CBE089C73BEBB81"
+			rewards: [
+				{
+					id: "0751B57A54FEB3D9"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3F28680EAEF287DD"
+					item: { count: 1, id: "chemlib:rhodium_nugget" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 13.25d
+		}
+		{
+			dependencies: ["4CBE089C73BEBB81"]
+			id: "032C53E6E7E4D136"
+			rewards: [
+				{
+					id: "2D1752763ADB18B8"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3DB86CE833196B49"
+					item: { count: 1, id: "chemlib:rubidium_metal_block" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 13.25d
+		}
+		{
+			dependencies: ["032C53E6E7E4D136"]
+			id: "04F1EC9C05757281"
+			rewards: [
+				{
+					id: "345438D37B745A98"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1EF4C576519E8A9B"
+					item: { count: 1, id: "chemlib:rubidium_nugget" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 13.25d
+		}
+		{
+			dependencies: ["04F1EC9C05757281"]
+			id: "5F9160036CE68692"
+			rewards: [
+				{
+					id: "5EFC8F228A07D939"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "248DFD8823C11D2F"
+					item: { count: 1, id: "chemlib:ruthenium_metal_block" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 13.25d
+		}
+		{
+			dependencies: ["5F9160036CE68692"]
+			id: "714829CC1787F069"
+			rewards: [
+				{
+					id: "7C553F44287A567F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4B050B443146A9D8"
+					item: { count: 1, id: "chemlib:ruthenium_nugget" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 13.25d
+		}
+		{
+			dependencies: ["714829CC1787F069"]
+			id: "26F3A55935130FFB"
+			rewards: [
+				{
+					id: "50DAC9A2AC813D36"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0AFB17D7F185D589"
+					item: { count: 1, id: "chemlib:samarium_metal_block" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 13.25d
+		}
+		{
+			dependencies: ["26F3A55935130FFB"]
+			id: "05AFF825A4B96139"
+			rewards: [
+				{
+					id: "0E0F95B2625C9A35"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2784E1CE04F672CF"
+					item: { count: 1, id: "chemlib:samarium_nugget" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 13.25d
+		}
+		{
+			dependencies: ["05AFF825A4B96139"]
+			id: "20709033FE321173"
+			rewards: [
+				{
+					id: "534BC92CC87726C5"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "5E8E285801E049E1"
+					item: { count: 1, id: "chemlib:scandium_metal_block" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 13.25d
+		}
+		{
+			dependencies: ["20709033FE321173"]
+			id: "083DB46EE4A13E67"
+			rewards: [
+				{
+					id: "38541F76F87192CC"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5712AC9EB047047E"
+					item: { count: 1, id: "chemlib:scandium_nugget" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 14.75d
+		}
+		{
+			dependencies: ["083DB46EE4A13E67"]
+			id: "020AF73199984735"
+			rewards: [
+				{
+					id: "2F8F9658D2730F73"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "41F45A56F6081F2F"
+					item: { count: 1, id: "chemlib:sodium_metal_block" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 14.75d
+		}
+		{
+			dependencies: ["020AF73199984735"]
+			id: "42A10DE77F6C9FE6"
+			rewards: [
+				{
+					id: "2473BE53A2389F33"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "26AF2F757F01FDF7"
+					item: { count: 1, id: "chemlib:sodium_nugget" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 14.75d
+		}
+		{
+			dependencies: ["42A10DE77F6C9FE6"]
+			id: "58C8234835347120"
+			rewards: [
+				{
+					id: "6718B8CDCFF5D7C1"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "63FABC1BB44EBCD1"
+					item: { count: 1, id: "chemlib:strontium_metal_block" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 14.75d
+		}
+		{
+			dependencies: ["58C8234835347120"]
+			id: "7F741DD050B0B06A"
+			rewards: [
+				{
+					id: "151844E7D1FEEAA4"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "rsquare"
+			size: 1.15d
+			tasks: [
+				{
+					id: "3582689252F20435"
+					item: { count: 1, id: "chemlib:strontium_nugget" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 14.75d
+		}
+	]
+}

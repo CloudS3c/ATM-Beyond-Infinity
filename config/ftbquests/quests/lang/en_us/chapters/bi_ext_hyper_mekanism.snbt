@@ -1,0 +1,878 @@
+{
+	quest.00ECDCE5C3F21F7D.quest_desc: ["&bAdvanced Crystallizing Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fBasic Crystallizing Factory&r."]
+	quest.00ECDCE5C3F21F7D.quest_subtitle: "Hyper-Factories"
+	quest.00ECDCE5C3F21F7D.title: "Advanced Crystallizing Factory"
+	quest.013F05F3BE9CD11A.quest_desc: ["&bAdvanced Lunar Generator&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Lunar Generator&r."]
+	quest.013F05F3BE9CD11A.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.013F05F3BE9CD11A.title: "Advanced Lunar Generator"
+	quest.019E4657C49E7666.quest_desc: ["&bQuantum Alloying Factory&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nRecipe ingredients include: &fOverclocked Alloying Factory&r."]
+	quest.019E4657C49E7666.quest_subtitle: "Evolved Mekanism Core"
+	quest.019E4657C49E7666.title: "Quantum Alloying Factory"
+	quest.01AAF449DBE37DE0.quest_desc: ["&bElite Wind Generator&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Wind Generator&r."]
+	quest.01AAF449DBE37DE0.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.01AAF449DBE37DE0.title: "Elite Wind Generator"
+	quest.02947D313EFE0488.quest_desc: ["&bAdvanced Personal Barrel&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fPersonal Barrel&r."]
+	quest.02947D313EFE0488.quest_subtitle: "Hyper-Factories"
+	quest.02947D313EFE0488.title: "Advanced Personal Barrel"
+	quest.029A985860954FBF.quest_desc: ["&bHypercharged Alloy&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nRecipe ingredients include: &fHypercharged Alloy Block&r."]
+	quest.029A985860954FBF.quest_subtitle: "Evolved Mekanism Core"
+	quest.029A985860954FBF.title: "Hypercharged Alloy"
+	quest.029D350014E96E35.quest_desc: ["&bRaw Lead&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nRecipe ingredients include: &fBlock of Raw Lead&r."]
+	quest.029D350014E96E35.quest_subtitle: "Hyper-Tech Gear"
+	quest.029D350014E96E35.title: "Raw Lead"
+	quest.033F2A173ABACD23.quest_desc: ["&bLight Absorbing Solar Element&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fHDPE Sheet&r, &fUranium Ingot&r."]
+	quest.033F2A173ABACD23.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.033F2A173ABACD23.title: "Light Absorbing Solar Element"
+	quest.03638C19476DB159.quest_desc: ["&bBasic Rolling Mill Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fCNC Rolling Mill&r."]
+	quest.03638C19476DB159.quest_subtitle: "Hyper-Factories"
+	quest.03638C19476DB159.title: "Basic Rolling Mill Factory"
+	quest.0394C4C6C4E96393.quest_desc: ["&bCopper Crystal&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0394C4C6C4E96393.quest_subtitle: "Hyper-Tech Gear"
+	quest.0394C4C6C4E96393.title: "Copper Crystal"
+	quest.03AC9AFB4CF622AD.quest_desc: ["&bUltimate Pressing Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fElite Pressing Factory&r."]
+	quest.03AC9AFB4CF622AD.quest_subtitle: "Hyper-Factories"
+	quest.03AC9AFB4CF622AD.title: "Ultimate Pressing Factory"
+	quest.046ADC4B881B95A9.quest_desc: ["&bCreative Alloy&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nRecipe ingredients include: &fCreative Alloy Block&r."]
+	quest.046ADC4B881B95A9.quest_subtitle: "Evolved Mekanism Core"
+	quest.046ADC4B881B95A9.title: "Creative Alloy"
+	quest.05A3868046FB6CE0.quest_desc: ["&bDepthrock Tin Ore&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.05A3868046FB6CE0.quest_subtitle: "Hyper-Tech Gear"
+	quest.05A3868046FB6CE0.title: "Depthrock Tin Ore"
+	quest.05CA0BA936A20E93.quest_desc: ["&bBig Hybrid Solar Generator&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Control Circuit&r, &fOsmium Ingot&r, &fHybrid Solar Panel&r."]
+	quest.05CA0BA936A20E93.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.05CA0BA936A20E93.title: "Big Hybrid Solar Generator"
+	quest.0657852C7E8C4EF2.quest_desc: ["&bBasic Induction Cell&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fBasic Energy Cube&r, &fEnergy Tablet&r."]
+	quest.0657852C7E8C4EF2.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.0657852C7E8C4EF2.title: "Basic Induction Cell"
+	quest.072F0AD3224EE4A5.quest_desc: ["&bPlaslitherite Chestplate&r - part of the &eHyper-Factories&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.072F0AD3224EE4A5.quest_subtitle: "Hyper-Factories"
+	quest.072F0AD3224EE4A5.title: "Plaslitherite Chestplate"
+	quest.0755F4D44990D382.quest_desc: ["&bNaquadah Clump&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0755F4D44990D382.quest_subtitle: "Evolved Mekanism Core"
+	quest.0755F4D44990D382.title: "Naquadah Clump"
+	quest.07BD39737B329CE6.quest_desc: ["&bDirty Copper Dust&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.07BD39737B329CE6.quest_subtitle: "Hyper-Tech Gear"
+	quest.07BD39737B329CE6.title: "Dirty Copper Dust"
+	quest.07C15B0B014AB341.quest_desc: ["&bInfinite Control Circuit&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.07C15B0B014AB341.quest_subtitle: "Evolved Mekanism Core"
+	quest.07C15B0B014AB341.title: "Infinite Control Circuit"
+	quest.08F142F336D16819.quest_desc: ["&bDirty Naquadah Dust&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.08F142F336D16819.quest_subtitle: "Evolved Mekanism Core"
+	quest.08F142F336D16819.title: "Dirty Naquadah Dust"
+	quest.09073E7B676384BB.quest_desc: ["&bNaquadah Reactor Logic Adapter&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fNaquadah Reactor Casing&r."]
+	quest.09073E7B676384BB.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.09073E7B676384BB.title: "Naquadah Reactor Logic Adapter"
+	quest.094194386B34ACA3.quest_desc: ["&bBasic Washing Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fChemical Washer&r."]
+	quest.094194386B34ACA3.quest_subtitle: "Hyper-Factories"
+	quest.094194386B34ACA3.title: "Basic Washing Factory"
+	quest.09559D166E24135F.quest_desc: ["&bAdvanced Mid Chemical Tank&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Chemical Tank&r, &fDynamic Tank&r, &fBasic Mid Chemical Tank&r."]
+	quest.09559D166E24135F.quest_subtitle: "Hyper-Factories"
+	quest.09559D166E24135F.title: "Advanced Mid Chemical Tank"
+	quest.0979C64CA03705BE.quest_desc: ["&bElite Pigment Extracting Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Pigment Extracting Factory&r."]
+	quest.0979C64CA03705BE.quest_subtitle: "Hyper-Factories"
+	quest.0979C64CA03705BE.title: "Elite Pigment Extracting Factory"
+	quest.0A3886D7721ABD21.quest_desc: ["&bBlock of Raw Lead&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nRecipe ingredients include: &fRaw Lead&r."]
+	quest.0A3886D7721ABD21.quest_subtitle: "Hyper-Tech Gear"
+	quest.0A3886D7721ABD21.title: "Block of Raw Lead"
+	quest.0AB8D25198FB4A01.quest_desc: ["&bGalactic Energy Cube&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fAtomic Alloy&r, &fInfinity Energy Cube&r, &fPhotonic Energy Tablet&r."]
+	quest.0AB8D25198FB4A01.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.0AB8D25198FB4A01.title: "Galactic Energy Cube"
+	quest.0AECB861E94543EC.quest_desc: ["&bUltimate Personal Chest&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fElite Personal Chest&r."]
+	quest.0AECB861E94543EC.quest_subtitle: "Hyper-Factories"
+	quest.0AECB861E94543EC.title: "Ultimate Personal Chest"
+	quest.0B16E1485CEBFCA0.quest_desc: ["&bAbsolute Induction Provider&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fUltimate Induction Provider&r, &fAbsolute Energy Cube&r."]
+	quest.0B16E1485CEBFCA0.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.0B16E1485CEBFCA0.title: "Absolute Induction Provider"
+	quest.0B39321BA9478B1D.quest_desc: ["&bShiverstone Fluorite Ore&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0B39321BA9478B1D.quest_subtitle: "Hyper-Tech Gear"
+	quest.0B39321BA9478B1D.title: "Shiverstone Fluorite Ore"
+	quest.0B49ECE7C0D9729F.quest_desc: ["&bUltimate Lathe Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fElite Lathe Factory&r."]
+	quest.0B49ECE7C0D9729F.quest_subtitle: "Hyper-Factories"
+	quest.0B49ECE7C0D9729F.title: "Ultimate Lathe Factory"
+	quest.0C05AEF023BD5B8E.quest_desc: ["&bSupreme Logistical Transporter&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fAbsolute Logistical Transporter&r, &fThermonuclear Alloy&r."]
+	quest.0C05AEF023BD5B8E.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.0C05AEF023BD5B8E.title: "Supreme Logistical Transporter"
+	quest.0C315B6A42EFE060.quest_desc: ["&bDirty Tin Dust&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0C315B6A42EFE060.quest_subtitle: "Hyper-Tech Gear"
+	quest.0C315B6A42EFE060.title: "Dirty Tin Dust"
+	quest.0CED01705C439BE8.quest_desc: ["&bOverclocked Bin&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fUltimate Bin&r."]
+	quest.0CED01705C439BE8.quest_subtitle: "Hyper-Factories"
+	quest.0CED01705C439BE8.title: "Overclocked Bin"
+	quest.0D022A6479AAA5AE.quest_desc: ["&bFluid Alloyer&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nRecipe ingredients include: &fFluid Combiner&r, &fSteel Casing&r."]
+	quest.0D022A6479AAA5AE.quest_subtitle: "Evolved Mekanism Core"
+	quest.0D022A6479AAA5AE.title: "Fluid Alloyer"
+	quest.0E0DBAECDF632500.quest_desc: ["&bSupreme Induction Cell&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fEnergy Tablet&r, &fAbsolute Induction Cell&r, &fSupreme Energy Cube&r."]
+	quest.0E0DBAECDF632500.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.0E0DBAECDF632500.title: "Supreme Induction Cell"
+	quest.102F447EF3EC996C.quest_desc: ["&bOverclocked Mechanical Pipe&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fUltimate Mechanical Pipe&r."]
+	quest.102F447EF3EC996C.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.102F447EF3EC996C.title: "Overclocked Mechanical Pipe"
+	quest.105137FBB43B45D0.quest_desc: ["&bInfinite Crystallizing Factory&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nRecipe ingredients include: &fCosmic Crystallizing Factory&r."]
+	quest.105137FBB43B45D0.quest_subtitle: "Evolved Mekanism Core"
+	quest.105137FBB43B45D0.title: "Infinite Crystallizing Factory"
+	quest.10658D943EC17669.quest_desc: ["&bBig Advanced Solar Generator&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fBasic Control Circuit&r, &fOsmium Ingot&r, &fAdvanced Solar Panel&r."]
+	quest.10658D943EC17669.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.10658D943EC17669.title: "Big Advanced Solar Generator"
+	quest.110D31DF70414932.quest_desc: ["&bLight Absorbing Solar Panel&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fHDPE Sheet&r, &fOsmium Ingot&r, &fBig Light Absorbing Solar Generator&r, &fLight Absorbing Energy Tablet&r, &fLight Absorbing Solar Element&r."]
+	quest.110D31DF70414932.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.110D31DF70414932.title: "Light Absorbing Solar Panel"
+	quest.11A824FDCC6A19B1.quest_desc: ["&bAdvanced Pigment Extracting Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fBasic Pigment Extracting Factory&r."]
+	quest.11A824FDCC6A19B1.quest_subtitle: "Hyper-Factories"
+	quest.11A824FDCC6A19B1.title: "Advanced Pigment Extracting Factory"
+	quest.12123F343D2FCD18.quest_desc: ["&bElite Pressing Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Pressing Factory&r."]
+	quest.12123F343D2FCD18.quest_subtitle: "Hyper-Factories"
+	quest.12123F343D2FCD18.title: "Elite Pressing Factory"
+	quest.1234FD958B98C908.quest_desc: ["&bBasic Induction Provider&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fBasic Energy Cube&r."]
+	quest.1234FD958B98C908.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.1234FD958B98C908.title: "Basic Induction Provider"
+	quest.131AE1CD6F2D0696.quest_desc: ["&bEnriched Uranium&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.131AE1CD6F2D0696.quest_subtitle: "Evolved Mekanism Core"
+	quest.131AE1CD6F2D0696.title: "Enriched Uranium"
+	quest.13BF568AD0539A85.quest_desc: ["&bUltimate Alloying Factory&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nRecipe ingredients include: &fElite Alloying Factory&r."]
+	quest.13BF568AD0539A85.quest_subtitle: "Evolved Mekanism Core"
+	quest.13BF568AD0539A85.title: "Ultimate Alloying Factory"
+	quest.13F91DC60D9B7818.quest_desc: ["&bSingular Alloy Block&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nRecipe ingredients include: &fSingular Alloy&r."]
+	quest.13F91DC60D9B7818.quest_subtitle: "Evolved Mekanism Core"
+	quest.13F91DC60D9B7818.title: "Singular Alloy Block"
+	quest.1415715A5D7EBDAC.quest_desc: ["&bHypercharged Alloy Block&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nRecipe ingredients include: &fHypercharged Alloy&r."]
+	quest.1415715A5D7EBDAC.quest_subtitle: "Evolved Mekanism Core"
+	quest.1415715A5D7EBDAC.title: "Hypercharged Alloy Block"
+	quest.14655B9B511CCFA3.quest_desc: ["&bDiversion Transporter&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.14655B9B511CCFA3.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.14655B9B511CCFA3.title: "Diversion Transporter"
+	quest.14B5FB679617AA9C.quest_desc: ["&bShiverstone Tin Ore&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.14B5FB679617AA9C.quest_subtitle: "Hyper-Tech Gear"
+	quest.14B5FB679617AA9C.title: "Shiverstone Tin Ore"
+	quest.14D476FBBAB9886D.quest_desc: ["&bBasic Alloying Factory&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nRecipe ingredients include: &fAlloyer&r."]
+	quest.14D476FBBAB9886D.quest_subtitle: "Evolved Mekanism Core"
+	quest.14D476FBBAB9886D.title: "Basic Alloying Factory"
+	quest.14DC62917FB2D684.quest_desc: ["&bPlaslitherite Dust&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.14DC62917FB2D684.quest_subtitle: "Evolved Mekanism Core"
+	quest.14DC62917FB2D684.title: "Plaslitherite Dust"
+	quest.17F6D4D2A498969C.quest_desc: ["&bHolystone Fluorite Ore&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.17F6D4D2A498969C.quest_subtitle: "Hyper-Tech Gear"
+	quest.17F6D4D2A498969C.title: "Holystone Fluorite Ore"
+	quest.180EA47DEC506CE8.quest_desc: ["&bAdvanced Oxidizing Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fBasic Oxidizing Factory&r."]
+	quest.180EA47DEC506CE8.quest_subtitle: "Hyper-Factories"
+	quest.180EA47DEC506CE8.title: "Advanced Oxidizing Factory"
+	quest.19E27DD38741BDC1.quest_desc: ["&bReinforced Induction Casing&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fEnergy Tablet&r, &fInduction Casing&r, &fSteel Casing&r."]
+	quest.19E27DD38741BDC1.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.19E27DD38741BDC1.title: "Reinforced Induction Casing"
+	quest.1AF43E480F1860BA.quest_desc: ["&bAdvanced Replicating Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fBasic Replicating Factory&r."]
+	quest.1AF43E480F1860BA.quest_subtitle: "Hyper-Factories"
+	quest.1AF43E480F1860BA.title: "Advanced Replicating Factory"
+	quest.1AF6E3180A64F697.quest_desc: ["&bHolystone Osmium Ore&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1AF6E3180A64F697.quest_subtitle: "Hyper-Tech Gear"
+	quest.1AF6E3180A64F697.title: "Holystone Osmium Ore"
+	quest.1B24F695ED26452E.quest_desc: ["&bOverclocked Crystallizing Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fUltimate Crystallizing Factory&r."]
+	quest.1B24F695ED26452E.quest_subtitle: "Hyper-Factories"
+	quest.1B24F695ED26452E.title: "Overclocked Crystallizing Factory"
+	quest.1B31048B5C8240BE.quest_desc: ["&bImproved Hybrid Solar Element&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fEnriched Diamond&r, &fHDPE Sheet&r."]
+	quest.1B31048B5C8240BE.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.1B31048B5C8240BE.title: "Improved Hybrid Solar Element"
+	quest.1BF087968B4F5CD6.quest_desc: ["&bAdvanced Liquifying Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fBasic Liquifying Factory&r."]
+	quest.1BF087968B4F5CD6.quest_subtitle: "Hyper-Factories"
+	quest.1BF087968B4F5CD6.title: "Advanced Liquifying Factory"
+	quest.1C892BC0205E24EF.quest_desc: ["&bPhotonic Energy Tablet&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fAtomic Alloy&r, &fAntimatter Pellet&r, &fUltimate Control Circuit&r, &fLight Absorbing Energy Tablet&r."]
+	quest.1C892BC0205E24EF.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.1C892BC0205E24EF.title: "Photonic Energy Tablet"
+	quest.1C92F2E26A8CBFC0.quest_desc: ["&bCosmic Mechanical Pipe&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fShining Alloy&r, &fSupreme Mechanical Pipe&r."]
+	quest.1C92F2E26A8CBFC0.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.1C92F2E26A8CBFC0.title: "Cosmic Mechanical Pipe"
+	quest.1CF451067F18E078.quest_desc: ["&bBasic Pigment Extracting Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fPigment Extractor&r."]
+	quest.1CF451067F18E078.quest_subtitle: "Hyper-Factories"
+	quest.1CF451067F18E078.title: "Basic Pigment Extracting Factory"
+	quest.1D14A3B28A33DEFD.quest_desc: ["&bRefined Redstone Ingot&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nRecipe ingredients include: &fRefined Redstone Nugget&r."]
+	quest.1D14A3B28A33DEFD.quest_subtitle: "Evolved Mekanism Core"
+	quest.1D14A3B28A33DEFD.title: "Refined Redstone Ingot"
+	quest.1D550946ACD4FC6E.quest_desc: ["&bBasic Planting Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fPlanting Station&r."]
+	quest.1D550946ACD4FC6E.quest_subtitle: "Hyper-Factories"
+	quest.1D550946ACD4FC6E.title: "Basic Planting Factory"
+	quest.1D902460799C2168.quest_desc: ["&bBasic Replicating Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fReplicator&r."]
+	quest.1D902460799C2168.quest_subtitle: "Hyper-Factories"
+	quest.1D902460799C2168.title: "Basic Replicating Factory"
+	quest.1E595301AE63F846.quest_desc: ["&bRaw Tin&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nRecipe ingredients include: &fBlock of Raw Tin&r."]
+	quest.1E595301AE63F846.quest_subtitle: "Hyper-Tech Gear"
+	quest.1E595301AE63F846.title: "Raw Tin"
+	quest.1EEB48C27FB14D30.quest_desc: ["&bLarge C. Infuser&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fRobit&r, &fUltimate Max Chemical Tank&r."]
+	quest.1EEB48C27FB14D30.quest_subtitle: "Hyper-Factories"
+	quest.1EEB48C27FB14D30.title: "Large C. Infuser"
+	quest.1F5E606156117343.quest_desc: ["&bEnriched Lead&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1F5E606156117343.quest_subtitle: "Evolved Mekanism Core"
+	quest.1F5E606156117343.title: "Enriched Lead"
+	quest.1FBE6778AFEE8A5D.quest_desc: ["&bRefined Redstone Shovel&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1FBE6778AFEE8A5D.quest_subtitle: "Hyper-Tech Gear"
+	quest.1FBE6778AFEE8A5D.title: "Refined Redstone Shovel"
+	quest.1FC10E3C87A0C3B0.quest_desc: ["&bAdvanced Dissolving Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fBasic Dissolving Factory&r."]
+	quest.1FC10E3C87A0C3B0.quest_subtitle: "Hyper-Factories"
+	quest.1FC10E3C87A0C3B0.title: "Advanced Dissolving Factory"
+	quest.1FE70BD5EACB1ECA.quest_desc: ["&bDense Alloying Factory&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nRecipe ingredients include: &fQuantum Alloying Factory&r."]
+	quest.1FE70BD5EACB1ECA.quest_subtitle: "Evolved Mekanism Core"
+	quest.1FE70BD5EACB1ECA.title: "Dense Alloying Factory"
+	quest.20B72005F8DEC05D.quest_desc: ["&bElite Oxidizing Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Oxidizing Factory&r."]
+	quest.20B72005F8DEC05D.quest_subtitle: "Hyper-Factories"
+	quest.20B72005F8DEC05D.title: "Elite Oxidizing Factory"
+	quest.20EC5F5C2F9EC568.quest_desc: ["&bDense Mechanical Pipe&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fQuantum Mechanical Pipe&r."]
+	quest.20EC5F5C2F9EC568.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.20EC5F5C2F9EC568.title: "Dense Mechanical Pipe"
+	quest.20F2417C4059A270.quest_desc: ["&bFluid Combiner&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fBasic Fluid Tank&r, &fCombiner&r."]
+	quest.20F2417C4059A270.quest_subtitle: "Hyper-Factories"
+	quest.20F2417C4059A270.title: "Fluid Combiner"
+	quest.21F6AD45B64A54A5.quest_desc: ["&bQuantum Control Circuit&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.21F6AD45B64A54A5.quest_subtitle: "Evolved Mekanism Core"
+	quest.21F6AD45B64A54A5.title: "Quantum Control Circuit"
+	quest.220959C6620246DC.quest_desc: ["&bSupreme Crystallizing Factory&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nRecipe ingredients include: &fAbsolute Crystallizing Factory&r."]
+	quest.220959C6620246DC.quest_subtitle: "Evolved Mekanism Core"
+	quest.220959C6620246DC.title: "Supreme Crystallizing Factory"
+	quest.221F94577FFBA61F.quest_desc: ["&bAbsolute Induction Cell&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fEnergy Tablet&r, &fUltimate Induction Cell&r, &fAbsolute Energy Cube&r."]
+	quest.221F94577FFBA61F.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.221F94577FFBA61F.title: "Absolute Induction Cell"
+	quest.2269904A6B858D6A.quest_desc: ["&bUltimate Mid Chemical Tank&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fDynamic Tank&r, &fUltimate Chemical Tank&r, &fElite Mid Chemical Tank&r."]
+	quest.2269904A6B858D6A.quest_subtitle: "Hyper-Factories"
+	quest.2269904A6B858D6A.title: "Ultimate Mid Chemical Tank"
+	quest.23B56BFAFFD6AB88.quest_desc: ["&bAbsolute Universal Cable&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fUltimate Universal Cable&r, &fRadiance Alloy&r."]
+	quest.23B56BFAFFD6AB88.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.23B56BFAFFD6AB88.title: "Absolute Universal Cable"
+	quest.23C0EF94FB945878.quest_desc: ["&bEnd Stone Lead Ore&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.23C0EF94FB945878.quest_subtitle: "Hyper-Tech Gear"
+	quest.23C0EF94FB945878.title: "End Stone Lead Ore"
+	quest.24B05ACC3CD2B4F6.quest_desc: ["&bUltimate Dissolving Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fElite Dissolving Factory&r."]
+	quest.24B05ACC3CD2B4F6.quest_subtitle: "Hyper-Factories"
+	quest.24B05ACC3CD2B4F6.title: "Ultimate Dissolving Factory"
+	quest.2559014BAD9BEFF0.quest_desc: ["&bUltimate Liquifying Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fElite Liquifying Factory&r."]
+	quest.2559014BAD9BEFF0.quest_subtitle: "Hyper-Factories"
+	quest.2559014BAD9BEFF0.title: "Ultimate Liquifying Factory"
+	quest.25C9B80A5DBF67F4.quest_desc: ["&bIron Shard&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.25C9B80A5DBF67F4.quest_subtitle: "Hyper-Tech Gear"
+	quest.25C9B80A5DBF67F4.title: "Iron Shard"
+	quest.25E93416D2FDD2C2.quest_desc: ["&bSupreme Induction Provider&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fAbsolute Induction Provider&r, &fSupreme Energy Cube&r."]
+	quest.25E93416D2FDD2C2.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.25E93416D2FDD2C2.title: "Supreme Induction Provider"
+	quest.2613EC8E31D1A264.quest_desc: ["&bIonic Membrane Upgrade&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nRecipe ingredients include: &fHDPE Sheet&r."]
+	quest.2613EC8E31D1A264.quest_subtitle: "Evolved Mekanism Core"
+	quest.2613EC8E31D1A264.title: "Ionic Membrane Upgrade"
+	quest.263E1B797DAA6657.quest_desc: ["&bAbsolute Logistical Transporter&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fUltimate Logistical Transporter&r, &fRadiance Alloy&r."]
+	quest.263E1B797DAA6657.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.263E1B797DAA6657.title: "Absolute Logistical Transporter"
+	quest.265974853890E7B0.quest_desc: ["Craft Overclocked, Quantum, Dense, Multiversal, and Exoversal alloys and circuits."]
+	quest.265974853890E7B0.quest_subtitle: "Evolved Mekanism Core"
+	quest.265974853890E7B0.title: "&dI. Evolved Alloys, Circuits \\& Tier Upgrades"
+	quest.268FEF310D6403D3.quest_desc: ["&bGalactic Universal Cable&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fAtomic Alloy&r, &fInfinity Universal Cable&r, &fPhotonic Energy Tablet&r."]
+	quest.268FEF310D6403D3.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.268FEF310D6403D3.title: "Galactic Universal Cable"
+	quest.27668FFDA95496F8.quest_desc: ["&bSingular Solar Panel&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fHDPE Sheet&r, &fOsmium Ingot&r, &fBig Singular Solar Generator&r, &fSingular Energy Tablet&r, &fSingular Solar Element&r."]
+	quest.27668FFDA95496F8.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.27668FFDA95496F8.title: "Singular Solar Panel"
+	quest.27712A33ACB9D3EA.quest_desc: ["&bThermonuclear Alloy&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.27712A33ACB9D3EA.quest_subtitle: "Evolved Mekanism Core"
+	quest.27712A33ACB9D3EA.title: "Thermonuclear Alloy"
+	quest.2790BA3C73127CBB.quest_desc: ["&bElite Lathe Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Lathe Factory&r."]
+	quest.2790BA3C73127CBB.quest_subtitle: "Hyper-Factories"
+	quest.2790BA3C73127CBB.title: "Elite Lathe Factory"
+	quest.27DAF7134A4ACF59.quest_desc: ["&bEnriched Thermonuclear&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.27DAF7134A4ACF59.quest_subtitle: "Evolved Mekanism Core"
+	quest.27DAF7134A4ACF59.title: "Enriched Thermonuclear"
+	quest.27E74F79D51D2863.quest_desc: ["&bEnriched Better Gold&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.27E74F79D51D2863.quest_subtitle: "Evolved Mekanism Core"
+	quest.27E74F79D51D2863.title: "Enriched Better Gold"
+	quest.286A82063BAD65D2.quest_desc: ["&bRestrictive Transporter&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.286A82063BAD65D2.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.286A82063BAD65D2.title: "Restrictive Transporter"
+	quest.2A3186A6CF6E4CE2.quest_desc: ["&bAdvanced Lunar Generator&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fLunar Generator&r."]
+	quest.2A3186A6CF6E4CE2.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.2A3186A6CF6E4CE2.title: "Advanced Lunar Generator"
+	quest.2A5A08CB41FB1E39.quest_desc: ["&bAdvanced Centrifuging Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fBasic Centrifuging Factory&r."]
+	quest.2A5A08CB41FB1E39.quest_subtitle: "Hyper-Factories"
+	quest.2A5A08CB41FB1E39.title: "Advanced Centrifuging Factory"
+	quest.2A97894B8563C1DC.quest_desc: ["&bAdvanced Planting Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fBasic Planting Factory&r."]
+	quest.2A97894B8563C1DC.quest_subtitle: "Hyper-Factories"
+	quest.2A97894B8563C1DC.title: "Advanced Planting Factory"
+	quest.2B05BCB0970485F8.quest_desc: ["&bAtomic Alloy Block&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nRecipe ingredients include: &fAtomic Alloy&r."]
+	quest.2B05BCB0970485F8.quest_subtitle: "Evolved Mekanism Core"
+	quest.2B05BCB0970485F8.title: "Atomic Alloy Block"
+	quest.2B9D8772F0F7FBE5.quest_desc: ["&bExoversal Alloy Block&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nRecipe ingredients include: &fExoversal Alloy&r."]
+	quest.2B9D8772F0F7FBE5.quest_subtitle: "Evolved Mekanism Core"
+	quest.2B9D8772F0F7FBE5.title: "Exoversal Alloy Block"
+	quest.2BFA30516711FCFD.quest_desc: ["&bTin Dust&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2BFA30516711FCFD.quest_subtitle: "Hyper-Tech Gear"
+	quest.2BFA30516711FCFD.title: "Tin Dust"
+	quest.2C9ED89D0387DA9B.quest_desc: ["&bSupreme Mechanical Pipe&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fAbsolute Mechanical Pipe&r, &fThermonuclear Alloy&r."]
+	quest.2C9ED89D0387DA9B.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.2C9ED89D0387DA9B.title: "Supreme Mechanical Pipe"
+	quest.2D03C3058936BE6F.quest_desc: ["Scale processing throughput with Evolved and Mekanism Extras multi-slot factories."]
+	quest.2D03C3058936BE6F.quest_subtitle: "Hyper-Factories"
+	quest.2D03C3058936BE6F.title: "&bII. Evolved \\& Extra Processing Factories"
+	quest.2D1B98A547076F56.quest_desc: ["&bDepthrock Lead Ore&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2D1B98A547076F56.quest_subtitle: "Hyper-Tech Gear"
+	quest.2D1B98A547076F56.title: "Depthrock Lead Ore"
+	quest.2D3BD39E46417752.quest_desc: ["&bOverclocked Induction Provider&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fOverclocked Energy Cube&r, &fUltimate Induction Provider&r."]
+	quest.2D3BD39E46417752.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.2D3BD39E46417752.title: "Overclocked Induction Provider"
+	quest.2DA4305AF320B8C2.quest_desc: ["&bBasic Dissolving Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fChemical Dissolution Chamber&r."]
+	quest.2DA4305AF320B8C2.quest_subtitle: "Hyper-Factories"
+	quest.2DA4305AF320B8C2.title: "Basic Dissolving Factory"
+	quest.2E3CF8CEAAD096FD.quest_desc: ["&bPhotonic Solar Element&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fUranium Crystal&r."]
+	quest.2E3CF8CEAAD096FD.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.2E3CF8CEAAD096FD.title: "Photonic Solar Element"
+	quest.2E867A08D7B58D18.quest_desc: ["&bSolar Upgrade&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2E867A08D7B58D18.quest_subtitle: "Evolved Mekanism Core"
+	quest.2E867A08D7B58D18.title: "Solar Upgrade"
+	quest.2E96AA75476C4B3D.quest_desc: ["&bBasic Crystallizing Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fChemical Crystallizer&r."]
+	quest.2E96AA75476C4B3D.quest_subtitle: "Hyper-Factories"
+	quest.2E96AA75476C4B3D.title: "Basic Crystallizing Factory"
+	quest.2FCB3032C97C058A.quest_desc: ["&bImproved Energy Tablet&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fReinforced Alloy&r, &fEnergy Tablet&r, &fEnriched Gold&r, &fEnriched Redstone&r."]
+	quest.2FCB3032C97C058A.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.2FCB3032C97C058A.title: "Improved Energy Tablet"
+	quest.301E07812A610CAB.quest_desc: ["&bSingular Solar Element&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fHDPE Sheet&r, &fRefined Glowstone Ingot&r."]
+	quest.301E07812A610CAB.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.301E07812A610CAB.title: "Singular Solar Element"
+	quest.3041DA66D1A5CD16.quest_desc: ["&bIngot Mold&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3041DA66D1A5CD16.quest_subtitle: "Evolved Mekanism Core"
+	quest.3041DA66D1A5CD16.title: "Ingot Mold"
+	quest.30862046B2D20A6B.quest_desc: ["&bUltimate Pigment Extracting Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fElite Pigment Extracting Factory&r."]
+	quest.30862046B2D20A6B.quest_subtitle: "Hyper-Factories"
+	quest.30862046B2D20A6B.title: "Ultimate Pigment Extracting Factory"
+	quest.30DBEECDBBEFE292.quest_desc: ["&bLight Absorbing Energy Tablet&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fAtomic Alloy&r, &fEnriched Gold&r, &fUltimate Control Circuit&r, &fSingular Energy Tablet&r."]
+	quest.30DBEECDBBEFE292.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.30DBEECDBBEFE292.title: "Light Absorbing Energy Tablet"
+	quest.310AD1663C66BC64.quest_desc: ["&bCosmic Induction Cell&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fEnergy Tablet&r, &fCosmic Energy Cube&r, &fSupreme Induction Cell&r."]
+	quest.310AD1663C66BC64.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.310AD1663C66BC64.title: "Cosmic Induction Cell"
+	quest.32D81B9E42D02339.quest_desc: ["&bUltimate Crystallizing Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fElite Crystallizing Factory&r."]
+	quest.32D81B9E42D02339.quest_subtitle: "Hyper-Factories"
+	quest.32D81B9E42D02339.title: "Ultimate Crystallizing Factory"
+	quest.3322EDDB848BB715.quest_desc: ["&bNaquadah Shard&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3322EDDB848BB715.quest_subtitle: "Evolved Mekanism Core"
+	quest.3322EDDB848BB715.title: "Naquadah Shard"
+	quest.33944F0287804DB2.quest_desc: ["&bReinforced Induction Port&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fReinforced Induction Casing&r."]
+	quest.33944F0287804DB2.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.33944F0287804DB2.title: "Reinforced Induction Port"
+	quest.33C5255EB2DD3461.quest_desc: ["&bDense Logistical Transporter&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fQuantum Logistical Transporter&r."]
+	quest.33C5255EB2DD3461.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.33C5255EB2DD3461.title: "Dense Logistical Transporter"
+	quest.34201B61FF4D1CA4.quest_desc: ["&bLunar Panel&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.34201B61FF4D1CA4.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.34201B61FF4D1CA4.title: "Lunar Panel"
+	quest.3489DBAC73DF19F9.quest_desc: ["&bUltimate Washing Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fElite Washing Factory&r."]
+	quest.3489DBAC73DF19F9.quest_subtitle: "Hyper-Factories"
+	quest.3489DBAC73DF19F9.title: "Ultimate Washing Factory"
+	quest.34B60F7B5D9992FA.quest_desc: ["&bSubatomic Alloy&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nRecipe ingredients include: &fSubatomic Alloy Block&r."]
+	quest.34B60F7B5D9992FA.quest_subtitle: "Evolved Mekanism Core"
+	quest.34B60F7B5D9992FA.title: "Subatomic Alloy"
+	quest.351A41353F2A1777.quest_desc: ["&bCopper Dust&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.351A41353F2A1777.quest_subtitle: "Hyper-Tech Gear"
+	quest.351A41353F2A1777.title: "Copper Dust"
+	quest.353F15B122BFE403.quest_desc: ["&bBig Photonic Solar Generator&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fHDPE Sheet&r, &fOsmium Ingot&r, &fPhotonic Solar Panel&r."]
+	quest.353F15B122BFE403.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.353F15B122BFE403.title: "Big Photonic Solar Generator"
+	quest.35ABBD8CC8D8994C.quest_desc: ["&bElite Pressurised Reacting Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Pressurised Reacting Factory&r."]
+	quest.35ABBD8CC8D8994C.quest_subtitle: "Hyper-Factories"
+	quest.35ABBD8CC8D8994C.title: "Elite Pressurised Reacting Factory"
+	quest.366A40FB4377E5A9.quest_desc: ["&bAdvanced Painting Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fBasic Painting Factory&r."]
+	quest.366A40FB4377E5A9.quest_subtitle: "Hyper-Factories"
+	quest.366A40FB4377E5A9.title: "Advanced Painting Factory"
+	quest.36CB1873612B0E53.quest_desc: ["&bElite Mid Chemical Tank&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fDynamic Tank&r, &fElite Chemical Tank&r, &fAdvanced Mid Chemical Tank&r."]
+	quest.36CB1873612B0E53.quest_subtitle: "Hyper-Factories"
+	quest.36CB1873612B0E53.title: "Elite Mid Chemical Tank"
+	quest.3709DEFFAFFD3CF7.quest_desc: ["&bDeepslate Tin Ore&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3709DEFFAFFD3CF7.quest_subtitle: "Hyper-Tech Gear"
+	quest.3709DEFFAFFD3CF7.title: "Deepslate Tin Ore"
+	quest.372008F380190546.quest_desc: ["&bChemical Replicator&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fBasic Chemical Tank&r, &fSteel Casing&r, &fUU Matter&r."]
+	quest.372008F380190546.quest_subtitle: "Hyper-Factories"
+	quest.372008F380190546.title: "Chemical Replicator"
+	quest.3787E4F4F93DC1D5.quest_desc: ["&bBasic Liquifying Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fNutritional Liquifier&r."]
+	quest.3787E4F4F93DC1D5.quest_subtitle: "Hyper-Factories"
+	quest.3787E4F4F93DC1D5.title: "Basic Liquifying Factory"
+	quest.37DDC01881A35714.quest_desc: ["&bUltimate Planting Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fElite Planting Factory&r."]
+	quest.37DDC01881A35714.quest_subtitle: "Hyper-Factories"
+	quest.37DDC01881A35714.title: "Ultimate Planting Factory"
+	quest.37FA85397DFFC16B.quest_desc: ["&bElite Recycling Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Recycling Factory&r."]
+	quest.37FA85397DFFC16B.quest_subtitle: "Hyper-Factories"
+	quest.37FA85397DFFC16B.title: "Elite Recycling Factory"
+	quest.39B65D1F05B77F49.quest_desc: ["&bAdvanced Solar Panel&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fBasic Control Circuit&r, &fEnergy Tablet&r, &fOsmium Ingot&r, &fBig Advanced Solar Generator&r, &fCarbone Solar Element&r."]
+	quest.39B65D1F05B77F49.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.39B65D1F05B77F49.title: "Advanced Solar Panel"
+	quest.3A322903EF730B8C.quest_desc: ["&bUltimate Recycling Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fElite Recycling Factory&r."]
+	quest.3A322903EF730B8C.quest_subtitle: "Hyper-Factories"
+	quest.3A322903EF730B8C.title: "Ultimate Recycling Factory"
+	quest.3A78090BF65B2AD9.quest_desc: ["Scale Mekanism far past Ultimate into Absolute, Supreme, Cosmic, Infinite, Overclocked, Quantum, Dense, Multiversal, and Exoversal machinery."]
+	quest.3A78090BF65B2AD9.quest_subtitle: "Overclocked -> Exoversal -> Infinite Tiers"
+	quest.3A78090BF65B2AD9.title: "&bHyper-Mekanism, Extras \\& More"
+	quest.3A8BCAA3AC9F3D86.quest_desc: ["&bRefined Redstone Hoe&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3A8BCAA3AC9F3D86.quest_subtitle: "Hyper-Tech Gear"
+	quest.3A8BCAA3AC9F3D86.title: "Refined Redstone Hoe"
+	quest.3B0345125A7393CE.quest_desc: ["&bLead Ore&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3B0345125A7393CE.quest_subtitle: "Hyper-Tech Gear"
+	quest.3B0345125A7393CE.title: "Lead Ore"
+	quest.3B2ADDE13191F3DA.quest_desc: ["&bOverclocked Universal Cable&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fUltimate Universal Cable&r."]
+	quest.3B2ADDE13191F3DA.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.3B2ADDE13191F3DA.title: "Overclocked Universal Cable"
+	quest.3B9207A23F2A1D97.quest_desc: ["&bEnriched Plaslitherite&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3B9207A23F2A1D97.quest_subtitle: "Evolved Mekanism Core"
+	quest.3B9207A23F2A1D97.title: "Enriched Plaslitherite"
+	quest.3BBFAC7D120B576E.quest_desc: ["&bEnriched Spectrum&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3BBFAC7D120B576E.quest_subtitle: "Evolved Mekanism Core"
+	quest.3BBFAC7D120B576E.title: "Enriched Spectrum"
+	quest.3BD70E89C1C3340D.quest_desc: ["&bOverclocked Fluid Tank&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fUltimate Fluid Tank&r."]
+	quest.3BD70E89C1C3340D.quest_subtitle: "Hyper-Factories"
+	quest.3BD70E89C1C3340D.title: "Overclocked Fluid Tank"
+	quest.3CAAEFB1308CC4DC.quest_desc: ["&bNetherrack Lead Ore&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3CAAEFB1308CC4DC.quest_subtitle: "Hyper-Tech Gear"
+	quest.3CAAEFB1308CC4DC.title: "Netherrack Lead Ore"
+	quest.3CBF261229DA8A04.quest_desc: ["&bNaquadah Reactor Casing&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3CBF261229DA8A04.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.3CBF261229DA8A04.title: "Naquadah Reactor Casing"
+	quest.3CF4B89CBF6DADCE.quest_desc: ["&bBasic Pressing Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fPresser&r."]
+	quest.3CF4B89CBF6DADCE.quest_subtitle: "Hyper-Factories"
+	quest.3CF4B89CBF6DADCE.title: "Basic Pressing Factory"
+	quest.3CF8DFC87FF0ED51.quest_desc: ["&bEnd Stone Uranium Ore&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3CF8DFC87FF0ED51.quest_subtitle: "Hyper-Tech Gear"
+	quest.3CF8DFC87FF0ED51.title: "End Stone Uranium Ore"
+	quest.3D256FBCB4B48593.quest_desc: ["&bElite Planting Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Planting Factory&r."]
+	quest.3D256FBCB4B48593.quest_subtitle: "Hyper-Factories"
+	quest.3D256FBCB4B48593.title: "Elite Planting Factory"
+	quest.3E2EA431ADD00FEC.quest_desc: ["&bDirty Lead Dust&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3E2EA431ADD00FEC.quest_subtitle: "Hyper-Tech Gear"
+	quest.3E2EA431ADD00FEC.title: "Dirty Lead Dust"
+	quest.3E87F4F093E92558.quest_desc: ["&bAbsolute Control Circuit&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3E87F4F093E92558.quest_subtitle: "Evolved Mekanism Core"
+	quest.3E87F4F093E92558.title: "Absolute Control Circuit"
+	quest.3E91ECE2D07B771D.quest_desc: ["&bAbsolute Crystallizing Factory&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nRecipe ingredients include: &fUltimate Crystallizing Factory&r."]
+	quest.3E91ECE2D07B771D.quest_subtitle: "Evolved Mekanism Core"
+	quest.3E91ECE2D07B771D.title: "Absolute Crystallizing Factory"
+	quest.3EF883999DD6DFEC.quest_desc: ["&bBlock of Raw Tin&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nRecipe ingredients include: &fRaw Tin&r."]
+	quest.3EF883999DD6DFEC.quest_subtitle: "Hyper-Tech Gear"
+	quest.3EF883999DD6DFEC.title: "Block of Raw Tin"
+	quest.3F0581CD2A1EAB69.quest_desc: ["&bShiverstone Osmium Ore&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3F0581CD2A1EAB69.quest_subtitle: "Hyper-Tech Gear"
+	quest.3F0581CD2A1EAB69.title: "Shiverstone Osmium Ore"
+	quest.3F4BD38AE6C19E3B.quest_desc: ["&bRadiance Alloy&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3F4BD38AE6C19E3B.quest_subtitle: "Evolved Mekanism Core"
+	quest.3F4BD38AE6C19E3B.title: "Radiance Alloy"
+	quest.3FE90C4BBB5448D8.quest_desc: ["&bBasic Mid Chemical Tank&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fBasic Chemical Tank&r, &fDynamic Tank&r."]
+	quest.3FE90C4BBB5448D8.quest_subtitle: "Hyper-Factories"
+	quest.3FE90C4BBB5448D8.title: "Basic Mid Chemical Tank"
+	quest.404D043AD9A1C5E5.quest_desc: ["&bBasic Oxidizing Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fChemical Oxidizer&r."]
+	quest.404D043AD9A1C5E5.quest_subtitle: "Hyper-Factories"
+	quest.404D043AD9A1C5E5.title: "Basic Oxidizing Factory"
+	quest.40B193091EFDD552.quest_desc: ["&bCosmic Energy Cube&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fAtomic Alloy&r, &fUltimate Energy Cube&r, &fQuantum Energy Tablet&r."]
+	quest.40B193091EFDD552.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.40B193091EFDD552.title: "Cosmic Energy Cube"
+	quest.41141860DE5A3F9B.quest_desc: ["&bUltimate Personal Barrel&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fElite Personal Barrel&r."]
+	quest.41141860DE5A3F9B.quest_subtitle: "Hyper-Factories"
+	quest.41141860DE5A3F9B.title: "Ultimate Personal Barrel"
+	quest.41D4751F9C6C1930.quest_desc: ["&bElite Centrifuging Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Centrifuging Factory&r."]
+	quest.41D4751F9C6C1930.quest_subtitle: "Hyper-Factories"
+	quest.41D4751F9C6C1930.title: "Elite Centrifuging Factory"
+	quest.4275F6C51769CE4C.quest_desc: ["Generate massive FE using Advanced Solar, Lunar, Wind, and Advanced Mekanism Generators."]
+	quest.4275F6C51769CE4C.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.4275F6C51769CE4C.title: "&eIII. Advanced \\& Hyper Generators"
+	quest.42B204E563F4592D.quest_desc: ["&bSubatomic Alloy Block&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nRecipe ingredients include: &fSubatomic Alloy&r."]
+	quest.42B204E563F4592D.quest_subtitle: "Evolved Mekanism Core"
+	quest.42B204E563F4592D.title: "Subatomic Alloy Block"
+	quest.4315431566D9043A.quest_desc: ["&bUltimate Mechanical Pipe&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fElite Mechanical Pipe&r."]
+	quest.4315431566D9043A.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.4315431566D9043A.title: "Ultimate Mechanical Pipe"
+	quest.435B7DA4A969DA70.quest_desc: ["&bDense Crystallizing Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fQuantum Crystallizing Factory&r."]
+	quest.435B7DA4A969DA70.quest_subtitle: "Hyper-Factories"
+	quest.435B7DA4A969DA70.title: "Dense Crystallizing Factory"
+	quest.4377FD05A8D0F0A6.quest_desc: ["&bNaquadah Crystal&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4377FD05A8D0F0A6.quest_subtitle: "Evolved Mekanism Core"
+	quest.4377FD05A8D0F0A6.title: "Naquadah Crystal"
+	quest.437F15EE4D18ADFA.quest_desc: ["&bElite Dissolving Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Dissolving Factory&r."]
+	quest.437F15EE4D18ADFA.quest_subtitle: "Hyper-Factories"
+	quest.437F15EE4D18ADFA.title: "Elite Dissolving Factory"
+	quest.43EDD0224988DB5A.quest_desc: ["&bCosmic Pressurized Tube&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fShining Alloy&r, &fSupreme Pressurized Tube&r."]
+	quest.43EDD0224988DB5A.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.43EDD0224988DB5A.title: "Cosmic Pressurized Tube"
+	quest.45FA02C2FEA8E287.quest_desc: ["Heavy tools, paxels, shields, and modular components."]
+	quest.45FA02C2FEA8E287.quest_subtitle: "Hyper-Tech Gear"
+	quest.45FA02C2FEA8E287.title: "&cIV. Mekanism Tools, Armor \\& Extras"
+	quest.46040D0AA19F5E2F.quest_desc: ["&bOverclocked Crushing Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fUltimate Crushing Factory&r."]
+	quest.46040D0AA19F5E2F.quest_subtitle: "Hyper-Factories"
+	quest.46040D0AA19F5E2F.title: "Overclocked Crushing Factory"
+	quest.4637C84A24ABE2B4.quest_desc: ["&bBig Light Absorbing Solar Generator&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fHDPE Sheet&r, &fOsmium Ingot&r, &fLight Absorbing Solar Panel&r."]
+	quest.4637C84A24ABE2B4.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.4637C84A24ABE2B4.title: "Big Light Absorbing Solar Generator"
+	quest.46770B6BC8983ED4.quest_desc: ["&bAdvanced Lathe Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fBasic Lathe Factory&r."]
+	quest.46770B6BC8983ED4.quest_subtitle: "Hyper-Factories"
+	quest.46770B6BC8983ED4.title: "Advanced Lathe Factory"
+	quest.46AB03B64D6DE667.quest_desc: ["&bTin Crystal&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.46AB03B64D6DE667.quest_subtitle: "Hyper-Tech Gear"
+	quest.46AB03B64D6DE667.title: "Tin Crystal"
+	quest.46B373E34B5AC78F.quest_desc: ["&bAdvanced Pressing Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fBasic Pressing Factory&r."]
+	quest.46B373E34B5AC78F.quest_subtitle: "Hyper-Factories"
+	quest.46B373E34B5AC78F.title: "Advanced Pressing Factory"
+	quest.46D8BAEFE2B33E9E.quest_desc: ["&bBasic Lathe Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fCNC Lathe&r."]
+	quest.46D8BAEFE2B33E9E.quest_subtitle: "Hyper-Factories"
+	quest.46D8BAEFE2B33E9E.title: "Basic Lathe Factory"
+	quest.46EFF4A9F232B5F3.quest_desc: ["&bAdvanced Max Chemical Tank&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fDynamic Tank&r, &fAdvanced Mid Chemical Tank&r, &fBasic Max Chemical Tank&r."]
+	quest.46EFF4A9F232B5F3.quest_subtitle: "Hyper-Factories"
+	quest.46EFF4A9F232B5F3.title: "Advanced Max Chemical Tank"
+	quest.47EA781CEC600D5B.quest_desc: ["&bOverclocked Enriching Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fUltimate Enriching Factory&r."]
+	quest.47EA781CEC600D5B.quest_subtitle: "Hyper-Factories"
+	quest.47EA781CEC600D5B.title: "Overclocked Enriching Factory"
+	quest.485B9760BFD0D151.quest_desc: ["&bElite Rolling Mill Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Rolling Mill Factory&r."]
+	quest.485B9760BFD0D151.quest_subtitle: "Hyper-Factories"
+	quest.485B9760BFD0D151.title: "Elite Rolling Mill Factory"
+	quest.4867E091F83BF9C8.quest_desc: ["&bUltimate Oxidizing Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fElite Oxidizing Factory&r."]
+	quest.4867E091F83BF9C8.quest_subtitle: "Hyper-Factories"
+	quest.4867E091F83BF9C8.title: "Ultimate Oxidizing Factory"
+	quest.488DEC8C98571116.quest_desc: ["&bAdvanced Washing Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fBasic Washing Factory&r."]
+	quest.488DEC8C98571116.quest_subtitle: "Hyper-Factories"
+	quest.488DEC8C98571116.title: "Advanced Washing Factory"
+	quest.498DC6B09DA656D0.quest_desc: ["&bOverclocked Logistical Transporter&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fUltimate Logistical Transporter&r."]
+	quest.498DC6B09DA656D0.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.498DC6B09DA656D0.title: "Overclocked Logistical Transporter"
+	quest.49D515EB170698AC.quest_desc: ["&bOverclocked Control Circuit&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.49D515EB170698AC.quest_subtitle: "Evolved Mekanism Core"
+	quest.49D515EB170698AC.title: "Overclocked Control Circuit"
+	quest.4A3EF16F1BBCB7A3.quest_desc: ["&bOverclocked Induction Cell&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fOverclocked Energy Cube&r, &fEnergy Tablet&r, &fUltimate Induction Cell&r."]
+	quest.4A3EF16F1BBCB7A3.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.4A3EF16F1BBCB7A3.title: "Overclocked Induction Cell"
+	quest.4A652F2A3BCF4AE6.quest_desc: ["&bOverclocked Alloying Factory&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nRecipe ingredients include: &fUltimate Alloying Factory&r."]
+	quest.4A652F2A3BCF4AE6.quest_subtitle: "Evolved Mekanism Core"
+	quest.4A652F2A3BCF4AE6.title: "Overclocked Alloying Factory"
+	quest.4C67AACE65ED29DE.quest_desc: ["&bEnd Stone Osmium Ore&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4C67AACE65ED29DE.quest_subtitle: "Hyper-Tech Gear"
+	quest.4C67AACE65ED29DE.title: "End Stone Osmium Ore"
+	quest.4CA00F9C90780B53.quest_desc: ["&bLead Dust&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4CA00F9C90780B53.quest_subtitle: "Hyper-Tech Gear"
+	quest.4CA00F9C90780B53.title: "Lead Dust"
+	quest.4CC7CC2F384DF738.quest_desc: ["&bNoctis Rozuli Dust&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4CC7CC2F384DF738.quest_subtitle: "Evolved Mekanism Core"
+	quest.4CC7CC2F384DF738.title: "Noctis Rozuli Dust"
+	quest.4D3766AB11E06842.quest_desc: ["&bBetter Gold Chestplate&r - part of the &eHyper-Factories&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4D3766AB11E06842.quest_subtitle: "Hyper-Factories"
+	quest.4D3766AB11E06842.title: "Better Gold Chestplate"
+	quest.4DFAE4A8D4143FE1.quest_desc: ["&bElite Lunar Generator&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Lunar Generator&r."]
+	quest.4DFAE4A8D4143FE1.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.4DFAE4A8D4143FE1.title: "Elite Lunar Generator"
+	quest.4E1AD50CEC1C27D2.quest_desc: ["&bEnd Stone Tin Ore&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4E1AD50CEC1C27D2.quest_subtitle: "Hyper-Tech Gear"
+	quest.4E1AD50CEC1C27D2.title: "End Stone Tin Ore"
+	quest.4EA62403F90F8640.quest_desc: ["&bElite Pressurized Tube&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Pressurized Tube&r."]
+	quest.4EA62403F90F8640.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.4EA62403F90F8640.title: "Elite Pressurized Tube"
+	quest.4EAA913D07E3DD0A.quest_desc: ["&bLead Coated Laser Focus Matrix&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4EAA913D07E3DD0A.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.4EAA913D07E3DD0A.title: "Lead Coated Laser Focus Matrix"
+	quest.4F26E4846E3D25F7.quest_desc: ["&bElite Mechanical Pipe&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Mechanical Pipe&r."]
+	quest.4F26E4846E3D25F7.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.4F26E4846E3D25F7.title: "Elite Mechanical Pipe"
+	quest.4F7085CDF8CDCF11.quest_desc: ["&bRadioactive Upgrade&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4F7085CDF8CDCF11.quest_subtitle: "Evolved Mekanism Core"
+	quest.4F7085CDF8CDCF11.title: "Radioactive Upgrade"
+	quest.4FC69F095819EA17.quest_desc: ["&bOverclocked Compressing Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fUltimate Compressing Factory&r."]
+	quest.4FC69F095819EA17.quest_subtitle: "Hyper-Factories"
+	quest.4FC69F095819EA17.title: "Overclocked Compressing Factory"
+	quest.4FF62E5B149D9D1A.quest_desc: ["&bHolystone Uranium Ore&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4FF62E5B149D9D1A.quest_subtitle: "Hyper-Tech Gear"
+	quest.4FF62E5B149D9D1A.title: "Holystone Uranium Ore"
+	quest.5081AC3C66298687.quest_desc: ["&bCosmic Crystallizing Factory&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nRecipe ingredients include: &fSupreme Crystallizing Factory&r."]
+	quest.5081AC3C66298687.quest_subtitle: "Evolved Mekanism Core"
+	quest.5081AC3C66298687.title: "Cosmic Crystallizing Factory"
+	quest.5180C1ECBED6B922.quest_desc: ["&bTin Ore&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5180C1ECBED6B922.quest_subtitle: "Hyper-Tech Gear"
+	quest.5180C1ECBED6B922.title: "Tin Ore"
+	quest.522FAA4DEE9A9977.quest_desc: ["&bShining Alloy&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.522FAA4DEE9A9977.quest_subtitle: "Evolved Mekanism Core"
+	quest.522FAA4DEE9A9977.title: "Shining Alloy"
+	quest.525AC960697640C3.quest_desc: ["&bNoctis Rozuli Chestplate&r - part of the &eHyper-Factories&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.525AC960697640C3.quest_subtitle: "Hyper-Factories"
+	quest.525AC960697640C3.title: "Noctis Rozuli Chestplate"
+	quest.52B18AD48682F76E.quest_desc: ["&bAdvanced Solar Generator&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Solar Generator&r."]
+	quest.52B18AD48682F76E.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.52B18AD48682F76E.title: "Advanced Solar Generator"
+	quest.52B2437C87A3C9BF.quest_desc: ["&bRefined Redstone Chestplate&r - part of the &eHyper-Factories&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.52B2437C87A3C9BF.quest_subtitle: "Hyper-Factories"
+	quest.52B2437C87A3C9BF.title: "Refined Redstone Chestplate"
+	quest.5317C251F8C143D3.quest_desc: ["&bAbsolute Mechanical Pipe&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fUltimate Mechanical Pipe&r, &fRadiance Alloy&r."]
+	quest.5317C251F8C143D3.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.5317C251F8C143D3.title: "Absolute Mechanical Pipe"
+	quest.542210FF992539DA.quest_desc: ["&bNetherrack Tin Ore&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.542210FF992539DA.quest_subtitle: "Hyper-Tech Gear"
+	quest.542210FF992539DA.title: "Netherrack Tin Ore"
+	quest.5486A2478ECC48DD.quest_desc: ["&bElite Personal Chest&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Personal Chest&r."]
+	quest.5486A2478ECC48DD.quest_subtitle: "Hyper-Factories"
+	quest.5486A2478ECC48DD.title: "Elite Personal Chest"
+	quest.54BC5D8633D1CC06.quest_desc: ["&bQuantum Crystallizing Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fOverclocked Crystallizing Factory&r."]
+	quest.54BC5D8633D1CC06.quest_subtitle: "Hyper-Factories"
+	quest.54BC5D8633D1CC06.title: "Quantum Crystallizing Factory"
+	quest.55AF222D639B1F3E.quest_desc: ["&bShiverstone Uranium Ore&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.55AF222D639B1F3E.quest_subtitle: "Hyper-Tech Gear"
+	quest.55AF222D639B1F3E.title: "Shiverstone Uranium Ore"
+	quest.5617216FFAFF4D06.quest_desc: ["&bBasic Painting Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fPainting Machine&r."]
+	quest.5617216FFAFF4D06.quest_subtitle: "Hyper-Factories"
+	quest.5617216FFAFF4D06.title: "Basic Painting Factory"
+	quest.5629455BDB7617FC.quest_desc: ["&bRefined Glowstone Shield&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5629455BDB7617FC.quest_subtitle: "Hyper-Tech Gear"
+	quest.5629455BDB7617FC.title: "Refined Glowstone Shield"
+	quest.56E5B3BB773A8406.quest_desc: ["&bBasic Recycling Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fRecycler&r."]
+	quest.56E5B3BB773A8406.quest_subtitle: "Hyper-Factories"
+	quest.56E5B3BB773A8406.title: "Basic Recycling Factory"
+	quest.56EF70373C232D79.quest_desc: ["&bNaquadah Dust&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.56EF70373C232D79.quest_subtitle: "Evolved Mekanism Core"
+	quest.56EF70373C232D79.title: "Naquadah Dust"
+	quest.5722D21A0EEC88FF.quest_desc: ["&bRadiance Dust&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5722D21A0EEC88FF.quest_subtitle: "Evolved Mekanism Core"
+	quest.5722D21A0EEC88FF.title: "Radiance Dust"
+	quest.58EFAB8FCF09E120.quest_desc: ["&bElite Painting Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Painting Factory&r."]
+	quest.58EFAB8FCF09E120.quest_subtitle: "Hyper-Factories"
+	quest.58EFAB8FCF09E120.title: "Elite Painting Factory"
+	quest.58F554B64B33FDEE.quest_desc: ["&bBasic Max Chemical Tank&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fDynamic Tank&r, &fBasic Mid Chemical Tank&r."]
+	quest.58F554B64B33FDEE.quest_subtitle: "Hyper-Factories"
+	quest.58F554B64B33FDEE.title: "Basic Max Chemical Tank"
+	quest.59C8A6AC71EBEAA3.quest_desc: ["&bBetter Gold Dust&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.59C8A6AC71EBEAA3.quest_subtitle: "Evolved Mekanism Core"
+	quest.59C8A6AC71EBEAA3.title: "Better Gold Dust"
+	quest.5A69120D0A3588A2.quest_desc: ["&bAdvanced Personal Chest&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fPersonal Chest&r."]
+	quest.5A69120D0A3588A2.quest_subtitle: "Hyper-Factories"
+	quest.5A69120D0A3588A2.title: "Advanced Personal Chest"
+	quest.5A78249FD8B9E69C.quest_desc: ["&bNaquadah Reactor Port&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fNaquadah Reactor Casing&r."]
+	quest.5A78249FD8B9E69C.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.5A78249FD8B9E69C.title: "Naquadah Reactor Port"
+	quest.5AA98678602D6BC3.quest_desc: ["&bBasic Stamping Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fCNC Stamper&r."]
+	quest.5AA98678602D6BC3.quest_subtitle: "Hyper-Factories"
+	quest.5AA98678602D6BC3.title: "Basic Stamping Factory"
+	quest.5C0C8A47661871AB.quest_desc: ["&bStack Upgrade&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5C0C8A47661871AB.quest_subtitle: "Evolved Mekanism Core"
+	quest.5C0C8A47661871AB.title: "Stack Upgrade"
+	quest.5CC91058D8CD14F8.quest_desc: ["&bUltimate Pressurised Reacting Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fElite Pressurised Reacting Factory&r."]
+	quest.5CC91058D8CD14F8.quest_subtitle: "Hyper-Factories"
+	quest.5CC91058D8CD14F8.title: "Ultimate Pressurised Reacting Factory"
+	quest.5E038043E3243B81.quest_desc: ["&bUltimate Induction Cell&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fElite Induction Cell&r, &fEnergy Tablet&r, &fUltimate Energy Cube&r."]
+	quest.5E038043E3243B81.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.5E038043E3243B81.title: "Ultimate Induction Cell"
+	quest.5E6BB73F0E1328C9.quest_desc: ["&bElite Replicating Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Replicating Factory&r."]
+	quest.5E6BB73F0E1328C9.quest_subtitle: "Hyper-Factories"
+	quest.5E6BB73F0E1328C9.title: "Elite Replicating Factory"
+	quest.5E77E8E7F0F580FF.quest_desc: ["&bSingular Alloy&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nRecipe ingredients include: &fSingular Alloy Block&r."]
+	quest.5E77E8E7F0F580FF.quest_subtitle: "Evolved Mekanism Core"
+	quest.5E77E8E7F0F580FF.title: "Singular Alloy"
+	quest.5ED76802D93B1987.quest_desc: ["&bUltimate Centrifuging Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fElite Centrifuging Factory&r."]
+	quest.5ED76802D93B1987.quest_subtitle: "Hyper-Factories"
+	quest.5ED76802D93B1987.title: "Ultimate Centrifuging Factory"
+	quest.5F977D2F4DB678B1.quest_desc: ["&bElite Logistical Transporter&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Logistical Transporter&r."]
+	quest.5F977D2F4DB678B1.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.5F977D2F4DB678B1.title: "Elite Logistical Transporter"
+	quest.6030BA1AC9CCC650.quest_desc: ["&bSpectral Energy Tablet&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Control Circuit&r, &fAtomic Alloy&r, &fEnriched Gold&r, &fQuantum Energy Tablet&r."]
+	quest.6030BA1AC9CCC650.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.6030BA1AC9CCC650.title: "Spectral Energy Tablet"
+	quest.605FF21C81664168.quest_desc: ["&bEnriched Radiance&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.605FF21C81664168.quest_subtitle: "Evolved Mekanism Core"
+	quest.605FF21C81664168.title: "Enriched Radiance"
+	quest.60C58CAF56E1FE6C.quest_desc: ["&bLunar Upgrade&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.60C58CAF56E1FE6C.quest_subtitle: "Evolved Mekanism Core"
+	quest.60C58CAF56E1FE6C.title: "Lunar Upgrade"
+	quest.616AE0E9B6B081EE.quest_desc: ["&bDust Mold&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.616AE0E9B6B081EE.quest_subtitle: "Evolved Mekanism Core"
+	quest.616AE0E9B6B081EE.title: "Dust Mold"
+	quest.6189A54514455C2E.quest_desc: ["&bAdvanced Stamping Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fBasic Stamping Factory&r."]
+	quest.6189A54514455C2E.quest_subtitle: "Hyper-Factories"
+	quest.6189A54514455C2E.title: "Advanced Stamping Factory"
+	quest.61FCD7FADE414581.quest_desc: ["&bCosmic Logistical Transporter&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fShining Alloy&r, &fSupreme Logistical Transporter&r."]
+	quest.61FCD7FADE414581.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.61FCD7FADE414581.title: "Cosmic Logistical Transporter"
+	quest.6211779DCA6869C5.quest_desc: ["&bEnriched Shining&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6211779DCA6869C5.quest_subtitle: "Evolved Mekanism Core"
+	quest.6211779DCA6869C5.title: "Enriched Shining"
+	quest.63047B8D1C512DA2.quest_desc: ["&bCopper Shard&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.63047B8D1C512DA2.quest_subtitle: "Hyper-Tech Gear"
+	quest.63047B8D1C512DA2.title: "Copper Shard"
+	quest.63C1B10284860753.quest_desc: ["&bBig Spectral Solar Generator&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fHDPE Sheet&r, &fOsmium Ingot&r, &fSpectral Solar Panel&r."]
+	quest.63C1B10284860753.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.63C1B10284860753.title: "Big Spectral Solar Generator"
+	quest.64C3D0AFDE04F16A.quest_desc: ["&bIron Dust&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.64C3D0AFDE04F16A.quest_subtitle: "Hyper-Tech Gear"
+	quest.64C3D0AFDE04F16A.title: "Iron Dust"
+	quest.64E0A259CDDF66AF.quest_desc: ["&bElite Universal Cable&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Universal Cable&r."]
+	quest.64E0A259CDDF66AF.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.64E0A259CDDF66AF.title: "Elite Universal Cable"
+	quest.65834D70DCCAD19D.quest_desc: ["&bHybrid Solar Element&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fLapis Lazuli Dust&r, &fHDPE Sheet&r."]
+	quest.65834D70DCCAD19D.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.65834D70DCCAD19D.title: "Hybrid Solar Element"
+	quest.660C2FFC68D2BCF9.quest_desc: ["&bUltimate Pressurized Tube&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fElite Pressurized Tube&r."]
+	quest.660C2FFC68D2BCF9.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.660C2FFC68D2BCF9.title: "Ultimate Pressurized Tube"
+	quest.660C39BC9D41A85C.quest_desc: ["&bElite Max Chemical Tank&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fDynamic Tank&r, &fAdvanced Max Chemical Tank&r, &fElite Mid Chemical Tank&r."]
+	quest.660C39BC9D41A85C.quest_subtitle: "Hyper-Factories"
+	quest.660C39BC9D41A85C.title: "Elite Max Chemical Tank"
+	quest.6634B16AABAC9267.quest_desc: ["&bInfused Alloy Block&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nRecipe ingredients include: &fInfused Alloy&r."]
+	quest.6634B16AABAC9267.quest_subtitle: "Evolved Mekanism Core"
+	quest.6634B16AABAC9267.title: "Infused Alloy Block"
+	quest.6638278DBAEAA1EC.quest_desc: ["&bSupreme Pressurized Tube&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fAbsolute Pressurized Tube&r, &fThermonuclear Alloy&r."]
+	quest.6638278DBAEAA1EC.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.6638278DBAEAA1EC.title: "Supreme Pressurized Tube"
+	quest.66F003B8F04BCB50.quest_desc: ["&bCarbone Solar Element&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fLapis Lazuli Dust&r, &fEnriched Carbon&r."]
+	quest.66F003B8F04BCB50.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.66F003B8F04BCB50.title: "Carbone Solar Element"
+	quest.6950136A262AC9DC.quest_desc: ["&bAdvanced Alloying Factory&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nRecipe ingredients include: &fBasic Alloying Factory&r."]
+	quest.6950136A262AC9DC.quest_subtitle: "Evolved Mekanism Core"
+	quest.6950136A262AC9DC.title: "Advanced Alloying Factory"
+	quest.69B17D15AE7E75BC.quest_desc: ["&bTin Shard&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.69B17D15AE7E75BC.quest_subtitle: "Hyper-Tech Gear"
+	quest.69B17D15AE7E75BC.title: "Tin Shard"
+	quest.69DB797443C73ACA.quest_desc: ["&bDirty Iron Dust&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.69DB797443C73ACA.quest_subtitle: "Hyper-Tech Gear"
+	quest.69DB797443C73ACA.title: "Dirty Iron Dust"
+	quest.6A0DF67F45CED780.quest_desc: ["&bBronze Dust&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6A0DF67F45CED780.quest_subtitle: "Hyper-Tech Gear"
+	quest.6A0DF67F45CED780.title: "Bronze Dust"
+	quest.6ACE141744E51202.quest_desc: ["&bAdvanced Recycling Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fBasic Recycling Factory&r."]
+	quest.6ACE141744E51202.quest_subtitle: "Hyper-Factories"
+	quest.6ACE141744E51202.title: "Advanced Recycling Factory"
+	quest.6B6D52BC3E339A45.quest_desc: ["&bOverclocked Combining Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fUltimate Combining Factory&r."]
+	quest.6B6D52BC3E339A45.quest_subtitle: "Hyper-Factories"
+	quest.6B6D52BC3E339A45.title: "Overclocked Combining Factory"
+	quest.6CDA14767247B63A.quest_desc: ["&bElite Crystallizing Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Crystallizing Factory&r."]
+	quest.6CDA14767247B63A.quest_subtitle: "Hyper-Factories"
+	quest.6CDA14767247B63A.title: "Elite Crystallizing Factory"
+	quest.6D31DF63A3577AD5.quest_desc: ["&bHybrid Solar Panel&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Control Circuit&r, &fEnergy Tablet&r, &fOsmium Ingot&r, &fAdvanced Solar Panel&r, &fBig Hybrid Solar Generator&r."]
+	quest.6D31DF63A3577AD5.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.6D31DF63A3577AD5.title: "Hybrid Solar Panel"
+	quest.6E0FF4314BB0A6C1.quest_desc: ["&bUltimate Hybrid Solar Panel&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fElite Control Circuit&r, &fOsmium Ingot&r, &fBig Ultimate Solar Generator&r, &fHybrid Solar Panel&r, &fImproved Energy Tablet&r."]
+	quest.6E0FF4314BB0A6C1.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.6E0FF4314BB0A6C1.title: "Ultimate Hybrid Solar Panel"
+	quest.6E33928B23A59C24.quest_desc: ["&bUltimate Max Chemical Tank&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fDynamic Tank&r, &fElite Max Chemical Tank&r, &fUltimate Mid Chemical Tank&r."]
+	quest.6E33928B23A59C24.quest_subtitle: "Hyper-Factories"
+	quest.6E33928B23A59C24.title: "Ultimate Max Chemical Tank"
+	quest.6EC12AA44D80D462.quest_desc: ["&bBetter Gold Ingot&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nRecipe ingredients include: &fBetter Gold Nugget&r."]
+	quest.6EC12AA44D80D462.quest_subtitle: "Evolved Mekanism Core"
+	quest.6EC12AA44D80D462.title: "Better Gold Ingot"
+	quest.6F1E4BE3D82AF3C8.quest_desc: ["&bElite Stamping Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Stamping Factory&r."]
+	quest.6F1E4BE3D82AF3C8.quest_subtitle: "Hyper-Factories"
+	quest.6F1E4BE3D82AF3C8.title: "Elite Stamping Factory"
+	quest.6F59C569281E9558.quest_desc: ["&bSpectral Solar Element&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fGold Crystal&r, &fHDPE Sheet&r."]
+	quest.6F59C569281E9558.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.6F59C569281E9558.title: "Spectral Solar Element"
+	quest.6F681A4F95228CFF.quest_desc: ["&bEnriched Osmium&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6F681A4F95228CFF.quest_subtitle: "Evolved Mekanism Core"
+	quest.6F681A4F95228CFF.title: "Enriched Osmium"
+	quest.6F6C3F600DB54053.quest_desc: ["&bAbsolute Pressurized Tube&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fUltimate Pressurized Tube&r, &fRadiance Alloy&r."]
+	quest.6F6C3F600DB54053.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.6F6C3F600DB54053.title: "Absolute Pressurized Tube"
+	quest.70208DD7E23ADE3F.quest_desc: ["&bAdvanced Pressurised Reacting Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fBasic Pressurised Reacting Factory&r."]
+	quest.70208DD7E23ADE3F.quest_subtitle: "Hyper-Factories"
+	quest.70208DD7E23ADE3F.title: "Advanced Pressurised Reacting Factory"
+	quest.709B83D2BCDC6632.quest_desc: ["&bElite Solar Generator&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Solar Generator&r."]
+	quest.709B83D2BCDC6632.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.709B83D2BCDC6632.title: "Elite Solar Generator"
+	quest.70AA6F3BB589875D.quest_desc: ["&bElite Alloying Factory&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Alloying Factory&r."]
+	quest.70AA6F3BB589875D.quest_subtitle: "Evolved Mekanism Core"
+	quest.70AA6F3BB589875D.title: "Elite Alloying Factory"
+	quest.715D54A54E8B9615.quest_desc: ["&bDense Control Circuit&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.715D54A54E8B9615.quest_subtitle: "Evolved Mekanism Core"
+	quest.715D54A54E8B9615.title: "Dense Control Circuit"
+	quest.716EFCE30482392B.quest_desc: ["&bAdvanced Wind Generator&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fWind Generator&r."]
+	quest.716EFCE30482392B.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.716EFCE30482392B.title: "Advanced Wind Generator"
+	quest.71E344605166C1F2.quest_desc: ["&bUltimate Logistical Transporter&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fElite Logistical Transporter&r."]
+	quest.71E344605166C1F2.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.71E344605166C1F2.title: "Ultimate Logistical Transporter"
+	quest.71F702A5F5038B29.quest_desc: ["&bElite Liquifying Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Liquifying Factory&r."]
+	quest.71F702A5F5038B29.quest_subtitle: "Hyper-Factories"
+	quest.71F702A5F5038B29.title: "Elite Liquifying Factory"
+	quest.721946147EC13738.quest_desc: ["&bPhotonic Solar Panel&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fHDPE Sheet&r, &fOsmium Ingot&r, &fBig Photonic Solar Generator&r, &fLight Absorbing Solar Panel&r, &fPhotonic Energy Tablet&r."]
+	quest.721946147EC13738.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.721946147EC13738.title: "Photonic Solar Panel"
+	quest.730422E5FFD46FE9.quest_desc: ["&bDeepslate Lead Ore&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.730422E5FFD46FE9.quest_subtitle: "Hyper-Tech Gear"
+	quest.730422E5FFD46FE9.title: "Deepslate Lead Ore"
+	quest.73266B3940CDCAF8.quest_desc: ["&bLead Shard&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.73266B3940CDCAF8.quest_subtitle: "Hyper-Tech Gear"
+	quest.73266B3940CDCAF8.title: "Lead Shard"
+	quest.732835511B6C6571.quest_desc: ["&bSupreme Energy Cube&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fAtomic Alloy&r, &fCosmic Energy Cube&r, &fSpectral Energy Tablet&r."]
+	quest.732835511B6C6571.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.732835511B6C6571.title: "Supreme Energy Cube"
+	quest.73D33472A213E307.quest_desc: ["&bCosmic Induction Provider&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fCosmic Energy Cube&r, &fSupreme Induction Provider&r."]
+	quest.73D33472A213E307.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.73D33472A213E307.title: "Cosmic Induction Provider"
+	quest.74019B175A888508.quest_desc: ["&bUltimate Stamping Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fElite Stamping Factory&r."]
+	quest.74019B175A888508.quest_subtitle: "Hyper-Factories"
+	quest.74019B175A888508.title: "Ultimate Stamping Factory"
+	quest.7409F5BA15898D66.quest_desc: ["&bElite Washing Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Washing Factory&r."]
+	quest.7409F5BA15898D66.quest_subtitle: "Hyper-Factories"
+	quest.7409F5BA15898D66.title: "Elite Washing Factory"
+	quest.74A46260734AE8B6.quest_desc: ["&bMultiversal Alloying Factory&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nRecipe ingredients include: &fDense Alloying Factory&r."]
+	quest.74A46260734AE8B6.quest_subtitle: "Evolved Mekanism Core"
+	quest.74A46260734AE8B6.title: "Multiversal Alloying Factory"
+	quest.751FE451AED45878.quest_desc: ["&bEnd Stone Fluorite Ore&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.751FE451AED45878.quest_subtitle: "Hyper-Tech Gear"
+	quest.751FE451AED45878.title: "End Stone Fluorite Ore"
+	quest.762430A26F8BE039.quest_desc: ["&bTin Ingot&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nRecipe ingredients include: &fCrushed Raw Tin&r, &fDepthrock Tin Ore&r, &fEnd Stone Tin Ore&r, &fHolystone Tin Ore&r, &fNetherrack Tin Ore&r."]
+	quest.762430A26F8BE039.quest_subtitle: "Hyper-Tech Gear"
+	quest.762430A26F8BE039.title: "Tin Ingot"
+	quest.763329DE07EB4E00.quest_desc: ["&bLunar Generator&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fLunar Panel&r, &fEnergy Tablet&r."]
+	quest.763329DE07EB4E00.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.763329DE07EB4E00.title: "Lunar Generator"
+	quest.7667CC4ADA167C2D.quest_desc: ["&bRefined Redstone Shield&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7667CC4ADA167C2D.quest_subtitle: "Hyper-Tech Gear"
+	quest.7667CC4ADA167C2D.title: "Refined Redstone Shield"
+	quest.7815D1BAB8CAE01E.quest_desc: ["&bSupreme Control Circuit&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7815D1BAB8CAE01E.quest_subtitle: "Evolved Mekanism Core"
+	quest.7815D1BAB8CAE01E.title: "Supreme Control Circuit"
+	quest.782E30A6D8604B26.quest_desc: ["&bReinforced Alloy Block&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nRecipe ingredients include: &fReinforced Alloy&r."]
+	quest.782E30A6D8604B26.quest_subtitle: "Evolved Mekanism Core"
+	quest.782E30A6D8604B26.title: "Reinforced Alloy Block"
+	quest.78E9652C5AE529CB.quest_desc: ["&bAdvanced Rolling Mill Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fBasic Rolling Mill Factory&r."]
+	quest.78E9652C5AE529CB.quest_subtitle: "Hyper-Factories"
+	quest.78E9652C5AE529CB.title: "Advanced Rolling Mill Factory"
+	quest.78EE9F7E98CE3545.quest_desc: ["&bOverclocked Pressurized Tube&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fUltimate Pressurized Tube&r."]
+	quest.78EE9F7E98CE3545.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.78EE9F7E98CE3545.title: "Overclocked Pressurized Tube"
+	quest.7918FE9DE0F08CEA.quest_desc: ["&bUltimate Rolling Mill Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fElite Rolling Mill Factory&r."]
+	quest.7918FE9DE0F08CEA.quest_subtitle: "Hyper-Factories"
+	quest.7918FE9DE0F08CEA.title: "Ultimate Rolling Mill Factory"
+	quest.791C171D752957D5.quest_desc: ["&bSpectral Solar Panel&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fHDPE Sheet&r, &fOsmium Ingot&r, &fBig Spectral Solar Generator&r, &fQuantum Solar Panel&r, &fSpectral Energy Tablet&r."]
+	quest.791C171D752957D5.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.791C171D752957D5.title: "Spectral Solar Panel"
+	quest.794EC83309E161EF.quest_desc: ["&bShiverstone Lead Ore&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.794EC83309E161EF.quest_subtitle: "Hyper-Tech Gear"
+	quest.794EC83309E161EF.title: "Shiverstone Lead Ore"
+	quest.7965BF1AB8AD6BA4.quest_desc: ["&bHolystone Tin Ore&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7965BF1AB8AD6BA4.quest_subtitle: "Hyper-Tech Gear"
+	quest.7965BF1AB8AD6BA4.title: "Holystone Tin Ore"
+	quest.799546EDE39FD9EF.quest_desc: ["&bBasic Centrifuging Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fIsotopic Centrifuge&r."]
+	quest.799546EDE39FD9EF.quest_subtitle: "Hyper-Factories"
+	quest.799546EDE39FD9EF.title: "Basic Centrifuging Factory"
+	quest.79DF1BBA3261962A.quest_desc: ["&bSingular Energy Tablet&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fAtomic Alloy&r, &fElite Control Circuit&r, &fEnriched Gold&r, &fSpectral Energy Tablet&r."]
+	quest.79DF1BBA3261962A.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.79DF1BBA3261962A.title: "Singular Energy Tablet"
+	quest.7A727509B37F41B5.quest_desc: ["&bHolystone Lead Ore&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7A727509B37F41B5.quest_subtitle: "Hyper-Tech Gear"
+	quest.7A727509B37F41B5.title: "Holystone Lead Ore"
+	quest.7B0C18CF3FA916F2.quest_desc: ["&bUltimate Replicating Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fElite Replicating Factory&r."]
+	quest.7B0C18CF3FA916F2.quest_subtitle: "Hyper-Factories"
+	quest.7B0C18CF3FA916F2.title: "Ultimate Replicating Factory"
+	quest.7B768449272AF901.quest_desc: ["&bOverclocked Chemical Tank&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fUltimate Chemical Tank&r."]
+	quest.7B768449272AF901.quest_subtitle: "Hyper-Factories"
+	quest.7B768449272AF901.title: "Overclocked Chemical Tank"
+	quest.7B7D6CB6FCC77189.quest_desc: ["&bBasic Pressurised Reacting Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fPressurized Reaction Chamber&r."]
+	quest.7B7D6CB6FCC77189.quest_subtitle: "Hyper-Factories"
+	quest.7B7D6CB6FCC77189.title: "Basic Pressurised Reacting Factory"
+	quest.7BFACE1D45C384EB.quest_desc: ["&bRefined Glowstone Hoe&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7BFACE1D45C384EB.quest_subtitle: "Hyper-Tech Gear"
+	quest.7BFACE1D45C384EB.title: "Refined Glowstone Hoe"
+	quest.7D323407EFDE0D73.quest_desc: ["&bIron Crystal&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7D323407EFDE0D73.quest_subtitle: "Hyper-Tech Gear"
+	quest.7D323407EFDE0D73.title: "Iron Crystal"
+	quest.7E0F550D6D940EA8.quest_desc: ["&bCosmic Control Circuit&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7E0F550D6D940EA8.quest_subtitle: "Evolved Mekanism Core"
+	quest.7E0F550D6D940EA8.title: "Cosmic Control Circuit"
+	quest.7E2FCAB348D3217A.quest_desc: ["&bElite Personal Barrel&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Personal Barrel&r."]
+	quest.7E2FCAB348D3217A.quest_subtitle: "Hyper-Factories"
+	quest.7E2FCAB348D3217A.title: "Elite Personal Barrel"
+	quest.7EA7B8CC4332D721.quest_desc: ["&bCreative Alloy Block&r - part of the &eEvolved Mekanism Core&r progression track.\\n\\nRecipe ingredients include: &fCreative Alloy&r."]
+	quest.7EA7B8CC4332D721.quest_subtitle: "Evolved Mekanism Core"
+	quest.7EA7B8CC4332D721.title: "Creative Alloy Block"
+	quest.7ED6E0026A8B6F26.quest_desc: ["&bLead Crystal&r - part of the &eHyper-Tech Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7ED6E0026A8B6F26.quest_subtitle: "Hyper-Tech Gear"
+	quest.7ED6E0026A8B6F26.title: "Lead Crystal"
+	quest.7F7BFFC4F4D9F2C4.quest_desc: ["&bQuantum Solar Element&r - part of the &eSolar, Lunar \\& Fusion Power&r progression track.\\n\\nRecipe ingredients include: &fEnriched Obsidian&r, &fHDPE Sheet&r."]
+	quest.7F7BFFC4F4D9F2C4.quest_subtitle: "Solar, Lunar \\& Fusion Power"
+	quest.7F7BFFC4F4D9F2C4.title: "Quantum Solar Element"
+	quest.7FC48A02052FC332.quest_desc: ["&bUltimate Painting Factory&r - part of the &eHyper-Factories&r progression track.\\n\\nRecipe ingredients include: &fElite Painting Factory&r."]
+	quest.7FC48A02052FC332.quest_subtitle: "Hyper-Factories"
+	quest.7FC48A02052FC332.title: "Ultimate Painting Factory"
+}

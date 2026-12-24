@@ -1,0 +1,1140 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "bi_boss_shards"
+	group: "0EC57C62B6D18185"
+	icon: {
+		id: "beyond_infinity:chaos_heart_remnant"
+	}
+	id: "159879D5B069ED20"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			icon: { id: "beyond_infinity:sovereign_boss_totem" }
+			id: "0815918A7F681B2B"
+			min_width: 300
+			rewards: [
+				{
+					id: "528FD19302169094"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "octagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "16B3B0C69F26077F"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0815918A7F681B2B"]
+			icon: { id: "beyond_infinity:withered_sovereign_core" }
+			id: "79C6542C0E97D762"
+			rewards: [
+				{
+					id: "6240FCDA56B49BC0"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "pentagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "7E87ED1D7A62FA22"
+					type: "checkmark"
+				}
+			]
+			x: 2.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["79C6542C0E97D762"]
+			id: "38657CAE061D97C0"
+			rewards: [
+				{
+					id: "69CEF6A511008F20"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "330BE25E22021171"
+					item: { count: 1, id: "beyond_infinity:wither_shard" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["79C6542C0E97D762"]
+			id: "6D20504BC7085430"
+			rewards: [
+				{
+					id: "7EE07E06CBCDA65F"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "027D2A4EFBDD3C57"
+					item: { count: 1, id: "beyond_infinity:stalker_shard" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["79C6542C0E97D762"]
+			id: "1392B9E330B2201F"
+			rewards: [
+				{
+					id: "3AAE150AC2BC085E"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "5A9AE25D98C6E130"
+					item: { count: 1, id: "beyond_infinity:dead_king_shard" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["79C6542C0E97D762"]
+			id: "7AD813CC981E7202"
+			rewards: [
+				{
+					id: "73F414B5E97F6136"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "5AB638D5DB2E41FB"
+					item: { count: 1, id: "beyond_infinity:flamebearer_shard" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["38657CAE061D97C0", "6D20504BC7085430", "1392B9E330B2201F", "7AD813CC981E7202"]
+			id: "74A915F13D3D680A"
+			rewards: [
+				{
+					id: "641FF868F963BB8D"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			shape: "octagon"
+			size: 1.35d
+			tasks: [
+				{
+					id: "367835215D342F8A"
+					item: { count: 1, id: "beyond_infinity:withered_sovereign_core" }
+					type: "item"
+				}
+			]
+			x: 11.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["0815918A7F681B2B"]
+			icon: { id: "beyond_infinity:twilight_crown_shard" }
+			id: "11FB471239DB877F"
+			rewards: [
+				{
+					id: "6427AC556C639756"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "pentagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "0977207E838D6849"
+					type: "checkmark"
+				}
+			]
+			x: 2.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["11FB471239DB877F"]
+			id: "273A306B8E53FA15"
+			rewards: [
+				{
+					id: "219480763DE9DB93"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6CADD939ABF85C46"
+					item: { count: 1, id: "beyond_infinity:naga_shard" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["11FB471239DB877F"]
+			id: "10911A72C7FC0888"
+			rewards: [
+				{
+					id: "5FABB9145D55AD2D"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "4B5055BF7EF587ED"
+					item: { count: 1, id: "beyond_infinity:lich_shard" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["11FB471239DB877F"]
+			id: "6C718248A3C4E37A"
+			rewards: [
+				{
+					id: "369D49AF38C626D5"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "44440A12F60CFAC9"
+					item: { count: 1, id: "beyond_infinity:minoshroom_shard" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["11FB471239DB877F"]
+			id: "5F31FD1718A81D87"
+			rewards: [
+				{
+					id: "58D650E5B6CA064C"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "44E75DC8B13ABD5F"
+					item: { count: 1, id: "beyond_infinity:hydra_shard" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["11FB471239DB877F"]
+			id: "4B8D3BDDB3AA6640"
+			rewards: [
+				{
+					id: "4AB5A659F409A979"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "658FFA4C8A621609"
+					item: { count: 1, id: "beyond_infinity:knight_phantom_shard" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["11FB471239DB877F"]
+			id: "1943ECC14F66DD22"
+			rewards: [
+				{
+					id: "042CEB55F9392E47"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "4AA2EF3D7D4F2C6A"
+					item: { count: 1, id: "beyond_infinity:ur_ghast_shard" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["11FB471239DB877F"]
+			id: "18C473AF4055D222"
+			rewards: [
+				{
+					id: "359063A51B9AB378"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "2E7F1350AA380CE3"
+					item: { count: 1, id: "beyond_infinity:alpha_yeti_shard" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["11FB471239DB877F"]
+			id: "7D7E12ED0759433B"
+			rewards: [
+				{
+					id: "188CC787EAA27332"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "664E5282AD9DC869"
+					item: { count: 1, id: "beyond_infinity:snow_queen_shard" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["273A306B8E53FA15", "10911A72C7FC0888", "6C718248A3C4E37A", "5F31FD1718A81D87", "4B8D3BDDB3AA6640", "1943ECC14F66DD22", "18C473AF4055D222", "7D7E12ED0759433B"]
+			id: "1025D58DEF808527"
+			rewards: [
+				{
+					id: "0F5D7731A515D1D3"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			shape: "octagon"
+			size: 1.35d
+			tasks: [
+				{
+					id: "4DAC5AC05B7326CC"
+					item: { count: 1, id: "beyond_infinity:twilight_crown_shard" }
+					type: "item"
+				}
+			]
+			x: 17.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["0815918A7F681B2B"]
+			icon: { id: "beyond_infinity:cataclysmic_ember" }
+			id: "201BA3BFAB7EF66A"
+			rewards: [
+				{
+					id: "56DE462B212121B7"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "pentagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "0BAA3EDF3F1C304B"
+					type: "checkmark"
+				}
+			]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["201BA3BFAB7EF66A"]
+			id: "437FFC8CC5B1B6BE"
+			rewards: [
+				{
+					id: "1DFA830B525FC96C"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "0D275673B6F6DB55"
+					item: { count: 1, id: "beyond_infinity:ender_guardian_shard" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["201BA3BFAB7EF66A"]
+			id: "709632FB2AE6846E"
+			rewards: [
+				{
+					id: "13F477EC6A8F0AD3"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "0647834E881B7767"
+					item: { count: 1, id: "beyond_infinity:netherite_monstrosity_shard" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["201BA3BFAB7EF66A"]
+			id: "29AA822DC37F020E"
+			rewards: [
+				{
+					id: "51C5E701754AAA85"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "74EFFF4121A655C4"
+					item: { count: 1, id: "beyond_infinity:ignis_shard" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["201BA3BFAB7EF66A"]
+			id: "11A195D063674B09"
+			rewards: [
+				{
+					id: "501C01941345B786"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "2E34CF53B6656610"
+					item: { count: 1, id: "beyond_infinity:harbinger_shard" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["201BA3BFAB7EF66A"]
+			id: "557FE3AE1C4DBDD8"
+			rewards: [
+				{
+					id: "7EA61279EED78AFA"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "66FC7610F5C81188"
+					item: { count: 1, id: "beyond_infinity:leviathan_shard" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["201BA3BFAB7EF66A"]
+			id: "744342985A9CB36A"
+			rewards: [
+				{
+					id: "735691B8D380856F"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "55F47DDFEE8E45FA"
+					item: { count: 1, id: "beyond_infinity:ancient_remnant_shard" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["201BA3BFAB7EF66A"]
+			id: "130B316C0BB009CD"
+			rewards: [
+				{
+					id: "2BB46C9C5C96DE01"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "35588082739AB89A"
+					item: { count: 1, id: "beyond_infinity:maledictus_shard" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["201BA3BFAB7EF66A"]
+			id: "64697E0F02CA2689"
+			rewards: [
+				{
+					id: "5FB94A1FB59D70E4"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "4F6EE9A7008CAD8A"
+					item: { count: 1, id: "beyond_infinity:scylla_shard" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["437FFC8CC5B1B6BE", "709632FB2AE6846E", "29AA822DC37F020E", "11A195D063674B09", "557FE3AE1C4DBDD8", "744342985A9CB36A", "130B316C0BB009CD", "64697E0F02CA2689"]
+			id: "14223BC918AD08C0"
+			rewards: [
+				{
+					id: "5CE1F02E884D5C02"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			shape: "octagon"
+			size: 1.35d
+			tasks: [
+				{
+					id: "518F63CD9DD515CD"
+					item: { count: 1, id: "beyond_infinity:cataclysmic_ember" }
+					type: "item"
+				}
+			]
+			x: 17.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0815918A7F681B2B"]
+			icon: { id: "beyond_infinity:celestial_aegis_shard" }
+			id: "39DCEC634ADCA5B2"
+			rewards: [
+				{
+					id: "386DCD547A6DBE93"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "pentagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "7014B1709D53BD99"
+					type: "checkmark"
+				}
+			]
+			x: 2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["39DCEC634ADCA5B2"]
+			id: "61A5806C2EA30527"
+			rewards: [
+				{
+					id: "0B998CB68AFCE8F7"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "247410BE0A89A18F"
+					item: { count: 1, id: "beyond_infinity:ender_dragon_shard" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["39DCEC634ADCA5B2"]
+			id: "7A3709BB03085764"
+			rewards: [
+				{
+					id: "72572FC6466160E9"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "08E0662890E4FC8D"
+					item: { count: 1, id: "beyond_infinity:slider_shard" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["39DCEC634ADCA5B2"]
+			id: "10FC6056A0FAF22B"
+			rewards: [
+				{
+					id: "7A714481170E18F5"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "62D02212D070C24C"
+					item: { count: 1, id: "beyond_infinity:valkyrie_queen_shard" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["39DCEC634ADCA5B2"]
+			id: "00215DFFAD353E4F"
+			rewards: [
+				{
+					id: "4DF341C3FFD7C1E5"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6F6266E940F78FA7"
+					item: { count: 1, id: "beyond_infinity:sun_spirit_shard" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["39DCEC634ADCA5B2"]
+			id: "47081A50DAF960CA"
+			rewards: [
+				{
+					id: "1E1CEBEE50ABD227"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "4469BDF76B5A70A9"
+					item: { count: 1, id: "beyond_infinity:forgotten_guardian_shard" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["39DCEC634ADCA5B2"]
+			id: "3C837D05BC01A5FA"
+			rewards: [
+				{
+					id: "1B97D31395F0EF0F"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3ECA11951F640757"
+					item: { count: 1, id: "beyond_infinity:wilden_chimera_shard" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["39DCEC634ADCA5B2"]
+			id: "1690B2260B9E7089"
+			rewards: [
+				{
+					id: "667C77DDE406276D"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3EC299E66F8B2A50"
+					item: { count: 1, id: "beyond_infinity:gatekeeper_shard" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["39DCEC634ADCA5B2"]
+			id: "174EEC3CE347B12B"
+			rewards: [
+				{
+					id: "246390304F9D66E5"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "65DAB51872715234"
+					item: { count: 1, id: "beyond_infinity:starlight_golem_shard" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["39DCEC634ADCA5B2"]
+			id: "08DE8371AB051DD6"
+			rewards: [
+				{
+					id: "032BC437A5D7EF55"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "659FE2EF468957EB"
+					item: { count: 1, id: "beyond_infinity:lunar_monstrosity_shard" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["61A5806C2EA30527", "7A3709BB03085764", "10FC6056A0FAF22B", "00215DFFAD353E4F", "47081A50DAF960CA", "3C837D05BC01A5FA", "1690B2260B9E7089", "174EEC3CE347B12B", "08DE8371AB051DD6"]
+			id: "21A269DEFB80451D"
+			rewards: [
+				{
+					id: "24CDBF6D74C2E71A"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			shape: "octagon"
+			size: 1.35d
+			tasks: [
+				{
+					id: "480FE64BB734B143"
+					item: { count: 1, id: "beyond_infinity:celestial_aegis_shard" }
+					type: "item"
+				}
+			]
+			x: 18.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0815918A7F681B2B"]
+			icon: { id: "beyond_infinity:chaos_heart_remnant" }
+			id: "1C884DA3D853A2FE"
+			rewards: [
+				{
+					id: "5BE64ECFB4A2AA33"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "pentagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "5A706B2C117A66F6"
+					type: "checkmark"
+				}
+			]
+			x: 2.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1C884DA3D853A2FE"]
+			id: "14C60F36A7E7237D"
+			rewards: [
+				{
+					id: "2DE46E23CC279E3E"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1EE3485693FDD175"
+					item: { count: 1, id: "beyond_infinity:chaos_guardian_shard" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1C884DA3D853A2FE"]
+			id: "2577E3A670D7A0E6"
+			rewards: [
+				{
+					id: "29D53EBA53D02438"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "4733BC7ADE3950BA"
+					item: { count: 1, id: "beyond_infinity:captain_cornelia_shard" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1C884DA3D853A2FE"]
+			id: "56D25CA0358A1F1C"
+			rewards: [
+				{
+					id: "75F37DBBFCE67BD3"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "77908D4437E5FD73"
+					item: { count: 1, id: "beyond_infinity:lord_pumpkinhead_shard" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1C884DA3D853A2FE"]
+			id: "2713EB5450FE9A9E"
+			rewards: [
+				{
+					id: "061D7D244D3C0442"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "56F3D48E9F0C8DA8"
+					item: { count: 1, id: "beyond_infinity:sir_pumpkinhead_shard" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1C884DA3D853A2FE"]
+			id: "64DF57A6E169DCE0"
+			rewards: [
+				{
+					id: "51C20247463254FE"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6663F110D840D601"
+					item: { count: 1, id: "beyond_infinity:krampus_shard" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1C884DA3D853A2FE"]
+			id: "33B435F7F51413FE"
+			rewards: [
+				{
+					id: "33B69C9FC3F7EDA9"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "4D0516B7A3ED049A"
+					item: { count: 1, id: "beyond_infinity:prosector_shard" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1C884DA3D853A2FE"]
+			id: "4CE654FA77A2D073"
+			rewards: [
+				{
+					id: "5C75841B51C3D49D"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "64DC39C19F00D823"
+					item: { count: 1, id: "beyond_infinity:spectrum_monstrosity_shard" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1C884DA3D853A2FE"]
+			id: "76DB7BCA18BAE73E"
+			rewards: [
+				{
+					id: "199F8C959D0BBEEC"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "0637A08E455E9E8C"
+					item: { count: 1, id: "beyond_infinity:feral_ghoul_shard" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["14C60F36A7E7237D", "2577E3A670D7A0E6", "56D25CA0358A1F1C", "2713EB5450FE9A9E", "64DF57A6E169DCE0", "33B435F7F51413FE", "4CE654FA77A2D073", "76DB7BCA18BAE73E"]
+			id: "10A5CD99877134EE"
+			rewards: [
+				{
+					id: "5BED2C44B6F7C74A"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			shape: "octagon"
+			size: 1.35d
+			tasks: [
+				{
+					id: "72CBCD8A1FD3C3AE"
+					item: { count: 1, id: "beyond_infinity:chaos_heart_remnant" }
+					type: "item"
+				}
+			]
+			x: 17.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["74A915F13D3D680A", "1025D58DEF808527", "14223BC918AD08C0", "21A269DEFB80451D", "10A5CD99877134EE"]
+			id: "7788422744CD8375"
+			rewards: [
+				{
+					id: "1000D93044F61A6F"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+			]
+			shape: "octagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "59B868FF0E03D52F"
+					item: { count: 1, id: "beyond_infinity:sovereign_boss_totem" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0815918A7F681B2B"]
+			id: "2D621D3DE215558C"
+			rewards: [
+				{
+					id: "79EEC1285F3E7140"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "0E9832D36C46D39C"
+					item: { count: 1, id: "beyond_infinity:verdant_soul_surge" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2D621D3DE215558C"]
+			id: "5E4BC36AF18771C1"
+			rewards: [
+				{
+					id: "3CFC08F98A9EDD90"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "188F682499228D2E"
+					item: { count: 1, id: "beyond_infinity:crimson_soul_surge" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5E4BC36AF18771C1"]
+			id: "57C5430A36C03BE7"
+			rewards: [
+				{
+					id: "6A57CF4D69EBBC25"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "6E0174A8BE50DA52"
+					item: { count: 1, id: "beyond_infinity:umbral_soul_surge" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["57C5430A36C03BE7"]
+			id: "3227B5245A484846"
+			rewards: [
+				{
+					id: "4A66431E116B55C5"
+					type: "xp_levels"
+					xp_levels: 16
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "2FE3B44D0CF66314"
+					item: { count: 1, id: "beyond_infinity:glitched_soul_surge" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 7.0d
+		}
+	]
+}

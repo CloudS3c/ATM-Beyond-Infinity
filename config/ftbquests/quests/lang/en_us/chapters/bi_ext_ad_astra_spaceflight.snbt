@@ -1,0 +1,575 @@
+{
+	quest.0188C69D2590B79F.quest_desc: ["&bNetherite Space Helmet&r - part of the &eOrbital Machines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0188C69D2590B79F.quest_subtitle: "Orbital Machines"
+	quest.0188C69D2590B79F.title: "Netherite Space Helmet"
+	quest.030A7BE100D2F8B6.quest_desc: ["&bInfernal Spire Block&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.030A7BE100D2F8B6.quest_subtitle: "Off-World Metallurgy"
+	quest.030A7BE100D2F8B6.title: "Infernal Spire Block"
+	quest.034B47525F721730.quest_desc: ["&bPolished Moon Stone&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nRecipe ingredients include: &fMoon Cobblestone&r, &fMoon Stone&r, &fMoon Stone Bricks&r."]
+	quest.034B47525F721730.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.034B47525F721730.title: "Polished Moon Stone"
+	quest.03B412CCCF3940E0.quest_desc: ["&bJet Suit&r - part of the &eOrbital Machines&r progression track.\\n\\nRecipe ingredients include: &fCalorite Engine&r, &fCalorite Tank&r, &fEtrionic Capacitor&r, &fNetherite Space Suit&r."]
+	quest.03B412CCCF3940E0.quest_subtitle: "Orbital Machines"
+	quest.03B412CCCF3940E0.title: "Jet Suit"
+	quest.04AEEFF7C9BDCC8B.quest_desc: ["&bSmall Light Blue Industrial Lamp&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.04AEEFF7C9BDCC8B.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.04AEEFF7C9BDCC8B.title: "Small Light Blue Industrial Lamp"
+	quest.04D480EBACAAE878.quest_desc: ["&bDeepslate Desh Ore&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.04D480EBACAAE878.quest_subtitle: "Off-World Metallurgy"
+	quest.04D480EBACAAE878.title: "Deepslate Desh Ore"
+	quest.05C1761050394DBF.quest_desc: ["&bMoon Stone Bricks&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nRecipe ingredients include: &fMoon Stone&r."]
+	quest.05C1761050394DBF.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.05C1761050394DBF.title: "Moon Stone Bricks"
+	quest.06D959413FD9A300.quest_desc: ["&bChiseled Venus Stone Bricks&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nRecipe ingredients include: &fVenus Stone&r, &fVenus Stone Bricks&r."]
+	quest.06D959413FD9A300.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.06D959413FD9A300.title: "Chiseled Venus Stone Bricks"
+	quest.0717C8C2252D6DF3.quest_desc: ["&bCalorite Nugget&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nRecipe ingredients include: &fCalorite Ingot&r."]
+	quest.0717C8C2252D6DF3.quest_subtitle: "Off-World Metallurgy"
+	quest.0717C8C2252D6DF3.title: "Calorite Nugget"
+	quest.0B562D493F5E3132.quest_desc: ["&bGlacio Coal Ore&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0B562D493F5E3132.quest_subtitle: "Off-World Metallurgy"
+	quest.0B562D493F5E3132.title: "Glacio Coal Ore"
+	quest.0B91EC97A4F24C8A.quest_desc: ["&bVenus Diamond Ore&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0B91EC97A4F24C8A.quest_subtitle: "Off-World Metallurgy"
+	quest.0B91EC97A4F24C8A.title: "Venus Diamond Ore"
+	quest.0DBDC4189782D662.quest_desc: ["&bOrange Industrial Lamp&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0DBDC4189782D662.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.0DBDC4189782D662.title: "Orange Industrial Lamp"
+	quest.0DCFA8917DB3CF84.quest_desc: ["&bJet Suit Helmet&r - part of the &eOrbital Machines&r progression track.\\n\\nRecipe ingredients include: &fNetherite Space Helmet&r."]
+	quest.0DCFA8917DB3CF84.quest_subtitle: "Orbital Machines"
+	quest.0DCFA8917DB3CF84.title: "Jet Suit Helmet"
+	quest.0EB5B1C625E93B1B.quest_desc: ["&bLight Blue Industrial Lamp&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0EB5B1C625E93B1B.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.0EB5B1C625E93B1B.title: "Light Blue Industrial Lamp"
+	quest.0F73F7E97D398938.quest_desc: ["&bJet Suit Pants&r - part of the &eOrbital Machines&r progression track.\\n\\nRecipe ingredients include: &fCalorite Block&r, &fNetherite Space Pants&r."]
+	quest.0F73F7E97D398938.quest_subtitle: "Orbital Machines"
+	quest.0F73F7E97D398938.title: "Jet Suit Pants"
+	quest.0F8F3F99AD0952DC.quest_desc: ["&bGray Industrial Lamp&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0F8F3F99AD0952DC.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.0F8F3F99AD0952DC.title: "Gray Industrial Lamp"
+	quest.1288138052AF4F8A.quest_desc: ["&bChiseled Mars Stone Bricks&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nRecipe ingredients include: &fMars Stone&r, &fMars Stone Bricks&r."]
+	quest.1288138052AF4F8A.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.1288138052AF4F8A.title: "Chiseled Mars Stone Bricks"
+	quest.136DC67831650BC4.quest_desc: ["&bBlue Industrial Lamp&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.136DC67831650BC4.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.136DC67831650BC4.title: "Blue Industrial Lamp"
+	quest.14F6A5C503A19165.quest_desc: ["&bCompressor&r - part of the &eOrbital Machines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.14F6A5C503A19165.quest_subtitle: "Orbital Machines"
+	quest.14F6A5C503A19165.title: "Compressor"
+	quest.151B3779C8F60158.quest_desc: ["&bOstrum Plate&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nRecipe ingredients include: &fEngineer's Hammer&r."]
+	quest.151B3779C8F60158.quest_subtitle: "Off-World Metallurgy"
+	quest.151B3779C8F60158.title: "Ostrum Plate"
+	quest.15426D2D939F794E.quest_desc: ["&bPurple Industrial Lamp&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.15426D2D939F794E.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.15426D2D939F794E.title: "Purple Industrial Lamp"
+	quest.1607B776EFBC10A7.quest_desc: ["&bSmall Cyan Industrial Lamp&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1607B776EFBC10A7.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.1607B776EFBC10A7.title: "Small Cyan Industrial Lamp"
+	quest.165ABA3CEDC0EEAE.quest_desc: ["&bSteel Block&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.165ABA3CEDC0EEAE.quest_subtitle: "Off-World Metallurgy"
+	quest.165ABA3CEDC0EEAE.title: "Steel Block"
+	quest.17824A09D31E70C7.quest_desc: ["&bRaw Desh Block&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.17824A09D31E70C7.quest_subtitle: "Off-World Metallurgy"
+	quest.17824A09D31E70C7.title: "Raw Desh Block"
+	quest.186C446D6C78EBFA.quest_desc: ["&bEtrium Factory Block&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.186C446D6C78EBFA.quest_subtitle: "Off-World Metallurgy"
+	quest.186C446D6C78EBFA.title: "Etrium Factory Block"
+	quest.188B6F862A7E4019.quest_desc: ["&bSmall Magenta Industrial Lamp&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.188B6F862A7E4019.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.188B6F862A7E4019.title: "Small Magenta Industrial Lamp"
+	quest.19DC1E4CA25C6FDF.quest_desc: ["&bIron Panel&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.19DC1E4CA25C6FDF.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.19DC1E4CA25C6FDF.title: "Iron Panel"
+	quest.1A25A0A12F140919.quest_desc: ["&bSmall Purple Industrial Lamp&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1A25A0A12F140919.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.1A25A0A12F140919.title: "Small Purple Industrial Lamp"
+	quest.1BE95BD921012431.quest_desc: ["&bDesh Ingot&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nRecipe ingredients include: &fDeepslate Desh Ore&r, &fDesh Block&r, &fMoon Desh Ore&r."]
+	quest.1BE95BD921012431.quest_subtitle: "Off-World Metallurgy"
+	quest.1BE95BD921012431.title: "Desh Ingot"
+	quest.1BF8A2D4516FF673.quest_desc: ["&bBrown Industrial Lamp&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1BF8A2D4516FF673.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.1BF8A2D4516FF673.title: "Brown Industrial Lamp"
+	quest.1C04D0A3FB4C9909.quest_desc: ["&bSteel Engine&r - part of the &eOrbital Machines&r progression track.\\n\\nRecipe ingredients include: &fEngine Frame&r, &fFan&r."]
+	quest.1C04D0A3FB4C9909.quest_subtitle: "Orbital Machines"
+	quest.1C04D0A3FB4C9909.title: "Steel Engine"
+	quest.1C2187D754DD02A6.quest_desc: ["&bIron Plateblock&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nRecipe ingredients include: &fIron Rod&r."]
+	quest.1C2187D754DD02A6.quest_subtitle: "Off-World Metallurgy"
+	quest.1C2187D754DD02A6.title: "Iron Plateblock"
+	quest.1C85805CE22A6611.quest_desc: ["&bCalorite Engine&r - part of the &eOrbital Machines&r progression track.\\n\\nRecipe ingredients include: &fFan&r, &fOstrum Engine&r."]
+	quest.1C85805CE22A6611.quest_subtitle: "Orbital Machines"
+	quest.1C85805CE22A6611.title: "Calorite Engine"
+	quest.1C936285A579574A.quest_desc: ["&bOxygen&r - part of the &eOrbital Machines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1C936285A579574A.quest_subtitle: "Orbital Machines"
+	quest.1C936285A579574A.title: "Oxygen"
+	quest.1CE20D245566E7F6.quest_desc: ["&bPink Industrial Lamp&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1CE20D245566E7F6.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.1CE20D245566E7F6.title: "Pink Industrial Lamp"
+	quest.1D39888E8501F2C0.quest_desc: ["&bLarge Gas Tank&r - part of the &eOrbital Machines&r progression track.\\n\\nRecipe ingredients include: &fGas Tank&r, &fSteel Rod&r."]
+	quest.1D39888E8501F2C0.quest_subtitle: "Orbital Machines"
+	quest.1D39888E8501F2C0.title: "Large Gas Tank"
+	quest.1E9DC7DEDE74FB64.quest_desc: ["&bSteel Factory Block&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1E9DC7DEDE74FB64.quest_subtitle: "Off-World Metallurgy"
+	quest.1E9DC7DEDE74FB64.title: "Steel Factory Block"
+	quest.1EFC73076815F196.quest_desc: ["&bOstrum Block&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1EFC73076815F196.quest_subtitle: "Off-World Metallurgy"
+	quest.1EFC73076815F196.title: "Ostrum Block"
+	quest.1F5B1C49904D1CE0.quest_desc: ["&bMoon Stone&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nRecipe ingredients include: &fMoon Cobblestone&r."]
+	quest.1F5B1C49904D1CE0.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.1F5B1C49904D1CE0.title: "Moon Stone"
+	quest.20F45F4179688D78.quest_desc: ["&bEncased Ostrum Block&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.20F45F4179688D78.quest_subtitle: "Off-World Metallurgy"
+	quest.20F45F4179688D78.title: "Encased Ostrum Block"
+	quest.213D71750AC6CA29.quest_desc: ["&bSteel Plate&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.213D71750AC6CA29.quest_subtitle: "Off-World Metallurgy"
+	quest.213D71750AC6CA29.title: "Steel Plate"
+	quest.217084D39AC25B40.quest_desc: ["&bNetherite Space Boots&r - part of the &eOrbital Machines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.217084D39AC25B40.quest_subtitle: "Orbital Machines"
+	quest.217084D39AC25B40.title: "Netherite Space Boots"
+	quest.219CA348A78A466B.quest_desc: ["&bMagenta Industrial Lamp&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.219CA348A78A466B.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.219CA348A78A466B.title: "Magenta Industrial Lamp"
+	quest.21C37A0DD8C8BFF9.quest_desc: ["&bCyan Industrial Lamp&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.21C37A0DD8C8BFF9.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.21C37A0DD8C8BFF9.title: "Cyan Industrial Lamp"
+	quest.21D8B156191235DF.quest_desc: ["&bSteel Plating&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.21D8B156191235DF.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.21D8B156191235DF.title: "Steel Plating"
+	quest.221A4A85F9FA6D58.quest_desc: ["&bRed Industrial Lamp&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.221A4A85F9FA6D58.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.221A4A85F9FA6D58.title: "Red Industrial Lamp"
+	quest.226C8FB294F15B77.quest_desc: ["&bDesh Tank&r - part of the &eOrbital Machines&r progression track.\\n\\nRecipe ingredients include: &fSteel Rod&r, &fSteel Tank&r."]
+	quest.226C8FB294F15B77.quest_subtitle: "Orbital Machines"
+	quest.226C8FB294F15B77.title: "Desh Tank"
+	quest.22DC19B85DE5F502.quest_desc: ["&bEncased Steel Block&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.22DC19B85DE5F502.quest_subtitle: "Off-World Metallurgy"
+	quest.22DC19B85DE5F502.title: "Encased Steel Block"
+	quest.232375DCC4A9C750.quest_desc: ["&bVenus Stone Bricks&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nRecipe ingredients include: &fVenus Stone&r."]
+	quest.232375DCC4A9C750.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.232375DCC4A9C750.title: "Venus Stone Bricks"
+	quest.240B9CD90F0A5873.quest_desc: ["&bGreen Industrial Lamp&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.240B9CD90F0A5873.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.240B9CD90F0A5873.title: "Green Industrial Lamp"
+	quest.2499622388BE91F7.quest_desc: ["&bVenus Sandstone Bricks&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nRecipe ingredients include: &fVenus Sandstone&r."]
+	quest.2499622388BE91F7.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.2499622388BE91F7.title: "Venus Sandstone Bricks"
+	quest.24AC5E44AB4D6380.quest_desc: ["&bEngine Frame&r - part of the &eOrbital Machines&r progression track.\\n\\nRecipe ingredients include: &fSteel Rod&r."]
+	quest.24AC5E44AB4D6380.quest_subtitle: "Orbital Machines"
+	quest.24AC5E44AB4D6380.title: "Engine Frame"
+	quest.256BA0AA194950B7.quest_desc: ["Mine Desh on the Moon, Ostrum on Mars, Calorite on Venus, and Steel on Earth."]
+	quest.256BA0AA194950B7.quest_subtitle: "Off-World Metallurgy"
+	quest.256BA0AA194950B7.title: "&bII. Desh, Ostrum, Calorite \\& Space Alloys"
+	quest.25770E076B8057BD.quest_desc: ["&bCalorite Ingot&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nRecipe ingredients include: &fCalorite Block&r, &fDeepslate Calorite Ore&r, &fVenus Calorite Ore&r."]
+	quest.25770E076B8057BD.quest_subtitle: "Off-World Metallurgy"
+	quest.25770E076B8057BD.title: "Calorite Ingot"
+	quest.2588A0B672F5A5CC.quest_desc: ["&bPolished Mercury Stone&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nRecipe ingredients include: &fMercury Cobblestone&r, &fMercury Stone&r, &fMercury Stone Bricks&r."]
+	quest.2588A0B672F5A5CC.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.2588A0B672F5A5CC.title: "Polished Mercury Stone"
+	quest.25BFD6CFA4F96387.quest_desc: ["&bTier 1 Rover&r - part of the &eOrbital Machines&r progression track.\\n\\nRecipe ingredients include: &fDesh Engine&r, &fLarge Gas Tank&r, &fRadio&r, &fWheel&r."]
+	quest.25BFD6CFA4F96387.quest_subtitle: "Orbital Machines"
+	quest.25BFD6CFA4F96387.title: "Tier 1 Rover"
+	quest.261D6112E64FECDF.quest_desc: ["&bCalorite Block&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.261D6112E64FECDF.quest_subtitle: "Off-World Metallurgy"
+	quest.261D6112E64FECDF.title: "Calorite Block"
+	quest.27306C85CE5D2408.quest_desc: ["&bRaw Ostrum&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nRecipe ingredients include: &fRaw Ostrum Block&r."]
+	quest.27306C85CE5D2408.quest_subtitle: "Off-World Metallurgy"
+	quest.27306C85CE5D2408.title: "Raw Ostrum"
+	quest.2788270ED7F196A1.quest_desc: ["&bGas Tank&r - part of the &eOrbital Machines&r progression track.\\n\\nRecipe ingredients include: &fIron Rod&r."]
+	quest.2788270ED7F196A1.quest_subtitle: "Orbital Machines"
+	quest.2788270ED7F196A1.title: "Gas Tank"
+	quest.27D88D62BCE327B7.quest_desc: ["&bIron Rod&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.27D88D62BCE327B7.quest_subtitle: "Off-World Metallurgy"
+	quest.27D88D62BCE327B7.title: "Iron Rod"
+	quest.28543AC33BD460F1.quest_desc: ["&bVenus Calorite Ore&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.28543AC33BD460F1.quest_subtitle: "Off-World Metallurgy"
+	quest.28543AC33BD460F1.title: "Venus Calorite Ore"
+	quest.28FC9EEFA0ABA475.quest_desc: ["&bCalorite Plate&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nRecipe ingredients include: &fEngineer's Hammer&r."]
+	quest.28FC9EEFA0ABA475.quest_subtitle: "Off-World Metallurgy"
+	quest.28FC9EEFA0ABA475.title: "Calorite Plate"
+	quest.294AFDFE8CA22C3A.quest_desc: ["&bEtrium Ingot&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.294AFDFE8CA22C3A.quest_subtitle: "Off-World Metallurgy"
+	quest.294AFDFE8CA22C3A.title: "Etrium Ingot"
+	quest.29AE35D879878C95.quest_desc: ["&bCalorite Tank&r - part of the &eOrbital Machines&r progression track.\\n\\nRecipe ingredients include: &fOstrum Tank&r, &fSteel Rod&r."]
+	quest.29AE35D879878C95.quest_subtitle: "Orbital Machines"
+	quest.29AE35D879878C95.title: "Calorite Tank"
+	quest.2AA37AD614C6E6C0.quest_desc: ["&bOstrum Ingot&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nRecipe ingredients include: &fDeepslate Ostrum Ore&r, &fMars Ostrum Ore&r, &fOstrum Block&r."]
+	quest.2AA37AD614C6E6C0.quest_subtitle: "Off-World Metallurgy"
+	quest.2AA37AD614C6E6C0.title: "Ostrum Ingot"
+	quest.2B79643B14FAE68B.quest_desc: ["&bDesh Nugget&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nRecipe ingredients include: &fDesh Ingot&r."]
+	quest.2B79643B14FAE68B.quest_subtitle: "Off-World Metallurgy"
+	quest.2B79643B14FAE68B.title: "Desh Nugget"
+	quest.2F5C258A95BF2CD7.quest_desc: ["&bCracked Glacio Stone Bricks&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nRecipe ingredients include: &fGlacio Stone Bricks&r."]
+	quest.2F5C258A95BF2CD7.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.2F5C258A95BF2CD7.title: "Cracked Glacio Stone Bricks"
+	quest.2F99CD5A71897515.quest_desc: ["&bChiseled Moon Stone Bricks&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nRecipe ingredients include: &fMoon Stone&r, &fMoon Stone Bricks&r."]
+	quest.2F99CD5A71897515.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.2F99CD5A71897515.title: "Chiseled Moon Stone Bricks"
+	quest.2FF042862146B1C4.quest_desc: ["&bMars Stone Bricks&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nRecipe ingredients include: &fMars Stone&r."]
+	quest.2FF042862146B1C4.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.2FF042862146B1C4.title: "Mars Stone Bricks"
+	quest.301435F5BACB75C0.quest_desc: ["&bLime Industrial Lamp&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.301435F5BACB75C0.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.301435F5BACB75C0.title: "Lime Industrial Lamp"
+	quest.30A1F615369EDDEA.quest_desc: ["&bSmall Yellow Industrial Lamp&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.30A1F615369EDDEA.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.30A1F615369EDDEA.title: "Small Yellow Industrial Lamp"
+	quest.30EF08C0EC1C2659.quest_desc: ["&bPolished Glacio Stone&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nRecipe ingredients include: &fGlacio Cobblestone&r, &fGlacio Stone&r, &fGlacio Stone Bricks&r."]
+	quest.30EF08C0EC1C2659.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.30EF08C0EC1C2659.title: "Polished Glacio Stone"
+	quest.316AAF6F80D7A534.quest_desc: ["&bGlowing Iron Pillar&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nRecipe ingredients include: &fIron Pillar&r."]
+	quest.316AAF6F80D7A534.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.316AAF6F80D7A534.title: "Glowing Iron Pillar"
+	quest.31D2845CBC38B2F0.quest_desc: ["&bCalorite Plateblock&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nRecipe ingredients include: &fSteel Rod&r."]
+	quest.31D2845CBC38B2F0.quest_subtitle: "Off-World Metallurgy"
+	quest.31D2845CBC38B2F0.title: "Calorite Plateblock"
+	quest.324BD87A67C23F64.quest_desc: ["&bOxygen Loader&r - part of the &eOrbital Machines&r progression track.\\n\\nRecipe ingredients include: &fFan&r, &fGas Tank&r."]
+	quest.324BD87A67C23F64.quest_subtitle: "Orbital Machines"
+	quest.324BD87A67C23F64.title: "Oxygen Loader"
+	quest.3331C8BC7ECA7F04.quest_desc: ["&bOstrum Plateblock&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nRecipe ingredients include: &fSteel Rod&r."]
+	quest.3331C8BC7ECA7F04.quest_subtitle: "Off-World Metallurgy"
+	quest.3331C8BC7ECA7F04.title: "Ostrum Plateblock"
+	quest.33713DCF1110046C.quest_desc: ["&bOxygen Gear&r - part of the &eOrbital Machines&r progression track.\\n\\nRecipe ingredients include: &fSteel Rod&r."]
+	quest.33713DCF1110046C.quest_subtitle: "Orbital Machines"
+	quest.33713DCF1110046C.title: "Oxygen Gear"
+	quest.337F430F9B7C8FCF.quest_desc: ["&bTier 1 Rocket&r - part of the &eOrbital Machines&r progression track.\\n\\nRecipe ingredients include: &fRocket Fin&r, &fRocket Nose Cone&r, &fSteel Engine&r, &fSteel Tank&r."]
+	quest.337F430F9B7C8FCF.quest_subtitle: "Orbital Machines"
+	quest.337F430F9B7C8FCF.title: "Tier 1 Rocket"
+	quest.338C511D46D46266.quest_desc: ["&bTier 4 Rocket&r - part of the &eOrbital Machines&r progression track.\\n\\nRecipe ingredients include: &fCalorite Engine&r, &fCalorite Tank&r, &fRocket Fin&r, &fRocket Nose Cone&r."]
+	quest.338C511D46D46266.quest_subtitle: "Orbital Machines"
+	quest.338C511D46D46266.title: "Tier 4 Rocket"
+	quest.34282BDDB7156FA2.quest_desc: ["&bMercury Iron Ore&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.34282BDDB7156FA2.quest_subtitle: "Off-World Metallurgy"
+	quest.34282BDDB7156FA2.title: "Mercury Iron Ore"
+	quest.34F79F22D65C2DFE.quest_desc: ["&bMoon Cheese Ore&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.34F79F22D65C2DFE.quest_subtitle: "Off-World Metallurgy"
+	quest.34F79F22D65C2DFE.title: "Moon Cheese Ore"
+	quest.3523413F6726F7B6.quest_desc: ["&bOstrum Factory Block&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3523413F6726F7B6.quest_subtitle: "Off-World Metallurgy"
+	quest.3523413F6726F7B6.title: "Ostrum Factory Block"
+	quest.35E5782F5831A06F.quest_desc: ["&bEtrium Plate&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.35E5782F5831A06F.quest_subtitle: "Off-World Metallurgy"
+	quest.35E5782F5831A06F.title: "Etrium Plate"
+	quest.36D736C82A645349.quest_desc: ["&bCracked Venus Stone Bricks&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nRecipe ingredients include: &fVenus Stone Bricks&r."]
+	quest.36D736C82A645349.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.36D736C82A645349.title: "Cracked Venus Stone Bricks"
+	quest.3872C88D9DAF7BA1.quest_desc: ["&bVenus Stone&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nRecipe ingredients include: &fVenus Cobblestone&r."]
+	quest.3872C88D9DAF7BA1.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.3872C88D9DAF7BA1.title: "Venus Stone"
+	quest.3876785918229845.quest_desc: ["&bSky Stone&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nRecipe ingredients include: &fMars Stone&r, &fMoon Stone&r."]
+	quest.3876785918229845.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.3876785918229845.title: "Sky Stone"
+	quest.38B422C4AC277DAE.quest_desc: ["&bOstrum Nugget&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nRecipe ingredients include: &fOstrum Ingot&r."]
+	quest.38B422C4AC277DAE.quest_subtitle: "Off-World Metallurgy"
+	quest.38B422C4AC277DAE.title: "Ostrum Nugget"
+	quest.3914B664F156DEF6.quest_desc: ["&bSmall Brown Industrial Lamp&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3914B664F156DEF6.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.3914B664F156DEF6.title: "Small Brown Industrial Lamp"
+	quest.39187CCDD099F289.quest_desc: ["&bMars Diamond Ore&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.39187CCDD099F289.quest_subtitle: "Off-World Metallurgy"
+	quest.39187CCDD099F289.title: "Mars Diamond Ore"
+	quest.3AA10EB8BFAFE0E2.quest_desc: ["&bNasa Workbench&r - part of the &eOrbital Machines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3AA10EB8BFAFE0E2.quest_subtitle: "Orbital Machines"
+	quest.3AA10EB8BFAFE0E2.title: "Nasa Workbench"
+	quest.3BDA22D923BB97CD.quest_desc: ["&bFuel Refinery&r - part of the &eOrbital Machines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3BDA22D923BB97CD.quest_subtitle: "Orbital Machines"
+	quest.3BDA22D923BB97CD.title: "Fuel Refinery"
+	quest.3C8B968DAC501F52.quest_desc: ["&bSteel Ingot&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nRecipe ingredients include: &fSteel Block&r."]
+	quest.3C8B968DAC501F52.quest_subtitle: "Off-World Metallurgy"
+	quest.3C8B968DAC501F52.title: "Steel Ingot"
+	quest.3D08D464E4440262.quest_desc: ["&bCracked Mercury Stone Bricks&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nRecipe ingredients include: &fMercury Stone Bricks&r."]
+	quest.3D08D464E4440262.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.3D08D464E4440262.title: "Cracked Mercury Stone Bricks"
+	quest.3E43C51677BADA97.quest_desc: ["&bMarked Iron Pillar&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nRecipe ingredients include: &fIron Pillar&r."]
+	quest.3E43C51677BADA97.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.3E43C51677BADA97.title: "Marked Iron Pillar"
+	quest.3EFD69E2895CB8AB.quest_desc: ["&bMoon Ice Shard Ore&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3EFD69E2895CB8AB.quest_subtitle: "Off-World Metallurgy"
+	quest.3EFD69E2895CB8AB.title: "Moon Ice Shard Ore"
+	quest.4198EB6062EEAE98.quest_desc: ["&bSteel Plateblock&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nRecipe ingredients include: &fSteel Rod&r."]
+	quest.4198EB6062EEAE98.quest_subtitle: "Off-World Metallurgy"
+	quest.4198EB6062EEAE98.title: "Steel Plateblock"
+	quest.42DA8C97B793F27A.quest_desc: ["&bRaw Ostrum Block&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.42DA8C97B793F27A.quest_subtitle: "Off-World Metallurgy"
+	quest.42DA8C97B793F27A.title: "Raw Ostrum Block"
+	quest.44C8990C6CE2619E.quest_desc: ["&bOxygen Sensor&r - part of the &eOrbital Machines&r progression track.\\n\\nRecipe ingredients include: &fFan&r."]
+	quest.44C8990C6CE2619E.quest_subtitle: "Orbital Machines"
+	quest.44C8990C6CE2619E.title: "Oxygen Sensor"
+	quest.451407E35D94C95B.quest_desc: ["&bMars Stone&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nRecipe ingredients include: &fMars Cobblestone&r."]
+	quest.451407E35D94C95B.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.451407E35D94C95B.title: "Mars Stone"
+	quest.452952262943D666.quest_desc: ["&bDeepslate Ice Shard Ore&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.452952262943D666.quest_subtitle: "Off-World Metallurgy"
+	quest.452952262943D666.title: "Deepslate Ice Shard Ore"
+	quest.476EF9C601E540B9.quest_desc: ["&bOxygen Distributor&r - part of the &eOrbital Machines&r progression track.\\n\\nRecipe ingredients include: &fFan&r, &fLarge Gas Tank&r, &fOxygen Gear&r, &fOxygen Loader&r."]
+	quest.476EF9C601E540B9.quest_subtitle: "Orbital Machines"
+	quest.476EF9C601E540B9.title: "Oxygen Distributor"
+	quest.4B203FBFC4E4B454.quest_desc: ["&bAstrodux&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4B203FBFC4E4B454.quest_subtitle: "Off-World Metallurgy"
+	quest.4B203FBFC4E4B454.title: "Astrodux"
+	quest.4BFEADD94555D120.quest_desc: ["&bVenus Sandstone&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nRecipe ingredients include: &fVenus Sand&r."]
+	quest.4BFEADD94555D120.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.4BFEADD94555D120.title: "Venus Sandstone"
+	quest.4C31F3E44432AB8F.quest_desc: ["&bCalorite Factory Block&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4C31F3E44432AB8F.quest_subtitle: "Off-World Metallurgy"
+	quest.4C31F3E44432AB8F.title: "Calorite Factory Block"
+	quest.4C7D9618A3AE2A10.quest_desc: ["&bEtrionic Core&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4C7D9618A3AE2A10.quest_subtitle: "Off-World Metallurgy"
+	quest.4C7D9618A3AE2A10.title: "Etrionic Core"
+	quest.4D142174B0104925.quest_desc: ["&bTier 3 Rocket&r - part of the &eOrbital Machines&r progression track.\\n\\nRecipe ingredients include: &fOstrum Engine&r, &fOstrum Tank&r, &fRocket Fin&r, &fRocket Nose Cone&r."]
+	quest.4D142174B0104925.quest_subtitle: "Orbital Machines"
+	quest.4D142174B0104925.title: "Tier 3 Rocket"
+	quest.4D85A6BDCC32F623.quest_desc: ["&bSpace Helmet&r - part of the &eOrbital Machines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4D85A6BDCC32F623.quest_subtitle: "Orbital Machines"
+	quest.4D85A6BDCC32F623.title: "Space Helmet"
+	quest.4DA069ED42E57277.quest_desc: ["&bMars Ice Shard Ore&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4DA069ED42E57277.quest_subtitle: "Off-World Metallurgy"
+	quest.4DA069ED42E57277.title: "Mars Ice Shard Ore"
+	quest.50751DC200C2E7B0.quest_desc: ["&bMars Ostrum Ore&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.50751DC200C2E7B0.quest_subtitle: "Off-World Metallurgy"
+	quest.50751DC200C2E7B0.title: "Mars Ostrum Ore"
+	quest.5079ED613C2E9F85.quest_desc: ["&bSteel Panel&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5079ED613C2E9F85.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.5079ED613C2E9F85.title: "Steel Panel"
+	quest.50A519FA640C2DB5.quest_desc: ["&bTier 2 Rocket&r - part of the &eOrbital Machines&r progression track.\\n\\nRecipe ingredients include: &fDesh Engine&r, &fDesh Tank&r, &fRocket Fin&r, &fRocket Nose Cone&r."]
+	quest.50A519FA640C2DB5.quest_subtitle: "Orbital Machines"
+	quest.50A519FA640C2DB5.title: "Tier 2 Rocket"
+	quest.51A21C24FF539FD4.quest_desc: ["&bMars Iron Ore&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.51A21C24FF539FD4.quest_subtitle: "Off-World Metallurgy"
+	quest.51A21C24FF539FD4.title: "Mars Iron Ore"
+	quest.51D887919B4FF530.quest_desc: ["&bMercury Stone&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nRecipe ingredients include: &fMercury Cobblestone&r."]
+	quest.51D887919B4FF530.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.51D887919B4FF530.title: "Mercury Stone"
+	quest.521154A71B8B9EA0.quest_desc: ["&bSmall Light Gray Industrial Lamp&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.521154A71B8B9EA0.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.521154A71B8B9EA0.title: "Small Light Gray Industrial Lamp"
+	quest.525326679D85F060.quest_desc: ["&bCheese&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nRecipe ingredients include: &fCheese Block&r, &fMoon Cheese Ore&r."]
+	quest.525326679D85F060.quest_subtitle: "Off-World Metallurgy"
+	quest.525326679D85F060.title: "Cheese"
+	quest.53627F8A5791251F.quest_desc: ["&bJet Suit Boots&r - part of the &eOrbital Machines&r progression track.\\n\\nRecipe ingredients include: &fCalorite Block&r, &fNetherite Space Boots&r."]
+	quest.53627F8A5791251F.quest_subtitle: "Orbital Machines"
+	quest.53627F8A5791251F.title: "Jet Suit Boots"
+	quest.54D5DC9DD4B2DC4F.quest_desc: ["&bPolished Venus Stone&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nRecipe ingredients include: &fVenus Cobblestone&r, &fVenus Stone&r, &fVenus Stone Bricks&r."]
+	quest.54D5DC9DD4B2DC4F.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.54D5DC9DD4B2DC4F.title: "Polished Venus Stone"
+	quest.563968A65CCCB38C.quest_desc: ["&bRocket Fin&r - part of the &eOrbital Machines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.563968A65CCCB38C.quest_subtitle: "Orbital Machines"
+	quest.563968A65CCCB38C.title: "Rocket Fin"
+	quest.56952ED0A50C125E.quest_desc: ["&bEtrium Block&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.56952ED0A50C125E.quest_subtitle: "Off-World Metallurgy"
+	quest.56952ED0A50C125E.title: "Etrium Block"
+	quest.57504D06C3A42A37.quest_desc: ["&bOstrum Engine&r - part of the &eOrbital Machines&r progression track.\\n\\nRecipe ingredients include: &fDesh Engine&r, &fFan&r."]
+	quest.57504D06C3A42A37.quest_subtitle: "Orbital Machines"
+	quest.57504D06C3A42A37.title: "Ostrum Engine"
+	quest.583FC0E65C349FDC.quest_desc: ["&bRaw Calorite&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nRecipe ingredients include: &fRaw Calorite Block&r."]
+	quest.583FC0E65C349FDC.quest_subtitle: "Off-World Metallurgy"
+	quest.583FC0E65C349FDC.title: "Raw Calorite"
+	quest.58A0C5718B36641D.quest_desc: ["&bDeepslate Calorite Ore&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.58A0C5718B36641D.quest_subtitle: "Off-World Metallurgy"
+	quest.58A0C5718B36641D.title: "Deepslate Calorite Ore"
+	quest.596FA905DC53DB23.quest_desc: ["&bPolished Mars Stone&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nRecipe ingredients include: &fMars Cobblestone&r, &fMars Stone&r, &fMars Stone Bricks&r."]
+	quest.596FA905DC53DB23.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.596FA905DC53DB23.title: "Polished Mars Stone"
+	quest.598C1273D43C0FB2.quest_desc: ["&bIce Shard&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nRecipe ingredients include: &fDeepslate Ice Shard Ore&r, &fGlacio Ice Shard Ore&r, &fMars Ice Shard Ore&r, &fMoon Ice Shard Ore&r."]
+	quest.598C1273D43C0FB2.quest_subtitle: "Off-World Metallurgy"
+	quest.598C1273D43C0FB2.title: "Ice Shard"
+	quest.5A03A97A230D360D.quest_desc: ["&bEncased Desh Block&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5A03A97A230D360D.quest_subtitle: "Off-World Metallurgy"
+	quest.5A03A97A230D360D.title: "Encased Desh Block"
+	quest.5C37A4B4EFE1B529.quest_desc: ["&bEtrium Nugget&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5C37A4B4EFE1B529.quest_subtitle: "Off-World Metallurgy"
+	quest.5C37A4B4EFE1B529.title: "Etrium Nugget"
+	quest.5CD57B386473C954.quest_desc: ["&bEtrium Plateblock&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5CD57B386473C954.quest_subtitle: "Off-World Metallurgy"
+	quest.5CD57B386473C954.title: "Etrium Plateblock"
+	quest.5DB9945B98D9CB68.quest_desc: ["&bSpace Suit&r - part of the &eOrbital Machines&r progression track.\\n\\nRecipe ingredients include: &fGas Tank&r, &fOxygen Gear&r."]
+	quest.5DB9945B98D9CB68.quest_subtitle: "Orbital Machines"
+	quest.5DB9945B98D9CB68.title: "Space Suit"
+	quest.5F5B05148D4A9693.quest_desc: ["&bOstrum Plating&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5F5B05148D4A9693.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.5F5B05148D4A9693.title: "Ostrum Plating"
+	quest.6045F93E2793D9F2.quest_desc: ["&bMoon Iron Ore&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6045F93E2793D9F2.quest_subtitle: "Off-World Metallurgy"
+	quest.6045F93E2793D9F2.title: "Moon Iron Ore"
+	quest.610E55D8937ADFC8.quest_desc: ["&bDesh Factory Block&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.610E55D8937ADFC8.quest_subtitle: "Off-World Metallurgy"
+	quest.610E55D8937ADFC8.title: "Desh Factory Block"
+	quest.61207DF7E35D7DD1.quest_desc: ["&bGlacio Ice Shard Ore&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.61207DF7E35D7DD1.quest_subtitle: "Off-World Metallurgy"
+	quest.61207DF7E35D7DD1.title: "Glacio Ice Shard Ore"
+	quest.61CBEB2DA9DD5206.quest_desc: ["&bCryo Fuel&r - part of the &eOrbital Machines&r progression track.\\n\\nRecipe ingredients include: &fIce Shard&r."]
+	quest.61CBEB2DA9DD5206.quest_subtitle: "Orbital Machines"
+	quest.61CBEB2DA9DD5206.title: "Cryo Fuel"
+	quest.61F79F69AD4A0CC8.quest_desc: ["&bRaw Calorite Block&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.61F79F69AD4A0CC8.quest_subtitle: "Off-World Metallurgy"
+	quest.61F79F69AD4A0CC8.title: "Raw Calorite Block"
+	quest.61FDF5C6B3609D2D.quest_desc: ["&bSmall Green Industrial Lamp&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.61FDF5C6B3609D2D.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.61FDF5C6B3609D2D.title: "Small Green Industrial Lamp"
+	quest.623C6230C976A0BB.quest_desc: ["&bIron Factory Block&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.623C6230C976A0BB.quest_subtitle: "Off-World Metallurgy"
+	quest.623C6230C976A0BB.title: "Iron Factory Block"
+	quest.62405DCD3ADAFFA5.quest_desc: ["&bSmall Red Industrial Lamp&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.62405DCD3ADAFFA5.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.62405DCD3ADAFFA5.title: "Small Red Industrial Lamp"
+	quest.62440826DCB9AAB7.quest_desc: ["&bLight Gray Industrial Lamp&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.62440826DCB9AAB7.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.62440826DCB9AAB7.title: "Light Gray Industrial Lamp"
+	quest.626EBBEE24A61124.quest_desc: ["&bIron Pillar&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nRecipe ingredients include: &fIron Plating&r."]
+	quest.626EBBEE24A61124.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.626EBBEE24A61124.title: "Iron Pillar"
+	quest.62794EE270BD00CF.quest_desc: ["&bMoon Desh Ore&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.62794EE270BD00CF.quest_subtitle: "Off-World Metallurgy"
+	quest.62794EE270BD00CF.title: "Moon Desh Ore"
+	quest.632AFA989C21842B.quest_desc: ["&bEncased Iron Block&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.632AFA989C21842B.quest_subtitle: "Off-World Metallurgy"
+	quest.632AFA989C21842B.title: "Encased Iron Block"
+	quest.646F51DFE8A0F110.quest_desc: ["&bIron Plating&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.646F51DFE8A0F110.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.646F51DFE8A0F110.title: "Iron Plating"
+	quest.6497741BD9523DCA.quest_desc: ["&bChiseled Mercury Stone Bricks&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nRecipe ingredients include: &fMercury Stone&r, &fMercury Stone Bricks&r."]
+	quest.6497741BD9523DCA.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.6497741BD9523DCA.title: "Chiseled Mercury Stone Bricks"
+	quest.655D62D218FC40E9.quest_desc: ["&bDesh Plateblock&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nRecipe ingredients include: &fSteel Rod&r."]
+	quest.655D62D218FC40E9.quest_subtitle: "Off-World Metallurgy"
+	quest.655D62D218FC40E9.title: "Desh Plateblock"
+	quest.65B7E984292BF0C1.quest_desc: ["&bNetherite Space Suit&r - part of the &eOrbital Machines&r progression track.\\n\\nRecipe ingredients include: &fLarge Gas Tank&r, &fOxygen Gear&r."]
+	quest.65B7E984292BF0C1.quest_subtitle: "Orbital Machines"
+	quest.65B7E984292BF0C1.title: "Netherite Space Suit"
+	quest.65C2A15B86C1464A.quest_desc: ["&bEncased Etrium Block&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.65C2A15B86C1464A.quest_subtitle: "Off-World Metallurgy"
+	quest.65C2A15B86C1464A.title: "Encased Etrium Block"
+	quest.678085668D2767E6.quest_desc: ["&bSpace Boots&r - part of the &eOrbital Machines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.678085668D2767E6.quest_subtitle: "Orbital Machines"
+	quest.678085668D2767E6.title: "Space Boots"
+	quest.67C23C9E8E007F52.quest_desc: ["&bOstrum Tank&r - part of the &eOrbital Machines&r progression track.\\n\\nRecipe ingredients include: &fDesh Tank&r, &fSteel Rod&r."]
+	quest.67C23C9E8E007F52.quest_subtitle: "Orbital Machines"
+	quest.67C23C9E8E007F52.title: "Ostrum Tank"
+	quest.67EDBB884A234A09.quest_desc: ["Launch beyond Earth's atmosphere with NASA workbenches, fuel refineries, oxygen distributors, space suits, and Tier 1-4 rocketry."]
+	quest.67EDBB884A234A09.quest_subtitle: "Rockets Tier 1-4, Oxygen \\& Jet Suits"
+	quest.67EDBB884A234A09.title: "&bAd Astra: Orbital \\& Planetary Tech"
+	quest.67F874613E582609.quest_desc: ["&bNetherite Space Pants&r - part of the &eOrbital Machines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.67F874613E582609.quest_subtitle: "Orbital Machines"
+	quest.67F874613E582609.title: "Netherite Space Pants"
+	quest.683BD7F1B06D73FF.quest_desc: ["&bSteel Nugget&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nRecipe ingredients include: &fSteel Ingot&r."]
+	quest.683BD7F1B06D73FF.quest_subtitle: "Off-World Metallurgy"
+	quest.683BD7F1B06D73FF.title: "Steel Nugget"
+	quest.68932445B6B717DA.quest_desc: ["&bSpace Pants&r - part of the &eOrbital Machines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.68932445B6B717DA.quest_subtitle: "Orbital Machines"
+	quest.68932445B6B717DA.title: "Space Pants"
+	quest.68E25DFC2BE069D1.quest_desc: ["&bGlacio Stone&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nRecipe ingredients include: &fGlacio Cobblestone&r."]
+	quest.68E25DFC2BE069D1.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.68E25DFC2BE069D1.title: "Glacio Stone"
+	quest.69DC18E613A57704.quest_desc: ["&bCracked Mars Stone Bricks&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nRecipe ingredients include: &fMars Stone Bricks&r."]
+	quest.69DC18E613A57704.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.69DC18E613A57704.title: "Cracked Mars Stone Bricks"
+	quest.69F0B154DFDD089B.quest_desc: ["&bCheese Block&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nRecipe ingredients include: &fCheese&r."]
+	quest.69F0B154DFDD089B.quest_subtitle: "Off-World Metallurgy"
+	quest.69F0B154DFDD089B.title: "Cheese Block"
+	quest.6A76D8BC28C89627.quest_desc: ["&bSmall Gray Industrial Lamp&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6A76D8BC28C89627.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.6A76D8BC28C89627.title: "Small Gray Industrial Lamp"
+	quest.6A84B46BE02E32BE.quest_desc: ["&bDeepslate Ostrum Ore&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6A84B46BE02E32BE.quest_subtitle: "Off-World Metallurgy"
+	quest.6A84B46BE02E32BE.title: "Deepslate Ostrum Ore"
+	quest.6B5E7807ACAF7035.quest_desc: ["&bCracked Venus Sandstone Bricks&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nRecipe ingredients include: &fVenus Sandstone Bricks&r."]
+	quest.6B5E7807ACAF7035.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.6B5E7807ACAF7035.title: "Cracked Venus Sandstone Bricks"
+	quest.6BBEA107D6749568.quest_desc: ["&bCryo Freezer&r - part of the &eOrbital Machines&r progression track.\\n\\nRecipe ingredients include: &fLarge Gas Tank&r."]
+	quest.6BBEA107D6749568.quest_subtitle: "Orbital Machines"
+	quest.6BBEA107D6749568.title: "Cryo Freezer"
+	quest.6E0162390B486A45.quest_desc: ["&bDesh Plate&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nRecipe ingredients include: &fEngineer's Hammer&r."]
+	quest.6E0162390B486A45.quest_subtitle: "Off-World Metallurgy"
+	quest.6E0162390B486A45.title: "Desh Plate"
+	quest.6EE31CEF115A8EF8.quest_desc: ["&bDesh Plating&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6EE31CEF115A8EF8.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.6EE31CEF115A8EF8.title: "Desh Plating"
+	quest.7038B19ADD5DF336.quest_desc: ["&bGlacio Iron Ore&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7038B19ADD5DF336.quest_subtitle: "Off-World Metallurgy"
+	quest.7038B19ADD5DF336.title: "Glacio Iron Ore"
+	quest.7047DA2C0EE5D481.quest_desc: ["&bFuel&r - part of the &eOrbital Machines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7047DA2C0EE5D481.quest_subtitle: "Orbital Machines"
+	quest.7047DA2C0EE5D481.title: "Fuel"
+	quest.70A53231831553A2.quest_desc: ["Industrial space station blocks, airlocks, solar panels, and exploration trophies."]
+	quest.70A53231831553A2.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.70A53231831553A2.title: "&7III. Moon, Mars, Venus \\& Glacio Exploration"
+	quest.71125E5E9FFCF24D.quest_desc: ["&bSmall Pink Industrial Lamp&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.71125E5E9FFCF24D.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.71125E5E9FFCF24D.title: "Small Pink Industrial Lamp"
+	quest.71C27CA8DF1194C8.quest_desc: ["&bWhite Industrial Lamp&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.71C27CA8DF1194C8.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.71C27CA8DF1194C8.title: "White Industrial Lamp"
+	quest.724F4A5E1BCBCFE7.quest_desc: ["&bSteel Tank&r - part of the &eOrbital Machines&r progression track.\\n\\nRecipe ingredients include: &fGas Tank&r, &fSteel Rod&r."]
+	quest.724F4A5E1BCBCFE7.quest_subtitle: "Orbital Machines"
+	quest.724F4A5E1BCBCFE7.title: "Steel Tank"
+	quest.72E9CC5870B2E84C.quest_desc: ["&bGlacio Stone Bricks&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nRecipe ingredients include: &fGlacio Stone&r."]
+	quest.72E9CC5870B2E84C.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.72E9CC5870B2E84C.title: "Glacio Stone Bricks"
+	quest.739215DAEF2C9615.quest_desc: ["&bRaw Desh&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nRecipe ingredients include: &fRaw Desh Block&r."]
+	quest.739215DAEF2C9615.quest_subtitle: "Off-World Metallurgy"
+	quest.739215DAEF2C9615.title: "Raw Desh"
+	quest.74E725F680D31579.quest_desc: ["&bMercury Stone Bricks&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nRecipe ingredients include: &fMercury Stone&r."]
+	quest.74E725F680D31579.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.74E725F680D31579.title: "Mercury Stone Bricks"
+	quest.74E95AF65C931E56.quest_desc: ["&bGlacio Lapis Ore&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.74E95AF65C931E56.quest_subtitle: "Off-World Metallurgy"
+	quest.74E95AF65C931E56.title: "Glacio Lapis Ore"
+	quest.7557465383E8C984.quest_desc: ["&bDesh Block&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7557465383E8C984.quest_subtitle: "Off-World Metallurgy"
+	quest.7557465383E8C984.title: "Desh Block"
+	quest.762541C7A4D523B2.quest_desc: ["&bSmall Black Industrial Lamp&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.762541C7A4D523B2.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.762541C7A4D523B2.title: "Small Black Industrial Lamp"
+	quest.76692D7CF28B8BC6.quest_desc: ["&bSmall Orange Industrial Lamp&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.76692D7CF28B8BC6.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.76692D7CF28B8BC6.title: "Small Orange Industrial Lamp"
+	quest.76DF1DBB94B0A291.quest_desc: ["&bSmall Blue Industrial Lamp&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.76DF1DBB94B0A291.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.76DF1DBB94B0A291.title: "Small Blue Industrial Lamp"
+	quest.7714D2A1EE07A65A.quest_desc: ["&bVenus Coal Ore&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7714D2A1EE07A65A.quest_subtitle: "Off-World Metallurgy"
+	quest.7714D2A1EE07A65A.title: "Venus Coal Ore"
+	quest.77837F1867F81106.quest_desc: ["&bChiseled Glacio Stone Bricks&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nRecipe ingredients include: &fGlacio Stone&r, &fGlacio Stone Bricks&r."]
+	quest.77837F1867F81106.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.77837F1867F81106.title: "Chiseled Glacio Stone Bricks"
+	quest.77C333FA2128A237.quest_desc: ["&bVenus Gold Ore&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.77C333FA2128A237.quest_subtitle: "Off-World Metallurgy"
+	quest.77C333FA2128A237.title: "Venus Gold Ore"
+	quest.77CCA9737CDAC5A1.quest_desc: ["&bLaunch Pad&r - part of the &eOrbital Machines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.77CCA9737CDAC5A1.quest_subtitle: "Orbital Machines"
+	quest.77CCA9737CDAC5A1.title: "Launch Pad"
+	quest.7840B75858955856.quest_desc: ["&bIron Plate&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7840B75858955856.quest_subtitle: "Off-World Metallurgy"
+	quest.7840B75858955856.title: "Iron Plate"
+	quest.78762A0383818B84.quest_desc: ["&bBlack Industrial Lamp&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.78762A0383818B84.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.78762A0383818B84.title: "Black Industrial Lamp"
+	quest.79F5ECACE19D1FD8.quest_desc: ["&bDesh Engine&r - part of the &eOrbital Machines&r progression track.\\n\\nRecipe ingredients include: &fFan&r, &fSteel Engine&r."]
+	quest.79F5ECACE19D1FD8.quest_subtitle: "Orbital Machines"
+	quest.79F5ECACE19D1FD8.title: "Desh Engine"
+	quest.7A03F182C50DF068.quest_desc: ["&bRocket Nose Cone&r - part of the &eOrbital Machines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7A03F182C50DF068.quest_subtitle: "Orbital Machines"
+	quest.7A03F182C50DF068.title: "Rocket Nose Cone"
+	quest.7A06DB82A16797BB.quest_desc: ["&bSteel Rod&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7A06DB82A16797BB.quest_subtitle: "Off-World Metallurgy"
+	quest.7A06DB82A16797BB.title: "Steel Rod"
+	quest.7A707ABAF62AA099.quest_desc: ["&bEncased Calorite Block&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7A707ABAF62AA099.quest_subtitle: "Off-World Metallurgy"
+	quest.7A707ABAF62AA099.title: "Encased Calorite Block"
+	quest.7AA82F32B664A29C.quest_desc: ["&bSmall White Industrial Lamp&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7AA82F32B664A29C.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.7AA82F32B664A29C.title: "Small White Industrial Lamp"
+	quest.7BA35F588F052C09.quest_desc: ["&bGlacio Copper Ore&r - part of the &eOff-World Metallurgy&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7BA35F588F052C09.quest_subtitle: "Off-World Metallurgy"
+	quest.7BA35F588F052C09.title: "Glacio Copper Ore"
+	quest.7CD46B63BD22D81E.quest_desc: ["Refine rocket fuel and cryo-fuel, launch pads, oxygen loaders, and space station gear."]
+	quest.7CD46B63BD22D81E.quest_subtitle: "Orbital Machines"
+	quest.7CD46B63BD22D81E.title: "&eI. NASA Workbench, Rockets \\& Fuel Systems"
+	quest.7CF9AA025D1B754F.quest_desc: ["&bSmall Lime Industrial Lamp&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7CF9AA025D1B754F.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.7CF9AA025D1B754F.title: "Small Lime Industrial Lamp"
+	quest.7D7D9F330B6B92AB.quest_desc: ["&bCracked Moon Stone Bricks&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nRecipe ingredients include: &fMoon Stone Bricks&r."]
+	quest.7D7D9F330B6B92AB.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.7D7D9F330B6B92AB.title: "Cracked Moon Stone Bricks"
+	quest.7E53FB3F96F7AB88.quest_desc: ["&bCalorite Plating&r - part of the &ePlanetary Blocks \\& Gear&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7E53FB3F96F7AB88.quest_subtitle: "Planetary Blocks \\& Gear"
+	quest.7E53FB3F96F7AB88.title: "Calorite Plating"
+}

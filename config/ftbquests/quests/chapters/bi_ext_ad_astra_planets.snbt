@@ -1,0 +1,4344 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "bi_ext_ad_astra_planets"
+	group: "7A01B10000000001"
+	icon: {
+		id: "adastraplanets:tier_10_rocket"
+	}
+	id: "57B59952EB207209"
+	images: [ ]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			icon: { id: "adastraplanets:tier_10_rocket" }
+			id: "529F1FA8DC86D8F4"
+			min_width: 280
+			rewards: [
+				{
+					id: "6B784B09FECAECE3"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "octagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "221ACD86179A9408"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["529F1FA8DC86D8F4"]
+			icon: { id: "adastraplanets:tempestine_engine" }
+			id: "5773EE315121751C"
+			min_width: 250
+			rewards: [
+				{
+					id: "3BB8BC5FCC057E01"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "pentagon"
+			size: 1.35d
+			tasks: [
+				{
+					id: "75196C7DDE7067CD"
+					type: "checkmark"
+				}
+			]
+			x: 2.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["5773EE315121751C"]
+			id: "23AFD7708E6B4406"
+			rewards: [
+				{
+					id: "054A117CE9B7E356"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "353D9DE906CA3234"
+					item: { count: 1, id: "adastraplanets:tempestine_engine" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -12.0d
+		}
+		{
+			dependencies: ["23AFD7708E6B4406"]
+			id: "37F3C3E18B626EFF"
+			rewards: [
+				{
+					id: "43FCB18E9147C61F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4EBA17C04F6A6A64"
+					item: { count: 1, id: "adastraplanets:tempestine_tank" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["23AFD7708E6B4406"]
+			id: "44E239B4DA3D2EB3"
+			rewards: [
+				{
+					id: "14F0576D38E63EB3"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "093599C266E95089"
+					item: { count: 1, id: "adastraplanets:cordium_engine" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -12.0d
+		}
+		{
+			dependencies: ["44E239B4DA3D2EB3"]
+			id: "7166F4599F75AC9F"
+			rewards: [
+				{
+					id: "3993C999299461F5"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "729FE9148B2D331E"
+					item: { count: 1, id: "adastraplanets:eonyx_nose_cone" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["7166F4599F75AC9F"]
+			id: "39FDE5EEC5747FCC"
+			rewards: [
+				{
+					id: "3B963AAC67EA198A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "58510C8284CCE644"
+					item: { count: 1, id: "adastraplanets:ferrolith_nose_cone" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -12.0d
+		}
+		{
+			dependencies: ["39FDE5EEC5747FCC"]
+			id: "57FFF05596F8335E"
+			rewards: [
+				{
+					id: "7FCAF3B6479587D6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "61F7A936F651DB98"
+					item: { count: 1, id: "adastraplanets:igneum_fin" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["57FFF05596F8335E"]
+			id: "5468DDACA7A25FA1"
+			rewards: [
+				{
+					id: "418582D811DF47CB"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3107EB99F1ACE4DB"
+					item: { count: 1, id: "adastraplanets:mordrine_fin" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -12.0d
+		}
+		{
+			dependencies: ["5468DDACA7A25FA1"]
+			id: "754A88F463233F53"
+			rewards: [
+				{
+					id: "6F2113CEC7D20E93"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7BD803EDB3FB80FF"
+					item: { count: 1, id: "adastraplanets:mordrine_nose_cone" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["39FDE5EEC5747FCC"]
+			id: "5BEDFDBBDFCC11D8"
+			rewards: [
+				{
+					id: "0822B5E622066DDF"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "64011BD2CFAC14EC"
+					item: { count: 1, id: "adastraplanets:mosaicon_nose_cone" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -12.0d
+		}
+		{
+			dependencies: ["5BEDFDBBDFCC11D8"]
+			id: "7E7FCDA332367F53"
+			rewards: [
+				{
+					id: "1EF03C4535B8C927"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "53DE71CD881C5686"
+					item: { count: 1, id: "adastraplanets:nitralis_fin" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["5BEDFDBBDFCC11D8"]
+			id: "48900C4A760F5AB0"
+			rewards: [
+				{
+					id: "17C12A7F2F214818"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4B9DE02BE92AF988"
+					item: { count: 1, id: "adastraplanets:nitralis_nose_cone" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -12.0d
+		}
+		{
+			dependencies: ["48900C4A760F5AB0"]
+			id: "030741CEE1D34F88"
+			rewards: [
+				{
+					id: "50DFB89B6DE976C1"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4AD12E61F13F1B0C"
+					item: { count: 1, id: "adastraplanets:obscurex_fin" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["030741CEE1D34F88"]
+			id: "79DA703B82706AD1"
+			rewards: [
+				{
+					id: "5FA81344307928A6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "34754C0B5320CB05"
+					item: { count: 1, id: "adastraplanets:pallorite_nose_cone" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -12.0d
+		}
+		{
+			dependencies: ["79DA703B82706AD1"]
+			id: "0A0E477E74EC1A28"
+			rewards: [
+				{
+					id: "0C8E2119E0228BE6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "752B6ABA89DE3629"
+					item: { count: 1, id: "adastraplanets:stormium_engine" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["0A0E477E74EC1A28"]
+			id: "3911D4BB890B96D4"
+			rewards: [
+				{
+					id: "24A2EADA122D570D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "0C29BC54A2FC4081"
+					item: { count: 1, id: "adastraplanets:tholinar_engine" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -12.0d
+		}
+		{
+			dependencies: ["3911D4BB890B96D4"]
+			id: "3ADD670603E7FE85"
+			rewards: [
+				{
+					id: "7CD7660BEC3DC1C6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2F4DA7AA4BA04344"
+					item: { count: 1, id: "adastraplanets:umbrite_fin" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["57FFF05596F8335E"]
+			id: "15EABF61FB944A62"
+			rewards: [
+				{
+					id: "1A0B440C939F6AF9"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "604B422A4C2776F0"
+					item: { count: 1, id: "adastraplanets:vesperine_fin" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["15EABF61FB944A62"]
+			id: "544123AF0AA6EE39"
+			rewards: [
+				{
+					id: "1FBCCED9A1089121"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4C2066D8662212F7"
+					item: { count: 1, id: "adastraplanets:abyssium_tank" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["3911D4BB890B96D4"]
+			id: "26FCC4FC4725D933"
+			rewards: [
+				{
+					id: "4224AFA175A2DA07"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "561920F57ADDACC6"
+					item: { count: 1, id: "adastraplanets:azurane_engine" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["26FCC4FC4725D933"]
+			id: "66DD8D7BC347EFD2"
+			rewards: [
+				{
+					id: "6E579E7D020EE6C9"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "74D4BD425D8233D5"
+					item: { count: 1, id: "adastraplanets:chasmal_tank" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["66DD8D7BC347EFD2"]
+			id: "69EFABBF8294C975"
+			rewards: [
+				{
+					id: "1E0A93E9BB7F6DEE"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "054735C3D25969DF"
+					item: { count: 1, id: "adastraplanets:cordium_tank" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["69EFABBF8294C975"]
+			id: "475BBBACC6788CA8"
+			rewards: [
+				{
+					id: "188B158DB49B6EBD"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "25FF156DCA65B65D"
+					item: { count: 1, id: "adastraplanets:helionite_engine" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["544123AF0AA6EE39"]
+			id: "13BA5E4D78DBE298"
+			rewards: [
+				{
+					id: "683DE276FF9142B9"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "18F0081B05E34A06"
+					item: { count: 1, id: "adastraplanets:nivalum_tank" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["13BA5E4D78DBE298"]
+			id: "5C85E636D9C73953"
+			rewards: [
+				{
+					id: "48BB778E282EA08B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "42723BA63FB0C11D"
+					item: { count: 1, id: "adastraplanets:umbrite_tank" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["5C85E636D9C73953"]
+			id: "6997D4CFB6E9A6FA"
+			rewards: [
+				{
+					id: "48F09768BBFC522B"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [
+				{
+					id: "75F16F0FAE6289DA"
+					item: { count: 1, id: "adastraplanets:ancient_chestplate" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["544123AF0AA6EE39"]
+			id: "2FB0C7E41174D737"
+			rewards: [
+				{
+					id: "2EA762FCF075B558"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4AF442FDD43F45A6"
+					item: { count: 1, id: "adastraplanets:tier_6_rocket" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["2FB0C7E41174D737"]
+			id: "597AF6452AA85EEB"
+			rewards: [
+				{
+					id: "4204A312B0063BFC"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [
+				{
+					id: "74B249D7B4AF4C75"
+					item: { count: 1, id: "adastraplanets:ancient_boots" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["597AF6452AA85EEB"]
+			id: "4B822B591E253A32"
+			rewards: [
+				{
+					id: "378D1E564869C347"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [
+				{
+					id: "6762B15888E1D841"
+					item: { count: 1, id: "adastraplanets:ancient_helmet" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["4B822B591E253A32"]
+			id: "6051CE5BFCA9DF0C"
+			rewards: [
+				{
+					id: "1F99E951DC34F2F9"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [
+				{
+					id: "5DD61DFCA67BA35B"
+					item: { count: 1, id: "adastraplanets:ancient_leggings" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["6051CE5BFCA9DF0C"]
+			id: "3CB962AF44BCABEB"
+			rewards: [
+				{
+					id: "0CF6693495C9A62C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "5CF6B3CD68DDE35A"
+					item: { count: 1, id: "adastraplanets:liner_boots_1" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["3CB962AF44BCABEB"]
+			id: "6E54A34DBF830250"
+			rewards: [
+				{
+					id: "544197956B53F2BC"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "45F8C0DF0501FA48"
+					item: { count: 1, id: "adastraplanets:liner_leggings_1" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["3CB962AF44BCABEB"]
+			id: "1922FB2442E2105A"
+			rewards: [
+				{
+					id: "53AD473FB13EC967"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "16773DFDE4E2F5B6"
+					item: { count: 1, id: "adastraplanets:liner_boots_2" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["1922FB2442E2105A"]
+			id: "2D6040BD3E6B423C"
+			rewards: [
+				{
+					id: "6B7D4B9004F24D4B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "717DFDD596BA9BC1"
+					item: { count: 1, id: "adastraplanets:liner_boots_3" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["2D6040BD3E6B423C"]
+			id: "03DE9E37CB9F823D"
+			rewards: [
+				{
+					id: "7078237B41B3146D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "53C047AF0EFFF1B8"
+					item: { count: 1, id: "adastraplanets:liner_boots_4" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["03DE9E37CB9F823D"]
+			id: "32A21B1622486647"
+			rewards: [
+				{
+					id: "31C98AF8CBF515FF"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6AB147C438FD35BF"
+					item: { count: 1, id: "adastraplanets:liner_boots_5" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["6E54A34DBF830250"]
+			id: "3651E968DD758048"
+			rewards: [
+				{
+					id: "17A80322EB593C72"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4EB07AFA20F3694D"
+					item: { count: 1, id: "adastraplanets:liner_leggings_2" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["3651E968DD758048"]
+			id: "1FDF22662295B560"
+			rewards: [
+				{
+					id: "426C525104735E5A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "38F51063D619C205"
+					item: { count: 1, id: "adastraplanets:liner_leggings_3" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["1FDF22662295B560"]
+			id: "764D691CFA674045"
+			rewards: [
+				{
+					id: "692C839209D745F2"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "623D099FA8BCA38F"
+					item: { count: 1, id: "adastraplanets:liner_leggings_4" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["764D691CFA674045"]
+			id: "3E644D9C11B71BC5"
+			rewards: [
+				{
+					id: "34DCC2EE0824CDA7"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "728C74BDFA59F4B3"
+					item: { count: 1, id: "adastraplanets:liner_leggings_5" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["3E644D9C11B71BC5"]
+			id: "0C5A2AA234B49059"
+			rewards: [
+				{
+					id: "58178F153CA79DE2"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "08E0AB6EE7DD4CBE"
+					item: { count: 1, id: "adastraplanets:tier_8_rocket" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["0C5A2AA234B49059"]
+			id: "0DD2F5823BB988E2"
+			rewards: [
+				{
+					id: "551CF3ADCA34B44B"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "rsquare"
+			size: 1.15d
+			tasks: [
+				{
+					id: "5FCAA7F0763BD01E"
+					item: { count: 1, id: "adastraplanets:tier_9_rocket" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["529F1FA8DC86D8F4"]
+			icon: { id: "adastraplanets:raw_tempestine" }
+			id: "1569731E32D9F488"
+			min_width: 250
+			rewards: [
+				{
+					id: "6710C0EA00531CA5"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "pentagon"
+			size: 1.35d
+			tasks: [
+				{
+					id: "00F248E333C7C90E"
+					type: "checkmark"
+				}
+			]
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1569731E32D9F488"]
+			id: "521BD17285028244"
+			rewards: [
+				{
+					id: "6A59BF9124EA6BB6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "515B50E4EEE7ACAC"
+					item: { count: 1, id: "adastraplanets:raw_tempestine" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["521BD17285028244"]
+			id: "59724EE6442E10C7"
+			rewards: [
+				{
+					id: "336ECA6FE0DA3E0C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "735A88A39DD4168D"
+					item: { count: 1, id: "adastraplanets:raw_tempestine_block" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["59724EE6442E10C7"]
+			id: "1EB4D5011FB57E57"
+			rewards: [
+				{
+					id: "54ED3E46A52900FE"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "13FA74966EB0C789"
+					item: { count: 1, id: "adastraplanets:tempestine_ingot" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["1EB4D5011FB57E57"]
+			id: "414A64652193FA5E"
+			rewards: [
+				{
+					id: "38DF1FB6CF2FD89C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "064DB4AC2E6134BD"
+					item: { count: 1, id: "adastraplanets:tempestine_nugget" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["414A64652193FA5E"]
+			id: "3BEC42BBAE7001B5"
+			rewards: [
+				{
+					id: "788123796F7035A0"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "65888FC8054AE936"
+					item: { count: 1, id: "adastraplanets:tempestine_plate" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["3BEC42BBAE7001B5"]
+			id: "06E7DDD70F955D80"
+			rewards: [
+				{
+					id: "56DA99922CE88435"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7473916BFD0F5A8D"
+					item: { count: 1, id: "adastraplanets:amber_crystal_block" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["06E7DDD70F955D80"]
+			id: "3A1C7D8FA070CBB7"
+			rewards: [
+				{
+					id: "10998B91364DE61C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "58AE5BB65D7B3AAB"
+					item: { count: 1, id: "adastraplanets:cobalt_crystal_block" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["3A1C7D8FA070CBB7"]
+			id: "7CE2B21A4B87C2AA"
+			rewards: [
+				{
+					id: "5A85BA78F3F6EDDB"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7F6B72C8344932F3"
+					item: { count: 1, id: "adastraplanets:ember_crystal_block" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["7CE2B21A4B87C2AA"]
+			id: "38C9CE479079EEB0"
+			rewards: [
+				{
+					id: "7B04C6A193A69C9F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "781ADAFBFA36801F"
+					item: { count: 1, id: "adastraplanets:frost_crystal_block" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["38C9CE479079EEB0"]
+			id: "10C291EA6391F8D1"
+			rewards: [
+				{
+					id: "595BE4FD79A78A20"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "242B1D574B8B22C1"
+					item: { count: 1, id: "adastraplanets:halo_crystal_block" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["10C291EA6391F8D1"]
+			id: "212B94C96B1A5B1B"
+			rewards: [
+				{
+					id: "1D549F3B3D2CEAB6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6D8C4D7E540A50C2"
+					item: { count: 1, id: "adastraplanets:molten_shardex" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["212B94C96B1A5B1B"]
+			id: "4A338DA424B01DBC"
+			rewards: [
+				{
+					id: "21F9CD0F0C237F4B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7C2FE0DB9948695F"
+					item: { count: 1, id: "adastraplanets:raw_abyssium" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["4A338DA424B01DBC"]
+			id: "283E65D067AE9B9F"
+			rewards: [
+				{
+					id: "59444F889520ABD6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "02A4703E7B1BC183"
+					item: { count: 1, id: "adastraplanets:raw_abyssium_block" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["283E65D067AE9B9F"]
+			id: "234A5A91BF31C509"
+			rewards: [
+				{
+					id: "2430B0BE0C07B666"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "51701AACD4B29D7D"
+					item: { count: 1, id: "adastraplanets:raw_albedon" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["234A5A91BF31C509"]
+			id: "33E3154326A218F8"
+			rewards: [
+				{
+					id: "47376F1FB5C84F61"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "7F1176E9A938BE22"
+					item: { count: 1, id: "adastraplanets:raw_albedon_block" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["33E3154326A218F8"]
+			id: "6E062F471388B892"
+			rewards: [
+				{
+					id: "34FF46FB6CF2C448"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6D20B4739D89AC5F"
+					item: { count: 1, id: "adastraplanets:raw_aurorium" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["6E062F471388B892"]
+			id: "2554CE4939C005C9"
+			rewards: [
+				{
+					id: "296A15FA1EB2A787"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3C13ED678B6A053E"
+					item: { count: 1, id: "adastraplanets:raw_aurorium_block" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["2554CE4939C005C9"]
+			id: "16055BF7FE35CFB7"
+			rewards: [
+				{
+					id: "666A097B49447A38"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "09C4FAC7723CC8D5"
+					item: { count: 1, id: "adastraplanets:raw_azurane" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["16055BF7FE35CFB7"]
+			id: "7A7F14DE5DFD643C"
+			rewards: [
+				{
+					id: "09E31A66EDF32C80"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0E91E40E93B8EB93"
+					item: { count: 1, id: "adastraplanets:raw_azurane_block" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["7A7F14DE5DFD643C"]
+			id: "3357FCF528242381"
+			rewards: [
+				{
+					id: "112D0D6C67E88D67"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "09D480100AFDD564"
+					item: { count: 1, id: "adastraplanets:raw_cassinium" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["3357FCF528242381"]
+			id: "4D3C5732D14C7D57"
+			rewards: [
+				{
+					id: "7F2D6850E6770528"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "718B1025F708C77C"
+					item: { count: 1, id: "adastraplanets:raw_cassinium_block" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["4D3C5732D14C7D57"]
+			id: "293764D77C39FA2A"
+			rewards: [
+				{
+					id: "19515B850FE51BE4"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3A109D2B4C48022E"
+					item: { count: 1, id: "adastraplanets:raw_chasmal" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["293764D77C39FA2A"]
+			id: "060B1ABC355CF039"
+			rewards: [
+				{
+					id: "439DAD3A163B6B15"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "75864E1543015869"
+					item: { count: 1, id: "adastraplanets:raw_chasmal_block" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["060B1ABC355CF039"]
+			id: "42C313134FD551D6"
+			rewards: [
+				{
+					id: "1425424C6068A679"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3EC9DFFA2B6791E6"
+					item: { count: 1, id: "adastraplanets:raw_cordium" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["42C313134FD551D6"]
+			id: "1A4079988D6735FE"
+			rewards: [
+				{
+					id: "0873E6C89316D627"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "647A395E5A8D1BF4"
+					item: { count: 1, id: "adastraplanets:raw_cordium_block" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["1A4079988D6735FE"]
+			id: "29529FC4FF966938"
+			rewards: [
+				{
+					id: "7786CF2B93BEFF5B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "541BBF3B1C43DF5B"
+					item: { count: 1, id: "adastraplanets:raw_eonyx" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["29529FC4FF966938"]
+			id: "053C87C8A80979EE"
+			rewards: [
+				{
+					id: "5247AA00252CAF48"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "09A5FAA87D93C1C5"
+					item: { count: 1, id: "adastraplanets:raw_eonyx_block" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["053C87C8A80979EE"]
+			id: "38140B73AC6D8EBA"
+			rewards: [
+				{
+					id: "67658848FD4E9075"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4D5DBD3F9FEDA2EE"
+					item: { count: 1, id: "adastraplanets:raw_ferrolith" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["38140B73AC6D8EBA"]
+			id: "3FE806B51F881F1F"
+			rewards: [
+				{
+					id: "5EC3F6059AFA33AB"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1EEBFA3E2219797D"
+					item: { count: 1, id: "adastraplanets:raw_ferrolith_block" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["3FE806B51F881F1F"]
+			id: "66598AF6DD2CBCC2"
+			rewards: [
+				{
+					id: "4C9A43CE4DB1F4DD"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "0EF22918C5D00D26"
+					item: { count: 1, id: "adastraplanets:raw_helionite" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["66598AF6DD2CBCC2"]
+			id: "1E9DEB5165A11949"
+			rewards: [
+				{
+					id: "461122B3EB60C63A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7576D3619D97B0AE"
+					item: { count: 1, id: "adastraplanets:raw_helionite_block" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["1E9DEB5165A11949"]
+			id: "75FF56AC41EB727D"
+			rewards: [
+				{
+					id: "74C67B4F2DAE5A6B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1ED1196A1BA33532"
+					item: { count: 1, id: "adastraplanets:raw_igneum" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["75FF56AC41EB727D"]
+			id: "0D694F4C076A0F03"
+			rewards: [
+				{
+					id: "5C4E315362DF9FF9"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "398150F6ED69A745"
+					item: { count: 1, id: "adastraplanets:raw_igneum_block" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["0D694F4C076A0F03"]
+			id: "410850CF7CB41F45"
+			rewards: [
+				{
+					id: "55B326D1347B4B92"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4448D71C69F99CE3"
+					item: { count: 1, id: "adastraplanets:raw_mordrine" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["410850CF7CB41F45"]
+			id: "6613E2195C3AB1CA"
+			rewards: [
+				{
+					id: "20FF595B5FB85146"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4A581AC95E863353"
+					item: { count: 1, id: "adastraplanets:raw_mordrine_block" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["6613E2195C3AB1CA"]
+			id: "35298D7EDFB2B39F"
+			rewards: [
+				{
+					id: "593A84188C7F49F6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "606B98C6E42226A7"
+					item: { count: 1, id: "adastraplanets:raw_mosaicon" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["35298D7EDFB2B39F"]
+			id: "146F940C9B4BB152"
+			rewards: [
+				{
+					id: "4C20E4BA90999631"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1E5DC489053459D2"
+					item: { count: 1, id: "adastraplanets:raw_mosaicon_block" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["146F940C9B4BB152"]
+			id: "582575748AF99BF2"
+			rewards: [
+				{
+					id: "5B05D1553A4DEA8C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6C79A9CF77D40ABB"
+					item: { count: 1, id: "adastraplanets:raw_nitralis" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["582575748AF99BF2"]
+			id: "152E4BA92FF8F733"
+			rewards: [
+				{
+					id: "311DDBF81A33F9D1"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "02ABFFE3EA0A00C4"
+					item: { count: 1, id: "adastraplanets:raw_nitralis_block" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["152E4BA92FF8F733"]
+			id: "4707CF6703497230"
+			rewards: [
+				{
+					id: "440A3AAA427AE419"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7F44054E28E62A04"
+					item: { count: 1, id: "adastraplanets:raw_nivalum" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["4707CF6703497230"]
+			id: "7F48DD8CDCD2259E"
+			rewards: [
+				{
+					id: "76527BD08806C932"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "45A188B685D1F713"
+					item: { count: 1, id: "adastraplanets:raw_nivalum_block" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["7F48DD8CDCD2259E"]
+			id: "140EE68F7E52DD48"
+			rewards: [
+				{
+					id: "411138A37830C297"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "71B7194B98388E10"
+					item: { count: 1, id: "adastraplanets:raw_obscurex" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["140EE68F7E52DD48"]
+			id: "3072ECB284F7DDD9"
+			rewards: [
+				{
+					id: "41B9CCA36C4E2AB7"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7C5B0BFAB30393CA"
+					item: { count: 1, id: "adastraplanets:raw_obscurex_block" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3072ECB284F7DDD9"]
+			id: "0EEBB75BEAE99B9B"
+			rewards: [
+				{
+					id: "36D8AC3B2B9AFE72"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "47B76DE979C33E85"
+					item: { count: 1, id: "adastraplanets:raw_pallorite" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["0EEBB75BEAE99B9B"]
+			id: "042C4EC26D43D342"
+			rewards: [
+				{
+					id: "2BDA254402E61757"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "03FF0E8D592065AD"
+					item: { count: 1, id: "adastraplanets:raw_pallorite_block" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["042C4EC26D43D342"]
+			id: "0CA907F305CD8081"
+			rewards: [
+				{
+					id: "7B82FF4EB6229439"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3AE5F1E8F5219A18"
+					item: { count: 1, id: "adastraplanets:raw_shardex" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["0CA907F305CD8081"]
+			id: "144A39A7A64CD2DD"
+			rewards: [
+				{
+					id: "7F2352B88DE1DA36"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "334F759630D0E880"
+					item: { count: 1, id: "adastraplanets:raw_shardex_block" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["144A39A7A64CD2DD"]
+			id: "6BA64CB9FE81822F"
+			rewards: [
+				{
+					id: "76D893A82CE6E849"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3F6F73C9C9C8D60E"
+					item: { count: 1, id: "adastraplanets:raw_stormium" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6BA64CB9FE81822F"]
+			id: "27BC27965788F5D6"
+			rewards: [
+				{
+					id: "3D70BF43297AEEB7"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "735A91B4EBAB802A"
+					item: { count: 1, id: "adastraplanets:raw_stormium_block" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["27BC27965788F5D6"]
+			id: "1FB0E67BFB30EA55"
+			rewards: [
+				{
+					id: "16DF37FDFFEB42DE"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "19D978E0557B0D89"
+					item: { count: 1, id: "adastraplanets:raw_tholinar" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1FB0E67BFB30EA55"]
+			id: "4E1D3F5CECADE488"
+			rewards: [
+				{
+					id: "59BC47EB61CAC510"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "790F270FA4A7D354"
+					item: { count: 1, id: "adastraplanets:raw_tholinar_block" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4E1D3F5CECADE488"]
+			id: "769FC94CF8497A89"
+			rewards: [
+				{
+					id: "231407F543A91D88"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7E9AED8E73A4BDAB"
+					item: { count: 1, id: "adastraplanets:raw_umbrite" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["769FC94CF8497A89"]
+			id: "7330DED1F7672C2E"
+			rewards: [
+				{
+					id: "60FEAAF9B5679DD9"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2247FA3C012FD663"
+					item: { count: 1, id: "adastraplanets:raw_umbrite_block" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7330DED1F7672C2E"]
+			id: "357ECF5385E03569"
+			rewards: [
+				{
+					id: "0734270A5AF268B9"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1190A481B85FA531"
+					item: { count: 1, id: "adastraplanets:raw_vesperine" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["357ECF5385E03569"]
+			id: "1370CABB93F0FD7F"
+			rewards: [
+				{
+					id: "5ACD01FA974C0FDD"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "11ED9DC2F926B4E8"
+					item: { count: 1, id: "adastraplanets:raw_vesperine_block" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1370CABB93F0FD7F"]
+			id: "1250E7BCF0FE68FC"
+			rewards: [
+				{
+					id: "153DB2EB5084F9AC"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3E883A9A0501783B"
+					item: { count: 1, id: "adastraplanets:shardex_block" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1250E7BCF0FE68FC"]
+			id: "149F8B3F6DDBCF19"
+			rewards: [
+				{
+					id: "102073879B43A2B5"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "66F79459ACACAA92"
+					item: { count: 1, id: "adastraplanets:shardex_ingot" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["149F8B3F6DDBCF19"]
+			id: "415633B1DF90E56A"
+			rewards: [
+				{
+					id: "1897D27C2C662567"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "29D753914D9AB524"
+					item: { count: 1, id: "adastraplanets:shardex_nugget" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["415633B1DF90E56A"]
+			id: "2349805399F5017A"
+			rewards: [
+				{
+					id: "2562219B870A18DA"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "50E13F703F74C8A6"
+					item: { count: 1, id: "adastraplanets:shardex_plate" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2349805399F5017A"]
+			id: "0C799A4AF2E9291E"
+			rewards: [
+				{
+					id: "2D90CFE8DAD0339F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "0D6B5185A2CC1A3E"
+					item: { count: 1, id: "adastraplanets:tide_crystal_block" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["0C799A4AF2E9291E"]
+			id: "240C91617B4014D1"
+			rewards: [
+				{
+					id: "6BF370D111D61B2D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7BC9FBE15AE90395"
+					item: { count: 1, id: "adastraplanets:amber_crystal_shard" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["240C91617B4014D1"]
+			id: "30107AA94E8683A3"
+			rewards: [
+				{
+					id: "6BFCA2FDE1C5899B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3C8EE63FE91A15D1"
+					item: { count: 1, id: "adastraplanets:cobalt_crystal_shard" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["30107AA94E8683A3"]
+			id: "08DF5DF2D7837D02"
+			rewards: [
+				{
+					id: "478D375B8565F9F4"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "45E6F7E5DDAC69E7"
+					item: { count: 1, id: "adastraplanets:ember_crystal_shard" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["08DF5DF2D7837D02"]
+			id: "3ECE3D9F08570ACB"
+			rewards: [
+				{
+					id: "1AC9296C4A76B280"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6F358DDBFD9D6897"
+					item: { count: 1, id: "adastraplanets:frost_crystal_shard" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["3ECE3D9F08570ACB"]
+			id: "31EF54EDA2ACA24A"
+			rewards: [
+				{
+					id: "46D74424817B6142"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "67E138898F66F7FE"
+					item: { count: 1, id: "adastraplanets:halo_crystal_shard" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["31EF54EDA2ACA24A"]
+			id: "0F4D5E329E1F2E68"
+			rewards: [
+				{
+					id: "219F056A9C229AA3"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "11148939431C1EF1"
+					item: { count: 1, id: "adastraplanets:rose_crystal_shard" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["0C799A4AF2E9291E"]
+			id: "7140059E9B392D0D"
+			rewards: [
+				{
+					id: "41BA33FA5FD13DAC"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "136426A1741F94AC"
+					item: { count: 1, id: "adastraplanets:tide_crystal_shard" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["7140059E9B392D0D"]
+			id: "33973D758C988EDE"
+			rewards: [
+				{
+					id: "2162A905892B1C77"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0F0C76459D976556"
+					item: { count: 1, id: "adastraplanets:albedon_ingot" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["33973D758C988EDE"]
+			id: "0BEB05D28622068E"
+			rewards: [
+				{
+					id: "576EA85BE1AE140B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4F10DCCE0C7FE503"
+					item: { count: 1, id: "adastraplanets:aurorium_ingot" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["0BEB05D28622068E"]
+			id: "47188B6EBA581128"
+			rewards: [
+				{
+					id: "575CB39B05041520"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4CFBF1B7E8048BB4"
+					item: { count: 1, id: "adastraplanets:azurane_ingot" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["47188B6EBA581128"]
+			id: "62F5F501EBAA73C0"
+			rewards: [
+				{
+					id: "6290A7334186F15F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0D8DCED8291DFE77"
+					item: { count: 1, id: "adastraplanets:cassinium_ingot" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["62F5F501EBAA73C0"]
+			id: "03C2A20AC3356C1E"
+			rewards: [
+				{
+					id: "53D1C654290520B3"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6E692F4C2A4480F0"
+					item: { count: 1, id: "adastraplanets:chasmal_ingot" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["03C2A20AC3356C1E"]
+			id: "67EBCECF4F75BFB0"
+			rewards: [
+				{
+					id: "65E147CA4721FB70"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6A5EF37199700076"
+					item: { count: 1, id: "adastraplanets:eonyx_ingot" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["67EBCECF4F75BFB0"]
+			id: "4997831A57B03E7C"
+			rewards: [
+				{
+					id: "07383803CB1E4AE2"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "52BCBA6CAAB86CBC"
+					item: { count: 1, id: "adastraplanets:ferrolith_ingot" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["4997831A57B03E7C"]
+			id: "41904380B355648F"
+			rewards: [
+				{
+					id: "3F8ADE2226CF439E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "722123053FCA343F"
+					item: { count: 1, id: "adastraplanets:helionite_ingot" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["41904380B355648F"]
+			id: "7822B88283472CAE"
+			rewards: [
+				{
+					id: "73569906D3053314"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7FA564C717AE24C6"
+					item: { count: 1, id: "adastraplanets:igneum_ingot" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7822B88283472CAE"]
+			id: "7F36073E790DA1BB"
+			rewards: [
+				{
+					id: "1594154287F3693D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "440AAC789211F3FA"
+					item: { count: 1, id: "adastraplanets:mordrine_ingot" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7F36073E790DA1BB"]
+			id: "53640C1FDF8FEA40"
+			rewards: [
+				{
+					id: "4C658F4DEC2E24F1"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6A305E9B973985E0"
+					item: { count: 1, id: "adastraplanets:mosaicon_ingot" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["53640C1FDF8FEA40"]
+			id: "570009E1E8696850"
+			rewards: [
+				{
+					id: "1D85E349E5B8C8E7"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "12722DB21F87EB1D"
+					item: { count: 1, id: "adastraplanets:nitralis_ingot" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["570009E1E8696850"]
+			id: "74AE5175A86AA39E"
+			rewards: [
+				{
+					id: "54AD4957D8466CE7"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3BF0681B478A01D1"
+					item: { count: 1, id: "adastraplanets:nivalum_ingot" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["74AE5175A86AA39E"]
+			id: "398CA02C4115B7E8"
+			rewards: [
+				{
+					id: "7838DBDD73A47217"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2534411F54FC8145"
+					item: { count: 1, id: "adastraplanets:obscurex_ingot" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["398CA02C4115B7E8"]
+			id: "5B38C5D536ED725B"
+			rewards: [
+				{
+					id: "4F0204CBA94CA4CD"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "12CD4954C141F41D"
+					item: { count: 1, id: "adastraplanets:pallorite_ingot" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5B38C5D536ED725B"]
+			id: "73168E62D581C22B"
+			rewards: [
+				{
+					id: "170090F54A2DFEBB"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "62DC9EBD324B44FC"
+					item: { count: 1, id: "adastraplanets:stormium_ingot" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["73168E62D581C22B"]
+			id: "22A794E5E8223873"
+			rewards: [
+				{
+					id: "0A1847ED1C4B6EE0"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "65F609E0705B941A"
+					item: { count: 1, id: "adastraplanets:tholinar_ingot" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["22A794E5E8223873"]
+			id: "4193B2D875190879"
+			rewards: [
+				{
+					id: "6F6995C1928C0F09"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6DCA024DFAC15833"
+					item: { count: 1, id: "adastraplanets:umbrite_ingot" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["4193B2D875190879"]
+			id: "43A58C72AE8BE4EB"
+			rewards: [
+				{
+					id: "7DA15BD71938FD5B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3E0FD6D056BDE9E1"
+					item: { count: 1, id: "adastraplanets:vesperine_ingot" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["43A58C72AE8BE4EB"]
+			id: "49E1138A9801C729"
+			rewards: [
+				{
+					id: "5DCE3D4647718198"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "75A27F1754231410"
+					item: { count: 1, id: "adastraplanets:abyssium_block" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["49E1138A9801C729"]
+			id: "082F4382A9422914"
+			rewards: [
+				{
+					id: "538DE7D61002B284"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4D65210390AA4659"
+					item: { count: 1, id: "adastraplanets:abyssium_nugget" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["082F4382A9422914"]
+			id: "756B4010A8C2C13B"
+			rewards: [
+				{
+					id: "2E9C74AEBDC9D149"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4F551E7A5184EB13"
+					item: { count: 1, id: "adastraplanets:albedon_nugget" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["756B4010A8C2C13B"]
+			id: "4BC4D8B27A4869BF"
+			rewards: [
+				{
+					id: "4F151DCA59D9D784"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "4F7594D84169071A"
+					item: { count: 1, id: "adastraplanets:aurorium_nugget" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["4BC4D8B27A4869BF"]
+			id: "2A9CEB3B7AAB538B"
+			rewards: [
+				{
+					id: "3F82E304DEA56E6B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5D6CB5D6BA726D3E"
+					item: { count: 1, id: "adastraplanets:azurane_nugget" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2A9CEB3B7AAB538B"]
+			id: "4D63EC5D4A58B065"
+			rewards: [
+				{
+					id: "545729E74D582369"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "706005A063E154B9"
+					item: { count: 1, id: "adastraplanets:cassinium_nugget" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4D63EC5D4A58B065"]
+			id: "409F5CBB8B39922F"
+			rewards: [
+				{
+					id: "644569CCA882E51E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "48163F2850AA6E9D"
+					item: { count: 1, id: "adastraplanets:chasmal_nugget" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["409F5CBB8B39922F"]
+			id: "3C9381681C199214"
+			rewards: [
+				{
+					id: "28C6E059DB358CDB"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "75F47D38B3C8D846"
+					item: { count: 1, id: "adastraplanets:cordium_block" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3C9381681C199214"]
+			id: "3E0D13F2D597ECE7"
+			rewards: [
+				{
+					id: "34CF9A242E1EB6E4"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "rsquare"
+			size: 1.15d
+			tasks: [
+				{
+					id: "0DA9EF266B4979BD"
+					item: { count: 1, id: "adastraplanets:cordium_nugget" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["529F1FA8DC86D8F4"]
+			icon: { id: "adastraplanets:molten_tempestine" }
+			id: "36BF0B2FC17AA8DD"
+			min_width: 250
+			rewards: [
+				{
+					id: "381D2C975BC3D6DA"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "pentagon"
+			size: 1.35d
+			tasks: [
+				{
+					id: "05C885A8B04C8CA7"
+					type: "checkmark"
+				}
+			]
+			x: 2.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["36BF0B2FC17AA8DD"]
+			id: "3802681F47FDA6CB"
+			rewards: [
+				{
+					id: "52DBC947007161C6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3EED90A467A3DB9B"
+					item: { count: 1, id: "adastraplanets:molten_tempestine" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3802681F47FDA6CB"]
+			id: "01A5EFBDD558B2BB"
+			rewards: [
+				{
+					id: "4CD8A255DD2E53E4"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "11627F5EB0178B28"
+					item: { count: 1, id: "adastraplanets:tempestine_block" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["01A5EFBDD558B2BB"]
+			id: "6804D97C6F07FB21"
+			rewards: [
+				{
+					id: "5944CD6116280E37"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "593AB4A2F83C92AE"
+					item: { count: 1, id: "adastraplanets:albedon_block" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["6804D97C6F07FB21"]
+			id: "02FB6E0F76842075"
+			rewards: [
+				{
+					id: "4D0123531D0AEE83"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1C4CA4638B18B2BE"
+					item: { count: 1, id: "adastraplanets:aurorium_block" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["02FB6E0F76842075"]
+			id: "783AB09AC4E6D179"
+			rewards: [
+				{
+					id: "39F6F7C653A9DCFF"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "66BE86473EF0FF5A"
+					item: { count: 1, id: "adastraplanets:azurane_block" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["783AB09AC4E6D179"]
+			id: "5AF63A43F5E6CFA5"
+			rewards: [
+				{
+					id: "1BD9E5A878FDA729"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5FDECDDD0F4B5966"
+					item: { count: 1, id: "adastraplanets:cassinium_block" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5AF63A43F5E6CFA5"]
+			id: "717B0F2951774BDB"
+			rewards: [
+				{
+					id: "1C9AE7894276DA7A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6A6BACC0DC910DF6"
+					item: { count: 1, id: "adastraplanets:chasmal_block" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["717B0F2951774BDB"]
+			id: "3AB23F143ECA2929"
+			rewards: [
+				{
+					id: "1BAABE8508A0F6A8"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1433A98B59170682"
+					item: { count: 1, id: "adastraplanets:eonyx_block" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3AB23F143ECA2929"]
+			id: "3AC8367C03B859A5"
+			rewards: [
+				{
+					id: "35E761FF3B647D4C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "16DEDE7DC8593FC3"
+					item: { count: 1, id: "adastraplanets:eonyx_nugget" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3AC8367C03B859A5"]
+			id: "6A8C5E71F7C18269"
+			rewards: [
+				{
+					id: "60D6A92E7145370A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "572CA93B05A2BF7D"
+					item: { count: 1, id: "adastraplanets:ferrolith_block" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["6A8C5E71F7C18269"]
+			id: "1E51FEDEBB2D3665"
+			rewards: [
+				{
+					id: "1859DFEB83A2250C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5486900B9CA26DD9"
+					item: { count: 1, id: "adastraplanets:ferrolith_nugget" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1E51FEDEBB2D3665"]
+			id: "73680E4BC60C156B"
+			rewards: [
+				{
+					id: "12A7B61EC04965A2"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "346B78E4FD77C02F"
+					item: { count: 1, id: "adastraplanets:helionite_block" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["73680E4BC60C156B"]
+			id: "4DE869FA39C12225"
+			rewards: [
+				{
+					id: "322248DF97218404"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4E6DB99C35CFCB83"
+					item: { count: 1, id: "adastraplanets:helionite_nugget" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["4DE869FA39C12225"]
+			id: "1FAF808100953841"
+			rewards: [
+				{
+					id: "0CEAD62EEF2DBC25"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "267D083A999E8F79"
+					item: { count: 1, id: "adastraplanets:igneum_block" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1FAF808100953841"]
+			id: "153BFFB7FDE56868"
+			rewards: [
+				{
+					id: "5284120BB22CA999"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "24CD7F4AA1BF6475"
+					item: { count: 1, id: "adastraplanets:igneum_nugget" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["153BFFB7FDE56868"]
+			id: "152461FFCDFB37DD"
+			rewards: [
+				{
+					id: "394BF84A2F8A3000"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1BAC74894358FCE5"
+					item: { count: 1, id: "adastraplanets:liner_hood_1" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["152461FFCDFB37DD"]
+			id: "046B30A8C2D85589"
+			rewards: [
+				{
+					id: "769E41A314C10FB2"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6D2BC307490D2DF3"
+					item: { count: 1, id: "adastraplanets:liner_vest_1" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["046B30A8C2D85589"]
+			id: "62206435C6F7A907"
+			rewards: [
+				{
+					id: "663723C7DB0FF7E7"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "77B951F2BD354143"
+					item: { count: 1, id: "adastraplanets:molten_abyssium" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["62206435C6F7A907"]
+			id: "7DCD8CDC099E8B91"
+			rewards: [
+				{
+					id: "6AA4FF2582E93A03"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3D74BFCDFC400740"
+					item: { count: 1, id: "adastraplanets:molten_albedon" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["7DCD8CDC099E8B91"]
+			id: "0C548C980C2AF706"
+			rewards: [
+				{
+					id: "592B13C690BC057F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5A190A0D8E92CCB4"
+					item: { count: 1, id: "adastraplanets:molten_aurorium" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["0C548C980C2AF706"]
+			id: "162943B71996AF53"
+			rewards: [
+				{
+					id: "5A2335BCF095223B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "533F6E0957DAEE59"
+					item: { count: 1, id: "adastraplanets:molten_azurane" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["162943B71996AF53"]
+			id: "01D307AC7B1FB0FC"
+			rewards: [
+				{
+					id: "1A6A202EEBE48DFE"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6682389E9D1A68AB"
+					item: { count: 1, id: "adastraplanets:molten_cassinium" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["01D307AC7B1FB0FC"]
+			id: "18AE548DD7996A9D"
+			rewards: [
+				{
+					id: "33D76BC436670EE3"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5DF41C4FF5E413C2"
+					item: { count: 1, id: "adastraplanets:molten_chasmal" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["18AE548DD7996A9D"]
+			id: "3733F8F0B0E7C8BA"
+			rewards: [
+				{
+					id: "64222AD9432BD537"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "35D291FFFF3ED4C7"
+					item: { count: 1, id: "adastraplanets:molten_cordium" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["3733F8F0B0E7C8BA"]
+			id: "16CC855713E274A8"
+			rewards: [
+				{
+					id: "2D7053F4F73CB0EC"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "29D6BEEE704EA345"
+					item: { count: 1, id: "adastraplanets:molten_eonyx" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["16CC855713E274A8"]
+			id: "1EA09C13DDC86194"
+			rewards: [
+				{
+					id: "7991C9888E8979CB"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6AED923B00370E0A"
+					item: { count: 1, id: "adastraplanets:molten_ferrolith" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["1EA09C13DDC86194"]
+			id: "7F2853FCE85AEBF9"
+			rewards: [
+				{
+					id: "0321EA1954C7E551"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0A34B0098DD5F1B3"
+					item: { count: 1, id: "adastraplanets:molten_helionite" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["7F2853FCE85AEBF9"]
+			id: "5FAD1CCBC47B50E5"
+			rewards: [
+				{
+					id: "5A77E93EB6E29D04"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5519A043F5768015"
+					item: { count: 1, id: "adastraplanets:molten_igneum" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5FAD1CCBC47B50E5"]
+			id: "24657C9973DEF670"
+			rewards: [
+				{
+					id: "489BC0BB8905B2D7"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6A996EFEEC808DDC"
+					item: { count: 1, id: "adastraplanets:molten_mordrine" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["24657C9973DEF670"]
+			id: "61DAEC5632DA3C2A"
+			rewards: [
+				{
+					id: "064EFA57F8ABC73E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "05F7CA1B654405B1"
+					item: { count: 1, id: "adastraplanets:molten_mosaicon" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["61DAEC5632DA3C2A"]
+			id: "7D2F2F575917EDE9"
+			rewards: [
+				{
+					id: "5B49623383BC6F48"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4BD8F0B4BB186A4F"
+					item: { count: 1, id: "adastraplanets:molten_nitralis" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["7D2F2F575917EDE9"]
+			id: "58FD763B36FAD031"
+			rewards: [
+				{
+					id: "483EAAFDA33BFE9F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3520CF6D7410DD12"
+					item: { count: 1, id: "adastraplanets:molten_nivalum" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["58FD763B36FAD031"]
+			id: "0D2D6321166F0373"
+			rewards: [
+				{
+					id: "47C8BF2F8DB15C1F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1AA240EBA771BEAC"
+					item: { count: 1, id: "adastraplanets:molten_obscurex" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["0D2D6321166F0373"]
+			id: "4CCF8D6C4A979EAD"
+			rewards: [
+				{
+					id: "05378515282AC784"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "341D76631B93EB02"
+					item: { count: 1, id: "adastraplanets:molten_pallorite" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["4CCF8D6C4A979EAD"]
+			id: "1CE5EDDD696AEBA9"
+			rewards: [
+				{
+					id: "52AD3B7C88C47FDF"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "78A47D8FDD26BAFC"
+					item: { count: 1, id: "adastraplanets:molten_stormium" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["1CE5EDDD696AEBA9"]
+			id: "3959D1684145F8C0"
+			rewards: [
+				{
+					id: "5F97ACEED3390B07"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "22A2688C94D5FF5C"
+					item: { count: 1, id: "adastraplanets:molten_tholinar" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["3959D1684145F8C0"]
+			id: "1551A52F682BC6A0"
+			rewards: [
+				{
+					id: "5B3D54F44FE86421"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "44E7E0B2AF7A6813"
+					item: { count: 1, id: "adastraplanets:molten_umbrite" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["1551A52F682BC6A0"]
+			id: "6556423E4CD74DD8"
+			rewards: [
+				{
+					id: "77EECDD90F80894E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3DF081CEAF90135B"
+					item: { count: 1, id: "adastraplanets:molten_vesperine" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["6556423E4CD74DD8"]
+			id: "27204D2FBEDD5BFA"
+			rewards: [
+				{
+					id: "7516628B50D01716"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5FED8F191A2C6C7E"
+					item: { count: 1, id: "adastraplanets:mordrine_block" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["27204D2FBEDD5BFA"]
+			id: "034C9A973261C89D"
+			rewards: [
+				{
+					id: "714311A79CBF747E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "54019E64926131CA"
+					item: { count: 1, id: "adastraplanets:mordrine_nugget" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["034C9A973261C89D"]
+			id: "2BB2D43D2D506A6A"
+			rewards: [
+				{
+					id: "24BA37EEE99F0C73"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "685A6E866E19D2F4"
+					item: { count: 1, id: "adastraplanets:mosaicon_block" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["2BB2D43D2D506A6A"]
+			id: "4F183E4B8D3CF76F"
+			rewards: [
+				{
+					id: "69E4891BA11AC45F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "56135643D89932B9"
+					item: { count: 1, id: "adastraplanets:mosaicon_nugget" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["4F183E4B8D3CF76F"]
+			id: "0233E04C300A0769"
+			rewards: [
+				{
+					id: "4597F848F123FB87"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2A203FEBC8860BFE"
+					item: { count: 1, id: "adastraplanets:nitralis_block" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["0233E04C300A0769"]
+			id: "1C6FE2A2365D81B2"
+			rewards: [
+				{
+					id: "44B58B52B20D1B92"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "574ADB23146102B7"
+					item: { count: 1, id: "adastraplanets:nitralis_nugget" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["1C6FE2A2365D81B2"]
+			id: "329AF3E9D7B5D37A"
+			rewards: [
+				{
+					id: "73E89E97EE8673A6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "6E5FB885C6808B2B"
+					item: { count: 1, id: "adastraplanets:nivalum_block" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["329AF3E9D7B5D37A"]
+			id: "76413F57AA198559"
+			rewards: [
+				{
+					id: "2B9F96B0E6E8F73E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2D6696645E58055D"
+					item: { count: 1, id: "adastraplanets:nivalum_nugget" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["76413F57AA198559"]
+			id: "375EDCC770DA7CA5"
+			rewards: [
+				{
+					id: "7910496365296A6C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "511913455EA96B5A"
+					item: { count: 1, id: "adastraplanets:obscurex_block" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["375EDCC770DA7CA5"]
+			id: "08A5020487B7F948"
+			rewards: [
+				{
+					id: "138710E09E8A2B71"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3D6F015B688C370D"
+					item: { count: 1, id: "adastraplanets:obscurex_nugget" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["08A5020487B7F948"]
+			id: "1D7EBBB4DE850CD6"
+			rewards: [
+				{
+					id: "0109D8F96EF3D158"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "348334DF27B67318"
+					item: { count: 1, id: "adastraplanets:pallorite_block" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["1D7EBBB4DE850CD6"]
+			id: "5517C8F23EEDE309"
+			rewards: [
+				{
+					id: "0E592FF1712ED674"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "46E98A8A72365D6E"
+					item: { count: 1, id: "adastraplanets:pallorite_nugget" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["5517C8F23EEDE309"]
+			id: "1C036B3387B9E673"
+			rewards: [
+				{
+					id: "3FF00C85039B7D4B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "29BA8E91D55FE5B4"
+					item: { count: 1, id: "adastraplanets:stormium_block" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["1C036B3387B9E673"]
+			id: "546E5375104CA261"
+			rewards: [
+				{
+					id: "529714AAEE86F733"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "28AE7F6645CB82B8"
+					item: { count: 1, id: "adastraplanets:stormium_nugget" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["546E5375104CA261"]
+			id: "08206237C2FF81D4"
+			rewards: [
+				{
+					id: "2519E4AE679B18A7"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "60CD784E748F4C8A"
+					item: { count: 1, id: "adastraplanets:tholinar_block" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["08206237C2FF81D4"]
+			id: "29AAA543938FB3B7"
+			rewards: [
+				{
+					id: "28C73C3718D114B1"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "45445AB3B917AFF9"
+					item: { count: 1, id: "adastraplanets:tholinar_nugget" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["29AAA543938FB3B7"]
+			id: "64B8ADD872549D51"
+			rewards: [
+				{
+					id: "2A9C4198DDD6900D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4698BE1FF0F4D8A6"
+					item: { count: 1, id: "adastraplanets:umbrite_block" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["64B8ADD872549D51"]
+			id: "0045F4666A39DDCA"
+			rewards: [
+				{
+					id: "429BC4B39820BE16"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "407F92616F099B2B"
+					item: { count: 1, id: "adastraplanets:umbrite_nugget" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["0045F4666A39DDCA"]
+			id: "16784C62176DA453"
+			rewards: [
+				{
+					id: "5ABF6A1E9CDA0BE3"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6C61E31BA56D5A76"
+					item: { count: 1, id: "adastraplanets:vesperine_block" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["16784C62176DA453"]
+			id: "71C34E458E8C2A1A"
+			rewards: [
+				{
+					id: "469D824FF892A5F8"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3FE2C739A9F74EE2"
+					item: { count: 1, id: "adastraplanets:vesperine_nugget" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["71C34E458E8C2A1A"]
+			id: "35421BDD9E2BDEA3"
+			rewards: [
+				{
+					id: "021171BB69701860"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "57C59C145303E923"
+					item: { count: 1, id: "adastraplanets:abyssal_rock" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["35421BDD9E2BDEA3"]
+			id: "7CCE81192C197F55"
+			rewards: [
+				{
+					id: "5E356D810FF705C5"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "61A104EB09254E52"
+					item: { count: 1, id: "adastraplanets:aged_rock" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["7CCE81192C197F55"]
+			id: "67ED34F234EBFFC0"
+			rewards: [
+				{
+					id: "4AD575944A972D98"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "08D49E4BD5EFB1D5"
+					item: { count: 1, id: "adastraplanets:ancient_bricks" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["67ED34F234EBFFC0"]
+			id: "2901D000BE50A97F"
+			rewards: [
+				{
+					id: "6D4D30E707319283"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "673D3C9655636A88"
+					item: { count: 1, id: "adastraplanets:ancient_pillar" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["2901D000BE50A97F"]
+			id: "3A50473402297868"
+			rewards: [
+				{
+					id: "4F30CE44698E2BD3"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4970194679261922"
+					item: { count: 1, id: "adastraplanets:carbon_rock" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["3A50473402297868"]
+			id: "12FDC3E806B40FB3"
+			rewards: [
+				{
+					id: "7613EE9D54DF6548"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "12F4BE11CE25807B"
+					item: { count: 1, id: "adastraplanets:cloud_rock" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["12FDC3E806B40FB3"]
+			id: "5FFFD7957FBF045C"
+			rewards: [
+				{
+					id: "0C8BFD82716DC406"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2F32533613818D98"
+					item: { count: 1, id: "adastraplanets:column_rock" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["67ED34F234EBFFC0"]
+			id: "569FD62ABF51F94D"
+			rewards: [
+				{
+					id: "26C3AED67F39C824"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "729B526BDA0CDB6E"
+					item: { count: 1, id: "adastraplanets:cracked_ancient_bricks" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["569FD62ABF51F94D"]
+			id: "492B2A26BD8376FB"
+			rewards: [
+				{
+					id: "3DAA32F4340DBD31"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0C3BF9FD68BF7607"
+					item: { count: 1, id: "adastraplanets:cryo_rock" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["492B2A26BD8376FB"]
+			id: "2CCE3E96041DDC1E"
+			rewards: [
+				{
+					id: "483164EB7A9ADDD6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2C6BDAAF3545A4BB"
+					item: { count: 1, id: "adastraplanets:fracture_rock" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["2CCE3E96041DDC1E"]
+			id: "5456955249890929"
+			rewards: [
+				{
+					id: "1E2821D7062D1AB2"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "662200CC3B79F69A"
+					item: { count: 1, id: "adastraplanets:glacial_rock" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["5456955249890929"]
+			id: "52A50201421965C0"
+			rewards: [
+				{
+					id: "10543316F3466FD8"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6FC029805156D158"
+					item: { count: 1, id: "adastraplanets:glacier_rock" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["52A50201421965C0"]
+			id: "2C24F779D6193592"
+			rewards: [
+				{
+					id: "55023A0CAFE571A5"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0B9DE67B93287E6E"
+					item: { count: 1, id: "adastraplanets:gloom_rock" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["2C24F779D6193592"]
+			id: "4F747D7D1DF4AF48"
+			rewards: [
+				{
+					id: "40F16B861EA60340"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "451F60B8D2CBA1AA"
+					item: { count: 1, id: "adastraplanets:hazed_rock" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["4F747D7D1DF4AF48"]
+			id: "6EC9B3471D9EA9EA"
+			rewards: [
+				{
+					id: "0525E5F2B2C306C2"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "57FA19B21740E6E1"
+					item: { count: 1, id: "adastraplanets:huge_launch_pad" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["6EC9B3471D9EA9EA"]
+			id: "3B775AF9058A3520"
+			rewards: [
+				{
+					id: "4E97E8F7A22A68CF"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1ECBA809DDC7CDA6"
+					item: { count: 1, id: "adastraplanets:icebound_rock" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["3B775AF9058A3520"]
+			id: "50336E15EE324E77"
+			rewards: [
+				{
+					id: "65ACFB7E7D08861D"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "rsquare"
+			size: 1.15d
+			tasks: [
+				{
+					id: "49B235267CD9E93C"
+					item: { count: 1, id: "adastraplanets:large_launch_pad" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 11.0d
+		}
+	]
+}

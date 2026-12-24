@@ -1,0 +1,794 @@
+{
+	quest.008E8A9724C6F7E6.quest_desc: ["&bAdvanced Coffea Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fCoffea Planks&r."]
+	quest.008E8A9724C6F7E6.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.008E8A9724C6F7E6.title: "Advanced Coffea Beehive"
+	quest.00C559AD241A884B.quest_desc: ["&bAdvanced Ipe Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fIpe Planks&r."]
+	quest.00C559AD241A884B.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.00C559AD241A884B.title: "Advanced Ipe Beehive"
+	quest.00FD33D47A0098C3.quest_desc: ["&bImperium Shovel&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fImperium Gemstone&r, &fImperium Ingot&r, &fTertium Shovel&r."]
+	quest.00FD33D47A0098C3.quest_subtitle: "Essence \\& Cruxes"
+	quest.00FD33D47A0098C3.title: "Imperium Shovel"
+	quest.01B84E52EDFA51CD.quest_desc: ["&bSoulium Ingot Block&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fSoulium Ingot&r."]
+	quest.01B84E52EDFA51CD.quest_subtitle: "Essence \\& Cruxes"
+	quest.01B84E52EDFA51CD.title: "Soulium Ingot Block"
+	quest.02140C9E58DE8584.quest_desc: ["&bAdvanced Maple Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.02140C9E58DE8584.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.02140C9E58DE8584.title: "Advanced Maple Beehive"
+	quest.04256B9F1BA6D731.quest_desc: ["&bTertium Gemstone&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fProsperity Gemstone&r, &fTertium Essence&r, &fTertium Gemstone Block&r."]
+	quest.04256B9F1BA6D731.quest_subtitle: "Essence \\& Cruxes"
+	quest.04256B9F1BA6D731.title: "Tertium Gemstone"
+	quest.04D7799AB6ACDD19.quest_desc: ["Scale resource farming cleanly via Simulated Hydroponic Beds + Soul Output Surges, Productive Bees \\& Modular Hives, Productive Trees, and Mystical Essences (note: Neutronium \\& Infinity require Re-Avaritia!)."]
+	quest.04D7799AB6ACDD19.quest_subtitle: "Apiaries, Orchards, Botany Pots \\& Insanium Tiers"
+	quest.04D7799AB6ACDD19.title: "&eProductive Bees, Trees \\& Mystical Farming"
+	quest.04FBE8B8CB039958.quest_desc: ["&bImperium Gemstone&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fImperium Essence&r, &fImperium Gemstone Block&r, &fProsperity Gemstone&r."]
+	quest.04FBE8B8CB039958.quest_subtitle: "Essence \\& Cruxes"
+	quest.04FBE8B8CB039958.title: "Imperium Gemstone"
+	quest.0565516468428933.quest_desc: ["&bMagnolia Expansion Box&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fMagnolia Planks&r."]
+	quest.0565516468428933.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.0565516468428933.title: "Magnolia Expansion Box"
+	quest.0599E3C4F48FECA0.quest_desc: ["&bAdvanced Juniper Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fJuniper Planks&r."]
+	quest.0599E3C4F48FECA0.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.0599E3C4F48FECA0.title: "Advanced Juniper Beehive"
+	quest.06F41249674283FD.quest_desc: ["&bProsperity Block&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fProsperity Shard&r."]
+	quest.06F41249674283FD.quest_subtitle: "Essence \\& Cruxes"
+	quest.06F41249674283FD.title: "Prosperity Block"
+	quest.07011C3F34E52DC4.quest_desc: ["&bTertium Ingot&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fProsperity Ingot&r, &fTertium Essence&r, &fTertium Ingot Block&r, &fTertium Nugget&r."]
+	quest.07011C3F34E52DC4.quest_subtitle: "Essence \\& Cruxes"
+	quest.07011C3F34E52DC4.title: "Tertium Ingot"
+	quest.07096E0C3A2CE987.quest_desc: ["&bAdvanced Mauve Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fMauve Planks&r."]
+	quest.07096E0C3A2CE987.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.07096E0C3A2CE987.title: "Advanced Mauve Beehive"
+	quest.07F4062D58E7422F.quest_desc: ["&bFire Agglomeratio&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.07F4062D58E7422F.quest_subtitle: "Essence \\& Cruxes"
+	quest.07F4062D58E7422F.title: "Fire Agglomeratio"
+	quest.08A298575253627D.quest_desc: ["&bInferium Ingot&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fInferium Essence&r, &fInferium Ingot Block&r, &fInferium Nugget&r, &fProsperity Ingot&r."]
+	quest.08A298575253627D.quest_subtitle: "Essence \\& Cruxes"
+	quest.08A298575253627D.title: "Inferium Ingot"
+	quest.08C3958EC8D6F071.quest_desc: ["&bCrate of Golden Delicious Apples&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fGolden Delicious Apple&r."]
+	quest.08C3958EC8D6F071.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.08C3958EC8D6F071.title: "Crate of Golden Delicious Apples"
+	quest.092149869C156170.quest_desc: ["&bModular Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fScented Plank&r."]
+	quest.092149869C156170.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.092149869C156170.title: "Modular Beehive"
+	quest.096430EC581340C2.quest_desc: ["&bSupremium Gemstone Block&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fSupremium Gemstone&r."]
+	quest.096430EC581340C2.quest_subtitle: "Essence \\& Cruxes"
+	quest.096430EC581340C2.title: "Supremium Gemstone Block"
+	quest.0A07D030C0D9ADBE.quest_desc: ["&bGold Electrode&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0A07D030C0D9ADBE.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.0A07D030C0D9ADBE.title: "Gold Electrode"
+	quest.0A2270B31EE607FD.quest_desc: ["&bAdvanced Jackfruit Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fJackfruit Planks&r."]
+	quest.0A2270B31EE607FD.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.0A2270B31EE607FD.title: "Advanced Jackfruit Beehive"
+	quest.0A31A83DE0CC9C2F.quest_desc: ["&bInferium Sickle&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fInferium Gemstone&r, &fInferium Ingot&r."]
+	quest.0A31A83DE0CC9C2F.quest_subtitle: "Essence \\& Cruxes"
+	quest.0A31A83DE0CC9C2F.title: "Inferium Sickle"
+	quest.0ADDE4931E6BA996.quest_desc: ["&bAdvanced Blue Yonder Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fBlue Yonder Planks&r."]
+	quest.0ADDE4931E6BA996.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.0ADDE4931E6BA996.title: "Advanced Blue Yonder Beehive"
+	quest.0B4CAB77C113AB36.quest_desc: ["&bAdvanced Cashew Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fCashew Planks&r."]
+	quest.0B4CAB77C113AB36.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.0B4CAB77C113AB36.title: "Advanced Cashew Beehive"
+	quest.0B6359CA88EA5250.quest_desc: ["&bAdvanced Granny Smith Apple Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fGranny Smith Apple Planks&r."]
+	quest.0B6359CA88EA5250.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.0B6359CA88EA5250.title: "Advanced Granny Smith Apple Beehive"
+	quest.0B927502C7E14507.quest_desc: ["&bCypress Expansion Box&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fCypress Planks&r."]
+	quest.0B927502C7E14507.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.0B927502C7E14507.title: "Cypress Expansion Box"
+	quest.0D4157480DB05BDA.quest_desc: ["&bAdvanced Lime Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fLime Planks&r."]
+	quest.0D4157480DB05BDA.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.0D4157480DB05BDA.title: "Advanced Lime Beehive"
+	quest.0D86695C6BCF3058.quest_desc: ["&bNature Agglomeratio&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0D86695C6BCF3058.quest_subtitle: "Essence \\& Cruxes"
+	quest.0D86695C6BCF3058.title: "Nature Agglomeratio"
+	quest.0DE11037DEBB0C92.quest_desc: ["&bAdvanced Canvas Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0DE11037DEBB0C92.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.0DE11037DEBB0C92.title: "Advanced Canvas Beehive"
+	quest.0E26AAF7FF18298F.quest_desc: ["&bAdvanced Pink Bioshroom Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fPink Bioshroom Planks&r."]
+	quest.0E26AAF7FF18298F.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.0E26AAF7FF18298F.title: "Advanced Pink Bioshroom Beehive"
+	quest.0EAB5D12B44BD607.quest_desc: ["&bTertium Coal&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fTertium Coal Block&r, &fTertium Essence&r."]
+	quest.0EAB5D12B44BD607.quest_subtitle: "Essence \\& Cruxes"
+	quest.0EAB5D12B44BD607.title: "Tertium Coal"
+	quest.0F0FDF55F71FA1D2.quest_desc: ["&bAdvanced Birch Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0F0FDF55F71FA1D2.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.0F0FDF55F71FA1D2.title: "Advanced Birch Beehive"
+	quest.103EAF5E142AB712.quest_desc: ["&bSilver Lime Expansion Box&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fSilver Lime Planks&r."]
+	quest.103EAF5E142AB712.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.103EAF5E142AB712.title: "Silver Lime Expansion Box"
+	quest.10789C502A71EF4D.quest_desc: ["&bAdvanced Joshua Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fJoshua Planks&r."]
+	quest.10789C502A71EF4D.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.10789C502A71EF4D.title: "Advanced Joshua Beehive"
+	quest.10A25A017D4CB023.quest_desc: ["&bAdvanced Avocado Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fAvocado Planks&r."]
+	quest.10A25A017D4CB023.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.10A25A017D4CB023.title: "Advanced Avocado Beehive"
+	quest.10C013646A780E93.quest_desc: ["&bAdvanced Banana Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fBanana Planks&r."]
+	quest.10C013646A780E93.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.10C013646A780E93.title: "Advanced Banana Beehive"
+	quest.11C2126173B56464.quest_desc: ["&bAdvanced Black Ember Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fBlack Ember Planks&r."]
+	quest.11C2126173B56464.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.11C2126173B56464.title: "Advanced Black Ember Beehive"
+	quest.124BB0D5D3ADEECD.quest_desc: ["&bSycamore Fig Planks&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.124BB0D5D3ADEECD.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.124BB0D5D3ADEECD.title: "Sycamore Fig Planks"
+	quest.133DCB4597823A51.quest_desc: ["&bAdvanced Bull Pine Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fBull Pine Planks&r."]
+	quest.133DCB4597823A51.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.133DCB4597823A51.title: "Advanced Bull Pine Beehive"
+	quest.15FD96C50D0E6896.quest_desc: ["&bAdvanced Holly Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fHolly Planks&r."]
+	quest.15FD96C50D0E6896.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.15FD96C50D0E6896.title: "Advanced Holly Beehive"
+	quest.1691B38AA8557F12.quest_desc: ["&bPrudentium Ingot&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fProsperity Ingot&r, &fPrudentium Essence&r, &fPrudentium Ingot Block&r, &fPrudentium Nugget&r."]
+	quest.1691B38AA8557F12.quest_subtitle: "Essence \\& Cruxes"
+	quest.1691B38AA8557F12.title: "Prudentium Ingot"
+	quest.16C306E4C42E43B2.quest_desc: ["&bSupremium Nugget&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fSupremium Ingot&r."]
+	quest.16C306E4C42E43B2.quest_subtitle: "Essence \\& Cruxes"
+	quest.16C306E4C42E43B2.title: "Supremium Nugget"
+	quest.16E02DBCC3EB3737.quest_desc: ["&bBlank Skull&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fSoul Dust&r."]
+	quest.16E02DBCC3EB3737.quest_subtitle: "Essence \\& Cruxes"
+	quest.16E02DBCC3EB3737.title: "Blank Skull"
+	quest.172C0F070A4E559E.quest_desc: ["&bCobalt Expansion Box&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fCobalt Planks&r."]
+	quest.172C0F070A4E559E.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.172C0F070A4E559E.title: "Cobalt Expansion Box"
+	quest.17405AB4B357FA95.quest_desc: ["&bImperium Coal Block&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fImperium Coal&r."]
+	quest.17405AB4B357FA95.quest_subtitle: "Essence \\& Cruxes"
+	quest.17405AB4B357FA95.title: "Imperium Coal Block"
+	quest.182E87E3884497B6.quest_desc: ["&bAdvanced Cempedak Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fCempedak Planks&r."]
+	quest.182E87E3884497B6.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.182E87E3884497B6.title: "Advanced Cempedak Beehive"
+	quest.186CF2ED879F60B6.quest_desc: ["&bAdvanced Cedar Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fCedar Planks&r."]
+	quest.186CF2ED879F60B6.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.186CF2ED879F60B6.title: "Advanced Cedar Beehive"
+	quest.18DB69047933507F.quest_desc: ["&bAdvanced Yellow Bioshroom Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fYellow Bioshroom Planks&r."]
+	quest.18DB69047933507F.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.18DB69047933507F.title: "Advanced Yellow Bioshroom Beehive"
+	quest.1900A1FD422FDAB1.quest_desc: ["&bAdvanced Foggy Blast Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fFoggy Blast Planks&r."]
+	quest.1900A1FD422FDAB1.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.1900A1FD422FDAB1.title: "Advanced Foggy Blast Beehive"
+	quest.1931DAAA0D3FD164.quest_desc: ["&bInferium Gemstone&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fInferium Essence&r, &fInferium Gemstone Block&r, &fProsperity Gemstone&r."]
+	quest.1931DAAA0D3FD164.quest_subtitle: "Essence \\& Cruxes"
+	quest.1931DAAA0D3FD164.title: "Inferium Gemstone"
+	quest.1998BC0245DD16B7.quest_desc: ["&bAdvanced Baobab Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fBaobab Planks&r."]
+	quest.1998BC0245DD16B7.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.1998BC0245DD16B7.title: "Advanced Baobab Beehive"
+	quest.1A295FF9C99C9EF3.quest_desc: ["&bAdvanced Logwood Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fLogwood Planks&r."]
+	quest.1A295FF9C99C9EF3.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.1A295FF9C99C9EF3.title: "Advanced Logwood Beehive"
+	quest.1AF163ED1E13D39E.quest_desc: ["&bAdvanced Mahogany Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fMahogany Planks&r."]
+	quest.1AF163ED1E13D39E.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.1AF163ED1E13D39E.title: "Advanced Mahogany Beehive"
+	quest.1C05F20D560CDB01.quest_desc: ["&bPrismarine Agglomeratio&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1C05F20D560CDB01.quest_subtitle: "Essence \\& Cruxes"
+	quest.1C05F20D560CDB01.title: "Prismarine Agglomeratio"
+	quest.1C64D51F958665EF.quest_desc: ["&bImperium Sickle&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fImperium Gemstone&r, &fImperium Ingot&r, &fTertium Sickle&r."]
+	quest.1C64D51F958665EF.quest_subtitle: "Essence \\& Cruxes"
+	quest.1C64D51F958665EF.title: "Imperium Sickle"
+	quest.1C907899E48449D5.quest_desc: ["&bAdvanced Dogwood Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fDogwood Planks&r."]
+	quest.1C907899E48449D5.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.1C907899E48449D5.title: "Advanced Dogwood Beehive"
+	quest.1CAC7E3E745FD0CF.quest_desc: ["&bAdvanced Brazil Nut Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fBrazil Nut Planks&r."]
+	quest.1CAC7E3E745FD0CF.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.1CAC7E3E745FD0CF.title: "Advanced Brazil Nut Beehive"
+	quest.1D7C8A7BD0649851.quest_desc: ["&bAdvanced Black Cherry Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fBlack Cherry Planks&r."]
+	quest.1D7C8A7BD0649851.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.1D7C8A7BD0649851.title: "Advanced Black Cherry Beehive"
+	quest.1D9BBE2387D0FD5F.quest_desc: ["&bAdvanced Blue Mahoe Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fBlue Mahoe Planks&r."]
+	quest.1D9BBE2387D0FD5F.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.1D9BBE2387D0FD5F.title: "Advanced Blue Mahoe Beehive"
+	quest.1E18089D13EBAB12.quest_desc: ["&bAdvanced Buddhas Hand Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fBuddhas Hand Planks&r."]
+	quest.1E18089D13EBAB12.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.1E18089D13EBAB12.title: "Advanced Buddhas Hand Beehive"
+	quest.1F1109E15E45D789.quest_desc: ["&bInferium Shears&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fInferium Gemstone&r, &fInferium Ingot&r."]
+	quest.1F1109E15E45D789.quest_subtitle: "Essence \\& Cruxes"
+	quest.1F1109E15E45D789.title: "Inferium Shears"
+	quest.1F1F5F4911BB6750.quest_desc: ["&bAdvanced Ginkgo Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fGinkgo Planks&r."]
+	quest.1F1F5F4911BB6750.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.1F1F5F4911BB6750.title: "Advanced Ginkgo Beehive"
+	quest.1F3681712BA23078.quest_desc: ["&bAdvanced Kousa Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1F3681712BA23078.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.1F3681712BA23078.title: "Advanced Kousa Beehive"
+	quest.1F6D90744F792AD2.quest_desc: ["&bAdvanced Dead Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fDead Planks&r."]
+	quest.1F6D90744F792AD2.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.1F6D90744F792AD2.title: "Advanced Dead Beehive"
+	quest.1FADF1A9D1E11DC9.quest_desc: ["&bCracked Soulstone Bricks&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fSoulstone Bricks&r."]
+	quest.1FADF1A9D1E11DC9.quest_subtitle: "Essence \\& Cruxes"
+	quest.1FADF1A9D1E11DC9.title: "Cracked Soulstone Bricks"
+	quest.1FD97ADE1B27AC66.quest_desc: ["&bAdvanced Blue Bioshroom Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fBlue Bioshroom Planks&r."]
+	quest.1FD97ADE1B27AC66.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.1FD97ADE1B27AC66.title: "Advanced Blue Bioshroom Beehive"
+	quest.1FDAC62D6A5F6811.quest_desc: ["&bAdvanced Boxwood Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fBoxwood Planks&r."]
+	quest.1FDAC62D6A5F6811.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.1FDAC62D6A5F6811.title: "Advanced Boxwood Beehive"
+	quest.1FF67AFFA18F25FE.quest_desc: ["&bAdvanced Balsam Fir Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fBalsam Fir Planks&r."]
+	quest.1FF67AFFA18F25FE.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.1FF67AFFA18F25FE.title: "Advanced Balsam Fir Beehive"
+	quest.2008CD0C3E702965.quest_desc: ["&bAdvanced Kapok Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fKapok Planks&r."]
+	quest.2008CD0C3E702965.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.2008CD0C3E702965.title: "Advanced Kapok Beehive"
+	quest.2024439201431AE1.quest_desc: ["&bAdvanced Redwood Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2024439201431AE1.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.2024439201431AE1.title: "Advanced Redwood Beehive"
+	quest.203697BC85ECB3A7.quest_desc: ["&bAdvanced Brown Amber Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fBrown Amber Planks&r."]
+	quest.203697BC85ECB3A7.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.203697BC85ECB3A7.title: "Advanced Brown Amber Beehive"
+	quest.2071E1D6C59FD24B.quest_desc: ["&bAdvanced Douglas Fir Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fDouglas Fir Planks&r."]
+	quest.2071E1D6C59FD24B.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.2071E1D6C59FD24B.title: "Advanced Douglas Fir Beehive"
+	quest.211702926290CA0B.quest_desc: ["&bAdvanced Balsa Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fBalsa Planks&r."]
+	quest.211702926290CA0B.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.211702926290CA0B.title: "Advanced Balsa Beehive"
+	quest.21F27664AF4F9ADA.quest_desc: ["&bAdvanced Clove Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fClove Planks&r."]
+	quest.21F27664AF4F9ADA.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.21F27664AF4F9ADA.title: "Advanced Clove Beehive"
+	quest.22F79C96B49C7B32.quest_desc: ["&bAdvanced Cherry Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.22F79C96B49C7B32.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.22F79C96B49C7B32.title: "Advanced Cherry Beehive"
+	quest.23CBF5C9793EB088.quest_desc: ["&bMachine Upgrade Base&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fProsperity Ingot&r, &fProsperity Shard&r."]
+	quest.23CBF5C9793EB088.quest_subtitle: "Essence \\& Cruxes"
+	quest.23CBF5C9793EB088.title: "Machine Upgrade Base"
+	quest.245D10123068AAFC.quest_desc: ["&bAdvanced Jacaranda Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.245D10123068AAFC.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.245D10123068AAFC.title: "Advanced Jacaranda Beehive"
+	quest.246CE14418245947.quest_desc: ["&bProsperity Nugget&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fProsperity Ingot&r."]
+	quest.246CE14418245947.quest_subtitle: "Essence \\& Cruxes"
+	quest.246CE14418245947.title: "Prosperity Nugget"
+	quest.2471D090B0D06186.quest_desc: ["&bTertium Nugget&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fTertium Ingot&r."]
+	quest.2471D090B0D06186.quest_subtitle: "Essence \\& Cruxes"
+	quest.2471D090B0D06186.title: "Tertium Nugget"
+	quest.24947C968AA1AEFA.quest_desc: ["&bInferium Ingot Block&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fInferium Ingot&r."]
+	quest.24947C968AA1AEFA.quest_subtitle: "Essence \\& Cruxes"
+	quest.24947C968AA1AEFA.title: "Inferium Ingot Block"
+	quest.257B43C1E50B7247.quest_desc: ["&bAdvanced Lemon Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fLemon Planks&r."]
+	quest.257B43C1E50B7247.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.257B43C1E50B7247.title: "Advanced Lemon Beehive"
+	quest.261B11752D8DD8BD.quest_desc: ["&bAdvanced Maple Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fMaple Planks&r."]
+	quest.261B11752D8DD8BD.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.261B11752D8DD8BD.title: "Advanced Maple Beehive"
+	quest.263DB500B974D605.quest_desc: ["&bWillow Expansion Box&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fWillow Planks&r."]
+	quest.263DB500B974D605.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.263DB500B974D605.title: "Willow Expansion Box"
+	quest.2684CD4B00C5B258.quest_desc: ["&bAdvanced Mandarin Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fMandarin Planks&r."]
+	quest.2684CD4B00C5B258.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.2684CD4B00C5B258.title: "Advanced Mandarin Beehive"
+	quest.271412B598EE4A29.quest_desc: ["&bGolden Delicious Apple Planks&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.271412B598EE4A29.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.271412B598EE4A29.title: "Golden Delicious Apple Planks"
+	quest.2723E40F570D354B.quest_desc: ["&bAdvanced Citron Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fCitron Planks&r."]
+	quest.2723E40F570D354B.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.2723E40F570D354B.title: "Advanced Citron Beehive"
+	quest.27AB25A249D44911.quest_desc: ["&bSoulium Seed Base&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fProsperity Seed Base&r, &fSoulium Dust&r."]
+	quest.27AB25A249D44911.quest_subtitle: "Essence \\& Cruxes"
+	quest.27AB25A249D44911.title: "Soulium Seed Base"
+	quest.28089FC61A52AE7B.quest_desc: ["&bPrudentium Ingot Block&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fPrudentium Ingot&r."]
+	quest.28089FC61A52AE7B.quest_subtitle: "Essence \\& Cruxes"
+	quest.28089FC61A52AE7B.title: "Prudentium Ingot Block"
+	quest.2A145F7BCC1A6426.quest_desc: ["&bEnd Agglomeratio&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2A145F7BCC1A6426.quest_subtitle: "Essence \\& Cruxes"
+	quest.2A145F7BCC1A6426.title: "End Agglomeratio"
+	quest.2A2EB6DEB2B60D5C.quest_desc: ["&bNether Agglomeratio&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2A2EB6DEB2B60D5C.quest_subtitle: "Essence \\& Cruxes"
+	quest.2A2EB6DEB2B60D5C.title: "Nether Agglomeratio"
+	quest.2A4B973E08100079.quest_desc: ["&bInsanium Ingot Block&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fInsanium Ingot&r."]
+	quest.2A4B973E08100079.quest_subtitle: "Essence \\& Cruxes"
+	quest.2A4B973E08100079.title: "Insanium Ingot Block"
+	quest.2B0FAA76D4B71FF9.quest_desc: ["&bAdvanced Grandidiers Baobab Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fGrandidiers Baobab Planks&r."]
+	quest.2B0FAA76D4B71FF9.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.2B0FAA76D4B71FF9.title: "Advanced Grandidiers Baobab Beehive"
+	quest.2C0954F02A6F7B6B.quest_desc: ["&bAdvanced Coconut Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fCoconut Planks&r."]
+	quest.2C0954F02A6F7B6B.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.2C0954F02A6F7B6B.title: "Advanced Coconut Beehive"
+	quest.2C1BAFDDE95EF5E5.quest_desc: ["&bAdvanced Eucalyptus Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fEucalyptus Planks&r."]
+	quest.2C1BAFDDE95EF5E5.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.2C1BAFDDE95EF5E5.title: "Advanced Eucalyptus Beehive"
+	quest.2C82D975FAA655AA.quest_desc: ["&bAdvanced Finger Lime Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fFinger Lime Planks&r."]
+	quest.2C82D975FAA655AA.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.2C82D975FAA655AA.title: "Advanced Finger Lime Beehive"
+	quest.2CA19D64A988EA22.quest_desc: ["&bAdvanced Key Lime Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fKey Lime Planks&r."]
+	quest.2CA19D64A988EA22.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.2CA19D64A988EA22.title: "Advanced Key Lime Beehive"
+	quest.2D672B16BA832523.quest_desc: ["&bSilver Lime Planks&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2D672B16BA832523.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.2D672B16BA832523.title: "Silver Lime Planks"
+	quest.2D860C6F8F084F65.quest_desc: ["&bAdvanced Cave Dweller Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fCave Dweller Planks&r."]
+	quest.2D860C6F8F084F65.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.2D860C6F8F084F65.title: "Advanced Cave Dweller Beehive"
+	quest.2DDE6F691CAAABBD.quest_desc: ["&bAdvanced Morado Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2DDE6F691CAAABBD.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.2DDE6F691CAAABBD.title: "Advanced Morado Beehive"
+	quest.2EA679D700267107.quest_desc: ["&bAdvanced Canvas Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2EA679D700267107.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.2EA679D700267107.title: "Advanced Canvas Beehive"
+	quest.305D6067B36040C8.quest_desc: ["&bImperium Ingot Block&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fImperium Ingot&r."]
+	quest.305D6067B36040C8.quest_subtitle: "Essence \\& Cruxes"
+	quest.305D6067B36040C8.title: "Imperium Ingot Block"
+	quest.30D70DDAA92E7E77.quest_desc: ["&bAdvanced Blackthorn Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fBlackthorn Planks&r."]
+	quest.30D70DDAA92E7E77.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.30D70DDAA92E7E77.title: "Advanced Blackthorn Beehive"
+	quest.30EAA3E8A3A72FBC.quest_desc: ["&bAdvanced Firecracker Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fFirecracker Planks&r."]
+	quest.30EAA3E8A3A72FBC.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.30EAA3E8A3A72FBC.title: "Advanced Firecracker Beehive"
+	quest.3113C12AD94011E2.quest_desc: ["&bAdvanced Bay Leaf Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fBay Leaf Planks&r."]
+	quest.3113C12AD94011E2.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.3113C12AD94011E2.title: "Advanced Bay Leaf Beehive"
+	quest.3115B6962953F256.quest_desc: ["&bAdvanced Aquilaria Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fAquilaria Planks&r."]
+	quest.3115B6962953F256.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.3115B6962953F256.title: "Advanced Aquilaria Beehive"
+	quest.31D79492F7C5A0D9.quest_desc: ["&bProsperity Gemstone&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fProsperity Gemstone Block&r, &fProsperity Shard&r."]
+	quest.31D79492F7C5A0D9.quest_subtitle: "Essence \\& Cruxes"
+	quest.31D79492F7C5A0D9.title: "Prosperity Gemstone"
+	quest.31E317B2FD39445F.quest_desc: ["&bAdvanced Hornbeam Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fHornbeam Planks&r."]
+	quest.31E317B2FD39445F.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.31E317B2FD39445F.title: "Advanced Hornbeam Beehive"
+	quest.323C187AF38F68B5.quest_desc: ["&bAdvanced Larch Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fLarch Planks&r."]
+	quest.323C187AF38F68B5.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.323C187AF38F68B5.title: "Advanced Larch Beehive"
+	quest.32601E2981AAF5A5.quest_desc: ["&bAdvanced Cinnamon Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fCinnamon Planks&r."]
+	quest.32601E2981AAF5A5.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.32601E2981AAF5A5.title: "Advanced Cinnamon Beehive"
+	quest.32C57DCE46229774.quest_desc: ["&bAdvanced Candlenut Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fCandlenut Planks&r."]
+	quest.32C57DCE46229774.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.32C57DCE46229774.title: "Advanced Candlenut Beehive"
+	quest.333B4DEE279E2489.quest_desc: ["&bAdvanced Ash Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fAsh Planks&r."]
+	quest.333B4DEE279E2489.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.333B4DEE279E2489.title: "Advanced Ash Beehive"
+	quest.3374C27814422511.quest_desc: ["&bSupremium Gemstone&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fProsperity Gemstone&r, &fSupremium Essence&r, &fSupremium Gemstone Block&r."]
+	quest.3374C27814422511.quest_subtitle: "Essence \\& Cruxes"
+	quest.3374C27814422511.title: "Supremium Gemstone"
+	quest.337F53F9285477D0.quest_desc: ["Insanium tiers, resource seeds, auguments, and crux blocks."]
+	quest.337F53F9285477D0.quest_subtitle: "Essence \\& Cruxes"
+	quest.337F53F9285477D0.title: "&2III. Mystical Agriculture \\& Agradditions"
+	quest.3390C632F4F4A1C4.quest_desc: ["&bInferium Hoe&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fInferium Gemstone&r, &fInferium Ingot&r."]
+	quest.3390C632F4F4A1C4.quest_subtitle: "Essence \\& Cruxes"
+	quest.3390C632F4F4A1C4.title: "Inferium Hoe"
+	quest.3394268E606FE2AB.quest_desc: ["&bAdvanced Acacia Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3394268E606FE2AB.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.3394268E606FE2AB.title: "Advanced Acacia Beehive"
+	quest.34AEEC74CFB01C13.quest_desc: ["&bSoulstone&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fCobbled Soulstone&r."]
+	quest.34AEEC74CFB01C13.quest_subtitle: "Essence \\& Cruxes"
+	quest.34AEEC74CFB01C13.title: "Soulstone"
+	quest.350CF982AFBD2AE0.quest_desc: ["&bSoulium Nugget&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fSoulium Ingot&r."]
+	quest.350CF982AFBD2AE0.quest_subtitle: "Essence \\& Cruxes"
+	quest.350CF982AFBD2AE0.title: "Soulium Nugget"
+	quest.355037BF13BC1CBC.quest_desc: ["&bAdvanced Cypress Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fCypress Planks&r."]
+	quest.355037BF13BC1CBC.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.355037BF13BC1CBC.title: "Advanced Cypress Beehive"
+	quest.363DB7F28AFB7081.quest_desc: ["&bDead Expansion Box&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fDead Planks&r."]
+	quest.363DB7F28AFB7081.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.363DB7F28AFB7081.title: "Dead Expansion Box"
+	quest.3664B8D68FE9A89D.quest_desc: ["&bInferium Watering Can&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fInferium Ingot&r, &fMystical Fertilizer&r."]
+	quest.3664B8D68FE9A89D.quest_subtitle: "Essence \\& Cruxes"
+	quest.3664B8D68FE9A89D.title: "Inferium Watering Can"
+	quest.36B91A18E64077AD.quest_desc: ["&bModular Centrifuge&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fCentrifuge&r, &fInactive Dragon Egg&r."]
+	quest.36B91A18E64077AD.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.36B91A18E64077AD.title: "Modular Centrifuge"
+	quest.37940B3A17548104.quest_desc: ["&bDye Agglomeratio&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.37940B3A17548104.quest_subtitle: "Essence \\& Cruxes"
+	quest.37940B3A17548104.title: "Dye Agglomeratio"
+	quest.37F2846EECCE2FA1.quest_desc: ["&bWitherproof Glass&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fSoul Glass&r."]
+	quest.37F2846EECCE2FA1.quest_subtitle: "Essence \\& Cruxes"
+	quest.37F2846EECCE2FA1.title: "Witherproof Glass"
+	quest.3845F7B8C7AF2389.quest_desc: ["&bAdvanced Hellbark Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3845F7B8C7AF2389.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.3845F7B8C7AF2389.title: "Advanced Hellbark Beehive"
+	quest.3A4B77066AF5113A.quest_desc: ["&bAdvanced Willow Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fWillow Planks&r."]
+	quest.3A4B77066AF5113A.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.3A4B77066AF5113A.title: "Advanced Willow Beehive"
+	quest.3A9235335D774574.quest_desc: ["&bPink Bioshroom Expansion Box&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fPink Bioshroom Planks&r."]
+	quest.3A9235335D774574.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.3A9235335D774574.title: "Pink Bioshroom Expansion Box"
+	quest.3A98AFE9AFFB1425.quest_desc: ["&bPrudentium Coal&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fPrudentium Coal Block&r, &fPrudentium Essence&r."]
+	quest.3A98AFE9AFFB1425.quest_subtitle: "Essence \\& Cruxes"
+	quest.3A98AFE9AFFB1425.title: "Prudentium Coal"
+	quest.3B653FBEE7778D9F.quest_desc: ["&bEucalyptus Expansion Box&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fEucalyptus Planks&r."]
+	quest.3B653FBEE7778D9F.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.3B653FBEE7778D9F.title: "Eucalyptus Expansion Box"
+	quest.3BDBC1DF342A73B8.quest_desc: ["&bAdvanced Willow Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3BDBC1DF342A73B8.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.3BDBC1DF342A73B8.title: "Advanced Willow Beehive"
+	quest.3BF7128AA15E7260.quest_desc: ["&bAdvanced Butternut Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fButternut Planks&r."]
+	quest.3BF7128AA15E7260.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.3BF7128AA15E7260.title: "Advanced Butternut Beehive"
+	quest.3C0624F423017B3B.quest_desc: ["&bJoshua Expansion Box&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fJoshua Planks&r."]
+	quest.3C0624F423017B3B.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.3C0624F423017B3B.title: "Joshua Expansion Box"
+	quest.3C4B93FBE05E439B.quest_desc: ["&bIron Electrode&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3C4B93FBE05E439B.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.3C4B93FBE05E439B.title: "Iron Electrode"
+	quest.3CDCE1A6B51EE566.quest_desc: ["&bImperium Ingot&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fImperium Essence&r, &fImperium Ingot Block&r, &fImperium Nugget&r, &fProsperity Ingot&r."]
+	quest.3CDCE1A6B51EE566.quest_subtitle: "Essence \\& Cruxes"
+	quest.3CDCE1A6B51EE566.title: "Imperium Ingot"
+	quest.3D597A2A4896AB1C.quest_desc: ["&bSocotra Expansion Box&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fSocotra Planks&r."]
+	quest.3D597A2A4896AB1C.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.3D597A2A4896AB1C.title: "Socotra Expansion Box"
+	quest.3D9D97E4EB53D893.quest_desc: ["&bSycamore Fig Expansion Box&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fSycamore Fig Planks&r."]
+	quest.3D9D97E4EB53D893.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.3D9D97E4EB53D893.title: "Sycamore Fig Expansion Box"
+	quest.3DCB15C250A706E1.quest_desc: ["&bNether Star Shard&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3DCB15C250A706E1.quest_subtitle: "Essence \\& Cruxes"
+	quest.3DCB15C250A706E1.title: "Nether Star Shard"
+	quest.3E18C812838CA690.quest_desc: ["&bAdvanced Loblolly Pine Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fLoblolly Pine Planks&r."]
+	quest.3E18C812838CA690.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.3E18C812838CA690.title: "Advanced Loblolly Pine Beehive"
+	quest.3E34B26CD6B69DF9.quest_desc: ["&bSmooth Soulstone&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fSoulstone&r."]
+	quest.3E34B26CD6B69DF9.quest_subtitle: "Essence \\& Cruxes"
+	quest.3E34B26CD6B69DF9.title: "Smooth Soulstone"
+	quest.3E5E5860728F0F81.quest_desc: ["&bBlue Bioshroom Expansion Box&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fBlue Bioshroom Planks&r."]
+	quest.3E5E5860728F0F81.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.3E5E5860728F0F81.title: "Blue Bioshroom Expansion Box"
+	quest.3E9324092505AA9C.quest_desc: ["&bInsanium Ingot&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fInsanium Essence&r, &fInsanium Ingot Block&r, &fInsanium Nugget&r, &fProsperity Ingot&r."]
+	quest.3E9324092505AA9C.quest_subtitle: "Essence \\& Cruxes"
+	quest.3E9324092505AA9C.title: "Insanium Ingot"
+	quest.3E98E2358D96C000.quest_desc: ["&bAdvanced Pine Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fPine Planks&r."]
+	quest.3E98E2358D96C000.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.3E98E2358D96C000.title: "Advanced Pine Beehive"
+	quest.3EEDBD34C494240A.quest_desc: ["&bInferium Scythe&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fInferium Gemstone&r, &fInferium Ingot&r."]
+	quest.3EEDBD34C494240A.quest_subtitle: "Essence \\& Cruxes"
+	quest.3EEDBD34C494240A.title: "Inferium Scythe"
+	quest.3F16078AE197836E.quest_desc: ["&bSoul Dust&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fSmooth Soulstone&r."]
+	quest.3F16078AE197836E.quest_subtitle: "Essence \\& Cruxes"
+	quest.3F16078AE197836E.title: "Soul Dust"
+	quest.403A09C25ADE2D4B.quest_desc: ["&bGolden Delicious Apple Expansion Box&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fGolden Delicious Apple Planks&r."]
+	quest.403A09C25ADE2D4B.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.403A09C25ADE2D4B.title: "Golden Delicious Apple Expansion Box"
+	quest.40FC7A4EA7F1D157.quest_desc: ["&bWitherproof Block&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fSoulstone&r."]
+	quest.40FC7A4EA7F1D157.quest_subtitle: "Essence \\& Cruxes"
+	quest.40FC7A4EA7F1D157.title: "Witherproof Block"
+	quest.412DBF57C07C350E.quest_desc: ["&bMaple Expansion Box&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fMaple Planks&r."]
+	quest.412DBF57C07C350E.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.412DBF57C07C350E.title: "Maple Expansion Box"
+	quest.4147D33481706B18.quest_desc: ["&bKapok Expansion Box&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fKapok Planks&r."]
+	quest.4147D33481706B18.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.4147D33481706B18.title: "Kapok Expansion Box"
+	quest.421477259CC9DE47.quest_desc: ["&bImperium Scythe&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fImperium Gemstone&r, &fImperium Ingot&r, &fTertium Scythe&r."]
+	quest.421477259CC9DE47.quest_subtitle: "Essence \\& Cruxes"
+	quest.421477259CC9DE47.title: "Imperium Scythe"
+	quest.4237813B3CF015A7.quest_desc: ["&bAdvanced Brazilwood Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fBrazilwood Planks&r."]
+	quest.4237813B3CF015A7.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.4237813B3CF015A7.title: "Advanced Brazilwood Beehive"
+	quest.43F50A2EB47094D1.quest_desc: ["&bSoulium Gemstone Block&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fSoulium Gemstone&r."]
+	quest.43F50A2EB47094D1.quest_subtitle: "Essence \\& Cruxes"
+	quest.43F50A2EB47094D1.title: "Soulium Gemstone Block"
+	quest.4418CB15EAF66E86.quest_desc: ["&bHoney Agglomeratio&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4418CB15EAF66E86.quest_subtitle: "Essence \\& Cruxes"
+	quest.4418CB15EAF66E86.title: "Honey Agglomeratio"
+	quest.44E2B1AD532DDBE6.quest_desc: ["&bAdvanced Black Locust Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fBlack Locust Planks&r."]
+	quest.44E2B1AD532DDBE6.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.44E2B1AD532DDBE6.title: "Advanced Black Locust Beehive"
+	quest.453D151615E45657.quest_desc: ["&bGreen Bioshroom Expansion Box&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fGreen Bioshroom Planks&r."]
+	quest.453D151615E45657.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.453D151615E45657.title: "Green Bioshroom Expansion Box"
+	quest.45497F3AD643DB0D.quest_desc: ["&bYellow Bioshroom Expansion Box&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fYellow Bioshroom Planks&r."]
+	quest.45497F3AD643DB0D.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.45497F3AD643DB0D.title: "Yellow Bioshroom Expansion Box"
+	quest.4713FEAD2CF2FBC8.quest_desc: ["&bAdvanced Asai Palm Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fAsai Palm Planks&r."]
+	quest.4713FEAD2CF2FBC8.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.4713FEAD2CF2FBC8.title: "Advanced Asai Palm Beehive"
+	quest.47328B2A12311ED5.quest_desc: ["&bAdvanced Rosewood Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.47328B2A12311ED5.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.47328B2A12311ED5.title: "Advanced Rosewood Beehive"
+	quest.478987764557CEFC.quest_desc: ["Combs, gene incubators, upgrades, and Modular Bees multiblocks."]
+	quest.478987764557CEFC.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.478987764557CEFC.title: "&eI. Productive Bees \\& Modular Beehives"
+	quest.47BD6BF2F7156054.quest_desc: ["&bAdvanced Cherry Plum Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fCherry Plum Planks&r."]
+	quest.47BD6BF2F7156054.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.47BD6BF2F7156054.title: "Advanced Cherry Plum Beehive"
+	quest.47E3A3A3F02A5329.quest_desc: ["&bAdvanced Hawthorn Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fHawthorn Planks&r."]
+	quest.47E3A3A3F02A5329.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.47E3A3A3F02A5329.title: "Advanced Hawthorn Beehive"
+	quest.48320E5757C9CE21.quest_desc: ["&bAdvanced Kumquat Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fKumquat Planks&r."]
+	quest.48320E5757C9CE21.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.48320E5757C9CE21.title: "Advanced Kumquat Beehive"
+	quest.4857038253F88056.quest_desc: ["&bSoul Glass&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fSoul Dust&r."]
+	quest.4857038253F88056.quest_subtitle: "Essence \\& Cruxes"
+	quest.4857038253F88056.title: "Soul Glass"
+	quest.487551F26EA156BF.quest_desc: ["&bInferium Coal&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fInferium Coal Block&r, &fInferium Essence&r."]
+	quest.487551F26EA156BF.quest_subtitle: "Essence \\& Cruxes"
+	quest.487551F26EA156BF.title: "Inferium Coal"
+	quest.48EE7D74A3617A22.quest_desc: ["&bAdvanced Cork Oak Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fCork Oak Planks&r."]
+	quest.48EE7D74A3617A22.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.48EE7D74A3617A22.title: "Advanced Cork Oak Beehive"
+	quest.49157D1D300B5C89.quest_desc: ["&bAdvanced Magnolia Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fMagnolia Planks&r."]
+	quest.49157D1D300B5C89.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.49157D1D300B5C89.title: "Advanced Magnolia Beehive"
+	quest.495BAA3076949C0B.quest_desc: ["&bAdvanced Bamboo Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.495BAA3076949C0B.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.495BAA3076949C0B.title: "Advanced Bamboo Beehive"
+	quest.4A5783FCE89F3DB9.quest_desc: ["&bAdvanced Dark Oak Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4A5783FCE89F3DB9.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.4A5783FCE89F3DB9.title: "Advanced Dark Oak Beehive"
+	quest.4A94F9870FB2CB37.quest_desc: ["&bTertium Ingot Block&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fTertium Ingot&r."]
+	quest.4A94F9870FB2CB37.quest_subtitle: "Essence \\& Cruxes"
+	quest.4A94F9870FB2CB37.title: "Tertium Ingot Block"
+	quest.4ADE5260A5F23F01.quest_desc: ["&bPine Expansion Box&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fPine Planks&r."]
+	quest.4ADE5260A5F23F01.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.4ADE5260A5F23F01.title: "Pine Expansion Box"
+	quest.4B0C20663A87AA6A.quest_desc: ["&bAdvanced Dead Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4B0C20663A87AA6A.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.4B0C20663A87AA6A.title: "Advanced Dead Beehive"
+	quest.4B16092D2A195551.quest_desc: ["&bSupremium Ingot&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fProsperity Ingot&r, &fSupremium Essence&r, &fSupremium Ingot Block&r, &fSupremium Nugget&r."]
+	quest.4B16092D2A195551.quest_subtitle: "Essence \\& Cruxes"
+	quest.4B16092D2A195551.title: "Supremium Ingot"
+	quest.4BB8DFC17C25ABD1.quest_desc: ["&bBlank Record&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4BB8DFC17C25ABD1.quest_subtitle: "Essence \\& Cruxes"
+	quest.4BB8DFC17C25ABD1.title: "Blank Record"
+	quest.4D836A7D13806914.quest_desc: ["&bAdvanced Aspen Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4D836A7D13806914.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.4D836A7D13806914.title: "Advanced Aspen Beehive"
+	quest.4D93AF83D4728EBB.quest_desc: ["&bAdvanced Cultivated Pear Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fCultivated Pear Planks&r."]
+	quest.4D93AF83D4728EBB.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.4D93AF83D4728EBB.title: "Advanced Cultivated Pear Beehive"
+	quest.4F8C6DB90299F6E4.quest_desc: ["&bCoral Agglomeratio&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4F8C6DB90299F6E4.quest_subtitle: "Essence \\& Cruxes"
+	quest.4F8C6DB90299F6E4.title: "Coral Agglomeratio"
+	quest.4FA75676DC721683.quest_desc: ["&bAdvanced Carob Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fCarob Planks&r."]
+	quest.4FA75676DC721683.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.4FA75676DC721683.title: "Advanced Carob Beehive"
+	quest.4FC6E7A1BC44F0FC.quest_desc: ["&bPrudentium Coal Block&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fPrudentium Coal&r."]
+	quest.4FC6E7A1BC44F0FC.quest_subtitle: "Essence \\& Cruxes"
+	quest.4FC6E7A1BC44F0FC.title: "Prudentium Coal Block"
+	quest.502821B35902AAC1.quest_desc: ["&bAdvanced Hazel Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fHazel Planks&r."]
+	quest.502821B35902AAC1.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.502821B35902AAC1.title: "Advanced Hazel Beehive"
+	quest.515C67CAF56FB2CF.quest_desc: ["&bAdvanced Kapok Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fKapok Planks&r."]
+	quest.515C67CAF56FB2CF.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.515C67CAF56FB2CF.title: "Advanced Kapok Beehive"
+	quest.51894F56B37AF280.quest_desc: ["&bInferium Nugget&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fInferium Ingot&r."]
+	quest.51894F56B37AF280.quest_subtitle: "Essence \\& Cruxes"
+	quest.51894F56B37AF280.title: "Inferium Nugget"
+	quest.52793CEFF8327902.quest_desc: ["&bAdvanced Iroko Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fIroko Planks&r."]
+	quest.52793CEFF8327902.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.52793CEFF8327902.title: "Advanced Iroko Beehive"
+	quest.52A93BF059C44799.quest_desc: ["&bAdvanced Fir Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.52A93BF059C44799.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.52A93BF059C44799.title: "Advanced Fir Beehive"
+	quest.5507531A97B5A43A.quest_desc: ["&bMystical Flower Agglomeratio&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5507531A97B5A43A.quest_subtitle: "Essence \\& Cruxes"
+	quest.5507531A97B5A43A.title: "Mystical Flower Agglomeratio"
+	quest.55CB0EFCD72CA499.quest_desc: ["&bAdvanced Flowering Crabapple Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fFlowering Crabapple Planks&r."]
+	quest.55CB0EFCD72CA499.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.55CB0EFCD72CA499.title: "Advanced Flowering Crabapple Beehive"
+	quest.5628C4568756EEDF.quest_desc: ["&bAdvanced Great Sallow Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fGreat Sallow Planks&r."]
+	quest.5628C4568756EEDF.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.5628C4568756EEDF.title: "Advanced Great Sallow Beehive"
+	quest.566F9CC221DACD81.quest_desc: ["&bAdvanced Blackwood Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fBlackwood Planks&r."]
+	quest.566F9CC221DACD81.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.566F9CC221DACD81.title: "Advanced Blackwood Beehive"
+	quest.56788E382544EC73.quest_desc: ["&bImperium Gemstone Block&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fImperium Gemstone&r."]
+	quest.56788E382544EC73.quest_subtitle: "Essence \\& Cruxes"
+	quest.56788E382544EC73.title: "Imperium Gemstone Block"
+	quest.56FC7FBF2B69B2D8.quest_desc: ["&bInsanium Nugget&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fInsanium Ingot&r."]
+	quest.56FC7FBF2B69B2D8.quest_subtitle: "Essence \\& Cruxes"
+	quest.56FC7FBF2B69B2D8.title: "Insanium Nugget"
+	quest.58A32092E9FBD1CB.quest_desc: ["&bAdvanced Elm Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fElm Planks&r."]
+	quest.58A32092E9FBD1CB.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.58A32092E9FBD1CB.title: "Advanced Elm Beehive"
+	quest.5A0FE4FAE8C860AD.quest_desc: ["&bAdvanced Copper Beech Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fCopper Beech Planks&r."]
+	quest.5A0FE4FAE8C860AD.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.5A0FE4FAE8C860AD.title: "Advanced Copper Beech Beehive"
+	quest.5A11FF232FE65B5F.quest_desc: ["&bAdvanced Canvas Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5A11FF232FE65B5F.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.5A11FF232FE65B5F.title: "Advanced Canvas Beehive"
+	quest.5A47C9643178EC82.quest_desc: ["&bAdvanced Yucca Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5A47C9643178EC82.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.5A47C9643178EC82.title: "Advanced Yucca Beehive"
+	quest.5A7E0BC4C05F5A84.quest_desc: ["&bAdvanced Canvas Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5A7E0BC4C05F5A84.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.5A7E0BC4C05F5A84.title: "Advanced Canvas Beehive"
+	quest.5AA6A2B36181860F.quest_desc: ["&bAdvanced Grapefruit Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fGrapefruit Planks&r."]
+	quest.5AA6A2B36181860F.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.5AA6A2B36181860F.title: "Advanced Grapefruit Beehive"
+	quest.5AC556C44E706078.quest_desc: ["&bAir Agglomeratio&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5AC556C44E706078.quest_subtitle: "Essence \\& Cruxes"
+	quest.5AC556C44E706078.title: "Air Agglomeratio"
+	quest.5B75BDABF4E656B8.quest_desc: ["&bMauve Expansion Box&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fMauve Planks&r."]
+	quest.5B75BDABF4E656B8.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.5B75BDABF4E656B8.title: "Mauve Expansion Box"
+	quest.5CC49C132663995A.quest_desc: ["&bAdvanced Mahogany Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5CC49C132663995A.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.5CC49C132663995A.title: "Advanced Mahogany Beehive"
+	quest.5D214D6D58F1DD1F.quest_desc: ["&bSoulium Gemstone&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fProsperity Gemstone&r, &fSoulium Dust&r, &fSoulium Gemstone Block&r."]
+	quest.5D214D6D58F1DD1F.quest_subtitle: "Essence \\& Cruxes"
+	quest.5D214D6D58F1DD1F.title: "Soulium Gemstone"
+	quest.5DB7C94A87D24596.quest_desc: ["&bCopper Electrode&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5DB7C94A87D24596.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.5DB7C94A87D24596.title: "Copper Electrode"
+	quest.5DBB66C3307342B3.quest_desc: ["&bAdvanced Allspice Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fAllspice Planks&r."]
+	quest.5DBB66C3307342B3.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.5DBB66C3307342B3.title: "Advanced Allspice Beehive"
+	quest.5DC38D2AFE0DF5A6.quest_desc: ["&bAdvanced Cobalt Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fCobalt Planks&r."]
+	quest.5DC38D2AFE0DF5A6.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.5DC38D2AFE0DF5A6.title: "Advanced Cobalt Beehive"
+	quest.5F14882E43A058FA.quest_desc: ["&bProsperity Ingot Block&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fProsperity Ingot&r."]
+	quest.5F14882E43A058FA.quest_subtitle: "Essence \\& Cruxes"
+	quest.5F14882E43A058FA.title: "Prosperity Ingot Block"
+	quest.5F3F3765F110D1E7.quest_desc: ["&bAdvanced Palm Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5F3F3765F110D1E7.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.5F3F3765F110D1E7.title: "Advanced Palm Beehive"
+	quest.5F555FE1E5FBF065.quest_desc: ["&bAdvanced Green Bioshroom Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fGreen Bioshroom Planks&r."]
+	quest.5F555FE1E5FBF065.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.5F555FE1E5FBF065.title: "Advanced Green Bioshroom Beehive"
+	quest.5FC44003F57E9F7C.quest_desc: ["&bAdvanced European Larch Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fEuropean Larch Planks&r."]
+	quest.5FC44003F57E9F7C.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.5FC44003F57E9F7C.title: "Advanced European Larch Beehive"
+	quest.5FFE9E3FB3BC35C2.quest_desc: ["&bInferium Gemstone Block&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fInferium Gemstone&r."]
+	quest.5FFE9E3FB3BC35C2.quest_subtitle: "Essence \\& Cruxes"
+	quest.5FFE9E3FB3BC35C2.title: "Inferium Gemstone Block"
+	quest.6020C8B25AE03228.quest_desc: ["&bAdvanced Breadfruit Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fBreadfruit Planks&r."]
+	quest.6020C8B25AE03228.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.6020C8B25AE03228.title: "Advanced Breadfruit Beehive"
+	quest.606B0AE92BDB5D7E.quest_desc: ["&bBaobab Expansion Box&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fBaobab Planks&r."]
+	quest.606B0AE92BDB5D7E.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.606B0AE92BDB5D7E.title: "Baobab Expansion Box"
+	quest.60B5FA3CA634F362.quest_desc: ["&bAdvanced Redwood Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fRedwood Planks&r."]
+	quest.60B5FA3CA634F362.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.60B5FA3CA634F362.title: "Advanced Redwood Beehive"
+	quest.611EA013F18B5673.quest_desc: ["&bAdvanced Beech Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fBeech Planks&r."]
+	quest.611EA013F18B5673.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.611EA013F18B5673.title: "Advanced Beech Beehive"
+	quest.613CA3D338DD1CDA.quest_desc: ["&bSilver Lime Wood&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fSilver Lime Log&r."]
+	quest.613CA3D338DD1CDA.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.613CA3D338DD1CDA.title: "Silver Lime Wood"
+	quest.617CB9E21F1E1AA5.quest_desc: ["&bSupremium Coal Block&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fSupremium Coal&r."]
+	quest.617CB9E21F1E1AA5.quest_subtitle: "Essence \\& Cruxes"
+	quest.617CB9E21F1E1AA5.title: "Supremium Coal Block"
+	quest.618EC2D224E3D96B.quest_desc: ["&bSupremium Coal&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fSupremium Coal Block&r, &fSupremium Essence&r."]
+	quest.618EC2D224E3D96B.quest_subtitle: "Essence \\& Cruxes"
+	quest.618EC2D224E3D96B.title: "Supremium Coal"
+	quest.61F627A5B1927533.quest_desc: ["&bProsperity Ingot&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fProsperity Ingot Block&r, &fProsperity Nugget&r, &fProsperity Shard&r."]
+	quest.61F627A5B1927533.quest_subtitle: "Essence \\& Cruxes"
+	quest.61F627A5B1927533.title: "Prosperity Ingot"
+	quest.647E00A8A7CDDF14.quest_desc: ["&bAdvanced Sycamore Fig Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fSycamore Fig Planks&r."]
+	quest.647E00A8A7CDDF14.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.647E00A8A7CDDF14.title: "Advanced Sycamore Fig Beehive"
+	quest.64ABDA72D58544D6.quest_desc: ["&bPrudentium Gemstone Block&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fPrudentium Gemstone&r."]
+	quest.64ABDA72D58544D6.quest_subtitle: "Essence \\& Cruxes"
+	quest.64ABDA72D58544D6.title: "Prudentium Gemstone Block"
+	quest.65A26E56A2B5DBC2.quest_desc: ["&bImperium Hoe&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fImperium Gemstone&r, &fImperium Ingot&r, &fTertium Hoe&r."]
+	quest.65A26E56A2B5DBC2.quest_subtitle: "Essence \\& Cruxes"
+	quest.65A26E56A2B5DBC2.title: "Imperium Hoe"
+	quest.65BA9D564E6300B2.quest_desc: ["&bAdvanced Silver Lime Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fSilver Lime Planks&r."]
+	quest.65BA9D564E6300B2.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.65BA9D564E6300B2.title: "Advanced Silver Lime Beehive"
+	quest.67177E54ADD9766E.quest_desc: ["&bPrudentium Gemstone&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fProsperity Gemstone&r, &fPrudentium Essence&r, &fPrudentium Gemstone Block&r."]
+	quest.67177E54ADD9766E.quest_subtitle: "Essence \\& Cruxes"
+	quest.67177E54ADD9766E.title: "Prudentium Gemstone"
+	quest.67B990F4DCC4F066.quest_desc: ["&bGaia Spirit Crux&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fInsanium Essence&r."]
+	quest.67B990F4DCC4F066.quest_subtitle: "Essence \\& Cruxes"
+	quest.67B990F4DCC4F066.title: "Gaia Spirit Crux"
+	quest.68AF8E89053A2124.quest_desc: ["&bAdvanced Grimwood Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.68AF8E89053A2124.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.68AF8E89053A2124.title: "Advanced Grimwood Beehive"
+	quest.69FCC61BC1860751.quest_desc: ["&bAdvanced Beliy Naliv Apple Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fBeliy Naliv Apple Planks&r."]
+	quest.69FCC61BC1860751.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.69FCC61BC1860751.title: "Advanced Beliy Naliv Apple Beehive"
+	quest.6A99F1A1037FD2B8.quest_desc: ["&bRedwood Expansion Box&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fRedwood Planks&r."]
+	quest.6A99F1A1037FD2B8.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.6A99F1A1037FD2B8.title: "Redwood Expansion Box"
+	quest.6AA171700FE92379.quest_desc: ["&bSupremium Ingot Block&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fSupremium Ingot&r."]
+	quest.6AA171700FE92379.quest_subtitle: "Essence \\& Cruxes"
+	quest.6AA171700FE92379.title: "Supremium Ingot Block"
+	quest.6B95FFD48F066DA7.quest_desc: ["&bPalm Expansion Box&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fPalm Planks&r."]
+	quest.6B95FFD48F066DA7.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.6B95FFD48F066DA7.title: "Palm Expansion Box"
+	quest.6D945759E68F8113.quest_desc: ["&bGolden Delicious Apple Wood&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fGolden Delicious Apple Log&r."]
+	quest.6D945759E68F8113.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.6D945759E68F8113.title: "Golden Delicious Apple Wood"
+	quest.6E68A69BA36B207E.quest_desc: ["&bAdvanced Lawson Cypress Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fLawson Cypress Planks&r."]
+	quest.6E68A69BA36B207E.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.6E68A69BA36B207E.title: "Advanced Lawson Cypress Beehive"
+	quest.6F61AC5CAF4B6C61.quest_desc: ["&bBlackwood Expansion Box&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fBlackwood Planks&r."]
+	quest.6F61AC5CAF4B6C61.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.6F61AC5CAF4B6C61.title: "Blackwood Expansion Box"
+	quest.6FCED92229702874.quest_desc: ["&bAdvanced Flickering Sun Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fFlickering Sun Planks&r."]
+	quest.6FCED92229702874.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.6FCED92229702874.title: "Advanced Flickering Sun Beehive"
+	quest.716D9C436D1890E0.quest_desc: ["&bInsanium Gemstone&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fInsanium Essence&r, &fInsanium Gemstone Block&r, &fProsperity Gemstone&r."]
+	quest.716D9C436D1890E0.quest_subtitle: "Essence \\& Cruxes"
+	quest.716D9C436D1890E0.title: "Insanium Gemstone"
+	quest.7196AEBDBF32D92E.quest_desc: ["&bWater Agglomeratio&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7196AEBDBF32D92E.quest_subtitle: "Essence \\& Cruxes"
+	quest.7196AEBDBF32D92E.title: "Water Agglomeratio"
+	quest.71A17D4A2E468F1A.quest_desc: ["&bDragon Egg Chunk&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.71A17D4A2E468F1A.quest_subtitle: "Essence \\& Cruxes"
+	quest.71A17D4A2E468F1A.title: "Dragon Egg Chunk"
+	quest.72452EB51946FB08.quest_desc: ["&bTertium Gemstone Block&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fTertium Gemstone&r."]
+	quest.72452EB51946FB08.quest_subtitle: "Essence \\& Cruxes"
+	quest.72452EB51946FB08.title: "Tertium Gemstone Block"
+	quest.72457E951090EBB1.quest_desc: ["&bProsperity Gemstone Block&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fProsperity Gemstone&r."]
+	quest.72457E951090EBB1.quest_subtitle: "Essence \\& Cruxes"
+	quest.72457E951090EBB1.title: "Prosperity Gemstone Block"
+	quest.7289551A270ECDC7.quest_desc: ["&bAdvanced Apricot Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fApricot Planks&r."]
+	quest.7289551A270ECDC7.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.7289551A270ECDC7.title: "Advanced Apricot Beehive"
+	quest.728C172AA4C5FAB0.quest_desc: ["&bAdvanced Magic Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.728C172AA4C5FAB0.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.728C172AA4C5FAB0.title: "Advanced Magic Beehive"
+	quest.72A7297C5A1BCAD3.quest_desc: ["&bLarch Expansion Box&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fLarch Planks&r."]
+	quest.72A7297C5A1BCAD3.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.72A7297C5A1BCAD3.title: "Larch Expansion Box"
+	quest.731C2E7A0B87B3E9.quest_desc: ["&bAdvanced Umbran Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.731C2E7A0B87B3E9.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.731C2E7A0B87B3E9.title: "Advanced Umbran Beehive"
+	quest.734D671DAA887132.quest_desc: ["&bAdvanced Socotra Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fSocotra Planks&r."]
+	quest.734D671DAA887132.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.734D671DAA887132.title: "Advanced Socotra Beehive"
+	quest.73E59A3EBE2A18BF.quest_desc: ["&bTertium Coal Block&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fTertium Coal&r."]
+	quest.73E59A3EBE2A18BF.quest_subtitle: "Essence \\& Cruxes"
+	quest.73E59A3EBE2A18BF.title: "Tertium Coal Block"
+	quest.74931CE44D9825A2.quest_desc: ["&bImperium Coal&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fImperium Coal Block&r, &fImperium Essence&r."]
+	quest.74931CE44D9825A2.quest_subtitle: "Essence \\& Cruxes"
+	quest.74931CE44D9825A2.title: "Imperium Coal"
+	quest.74DD731EFEEF382A.quest_desc: ["&bInferium Shovel&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fInferium Gemstone&r, &fInferium Ingot&r."]
+	quest.74DD731EFEEF382A.quest_subtitle: "Essence \\& Cruxes"
+	quest.74DD731EFEEF382A.title: "Inferium Shovel"
+	quest.75524D8132F71F1D.quest_desc: ["&bAdvanced Palm Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nRecipe ingredients include: &fPalm Planks&r."]
+	quest.75524D8132F71F1D.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.75524D8132F71F1D.title: "Advanced Palm Beehive"
+	quest.75BB51913F463B14.quest_desc: ["&bAdvanced Date Palm Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fDate Palm Planks&r."]
+	quest.75BB51913F463B14.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.75BB51913F463B14.title: "Advanced Date Palm Beehive"
+	quest.760075B92037B6A1.quest_desc: ["&bAdvanced Cacao Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fCacao Planks&r."]
+	quest.760075B92037B6A1.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.760075B92037B6A1.title: "Advanced Cacao Beehive"
+	quest.767CF5EAA79F575F.quest_desc: ["Collect exotic crossbred saplings, fruits, nuts, and glazed Botany Pots."]
+	quest.767CF5EAA79F575F.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.767CF5EAA79F575F.title: "&aII. Productive Trees \\& Botany Pots"
+	quest.769475E1FC47A61B.quest_desc: ["&bAdvanced Copoazu Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fCopoazu Planks&r."]
+	quest.769475E1FC47A61B.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.769475E1FC47A61B.title: "Advanced Copoazu Beehive"
+	quest.77A7A1C3789912A6.quest_desc: ["&bAdvanced Cocobolo Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fCocobolo Planks&r."]
+	quest.77A7A1C3789912A6.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.77A7A1C3789912A6.title: "Advanced Cocobolo Beehive"
+	quest.781AA793EB892D32.quest_desc: ["&bSycamore Fig Wood&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fSycamore Fig Log&r."]
+	quest.781AA793EB892D32.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.781AA793EB892D32.title: "Sycamore Fig Wood"
+	quest.782D92A20488ADB6.quest_desc: ["&bAdvanced Canvas Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.782D92A20488ADB6.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.782D92A20488ADB6.title: "Advanced Canvas Beehive"
+	quest.7838A7935FBD96CE.quest_desc: ["&bAdvanced Silver Fir Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fSilver Fir Planks&r."]
+	quest.7838A7935FBD96CE.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.7838A7935FBD96CE.title: "Advanced Silver Fir Beehive"
+	quest.7849F9308697D3A4.quest_desc: ["&bImperium Shears&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fImperium Gemstone&r, &fImperium Ingot&r, &fTertium Shears&r."]
+	quest.7849F9308697D3A4.quest_subtitle: "Essence \\& Cruxes"
+	quest.7849F9308697D3A4.title: "Imperium Shears"
+	quest.78567EA1266D208B.quest_desc: ["&bSoulium Block&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fSoulium Dust&r."]
+	quest.78567EA1266D208B.quest_subtitle: "Essence \\& Cruxes"
+	quest.78567EA1266D208B.title: "Soulium Block"
+	quest.79B65162FFD504E7.quest_desc: ["&bImperium Nugget&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fImperium Ingot&r."]
+	quest.79B65162FFD504E7.quest_subtitle: "Essence \\& Cruxes"
+	quest.79B65162FFD504E7.title: "Imperium Nugget"
+	quest.7AC3610167EB3CAB.quest_desc: ["&bAdvanced Alder Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fAlder Planks&r."]
+	quest.7AC3610167EB3CAB.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.7AC3610167EB3CAB.title: "Advanced Alder Beehive"
+	quest.7B1C89364B603145.quest_desc: ["&bInferium Coal Block&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fInferium Coal&r."]
+	quest.7B1C89364B603145.quest_subtitle: "Essence \\& Cruxes"
+	quest.7B1C89364B603145.title: "Inferium Coal Block"
+	quest.7B48CCAC147E28C2.quest_desc: ["&bPrudentium Nugget&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fPrudentium Ingot&r."]
+	quest.7B48CCAC147E28C2.quest_subtitle: "Essence \\& Cruxes"
+	quest.7B48CCAC147E28C2.title: "Prudentium Nugget"
+	quest.7BA0B2B3549490BB.quest_desc: ["&bAdvanced Ceylon Ebony Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fCeylon Ebony Planks&r."]
+	quest.7BA0B2B3549490BB.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.7BA0B2B3549490BB.title: "Advanced Ceylon Ebony Beehive"
+	quest.7BC78ECF47101E9D.quest_desc: ["&bAdvanced Almond Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fAlmond Planks&r."]
+	quest.7BC78ECF47101E9D.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.7BC78ECF47101E9D.title: "Advanced Almond Beehive"
+	quest.7C2E0528E903119F.quest_desc: ["&bEarth Agglomeratio&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7C2E0528E903119F.quest_subtitle: "Essence \\& Cruxes"
+	quest.7C2E0528E903119F.title: "Earth Agglomeratio"
+	quest.7CB7776A7E2CA057.quest_desc: ["&bAdvanced Golden Delicious Apple Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fGolden Delicious Apple Planks&r."]
+	quest.7CB7776A7E2CA057.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.7CB7776A7E2CA057.title: "Advanced Golden Delicious Apple Beehive"
+	quest.7CF29C4E2CF46A4C.quest_desc: ["&bExperience Droplet&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7CF29C4E2CF46A4C.quest_subtitle: "Essence \\& Cruxes"
+	quest.7CF29C4E2CF46A4C.title: "Experience Droplet"
+	quest.7D465B71B124E319.quest_desc: ["&bAdvanced Aspen Beehive&r - part of the &eExotic Orchards \\& Pots&r progression track.\\n\\nRecipe ingredients include: &fAspen Planks&r."]
+	quest.7D465B71B124E319.quest_subtitle: "Exotic Orchards \\& Pots"
+	quest.7D465B71B124E319.title: "Advanced Aspen Beehive"
+	quest.7DCBE30CF9C406A8.quest_desc: ["&bAdvanced Crimson Beehive&r - part of the &eBee Genetics \\& Hives&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7DCBE30CF9C406A8.quest_subtitle: "Bee Genetics \\& Hives"
+	quest.7DCBE30CF9C406A8.title: "Advanced Crimson Beehive"
+	quest.7EC1E75CE5BD3C17.quest_desc: ["&bImperium Block&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fImperium Essence&r, &fMaster Infusion Crystal&r, &fTertium Block&r."]
+	quest.7EC1E75CE5BD3C17.quest_subtitle: "Essence \\& Cruxes"
+	quest.7EC1E75CE5BD3C17.title: "Imperium Block"
+	quest.7F83E7E8BB246E86.quest_desc: ["&bSoulstone Bricks&r - part of the &eEssence \\& Cruxes&r progression track.\\n\\nRecipe ingredients include: &fSoulstone&r."]
+	quest.7F83E7E8BB246E86.quest_subtitle: "Essence \\& Cruxes"
+	quest.7F83E7E8BB246E86.title: "Soulstone Bricks"
+}

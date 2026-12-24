@@ -8,6 +8,7 @@
 const $LivingUseTotemEvent = Java.loadClass('net.neoforged.neoforge.event.entity.living.LivingUseTotemEvent')
 const $LivingIncomingDamageEvent = Java.loadClass('net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent')
 const $LivingDamagePre = Java.loadClass('net.neoforged.neoforge.event.entity.living.LivingDamageEvent$Pre')
+const $LivingDamagePost = Java.loadClass('net.neoforged.neoforge.event.entity.living.LivingDamageEvent$Post')
 const $EntityJoinLevelEvent = Java.loadClass('net.neoforged.neoforge.event.entity.EntityJoinLevelEvent')
 const $CurioCanEquipEvent = Java.loadClass('top.theillusivec4.curios.api.event.CurioCanEquipEvent')
 const $EventPriority = Java.loadClass('net.neoforged.bus.api.EventPriority')
@@ -34,6 +35,7 @@ const $DEDamage = Java.loadClass('com.brandon3055.draconicevolution.init.DEDamag
 
 const TOTEM_COOLDOWN_TICKS = 2400 // 2 minutes (120s * 20 ticks)
 const BOSS_HP_MODIFIER_ID = $ResourceLocation.parse('beyond_infinity:boss_hp_scale')
+const BOSS_PARTY_HP_MODIFIER_ID = $ResourceLocation.parse('beyond_infinity:boss_party_hp_scale')
 const BOSSES_TAG = $TagKey.create($Registries.ENTITY_TYPE, $ResourceLocation.parse('c:bosses'))
 
 // Mob-farm targets tagged in #c:bosses that should NOT be upscaled
@@ -124,51 +126,52 @@ const BOSS_TIER_OVERRIDES = {
 const DEFAULT_BOSS_PROFILE = { hpMult: 6.0, dmgMult: 1.75, meleeCapPct: 0.038, rangedCapPct: 0.019 }
 const CATACLYSM_MAIN_PROFILE = { hpMult: 2.5, dmgMult: 2.25, flatMeleeCap: 25.0, flatRangedCap: 8.0 }
 
-// Deterministic player-slain drops to force revisiting awakened older & apex bosses
+// Deterministic per-boss Shard drops (player-slain only; players must slay all bosses in each group to craft its Core)
 const BOSS_REMNANT_DROPS = {
-  // Withered Sovereign Core
-  'minecraft:wither': { item: 'beyond_infinity:withered_sovereign_core', count: 1 },
-  'deeperdarker:stalker': { item: 'beyond_infinity:withered_sovereign_core', count: 1 },
-  'irons_spellbooks:dead_king': { item: 'beyond_infinity:withered_sovereign_core', count: 2 },
-  'irons_spellbooks:fire_boss': { item: 'beyond_infinity:withered_sovereign_core', count: 2 },
-  // Twilight Crown Shard
-  'twilightforest:naga': { item: 'beyond_infinity:twilight_crown_shard', count: 1 },
-  'twilightforest:lich': { item: 'beyond_infinity:twilight_crown_shard', count: 1 },
-  'twilightforest:minoshroom': { item: 'beyond_infinity:twilight_crown_shard', count: 1 },
-  'twilightforest:hydra': { item: 'beyond_infinity:twilight_crown_shard', count: 2 },
-  'twilightforest:knight_phantom': { item: 'beyond_infinity:twilight_crown_shard', count: 1 },
-  'twilightforest:ur_ghast': { item: 'beyond_infinity:twilight_crown_shard', count: 2 },
-  'twilightforest:alpha_yeti': { item: 'beyond_infinity:twilight_crown_shard', count: 1 },
-  'twilightforest:snow_queen': { item: 'beyond_infinity:twilight_crown_shard', count: 3 },
-  // Cataclysmic Ember
-  'cataclysm:ender_guardian': { item: 'beyond_infinity:cataclysmic_ember', count: 1 },
-  'cataclysm:netherite_monstrosity': { item: 'beyond_infinity:cataclysmic_ember', count: 1 },
-  'cataclysm:ignis': { item: 'beyond_infinity:cataclysmic_ember', count: 2 },
-  'cataclysm:the_harbinger': { item: 'beyond_infinity:cataclysmic_ember', count: 1 },
-  'cataclysm:the_leviathan': { item: 'beyond_infinity:cataclysmic_ember', count: 2 },
-  'cataclysm:ancient_remnant': { item: 'beyond_infinity:cataclysmic_ember', count: 2 },
-  'cataclysm:maledictus': { item: 'beyond_infinity:cataclysmic_ember', count: 2 },
-  'cataclysm:scylla': { item: 'beyond_infinity:cataclysmic_ember', count: 2 },
-  // Celestial Aegis Shard
-  'minecraft:ender_dragon': { item: 'beyond_infinity:celestial_aegis_shard', count: 1 },
-  'aether:slider': { item: 'beyond_infinity:celestial_aegis_shard', count: 1 },
-  'aether:valkyrie_queen': { item: 'beyond_infinity:celestial_aegis_shard', count: 2 },
-  'aether:sun_spirit': { item: 'beyond_infinity:celestial_aegis_shard', count: 2 },
-  'undergarden:forgotten_guardian': { item: 'beyond_infinity:celestial_aegis_shard', count: 1 },
-  'ars_nouveau:wilden_boss': { item: 'beyond_infinity:celestial_aegis_shard', count: 1 },
-  'eternal_starlight:the_gatekeeper': { item: 'beyond_infinity:celestial_aegis_shard', count: 2 },
-  'eternal_starlight:starlight_golem': { item: 'beyond_infinity:celestial_aegis_shard', count: 2 },
-  'eternal_starlight:lunar_monstrosity': { item: 'beyond_infinity:celestial_aegis_shard', count: 2 },
-  // Chaotic Heart Remnant
-  'draconicevolution:draconic_guardian': { item: 'beyond_infinity:chaos_heart_remnant', count: 3 },
-  'aquamirae:captain_cornelia': { item: 'beyond_infinity:chaos_heart_remnant', count: 2 },
-  'born_in_chaos_v1:lord_pumpkinhead': { item: 'beyond_infinity:chaos_heart_remnant', count: 2 },
-  'born_in_chaos_v1:lord_pumpkinhead_withouta_horse': { item: 'beyond_infinity:chaos_heart_remnant', count: 2 },
-  'born_in_chaos_v1:sir_pumpkinhead': { item: 'beyond_infinity:chaos_heart_remnant', count: 1 },
-  'born_in_chaos_v1:krampus': { item: 'beyond_infinity:chaos_heart_remnant', count: 1 },
-  'hextale:prosector': { item: 'beyond_infinity:chaos_heart_remnant', count: 2 },
-  'spectrum:monstrosity': { item: 'beyond_infinity:chaos_heart_remnant', count: 2 },
-  'nuclearcraft:feral_ghoul_boss': { item: 'beyond_infinity:chaos_heart_remnant', count: 1 },
+  // Withered Sovereign Core (4 bosses)
+  'minecraft:wither': { item: 'beyond_infinity:wither_shard', count: 1 },
+  'deeperdarker:stalker': { item: 'beyond_infinity:stalker_shard', count: 1 },
+  'irons_spellbooks:dead_king': { item: 'beyond_infinity:dead_king_shard', count: 1 },
+  'irons_spellbooks:fire_boss': { item: 'beyond_infinity:flamebearer_shard', count: 1 },
+  // Twilight Crown Core (8 bosses)
+  'twilightforest:naga': { item: 'beyond_infinity:naga_shard', count: 1 },
+  'twilightforest:lich': { item: 'beyond_infinity:lich_shard', count: 1 },
+  'twilightforest:minoshroom': { item: 'beyond_infinity:minoshroom_shard', count: 1 },
+  'twilightforest:hydra': { item: 'beyond_infinity:hydra_shard', count: 1 },
+  'twilightforest:knight_phantom': { item: 'beyond_infinity:knight_phantom_shard', count: 1 },
+  'twilightforest:ur_ghast': { item: 'beyond_infinity:ur_ghast_shard', count: 1 },
+  'twilightforest:alpha_yeti': { item: 'beyond_infinity:alpha_yeti_shard', count: 1 },
+  'twilightforest:snow_queen': { item: 'beyond_infinity:snow_queen_shard', count: 1 },
+  // Cataclysmic Ember Core (8 bosses)
+  'cataclysm:ender_guardian': { item: 'beyond_infinity:ender_guardian_shard', count: 1 },
+  'cataclysm:netherite_monstrosity': { item: 'beyond_infinity:netherite_monstrosity_shard', count: 1 },
+  'cataclysm:ignis': { item: 'beyond_infinity:ignis_shard', count: 1 },
+  'cataclysm:the_harbinger': { item: 'beyond_infinity:harbinger_shard', count: 1 },
+  'cataclysm:the_leviathan': { item: 'beyond_infinity:leviathan_shard', count: 1 },
+  'cataclysm:ancient_remnant': { item: 'beyond_infinity:ancient_remnant_shard', count: 1 },
+  'cataclysm:maledictus': { item: 'beyond_infinity:maledictus_shard', count: 1 },
+  'cataclysm:scylla': { item: 'beyond_infinity:scylla_shard', count: 1 },
+  // Celestial Aegis Core (9 bosses)
+  'minecraft:ender_dragon': { item: 'beyond_infinity:ender_dragon_shard', count: 1 },
+  'aether:slider': { item: 'beyond_infinity:slider_shard', count: 1 },
+  'aether:valkyrie_queen': { item: 'beyond_infinity:valkyrie_queen_shard', count: 1 },
+  'aether:sun_spirit': { item: 'beyond_infinity:sun_spirit_shard', count: 1 },
+  'undergarden:forgotten_guardian': { item: 'beyond_infinity:forgotten_guardian_shard', count: 1 },
+  'ars_nouveau:wilden_boss': { item: 'beyond_infinity:wilden_chimera_shard', count: 1 },
+  'eternal_starlight:the_gatekeeper': { item: 'beyond_infinity:gatekeeper_shard', count: 1 },
+  'eternal_starlight:starlight_golem': { item: 'beyond_infinity:starlight_golem_shard', count: 1 },
+  'eternal_starlight:lunar_monstrosity': { item: 'beyond_infinity:lunar_monstrosity_shard', count: 1 },
+  // Chaotic Heart Core (8 unique bosses / 10 entity variants)
+  'draconicevolution:draconic_guardian': { item: 'beyond_infinity:chaos_guardian_shard', count: 1 },
+  'aquamirae:captain_cornelia': { item: 'beyond_infinity:captain_cornelia_shard', count: 1 },
+  'born_in_chaos_v1:lord_pumpkinhead': { item: 'beyond_infinity:lord_pumpkinhead_shard', count: 1 },
+  'born_in_chaos_v1:lord_pumpkinhead_withouta_horse': { item: 'beyond_infinity:lord_pumpkinhead_shard', count: 1 },
+  'born_in_chaos_v1:sir_pumpkinhead': { item: 'beyond_infinity:sir_pumpkinhead_shard', count: 1 },
+  'born_in_chaos_v1:sir_pumpkinhead_without_horse': { item: 'beyond_infinity:sir_pumpkinhead_shard', count: 1 },
+  'born_in_chaos_v1:krampus': { item: 'beyond_infinity:krampus_shard', count: 1 },
+  'hextale:prosector': { item: 'beyond_infinity:prosector_shard', count: 1 },
+  'spectrum:monstrosity': { item: 'beyond_infinity:spectrum_monstrosity_shard', count: 1 },
+  'nuclearcraft:feral_ghoul_boss': { item: 'beyond_infinity:feral_ghoul_shard', count: 1 },
 }
 
 // Cache entityTypeId -> boolean for #c:bosses checks
@@ -232,6 +235,80 @@ function countOpArmorPieces(player) {
 let deProjCheckMap = {}
 let oritechLightningCooldowns = {}
 let oritechMaceSwings = {}
+let bossPartyPeakPlayers = {}
+
+function countNearbyCombatPlayers(boss, radius) {
+  let players = boss.level.players
+  if (!players) return 1
+  let r2 = radius * radius
+  let count = 0
+  for (let i = 0; i < players.size(); i++) {
+    let p = players.get(i)
+    if (!p || !p.isAlive() || p.isCreative() || p.isSpectator()) continue
+    let dx = p.x - boss.x
+    let dy = p.y - boss.y
+    let dz = p.z - boss.z
+    if (dx * dx + dy * dy + dz * dz <= r2) {
+      count++
+    }
+  }
+  return Math.max(1, count)
+}
+
+function getBossPartyPlayers(boss) {
+  let id = String(boss.uuid)
+  let nearby = countNearbyCombatPlayers(boss, 96)
+  let prev = bossPartyPeakPlayers[id] || 1
+  if (nearby > prev) {
+    pruneMapIfLarge(bossPartyPeakPlayers, 512)
+    bossPartyPeakPlayers[id] = nearby
+    return nearby
+  }
+  return prev
+}
+
+function syncBossHpScaling(boss) {
+  let profile = getBossProfile(boss)
+  let hpAttr = boss.getAttribute($Attributes.MAX_HEALTH)
+  if (!hpAttr) return
+
+  let wasFull = boss.health >= boss.maxHealth - 0.5
+  let prevMax = Math.max(1.0, boss.maxHealth)
+  let pctHealth = Math.min(1.0, boss.health / prevMax)
+  let changed = false
+
+  if (profile.hpMult > 1.0) {
+    let targetBaseBonus = profile.hpMult - 1.0
+    let existingBase = hpAttr.getModifier(BOSS_HP_MODIFIER_ID)
+    if (existingBase == null || Math.abs(existingBase.amount() - targetBaseBonus) >= 0.001) {
+      hpAttr.addOrReplacePermanentModifier(
+        new $AttributeModifier(BOSS_HP_MODIFIER_ID, targetBaseBonus, $AttributeOperation.ADD_MULTIPLIED_TOTAL)
+      )
+      changed = true
+    }
+  }
+
+  // Multiplayer scaling: +75% Max HP per extra nearby player (3 players = 2.5x party HP on top of base)
+  let partyPlayers = getBossPartyPlayers(boss)
+  let extraPlayers = Math.max(0, Math.min(8, partyPlayers - 1))
+  let targetPartyBonus = extraPlayers * 0.75
+  let existingParty = hpAttr.getModifier(BOSS_PARTY_HP_MODIFIER_ID)
+  let curPartyBonus = existingParty != null ? existingParty.amount() : 0.0
+  if (targetPartyBonus > 0.0 && Math.abs(curPartyBonus - targetPartyBonus) >= 0.001) {
+    hpAttr.addOrReplacePermanentModifier(
+      new $AttributeModifier(BOSS_PARTY_HP_MODIFIER_ID, targetPartyBonus, $AttributeOperation.ADD_MULTIPLIED_TOTAL)
+    )
+    changed = true
+  }
+
+  if (changed) {
+    if (wasFull) {
+      boss.setHealth(boss.maxHealth)
+    } else {
+      boss.setHealth(Math.max(1.0, boss.maxHealth * pctHealth))
+    }
+  }
+}
 
 function pruneMapIfLarge(map, maxSize) {
   let keys = Object.keys(map)
@@ -312,34 +389,14 @@ NativeEvents.onEvent($CurioCanEquipEvent, event => {
   }
 })
 
-// 3. Upscale boss max health on spawn (server-side, updates if multiplier changed)
+// 3. Upscale boss max health on spawn (solo base + multiplayer party scaling)
 NativeEvents.onEvent($EntityJoinLevelEvent, event => {
   if (event.level.clientSide) return
 
   let entity = event.entity
   if (!isBossEntity(entity)) return
 
-  let profile = getBossProfile(entity)
-  if (profile.hpMult <= 1.0) return
-
-  let hpAttr = entity.getAttribute($Attributes.MAX_HEALTH)
-  if (!hpAttr) return
-
-  let targetBonus = profile.hpMult - 1.0
-  let existing = hpAttr.getModifier(BOSS_HP_MODIFIER_ID)
-  if (existing != null && Math.abs(existing.amount() - targetBonus) < 0.001) return
-
-  let wasFull = entity.health >= entity.maxHealth - 0.5
-  let prevMax = Math.max(1.0, entity.maxHealth)
-  let pctHealth = Math.min(1.0, entity.health / prevMax)
-  hpAttr.addOrReplacePermanentModifier(
-    new $AttributeModifier(BOSS_HP_MODIFIER_ID, targetBonus, $AttributeOperation.ADD_MULTIPLIED_TOTAL)
-  )
-  if (wasFull) {
-    entity.setHealth(entity.maxHealth)
-  } else if (existing != null) {
-    entity.setHealth(Math.max(1.0, entity.maxHealth * pctHealth))
-  }
+  syncBossHpScaling(entity)
 })
 
 // 3b. Rate-limit Oritech Portable Laser & Electric Mace lightning spam (stops Feral Claws i-frame bypass + Power Glove abuse)
@@ -400,42 +457,53 @@ NativeEvents.onEvent($EventPriority.NORMAL, $LivingDamagePre, event => {
   let source = event.source
   let attacker = source.entity || source.actual
 
-  // Soft diminishing-returns curve on player hit spikes above 40 dmg (+ Electric Mace / Portable Laser clamps)
-  if (attacker && attacker.isPlayer() && !entity.isPlayer()) {
+  // Soft diminishing-returns curve on player hit spikes (+ Oritech clamps & PvP burst cap)
+  if (attacker && attacker.isPlayer()) {
     let rawDmg = event.newDamage
-    let isElectricMace = playerHoldsItem(attacker, 'oritech:electric_mace')
-    let isPortableLaser = playerHoldsItem(attacker, 'oritech:portable_laser')
-    let attackerId = String(attacker.uuid)
-    let recentMaceSwing = oritechMaceSwings[attackerId] != null && (entity.level.gameTime - oritechMaceSwings[attackerId]) <= 65
-    let isLightning = source['is(net.minecraft.resources.ResourceKey)']($DamageTypes.LIGHTNING_BOLT)
-    if (isLightning && (isPortableLaser || isElectricMace || recentMaceSwing)) {
-      let maxLightningCap = isPortableLaser ? 55.0 : 35.0
-      if (rawDmg > 20.0) {
-        let lightningDamped = 20.0 + Math.pow(rawDmg - 20.0, 0.45) * 1.9
-        rawDmg = Math.min(rawDmg, Math.min(maxLightningCap, lightningDamped))
-        event.setNewDamage(rawDmg)
+    if (entity.isPlayer()) {
+      // Prevent 7k-dmg ATM10 builds from one-shotting 400 HP + 300 Armor friends in PvP
+      if (rawDmg > 30.0) {
+        let pvpDamped = Math.min(120.0, 30.0 + Math.pow(rawDmg - 30.0, 0.45) * 2.2)
+        if (pvpDamped < rawDmg) {
+          event.setNewDamage(pvpDamped)
+        }
       }
-    } else if (isPortableLaser) {
-      if (rawDmg > 24.0) {
-        let laserDamped = 24.0 + Math.pow(rawDmg - 24.0, 0.45) * 2.0
-        rawDmg = Math.min(rawDmg, Math.min(55.0, laserDamped))
-        event.setNewDamage(rawDmg)
-      }
-    } else if (isElectricMace) {
-      if (rawDmg > 28.0) {
-        let maceDamped = 28.0 + Math.pow(rawDmg - 28.0, 0.42) * 1.9
-        rawDmg = Math.min(rawDmg, Math.min(68.0, maceDamped))
-        event.setNewDamage(rawDmg)
-      }
-    } else if (rawDmg > 40.0) {
-      let softDmg = 40.0 + Math.pow(rawDmg - 40.0, 0.62) * 3.5
-      if (softDmg < rawDmg) {
-        event.setNewDamage(softDmg)
+    } else {
+      let isElectricMace = playerHoldsItem(attacker, 'oritech:electric_mace')
+      let isPortableLaser = playerHoldsItem(attacker, 'oritech:portable_laser')
+      let attackerId = String(attacker.uuid)
+      let recentMaceSwing = oritechMaceSwings[attackerId] != null && (entity.level.gameTime - oritechMaceSwings[attackerId]) <= 65
+      let isLightning = source['is(net.minecraft.resources.ResourceKey)']($DamageTypes.LIGHTNING_BOLT)
+      if (isLightning && (isPortableLaser || isElectricMace || recentMaceSwing)) {
+        let maxLightningCap = isPortableLaser ? 55.0 : 35.0
+        if (rawDmg > 20.0) {
+          let lightningDamped = 20.0 + Math.pow(rawDmg - 20.0, 0.45) * 1.9
+          rawDmg = Math.min(rawDmg, Math.min(maxLightningCap, lightningDamped))
+          event.setNewDamage(rawDmg)
+        }
+      } else if (isPortableLaser) {
+        if (rawDmg > 24.0) {
+          let laserDamped = 24.0 + Math.pow(rawDmg - 24.0, 0.45) * 2.0
+          rawDmg = Math.min(rawDmg, Math.min(55.0, laserDamped))
+          event.setNewDamage(rawDmg)
+        }
+      } else if (isElectricMace) {
+        if (rawDmg > 28.0) {
+          let maceDamped = 28.0 + Math.pow(rawDmg - 28.0, 0.42) * 1.9
+          rawDmg = Math.min(rawDmg, Math.min(68.0, maceDamped))
+          event.setNewDamage(rawDmg)
+        }
+      } else if (rawDmg > 40.0) {
+        let softDmg = 40.0 + Math.pow(rawDmg - 40.0, 0.62) * 3.5
+        if (softDmg < rawDmg) {
+          event.setNewDamage(softDmg)
+        }
       }
     }
   }
 
   if (isBossEntity(entity)) {
+    syncBossHpScaling(entity)
     // Allow /kill and non-player void/admin damage, while still capping player endless/bypass weapons
     if (!(source['is(net.minecraft.tags.TagKey)']($DamageTypeTags.BYPASSES_INVULNERABILITY) && source.entity == null)) {
       let profile = getBossProfile(entity)
@@ -483,6 +551,18 @@ NativeEvents.onEvent($EventPriority.LOWEST, $LivingDamagePre, event => {
   }
 })
 
+// 4c. Enforce minimum boss i-frame window against rapid multi-hit / Feral Claws / 3-player burst attacks
+NativeEvents.onEvent($EventPriority.LOWEST, $LivingDamagePost, event => {
+  let entity = event.entity
+  if (!entity || entity.level.clientSide || !isBossEntity(entity)) return
+  let source = event.source
+  let attacker = source ? (source.entity || source.actual) : null
+  if (!attacker || !attacker.isPlayer()) return
+  if (entity.invulnerableTime < 10) {
+    entity.invulnerableTime = 10
+  }
+})
+
 // 4b. Deterministic Boss Remnant drops for player-slain awakened bosses (blocks mob farm / FakePlayer automation)
 NativeEvents.onEvent($EventPriority.NORMAL, $LivingDropsEvent, event => {
   let entity = event.entity
@@ -517,10 +597,19 @@ NativeEvents.onEvent($EventPriority.HIGHEST, $LivingIncomingDamageEvent, event =
   let toughness = Math.max(0.0, target.getAttributeValue($Attributes.ARMOR_TOUGHNESS))
   let opPieces = countOpArmorPieces(target)
 
-  // Scale smoothly past vanilla iron/diamond baseline (15 armor) without punishing unarmored players
-  let armorScale = 1.0 + Math.max(0.0, armor - 15.0) * 0.03 + toughness * 0.04
+  // Diminishing-returns armor scaling (prevents 300+ Armor + OP suits hitting 2800+ one-shots while keeping 400 HP tense)
+  let armorScale = 1.0 + Math.min(105.0, Math.max(0.0, armor - 15.0)) * 0.025 + Math.max(0.0, armor - 120.0) * 0.006 + Math.min(100.0, toughness) * 0.02
   let suitScale = 1.0 + opPieces * 0.45
-  let scaledDamage = event.amount * profile.dmgMult * armorScale * suitScale
+
+  // Multiplayer boss scaling: +25% outgoing boss damage per extra nearby combat player (3 players = 1.5x)
+  let partyPlayers = getBossPartyPlayers(attacker)
+  let partyDmgMult = 1.0 + Math.max(0, Math.min(8, partyPlayers - 1)) * 0.25
+
+  // Counter Pylon / Potion Resistance II+ stacking (each Resistance tier above I shreds less against Awakened Bosses)
+  let resistEff = target.getEffect($MobEffects.DAMAGE_RESISTANCE)
+  let resistCounter = resistEff != null && resistEff.amplifier >= 1 ? 1.0 + Math.min(4, resistEff.amplifier) * 0.35 : 1.0
+
+  let scaledDamage = event.amount * profile.dmgMult * partyDmgMult * armorScale * suitScale * resistCounter
   event.setAmount(scaledDamage)
 
   // Prevent 100%-absorption suits (MekaSuit / Draconic Shields / Infinity / Quantum) from AFK-tanking bosses at 0 HP loss

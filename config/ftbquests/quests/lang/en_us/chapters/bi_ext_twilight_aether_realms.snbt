@@ -1,0 +1,797 @@
+{
+	quest.01C932F6EAFB5F44.quest_desc: ["&bMazestone Mosaic&r - part of the &eTwilight Artifacts&r progression track.\\n\\nRecipe ingredients include: &fCut Mazestone&r, &fDecorative Mazestone Brick&r, &fMazestone&r, &fMazestone Border&r, &fMazestone Brick&r."]
+	quest.01C932F6EAFB5F44.quest_subtitle: "Twilight Artifacts"
+	quest.01C932F6EAFB5F44.title: "Mazestone Mosaic"
+	quest.01E8323DDAF6D9F0.quest_desc: ["&bBirch Banister&r - part of the &eTwilight Artifacts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.01E8323DDAF6D9F0.quest_subtitle: "Twilight Artifacts"
+	quest.01E8323DDAF6D9F0.title: "Birch Banister"
+	quest.026B46D4DF77B8CE.quest_desc: ["&bLight Blue String Curtain&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.026B46D4DF77B8CE.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.026B46D4DF77B8CE.title: "Light Blue String Curtain"
+	quest.02C49AC2BCD23831.quest_desc: ["&bRoasted Underbeans&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fUnderbeans&r."]
+	quest.02C49AC2BCD23831.quest_subtitle: "Deep Cavern Metals"
+	quest.02C49AC2BCD23831.title: "Roasted Underbeans"
+	quest.03AE0FEAA6D630B3.quest_desc: ["&bIron Ring&r - part of the &eAether Sky Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.03AE0FEAA6D630B3.quest_subtitle: "Aether Sky Relics"
+	quest.03AE0FEAA6D630B3.title: "Iron Ring"
+	quest.03B23B7CBF587236.quest_desc: ["&bWhite Super Candle&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.03B23B7CBF587236.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.03B23B7CBF587236.title: "White Super Candle"
+	quest.04A08312FD059654.quest_desc: ["&bCoarse Deepsoil&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fDeepsoil&r, &fDepthrock Pebble&r."]
+	quest.04A08312FD059654.quest_subtitle: "Deep Cavern Metals"
+	quest.04A08312FD059654.title: "Coarse Deepsoil"
+	quest.04A11C6155CE8A28.quest_desc: ["&bChiseled Depthrock Bricks&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fDepthrock&r, &fDepthrock Bricks&r."]
+	quest.04A11C6155CE8A28.quest_subtitle: "Deep Cavern Metals"
+	quest.04A11C6155CE8A28.title: "Chiseled Depthrock Bricks"
+	quest.04B521832D2969A9.quest_desc: ["&bAcacia Drying Rack&r - part of the &eTwilight Artifacts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.04B521832D2969A9.quest_subtitle: "Twilight Artifacts"
+	quest.04B521832D2969A9.title: "Acacia Drying Rack"
+	quest.04F0F9AAF9FDBE9A.quest_desc: ["&bPurple Super Candle&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.04F0F9AAF9FDBE9A.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.04F0F9AAF9FDBE9A.title: "Purple Super Candle"
+	quest.04F7293EE71BE4E1.quest_desc: ["&bChiseled Sculk Stone&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fCobbled Sculk Stone&r, &fSculk Stone Bricks&r."]
+	quest.04F7293EE71BE4E1.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.04F7293EE71BE4E1.title: "Chiseled Sculk Stone"
+	quest.0528041145307396.quest_desc: ["&bPillar Top&r - part of the &eAether Sky Relics&r progression track.\\n\\nRecipe ingredients include: &fAngelic Stone&r, &fPillar&r."]
+	quest.0528041145307396.quest_subtitle: "Aether Sky Relics"
+	quest.0528041145307396.title: "Pillar Top"
+	quest.052A93746E3AF134.quest_desc: ["&bBlock of Ironwood&r - part of the &eTwilight Artifacts&r progression track.\\n\\nRecipe ingredients include: &fIronwood Ingot&r."]
+	quest.052A93746E3AF134.quest_subtitle: "Twilight Artifacts"
+	quest.052A93746E3AF134.title: "Block of Ironwood"
+	quest.0537DCA28CB765DF.quest_desc: ["&bCracked Tremblecrust Bricks&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fTremblecrust Bricks&r."]
+	quest.0537DCA28CB765DF.quest_subtitle: "Deep Cavern Metals"
+	quest.0537DCA28CB765DF.title: "Cracked Tremblecrust Bricks"
+	quest.0563D1655C322936.quest_desc: ["&bPurple String Curtain&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0563D1655C322936.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.0563D1655C322936.title: "Purple String Curtain"
+	quest.058449A876021357.quest_desc: ["&bHolystone Hoe&r - part of the &eAether Sky Relics&r progression track.\\n\\nRecipe ingredients include: &fHolystone&r."]
+	quest.058449A876021357.quest_subtitle: "Aether Sky Relics"
+	quest.058449A876021357.title: "Holystone Hoe"
+	quest.05B1F65FB3D6EA9E.quest_desc: ["&bBlock of Zanite&r - part of the &eAether Sky Relics&r progression track.\\n\\nRecipe ingredients include: &fZanite Gemstone&r."]
+	quest.05B1F65FB3D6EA9E.quest_subtitle: "Aether Sky Relics"
+	quest.05B1F65FB3D6EA9E.title: "Block of Zanite"
+	quest.060A57845B7B164B.quest_desc: ["&bLuminescent Wax Node Red&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fLuminescent Wax Channel Red&r, &fLuminescent Wax Corner Red&r."]
+	quest.060A57845B7B164B.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.060A57845B7B164B.title: "Luminescent Wax Node Red"
+	quest.06B119004D3BE9AA.quest_desc: ["&bSticky Honey Redstone&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fSticky Honey Residue&r."]
+	quest.06B119004D3BE9AA.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.06B119004D3BE9AA.title: "Sticky Honey Redstone"
+	quest.0777AC72415D35C5.quest_desc: ["&bTrans Bumble Bee Chestplate&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fBumble Bee Chestplate&r."]
+	quest.0777AC72415D35C5.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.0777AC72415D35C5.title: "Trans Bumble Bee Chestplate"
+	quest.07FE17950FF63107.quest_desc: ["&bLuminescent Wax Node&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fLuminescent Wax Channel&r, &fLuminescent Wax Corner&r."]
+	quest.07FE17950FF63107.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.07FE17950FF63107.title: "Luminescent Wax Node"
+	quest.08027F6FD4F4CE9F.quest_desc: ["&bMazestone Border&r - part of the &eTwilight Artifacts&r progression track.\\n\\nRecipe ingredients include: &fCut Mazestone&r, &fDecorative Mazestone Brick&r, &fMazestone&r, &fMazestone Brick&r, &fMazestone Mosaic&r."]
+	quest.08027F6FD4F4CE9F.quest_subtitle: "Twilight Artifacts"
+	quest.08027F6FD4F4CE9F.title: "Mazestone Border"
+	quest.083999AF44C02C6B.quest_desc: ["&bChicken Jerky&r - part of the &eTwilight Artifacts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.083999AF44C02C6B.quest_subtitle: "Twilight Artifacts"
+	quest.083999AF44C02C6B.title: "Chicken Jerky"
+	quest.0994D8B082D529EC.quest_desc: ["&bShiverstone Bricks&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fShiverstone&r."]
+	quest.0994D8B082D529EC.quest_subtitle: "Deep Cavern Metals"
+	quest.0994D8B082D529EC.title: "Shiverstone Bricks"
+	quest.09F74F71C29B2736.quest_desc: ["&bLuminescent Wax Corner&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fLuminescent Wax Channel&r, &fLuminescent Wax Node&r."]
+	quest.09F74F71C29B2736.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.09F74F71C29B2736.title: "Luminescent Wax Corner"
+	quest.0A337CED5EB87489.quest_desc: ["&bTremblecrust Bricks&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fTremblecrust&r."]
+	quest.0A337CED5EB87489.quest_subtitle: "Deep Cavern Metals"
+	quest.0A337CED5EB87489.title: "Tremblecrust Bricks"
+	quest.0B0DA6FE2033C56D.quest_desc: ["&bDarkwood Drying Rack&r - part of the &eTwilight Artifacts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0B0DA6FE2033C56D.quest_subtitle: "Twilight Artifacts"
+	quest.0B0DA6FE2033C56D.title: "Darkwood Drying Rack"
+	quest.0B4A20C5AE967146.quest_desc: ["&bDecorative Mazestone Brick&r - part of the &eTwilight Artifacts&r progression track.\\n\\nRecipe ingredients include: &fCut Mazestone&r, &fMazestone&r, &fMazestone Border&r, &fMazestone Brick&r, &fMazestone Mosaic&r."]
+	quest.0B4A20C5AE967146.quest_subtitle: "Twilight Artifacts"
+	quest.0B4A20C5AE967146.title: "Decorative Mazestone Brick"
+	quest.0B4EDD1EFC083F63.quest_desc: ["&bIron Gloves&r - part of the &eAether Sky Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0B4EDD1EFC083F63.quest_subtitle: "Aether Sky Relics"
+	quest.0B4EDD1EFC083F63.title: "Iron Gloves"
+	quest.0BE162DACEF5D614.quest_desc: ["&bGolden Oak Wood&r - part of the &eAether Sky Relics&r progression track.\\n\\nRecipe ingredients include: &fGolden Oak Log&r."]
+	quest.0BE162DACEF5D614.quest_subtitle: "Aether Sky Relics"
+	quest.0BE162DACEF5D614.title: "Golden Oak Wood"
+	quest.0BE5A73FD704F6F7.quest_desc: ["&bSteeleaf Shovel&r - part of the &eTwilight Artifacts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0BE5A73FD704F6F7.quest_subtitle: "Twilight Artifacts"
+	quest.0BE5A73FD704F6F7.title: "Steeleaf Shovel"
+	quest.0CBA2521E4A67AB5.quest_desc: ["&bCherry Drying Rack&r - part of the &eTwilight Artifacts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0CBA2521E4A67AB5.quest_subtitle: "Twilight Artifacts"
+	quest.0CBA2521E4A67AB5.title: "Cherry Drying Rack"
+	quest.0D9DE28C7380A6C1.quest_desc: ["&bMogmoss Rug&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fMogmoss&r."]
+	quest.0D9DE28C7380A6C1.quest_subtitle: "Deep Cavern Metals"
+	quest.0D9DE28C7380A6C1.title: "Mogmoss Rug"
+	quest.0E6F1EBF07B7C36D.quest_desc: ["&bGloom o'Lantern&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fCarved Gloomgourd&r."]
+	quest.0E6F1EBF07B7C36D.quest_subtitle: "Deep Cavern Metals"
+	quest.0E6F1EBF07B7C36D.title: "Gloom o'Lantern"
+	quest.0EB5B29924793AA4.quest_desc: ["&bBlue Music Disc&r - part of the &eAether Sky Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0EB5B29924793AA4.quest_subtitle: "Aether Sky Relics"
+	quest.0EB5B29924793AA4.title: "Blue Music Disc"
+	quest.0F6FD2DFB826A556.quest_desc: ["&bMagenta Super Candle&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0F6FD2DFB826A556.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.0F6FD2DFB826A556.title: "Magenta Super Candle"
+	quest.0FC8A6F98747E515.quest_desc: ["&bHolystone Shovel&r - part of the &eAether Sky Relics&r progression track.\\n\\nRecipe ingredients include: &fHolystone&r."]
+	quest.0FC8A6F98747E515.quest_subtitle: "Aether Sky Relics"
+	quest.0FC8A6F98747E515.title: "Holystone Shovel"
+	quest.0FF4432074CC5B51.quest_desc: ["&bCracked Nagastone Stairs (Right)&r - part of the &eTwilight Artifacts&r progression track.\\n\\nRecipe ingredients include: &fCracked Etched Nagastone&r, &fCracked Nagastone Stairs (Left)&r."]
+	quest.0FF4432074CC5B51.quest_subtitle: "Twilight Artifacts"
+	quest.0FF4432074CC5B51.title: "Cracked Nagastone Stairs (Right)"
+	quest.103F73D0A9CA2D7B.quest_desc: ["&bEnchanted Dart&r - part of the &eAether Sky Relics&r progression track.\\n\\nRecipe ingredients include: &fGolden Dart&r."]
+	quest.103F73D0A9CA2D7B.quest_subtitle: "Aether Sky Relics"
+	quest.103F73D0A9CA2D7B.title: "Enchanted Dart"
+	quest.10B3DEA6E830A79C.quest_desc: ["&bLeather Gloves&r - part of the &eAether Sky Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.10B3DEA6E830A79C.quest_subtitle: "Aether Sky Relics"
+	quest.10B3DEA6E830A79C.title: "Leather Gloves"
+	quest.1115CA39D2E3AF72.quest_desc: ["&bGray String Curtain&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1115CA39D2E3AF72.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.1115CA39D2E3AF72.title: "Gray String Curtain"
+	quest.11C688C09529E69E.quest_desc: ["&bSculk Grime&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fGrime Ball&r."]
+	quest.11C688C09529E69E.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.11C688C09529E69E.title: "Sculk Grime"
+	quest.120171BCD126CEC8.quest_desc: ["&bDepthrock Pebble&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fDepthrock&r."]
+	quest.120171BCD126CEC8.quest_subtitle: "Deep Cavern Metals"
+	quest.120171BCD126CEC8.title: "Depthrock Pebble"
+	quest.1281C7ED445679C9.quest_desc: ["&bSuper Music Disc&r - part of the &eAether Sky Relics&r progression track.\\n\\nRecipe ingredients include: &fSepia Music Disc&r."]
+	quest.1281C7ED445679C9.quest_subtitle: "Aether Sky Relics"
+	quest.1281C7ED445679C9.title: "Super Music Disc"
+	quest.12E72664DF647A21.quest_desc: ["&bResonarium Hoe&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fResonarium Plate&r, &fSmithing Template&r."]
+	quest.12E72664DF647A21.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.12E72664DF647A21.title: "Resonarium Hoe"
+	quest.12F93C7342A7A5B6.quest_desc: ["&bRed Cape&r - part of the &eAether Sky Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.12F93C7342A7A5B6.quest_subtitle: "Aether Sky Relics"
+	quest.12F93C7342A7A5B6.title: "Red Cape"
+	quest.13DB23A8B2F96F43.quest_desc: ["&bSediment Glass&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fSediment&r."]
+	quest.13DB23A8B2F96F43.quest_subtitle: "Deep Cavern Metals"
+	quest.13DB23A8B2F96F43.title: "Sediment Glass"
+	quest.14141C9563ABC74F.quest_desc: ["&bVeiled Stew&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fVeiled Mushroom&r."]
+	quest.14141C9563ABC74F.quest_subtitle: "Deep Cavern Metals"
+	quest.14141C9563ABC74F.title: "Veiled Stew"
+	quest.15421949E7812A19.quest_desc: ["&bSkyroot Bed&r - part of the &eAether Sky Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.15421949E7812A19.quest_subtitle: "Aether Sky Relics"
+	quest.15421949E7812A19.title: "Skyroot Bed"
+	quest.159757026B9A46AD.quest_desc: ["&bLime Super Candle&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.159757026B9A46AD.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.159757026B9A46AD.title: "Lime Super Candle"
+	quest.15E5E8FD7EE6CC2C.quest_desc: ["&bLuminescent Wax Corner Purple&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fLuminescent Wax Channel Purple&r, &fLuminescent Wax Node Purple&r."]
+	quest.15E5E8FD7EE6CC2C.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.15E5E8FD7EE6CC2C.title: "Luminescent Wax Corner Purple"
+	quest.16C58654AA1EAAA1.quest_desc: ["&bMossy Nagastone Stairs (Left)&r - part of the &eTwilight Artifacts&r progression track.\\n\\nRecipe ingredients include: &fMossy Etched Nagastone&r, &fMossy Nagastone Stairs (Right)&r."]
+	quest.16C58654AA1EAAA1.quest_subtitle: "Twilight Artifacts"
+	quest.16C58654AA1EAAA1.title: "Mossy Nagastone Stairs (Left)"
+	quest.172B12763B6E74AE.quest_desc: ["&bEcho Wood&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fEcho Log&r."]
+	quest.172B12763B6E74AE.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.172B12763B6E74AE.title: "Echo Wood"
+	quest.1772A22CDC2E5011.quest_desc: ["&bAcacia Banister&r - part of the &eTwilight Artifacts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1772A22CDC2E5011.quest_subtitle: "Twilight Artifacts"
+	quest.1772A22CDC2E5011.title: "Acacia Banister"
+	quest.17B11CBACB03D922.quest_desc: ["&bInky Stew&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fInk Mushroom&r."]
+	quest.17B11CBACB03D922.quest_subtitle: "Deep Cavern Metals"
+	quest.17B11CBACB03D922.title: "Inky Stew"
+	quest.18760F2D9897702E.quest_desc: ["&bZanite Ring&r - part of the &eAether Sky Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.18760F2D9897702E.quest_subtitle: "Aether Sky Relics"
+	quest.18760F2D9897702E.title: "Zanite Ring"
+	quest.18DF6B422DE8E148.quest_desc: ["&bBloody Stew&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fBlood Mushroom&r."]
+	quest.18DF6B422DE8E148.quest_subtitle: "Deep Cavern Metals"
+	quest.18DF6B422DE8E148.title: "Bloody Stew"
+	quest.1905376EBD8F8E5B.quest_desc: ["&bZanite Gloves&r - part of the &eAether Sky Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1905376EBD8F8E5B.quest_subtitle: "Aether Sky Relics"
+	quest.1905376EBD8F8E5B.title: "Zanite Gloves"
+	quest.1906A2DEBBAD0B12.quest_desc: ["&bIce Pendant&r - part of the &eAether Sky Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1906A2DEBBAD0B12.quest_subtitle: "Aether Sky Relics"
+	quest.1906A2DEBBAD0B12.title: "Ice Pendant"
+	quest.19C64A5F50C18DC6.quest_desc: ["&bBold Stone Pillar&r - part of the &eTwilight Artifacts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.19C64A5F50C18DC6.quest_subtitle: "Twilight Artifacts"
+	quest.19C64A5F50C18DC6.title: "Bold Stone Pillar"
+	quest.1A6BF0E2056A355D.quest_desc: ["&bNagastone Stairs (Right)&r - part of the &eTwilight Artifacts&r progression track.\\n\\nRecipe ingredients include: &fEtched Nagastone&r, &fNagastone Stairs (Left)&r."]
+	quest.1A6BF0E2056A355D.quest_subtitle: "Twilight Artifacts"
+	quest.1A6BF0E2056A355D.title: "Nagastone Stairs (Right)"
+	quest.1A8276FC936DA27C.quest_desc: ["&bZanite Shovel&r - part of the &eAether Sky Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1A8276FC936DA27C.quest_subtitle: "Aether Sky Relics"
+	quest.1A8276FC936DA27C.title: "Zanite Shovel"
+	quest.1B86C08C0537398B.quest_desc: ["&bMossy Etched Nagastone&r - part of the &eTwilight Artifacts&r progression track.\\n\\nRecipe ingredients include: &fEtched Nagastone&r."]
+	quest.1B86C08C0537398B.quest_subtitle: "Twilight Artifacts"
+	quest.1B86C08C0537398B.title: "Mossy Etched Nagastone"
+	quest.1BE6A9107D5C733C.quest_desc: ["&bGravitite Shovel&r - part of the &eAether Sky Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1BE6A9107D5C733C.quest_subtitle: "Aether Sky Relics"
+	quest.1BE6A9107D5C733C.title: "Gravitite Shovel"
+	quest.1C1D00C104A4BA11.quest_desc: ["&bMossy Holystone&r - part of the &eAether Sky Relics&r progression track.\\n\\nRecipe ingredients include: &fHolystone&r."]
+	quest.1C1D00C104A4BA11.quest_subtitle: "Aether Sky Relics"
+	quest.1C1D00C104A4BA11.title: "Mossy Holystone"
+	quest.1C27BD63DFD433AE.quest_desc: ["&bBlue String Curtain&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1C27BD63DFD433AE.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.1C27BD63DFD433AE.title: "Blue String Curtain"
+	quest.1C3886F4495F7FFF.quest_desc: ["&bPink Super Candle&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1C3886F4495F7FFF.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.1C3886F4495F7FFF.title: "Pink Super Candle"
+	quest.1D036A4A02AFECA2.quest_desc: ["&bRaw Froststeel&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Raw Froststeel&r."]
+	quest.1D036A4A02AFECA2.quest_subtitle: "Deep Cavern Metals"
+	quest.1D036A4A02AFECA2.title: "Raw Froststeel"
+	quest.1D167A1E47EF0B7B.quest_desc: ["&bLuminescent Wax Node Purple&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fLuminescent Wax Channel Purple&r, &fLuminescent Wax Corner Purple&r."]
+	quest.1D167A1E47EF0B7B.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.1D167A1E47EF0B7B.title: "Luminescent Wax Node Purple"
+	quest.1D20F678C981615A.quest_desc: ["&bBlock of Ambrosium&r - part of the &eAether Sky Relics&r progression track.\\n\\nRecipe ingredients include: &fAmbrosium Shard&r."]
+	quest.1D20F678C981615A.quest_subtitle: "Aether Sky Relics"
+	quest.1D20F678C981615A.title: "Block of Ambrosium"
+	quest.1D53CF970FA5138D.quest_desc: ["&bSculk Grime Bricks&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fGrime Brick&r."]
+	quest.1D53CF970FA5138D.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.1D53CF970FA5138D.title: "Sculk Grime Bricks"
+	quest.1DAF83725601E563.quest_desc: ["&bGloomslate Tiles&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fCobbled Gloomslate&r, &fGloomslate Bricks&r, &fPolished Gloomslate&r."]
+	quest.1DAF83725601E563.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.1DAF83725601E563.title: "Gloomslate Tiles"
+	quest.1E3EDFE287C93156.quest_desc: ["&bSortingwood Drying Rack&r - part of the &eTwilight Artifacts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1E3EDFE287C93156.quest_subtitle: "Twilight Artifacts"
+	quest.1E3EDFE287C93156.title: "Sortingwood Drying Rack"
+	quest.1EBD1B870E8D8372.quest_desc: ["Zanite, Gravitite, Valkyrie, Neptune, and Sun Spirit dungeon loot."]
+	quest.1EBD1B870E8D8372.quest_subtitle: "Aether Sky Relics"
+	quest.1EBD1B870E8D8372.title: "&bII. The Aether Skies, Dungeons \\& Cloaks"
+	quest.204F6BB9F3336FF7.quest_desc: ["&bGreen String Curtain&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.204F6BB9F3336FF7.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.204F6BB9F3336FF7.title: "Green String Curtain"
+	quest.20C1AF9257A71819.quest_desc: ["&bChiseled Gloomslate&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fCobbled Gloomslate&r, &fGloomslate Bricks&r."]
+	quest.20C1AF9257A71819.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.20C1AF9257A71819.title: "Chiseled Gloomslate"
+	quest.21D65F214124D2E8.quest_desc: ["&bScintling Goo Block&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fScintling Goo Ball&r."]
+	quest.21D65F214124D2E8.quest_subtitle: "Deep Cavern Metals"
+	quest.21D65F214124D2E8.title: "Scintling Goo Block"
+	quest.21FB3F5E63BDFD53.quest_desc: ["&bIron Ladder&r - part of the &eTwilight Artifacts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.21FB3F5E63BDFD53.quest_subtitle: "Twilight Artifacts"
+	quest.21FB3F5E63BDFD53.title: "Iron Ladder"
+	quest.220A4A8A7E40B5EE.quest_desc: ["&bDark Oak Banister&r - part of the &eTwilight Artifacts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.220A4A8A7E40B5EE.quest_subtitle: "Twilight Artifacts"
+	quest.220A4A8A7E40B5EE.title: "Dark Oak Banister"
+	quest.2298F55628349404.quest_desc: ["Cloggrum, Froststeel, Utherium, Forgotten ingots, and catalyst items."]
+	quest.2298F55628349404.quest_subtitle: "Deep Cavern Metals"
+	quest.2298F55628349404.title: "&2III. The Undergarden Cloggrum, Froststeel \\& Utherium"
+	quest.2301804BD0149DB3.quest_desc: ["&bDirt Pellet&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2301804BD0149DB3.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.2301804BD0149DB3.title: "Dirt Pellet"
+	quest.2415BEF94730AC30.quest_desc: ["&bCrimson Banister&r - part of the &eTwilight Artifacts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2415BEF94730AC30.quest_subtitle: "Twilight Artifacts"
+	quest.2415BEF94730AC30.title: "Crimson Banister"
+	quest.24C61F613CB99F61.quest_desc: ["&bGolden Dart&r - part of the &eAether Sky Relics&r progression track.\\n\\nRecipe ingredients include: &fGolden Amber&r."]
+	quest.24C61F613CB99F61.quest_subtitle: "Aether Sky Relics"
+	quest.24C61F613CB99F61.title: "Golden Dart"
+	quest.25AD3EBDF2CB1187.quest_desc: ["&bHolystone Sword&r - part of the &eAether Sky Relics&r progression track.\\n\\nRecipe ingredients include: &fHolystone&r."]
+	quest.25AD3EBDF2CB1187.quest_subtitle: "Aether Sky Relics"
+	quest.25AD3EBDF2CB1187.title: "Holystone Sword"
+	quest.25E7175B9BE80C35.quest_desc: ["&bTwisted Stone&r - part of the &eTwilight Artifacts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.25E7175B9BE80C35.quest_subtitle: "Twilight Artifacts"
+	quest.25E7175B9BE80C35.title: "Twisted Stone"
+	quest.266FE597EFDD5205.quest_desc: ["&bIndigo Stew&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fIndigo Mushroom&r."]
+	quest.266FE597EFDD5205.quest_subtitle: "Deep Cavern Metals"
+	quest.266FE597EFDD5205.title: "Indigo Stew"
+	quest.2A5D46D81B3FE4ED.quest_desc: ["&bLight Gray Super Candle&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2A5D46D81B3FE4ED.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.2A5D46D81B3FE4ED.title: "Light Gray Super Candle"
+	quest.2A910D998FAE5951.quest_desc: ["&bChiseled Tremblecrust Bricks&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fTremblecrust&r, &fTremblecrust Bricks&r."]
+	quest.2A910D998FAE5951.quest_subtitle: "Deep Cavern Metals"
+	quest.2A910D998FAE5951.title: "Chiseled Tremblecrust Bricks"
+	quest.2ACF83F1C9CFD6BB.quest_desc: ["&bSmogstem Planks&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2ACF83F1C9CFD6BB.quest_subtitle: "Deep Cavern Metals"
+	quest.2ACF83F1C9CFD6BB.title: "Smogstem Planks"
+	quest.2C8AFA63F7A87B5C.quest_desc: ["&bLight Blue Super Candle&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2C8AFA63F7A87B5C.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.2C8AFA63F7A87B5C.title: "Light Blue Super Candle"
+	quest.2CA4386135F3F8CD.quest_desc: ["&bPoison Dart&r - part of the &eAether Sky Relics&r progression track.\\n\\nRecipe ingredients include: &fGolden Dart&r, &fSkyroot Poison Bucket&r."]
+	quest.2CA4386135F3F8CD.quest_subtitle: "Aether Sky Relics"
+	quest.2CA4386135F3F8CD.title: "Poison Dart"
+	quest.2CD4EC90FAEE7E0A.quest_desc: ["&bQuicksoil Glass&r - part of the &eAether Sky Relics&r progression track.\\n\\nRecipe ingredients include: &fQuicksoil&r."]
+	quest.2CD4EC90FAEE7E0A.quest_subtitle: "Aether Sky Relics"
+	quest.2CD4EC90FAEE7E0A.title: "Quicksoil Glass"
+	quest.2DDAC44D4ED365DD.quest_desc: ["&bLuminescent Wax Node Yellow&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fLuminescent Wax Channel Yellow&r, &fLuminescent Wax Corner Yellow&r."]
+	quest.2DDAC44D4ED365DD.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.2DDAC44D4ED365DD.title: "Luminescent Wax Node Yellow"
+	quest.2E49262BDF7770A5.quest_desc: ["&bSortingwood Chest&r - part of the &eTwilight Artifacts&r progression track.\\n\\nRecipe ingredients include: &fSortingwood Planks&r."]
+	quest.2E49262BDF7770A5.quest_subtitle: "Twilight Artifacts"
+	quest.2E49262BDF7770A5.title: "Sortingwood Chest"
+	quest.2EF6FA0A332D200E.quest_desc: ["&bResonarium Plate&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fResonarium&r."]
+	quest.2EF6FA0A332D200E.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.2EF6FA0A332D200E.title: "Resonarium Plate"
+	quest.329F306E866B3E8A.quest_desc: ["&bSkyroot Hoe&r - part of the &eAether Sky Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.329F306E866B3E8A.quest_subtitle: "Aether Sky Relics"
+	quest.329F306E866B3E8A.title: "Skyroot Hoe"
+	quest.331BEC8E04FD7369.quest_desc: ["&bDepthrock Tiles&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fDepthrock&r, &fDepthrock Bricks&r."]
+	quest.331BEC8E04FD7369.quest_subtitle: "Deep Cavern Metals"
+	quest.331BEC8E04FD7369.title: "Depthrock Tiles"
+	quest.332F2E891FDCD7F2.quest_desc: ["&bBlue Mogmoss Rug&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fBlue Mogmoss&r."]
+	quest.332F2E891FDCD7F2.quest_subtitle: "Deep Cavern Metals"
+	quest.332F2E891FDCD7F2.title: "Blue Mogmoss Rug"
+	quest.337B6E998FF2FCA2.quest_desc: ["&bIronwood Shovel&r - part of the &eTwilight Artifacts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.337B6E998FF2FCA2.quest_subtitle: "Twilight Artifacts"
+	quest.337B6E998FF2FCA2.title: "Ironwood Shovel"
+	quest.342E3CFDE76AA08C.quest_desc: ["Complete every unquested weapon, trophy, talisman, relic, and resource across five major ATM Beyond Infinity dimensions."]
+	quest.342E3CFDE76AA08C.quest_subtitle: "Twilight Forest, The Aether, Undergarden, Otherside \\& Bumblezone"
+	quest.342E3CFDE76AA08C.title: "&aDimensional Realms Expansion"
+	quest.34C276A52147ABD1.quest_desc: ["&bIron Pendant&r - part of the &eAether Sky Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.34C276A52147ABD1.quest_subtitle: "Aether Sky Relics"
+	quest.34C276A52147ABD1.title: "Iron Pendant"
+	quest.35657E37E6A953DA.quest_desc: ["&bMangrove Sapling&r - part of the &eTwilight Artifacts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.35657E37E6A953DA.quest_subtitle: "Twilight Artifacts"
+	quest.35657E37E6A953DA.title: "Mangrove Sapling"
+	quest.35D06762B4E9AC7F.quest_desc: ["&bCracked Nagastone Pillar&r - part of the &eTwilight Artifacts&r progression track.\\n\\nRecipe ingredients include: &fNagastone Pillar&r."]
+	quest.35D06762B4E9AC7F.quest_subtitle: "Twilight Artifacts"
+	quest.35D06762B4E9AC7F.title: "Cracked Nagastone Pillar"
+	quest.365FE3325E4B8E77.quest_desc: ["&bBlock of Utherium&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fUtherium Crystal&r."]
+	quest.365FE3325E4B8E77.quest_subtitle: "Deep Cavern Metals"
+	quest.365FE3325E4B8E77.title: "Block of Utherium"
+	quest.36822DC11DF9F626.quest_desc: ["&bGelatinous Slime Drop&r - part of the &eTwilight Artifacts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.36822DC11DF9F626.quest_subtitle: "Twilight Artifacts"
+	quest.36822DC11DF9F626.title: "Gelatinous Slime Drop"
+	quest.3693CE2795D7CB2E.quest_desc: ["&bWarden Hoe&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fReinforced Echo Shard&r, &fSmithing Template&r."]
+	quest.3693CE2795D7CB2E.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.3693CE2795D7CB2E.title: "Warden Hoe"
+	quest.369FC6C5B30C9F68.quest_desc: ["&bCopper Nugget&r - part of the &eTwilight Artifacts&r progression track.\\n\\nRecipe ingredients include: &fCopper Oreberry&r."]
+	quest.369FC6C5B30C9F68.quest_subtitle: "Twilight Artifacts"
+	quest.369FC6C5B30C9F68.title: "Copper Nugget"
+	quest.36EBCE8C91D82A91.quest_desc: ["&bSickly Twilight Oak Sapling&r - part of the &eTwilight Artifacts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.36EBCE8C91D82A91.quest_subtitle: "Twilight Artifacts"
+	quest.36EBCE8C91D82A91.title: "Sickly Twilight Oak Sapling"
+	quest.3761069F3E7DCBC3.quest_desc: ["&bSmooth Sculk Stone&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fSculk Stone&r."]
+	quest.3761069F3E7DCBC3.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.3761069F3E7DCBC3.title: "Smooth Sculk Stone"
+	quest.37699AB471FCA746.quest_desc: ["&bGrongle Wood&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fGrongle Log&r."]
+	quest.37699AB471FCA746.quest_subtitle: "Deep Cavern Metals"
+	quest.37699AB471FCA746.title: "Grongle Wood"
+	quest.37AA5F13195C2CDE.quest_desc: ["&bHoney Web&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fSticky Honey Residue&r."]
+	quest.37AA5F13195C2CDE.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.37AA5F13195C2CDE.title: "Honey Web"
+	quest.37CDD5F876CF8DBF.quest_desc: ["&bLime String Curtain&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.37CDD5F876CF8DBF.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.37CDD5F876CF8DBF.title: "Lime String Curtain"
+	quest.386C171DC03BFFDF.quest_desc: ["Warden carapaces, Soul Elytra components, Royal Jelly, and Bumblezone relics."]
+	quest.386C171DC03BFFDF.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.386C171DC03BFFDF.title: "&3IV. The Otherside \\& The Bumblezone"
+	quest.3941DA2984E6EAF0.quest_desc: ["&bLuminescent Wax Corner Yellow&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fLuminescent Wax Channel Yellow&r, &fLuminescent Wax Node Yellow&r."]
+	quest.3941DA2984E6EAF0.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.3941DA2984E6EAF0.title: "Luminescent Wax Corner Yellow"
+	quest.39DDF90290435049.quest_desc: ["&bPink String Curtain&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.39DDF90290435049.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.39DDF90290435049.title: "Pink String Curtain"
+	quest.39F8E60E35E84C35.quest_desc: ["&bUtheric Gronglet&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fGronglet&r."]
+	quest.39F8E60E35E84C35.quest_subtitle: "Deep Cavern Metals"
+	quest.39F8E60E35E84C35.title: "Utheric Gronglet"
+	quest.3A128035F94B5456.quest_desc: ["&bRaw Ironwood&r - part of the &eTwilight Artifacts&r progression track.\\n\\nRecipe ingredients include: &fLiveroot&r."]
+	quest.3A128035F94B5456.quest_subtitle: "Twilight Artifacts"
+	quest.3A128035F94B5456.title: "Raw Ironwood"
+	quest.3ACBDC6F88D9BB2C.quest_desc: ["&bSticky Honey Residue&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fGlistering Honey Crystal&r, &fHoney Crystal&r, &fHoney Crystal Shards&r, &fHoney Crystal Shield&r."]
+	quest.3ACBDC6F88D9BB2C.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.3ACBDC6F88D9BB2C.title: "Sticky Honey Residue"
+	quest.3B3233F2DB7D7213.quest_desc: ["&bLuminescent Wax Node White&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fLuminescent Wax Channel White&r, &fLuminescent Wax Corner White&r."]
+	quest.3B3233F2DB7D7213.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.3B3233F2DB7D7213.title: "Luminescent Wax Node White"
+	quest.3BC19EAA5981F6B5.quest_desc: ["&bLite&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fBlock of Lite&r."]
+	quest.3BC19EAA5981F6B5.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.3BC19EAA5981F6B5.title: "Lite"
+	quest.3BEA7711754CEA61.quest_desc: ["&bBlock of Raw Cloggrum&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fRaw Cloggrum&r."]
+	quest.3BEA7711754CEA61.quest_subtitle: "Deep Cavern Metals"
+	quest.3BEA7711754CEA61.title: "Block of Raw Cloggrum"
+	quest.3C5D19E1E6BFE4F8.quest_desc: ["&bCandelabra&r - part of the &eTwilight Artifacts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3C5D19E1E6BFE4F8.quest_subtitle: "Twilight Artifacts"
+	quest.3C5D19E1E6BFE4F8.title: "Candelabra"
+	quest.3C67D7B196282ACD.quest_desc: ["&bGloomslate Light&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fGloomslate&r, &fSculk Gleam&r."]
+	quest.3C67D7B196282ACD.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.3C67D7B196282ACD.title: "Gloomslate Light"
+	quest.3CEF3BF9B65CC3F8.quest_desc: ["&bYellow Cape&r - part of the &eAether Sky Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3CEF3BF9B65CC3F8.quest_subtitle: "Aether Sky Relics"
+	quest.3CEF3BF9B65CC3F8.title: "Yellow Cape"
+	quest.3D24DFDF53C38889.quest_desc: ["&bTrans Bumble Bee Chestplate&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fBumble Bee Chestplate&r."]
+	quest.3D24DFDF53C38889.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.3D24DFDF53C38889.title: "Trans Bumble Bee Chestplate"
+	quest.3D69406701888F6D.quest_desc: ["&bGrongle Planks&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3D69406701888F6D.quest_subtitle: "Deep Cavern Metals"
+	quest.3D69406701888F6D.title: "Grongle Planks"
+	quest.3DF052314CA3554F.quest_desc: ["&bRedstone Honey Web&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fHoney Web&r, &fSticky Honey Redstone&r."]
+	quest.3DF052314CA3554F.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.3DF052314CA3554F.title: "Redstone Honey Web"
+	quest.3E1F56665BBA8DF0.quest_desc: ["&bCut Mazestone&r - part of the &eTwilight Artifacts&r progression track.\\n\\nRecipe ingredients include: &fDecorative Mazestone Brick&r, &fMazestone&r, &fMazestone Border&r, &fMazestone Brick&r, &fMazestone Mosaic&r."]
+	quest.3E1F56665BBA8DF0.quest_subtitle: "Twilight Artifacts"
+	quest.3E1F56665BBA8DF0.title: "Cut Mazestone"
+	quest.3E5B572C8A95B0C4.quest_desc: ["&bDarkwood Sapling&r - part of the &eTwilight Artifacts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3E5B572C8A95B0C4.quest_subtitle: "Twilight Artifacts"
+	quest.3E5B572C8A95B0C4.title: "Darkwood Sapling"
+	quest.3E942901C3D42A3B.quest_desc: ["&bOrange Super Candle&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3E942901C3D42A3B.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.3E942901C3D42A3B.title: "Orange Super Candle"
+	quest.3EC9E19783A440E6.quest_desc: ["&bDarkwood Banister&r - part of the &eTwilight Artifacts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3EC9E19783A440E6.quest_subtitle: "Twilight Artifacts"
+	quest.3EC9E19783A440E6.title: "Darkwood Banister"
+	quest.3F010ED8BCDA323E.quest_desc: ["&bShiverstone Cloggrum Ore&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3F010ED8BCDA323E.quest_subtitle: "Deep Cavern Metals"
+	quest.3F010ED8BCDA323E.title: "Shiverstone Cloggrum Ore"
+	quest.3F25029829680002.quest_desc: ["&bWhite Cape&r - part of the &eAether Sky Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3F25029829680002.quest_subtitle: "Aether Sky Relics"
+	quest.3F25029829680002.title: "White Cape"
+	quest.3F5403E91008293D.quest_desc: ["&bBrown Super Candle&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3F5403E91008293D.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.3F5403E91008293D.title: "Brown Super Candle"
+	quest.3F6BC8DDC4BE5C73.quest_desc: ["&bShard Torch&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fUtheric Shard&r."]
+	quest.3F6BC8DDC4BE5C73.quest_subtitle: "Deep Cavern Metals"
+	quest.3F6BC8DDC4BE5C73.title: "Shard Torch"
+	quest.4242042A05F01F1A.quest_desc: ["&bPolished Depthrock&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fDepthrock&r."]
+	quest.4242042A05F01F1A.quest_subtitle: "Deep Cavern Metals"
+	quest.4242042A05F01F1A.title: "Polished Depthrock"
+	quest.42A67296FAD06E7A.quest_desc: ["&bDreadrock Bricks&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fDreadrock&r."]
+	quest.42A67296FAD06E7A.quest_subtitle: "Deep Cavern Metals"
+	quest.42A67296FAD06E7A.title: "Dreadrock Bricks"
+	quest.42F520D8F21A55F8.quest_desc: ["&bCooked Gwibling&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fRaw Gwibling&r."]
+	quest.42F520D8F21A55F8.quest_subtitle: "Deep Cavern Metals"
+	quest.42F520D8F21A55F8.title: "Cooked Gwibling"
+	quest.43DE69F119E7E5C2.quest_desc: ["&bSmithing Template&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fResonarium&r."]
+	quest.43DE69F119E7E5C2.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.43DE69F119E7E5C2.title: "Smithing Template"
+	quest.43F7991E36BE4F90.quest_desc: ["&bZanite Hoe&r - part of the &eAether Sky Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.43F7991E36BE4F90.quest_subtitle: "Aether Sky Relics"
+	quest.43F7991E36BE4F90.title: "Zanite Hoe"
+	quest.4421BD58F9F476FB.quest_desc: ["&bSkyroot Shovel&r - part of the &eAether Sky Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4421BD58F9F476FB.quest_subtitle: "Aether Sky Relics"
+	quest.4421BD58F9F476FB.title: "Skyroot Shovel"
+	quest.44CBF0F80E2DACC6.quest_desc: ["&bBlock of Froststeel&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fFroststeel Ingot&r."]
+	quest.44CBF0F80E2DACC6.quest_subtitle: "Deep Cavern Metals"
+	quest.44CBF0F80E2DACC6.title: "Block of Froststeel"
+	quest.45E4DD9EFEB51CE9.quest_desc: ["&bCarvable Wax&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fBeehive Beeswax&r."]
+	quest.45E4DD9EFEB51CE9.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.45E4DD9EFEB51CE9.title: "Carvable Wax"
+	quest.460532EEED8B3DEC.quest_desc: ["&bHolystone Bricks&r - part of the &eAether Sky Relics&r progression track.\\n\\nRecipe ingredients include: &fHolystone&r."]
+	quest.460532EEED8B3DEC.quest_subtitle: "Aether Sky Relics"
+	quest.460532EEED8B3DEC.title: "Holystone Bricks"
+	quest.4608E9A809B96DA6.quest_desc: ["&bLuminescent Wax Channel&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fLuminescent Wax Corner&r, &fLuminescent Wax Node&r."]
+	quest.4608E9A809B96DA6.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.4608E9A809B96DA6.title: "Luminescent Wax Channel"
+	quest.473EC8257DCDC644.quest_desc: ["&bCanopy Tree Sapling&r - part of the &eTwilight Artifacts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.473EC8257DCDC644.quest_subtitle: "Twilight Artifacts"
+	quest.473EC8257DCDC644.title: "Canopy Tree Sapling"
+	quest.4768C230D00C5549.quest_desc: ["&bResonarium Shovel&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fResonarium Plate&r, &fSmithing Template&r."]
+	quest.4768C230D00C5549.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.4768C230D00C5549.title: "Resonarium Shovel"
+	quest.48808037356D4EB1.quest_desc: ["&bBordered Block of Lite&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fGloomslate&r, &fBlock of Lite&r."]
+	quest.48808037356D4EB1.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.48808037356D4EB1.title: "Bordered Block of Lite"
+	quest.492064CE314F7388.quest_desc: ["&bMossy Mazestone Brick&r - part of the &eTwilight Artifacts&r progression track.\\n\\nRecipe ingredients include: &fMazestone Brick&r."]
+	quest.492064CE314F7388.quest_subtitle: "Twilight Artifacts"
+	quest.492064CE314F7388.title: "Mossy Mazestone Brick"
+	quest.4923F16324ED7B85.quest_desc: ["&bWigglewood Planks&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4923F16324ED7B85.quest_subtitle: "Deep Cavern Metals"
+	quest.4923F16324ED7B85.title: "Wigglewood Planks"
+	quest.495C6D4137A0F722.quest_desc: ["&bLuminescent Wax Corner White&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fLuminescent Wax Channel White&r, &fLuminescent Wax Node White&r."]
+	quest.495C6D4137A0F722.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.495C6D4137A0F722.title: "Luminescent Wax Corner White"
+	quest.498DCE1EBEB59C72.quest_desc: ["&bGloomper Leg&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fRaw Gloomper Leg&r."]
+	quest.498DCE1EBEB59C72.quest_subtitle: "Deep Cavern Metals"
+	quest.498DCE1EBEB59C72.title: "Gloomper Leg"
+	quest.49C4067EFCE3CD34.quest_desc: ["&bRobust Twilight Oak Sapling&r - part of the &eTwilight Artifacts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.49C4067EFCE3CD34.quest_subtitle: "Twilight Artifacts"
+	quest.49C4067EFCE3CD34.title: "Robust Twilight Oak Sapling"
+	quest.4AFA730904EC89DF.quest_desc: ["&bTwistytwig&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fWigglewood Planks&r."]
+	quest.4AFA730904EC89DF.quest_subtitle: "Deep Cavern Metals"
+	quest.4AFA730904EC89DF.title: "Twistytwig"
+	quest.4B3162C8053AE041.quest_desc: ["&bBlock of Steeleaf&r - part of the &eTwilight Artifacts&r progression track.\\n\\nRecipe ingredients include: &fSteeleaf&r."]
+	quest.4B3162C8053AE041.quest_subtitle: "Twilight Artifacts"
+	quest.4B3162C8053AE041.title: "Block of Steeleaf"
+	quest.4C136EFDF220A947.quest_desc: ["&bSortingwood Wood&r - part of the &eTwilight Artifacts&r progression track.\\n\\nRecipe ingredients include: &fSortingwood Log&r."]
+	quest.4C136EFDF220A947.quest_subtitle: "Twilight Artifacts"
+	quest.4C136EFDF220A947.title: "Sortingwood Wood"
+	quest.4C96DBFD51861F0B.quest_desc: ["&bCracked Mazestone Brick&r - part of the &eTwilight Artifacts&r progression track.\\n\\nRecipe ingredients include: &fMazestone Brick&r."]
+	quest.4C96DBFD51861F0B.quest_subtitle: "Twilight Artifacts"
+	quest.4C96DBFD51861F0B.title: "Cracked Mazestone Brick"
+	quest.4CAA0FEB9FD6412F.quest_desc: ["&bCyan String Curtain&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4CAA0FEB9FD6412F.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.4CAA0FEB9FD6412F.title: "Cyan String Curtain"
+	quest.4CC70FF83B95ADD5.quest_desc: ["&bArmor Shard Cluster&r - part of the &eTwilight Artifacts&r progression track.\\n\\nRecipe ingredients include: &fArmor Shard&r."]
+	quest.4CC70FF83B95ADD5.quest_subtitle: "Twilight Artifacts"
+	quest.4CC70FF83B95ADD5.title: "Armor Shard Cluster"
+	quest.4CDFE8515CD9ADC6.quest_desc: ["&bDeepsoil&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fCoarse Deepsoil&r."]
+	quest.4CDFE8515CD9ADC6.quest_subtitle: "Deep Cavern Metals"
+	quest.4CDFE8515CD9ADC6.title: "Deepsoil"
+	quest.4D219523221FD294.quest_desc: ["&bWigglewood.. Wood&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fWigglewood Log&r."]
+	quest.4D219523221FD294.quest_subtitle: "Deep Cavern Metals"
+	quest.4D219523221FD294.title: "Wigglewood.. Wood"
+	quest.4D6A5A3FC77249B5.quest_desc: ["&bCooked Angler Fish&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fRaw Angler Fish&r."]
+	quest.4D6A5A3FC77249B5.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.4D6A5A3FC77249B5.title: "Cooked Angler Fish"
+	quest.4D8EF45F9432CB96.quest_desc: ["&bGelatinous Maze Slime Drop&r - part of the &eTwilight Artifacts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4D8EF45F9432CB96.quest_subtitle: "Twilight Artifacts"
+	quest.4D8EF45F9432CB96.title: "Gelatinous Maze Slime Drop"
+	quest.4E241BD60454F51F.quest_desc: ["&bMazestone Brick&r - part of the &eTwilight Artifacts&r progression track.\\n\\nRecipe ingredients include: &fCut Mazestone&r, &fDecorative Mazestone Brick&r, &fMazestone&r, &fMazestone Border&r, &fMazestone Mosaic&r."]
+	quest.4E241BD60454F51F.quest_subtitle: "Twilight Artifacts"
+	quest.4E241BD60454F51F.title: "Mazestone Brick"
+	quest.4E7CBD0468DD02FE.quest_desc: ["&bHolystone Pickaxe&r - part of the &eAether Sky Relics&r progression track.\\n\\nRecipe ingredients include: &fHolystone&r."]
+	quest.4E7CBD0468DD02FE.quest_subtitle: "Aether Sky Relics"
+	quest.4E7CBD0468DD02FE.title: "Holystone Pickaxe"
+	quest.4EB1A81BAB4BF9D7.quest_desc: ["&bEnchanted Dart Shooter&r - part of the &eAether Sky Relics&r progression track.\\n\\nRecipe ingredients include: &fGolden Dart Shooter&r."]
+	quest.4EB1A81BAB4BF9D7.quest_subtitle: "Aether Sky Relics"
+	quest.4EB1A81BAB4BF9D7.title: "Enchanted Dart Shooter"
+	quest.4F51C18298F1E7FC.quest_desc: ["&bRed String Curtain&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4F51C18298F1E7FC.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.4F51C18298F1E7FC.title: "Red String Curtain"
+	quest.4FC69B9D4928FF09.quest_desc: ["&bGray Super Candle&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4FC69B9D4928FF09.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.4FC69B9D4928FF09.title: "Gray Super Candle"
+	quest.518A4E52EDBF0F7B.quest_desc: ["&bAncient Root Planks&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fAncient Root&r."]
+	quest.518A4E52EDBF0F7B.quest_subtitle: "Deep Cavern Metals"
+	quest.518A4E52EDBF0F7B.title: "Ancient Root Planks"
+	quest.51DE0D1698852D9A.quest_desc: ["&bNagastone Stairs (Left)&r - part of the &eTwilight Artifacts&r progression track.\\n\\nRecipe ingredients include: &fEtched Nagastone&r, &fNagastone Stairs (Right)&r."]
+	quest.51DE0D1698852D9A.quest_subtitle: "Twilight Artifacts"
+	quest.51DE0D1698852D9A.title: "Nagastone Stairs (Left)"
+	quest.5237F77C115898D5.quest_desc: ["&bSkyroot Planks&r - part of the &eAether Sky Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5237F77C115898D5.quest_subtitle: "Aether Sky Relics"
+	quest.5237F77C115898D5.title: "Skyroot Planks"
+	quest.54EF6222C48612FB.quest_desc: ["&bLuminescent Wax Corner Blue&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fLuminescent Wax Channel Blue&r, &fLuminescent Wax Node Blue&r."]
+	quest.54EF6222C48612FB.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.54EF6222C48612FB.title: "Luminescent Wax Corner Blue"
+	quest.5606A1B0C51490A9.quest_desc: ["&bSepia Music Disc&r - part of the &eAether Sky Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5606A1B0C51490A9.quest_subtitle: "Aether Sky Relics"
+	quest.5606A1B0C51490A9.title: "Sepia Music Disc"
+	quest.561F6D13201189EF.quest_desc: ["&bZanite Pendant&r - part of the &eAether Sky Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.561F6D13201189EF.quest_subtitle: "Aether Sky Relics"
+	quest.561F6D13201189EF.title: "Zanite Pendant"
+	quest.562A424E1B296248.quest_desc: ["&bBlock of Rogdorium&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fRogdorium&r."]
+	quest.562A424E1B296248.quest_subtitle: "Deep Cavern Metals"
+	quest.562A424E1B296248.title: "Block of Rogdorium"
+	quest.56FF547D5D1A91F1.quest_desc: ["&bCloggrum Lantern&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fCloggrum Nugget&r."]
+	quest.56FF547D5D1A91F1.quest_subtitle: "Deep Cavern Metals"
+	quest.56FF547D5D1A91F1.title: "Cloggrum Lantern"
+	quest.5774C3C18F48DDCD.quest_desc: ["&bPolished Sculk Stone&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fCobbled Sculk Stone&r."]
+	quest.5774C3C18F48DDCD.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.5774C3C18F48DDCD.title: "Polished Sculk Stone"
+	quest.578B4735BABA3F1F.quest_desc: ["&bGravitite Gloves&r - part of the &eAether Sky Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.578B4735BABA3F1F.quest_subtitle: "Aether Sky Relics"
+	quest.578B4735BABA3F1F.title: "Gravitite Gloves"
+	quest.57CF0D679568E99C.quest_desc: ["&bGloomslate Bricks&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fCobbled Gloomslate&r, &fPolished Gloomslate&r."]
+	quest.57CF0D679568E99C.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.57CF0D679568E99C.title: "Gloomslate Bricks"
+	quest.57D1235094000C67.quest_desc: ["&bLight Hellfire Stone&r - part of the &eAether Sky Relics&r progression track.\\n\\nRecipe ingredients include: &fHellfire Stone&r."]
+	quest.57D1235094000C67.quest_subtitle: "Aether Sky Relics"
+	quest.57D1235094000C67.title: "Light Hellfire Stone"
+	quest.57F236A71BE7C47F.quest_desc: ["&bSculk Stone Bricks&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fCobbled Sculk Stone&r, &fPolished Sculk Stone&r."]
+	quest.57F236A71BE7C47F.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.57F236A71BE7C47F.title: "Sculk Stone Bricks"
+	quest.585D929A1C2669F5.quest_desc: ["&bTwisted Stone Pillar&r - part of the &eTwilight Artifacts&r progression track.\\n\\nRecipe ingredients include: &fTwisted Stone&r."]
+	quest.585D929A1C2669F5.quest_subtitle: "Twilight Artifacts"
+	quest.585D929A1C2669F5.title: "Twisted Stone Pillar"
+	quest.58979985422725E3.quest_desc: ["&bMossy Nagastone Stairs (Right)&r - part of the &eTwilight Artifacts&r progression track.\\n\\nRecipe ingredients include: &fMossy Etched Nagastone&r, &fMossy Nagastone Stairs (Left)&r."]
+	quest.58979985422725E3.quest_subtitle: "Twilight Artifacts"
+	quest.58979985422725E3.title: "Mossy Nagastone Stairs (Right)"
+	quest.597A0E00CBC178B6.quest_desc: ["&bIronwood Hoe&r - part of the &eTwilight Artifacts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.597A0E00CBC178B6.quest_subtitle: "Twilight Artifacts"
+	quest.597A0E00CBC178B6.title: "Ironwood Hoe"
+	quest.5982066238B339CA.quest_desc: ["&bSentry Stone&r - part of the &eAether Sky Relics&r progression track.\\n\\nRecipe ingredients include: &fCarved Stone&r."]
+	quest.5982066238B339CA.quest_subtitle: "Aether Sky Relics"
+	quest.5982066238B339CA.title: "Sentry Stone"
+	quest.59952E6EC037E5D0.quest_desc: ["&bCloggrum Bars&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fCloggrum Ingot&r."]
+	quest.59952E6EC037E5D0.quest_subtitle: "Deep Cavern Metals"
+	quest.59952E6EC037E5D0.title: "Cloggrum Bars"
+	quest.5A0D464F17959CE3.quest_desc: ["&bLight Angelic Stone&r - part of the &eAether Sky Relics&r progression track.\\n\\nRecipe ingredients include: &fAngelic Stone&r."]
+	quest.5A0D464F17959CE3.quest_subtitle: "Aether Sky Relics"
+	quest.5A0D464F17959CE3.title: "Light Angelic Stone"
+	quest.5B93D217D02236C2.quest_desc: ["&bLight Gray String Curtain&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5B93D217D02236C2.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.5B93D217D02236C2.title: "Light Gray String Curtain"
+	quest.5BF0283C951E2CE4.quest_desc: ["&bBamboo Banister&r - part of the &eTwilight Artifacts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5BF0283C951E2CE4.quest_subtitle: "Twilight Artifacts"
+	quest.5BF0283C951E2CE4.title: "Bamboo Banister"
+	quest.5BF3B5EE05C9DB5E.quest_desc: ["Steeleaf, Ironwood, Knightmetal, Fiery, Carminite, and boss artifacts."]
+	quest.5BF3B5EE05C9DB5E.quest_subtitle: "Twilight Artifacts"
+	quest.5BF3B5EE05C9DB5E.title: "&aI. Twilight Forest Uncovered Armory \\& Trophies"
+	quest.5C38496B0753BA50.quest_desc: ["&bAncient Compass&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fWarden Carapace&r."]
+	quest.5C38496B0753BA50.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.5C38496B0753BA50.title: "Ancient Compass"
+	quest.5C48AF44594D7E15.quest_desc: ["&bDitchbulb Paste&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fDitchbulb&r."]
+	quest.5C48AF44594D7E15.quest_subtitle: "Deep Cavern Metals"
+	quest.5C48AF44594D7E15.title: "Ditchbulb Paste"
+	quest.5C84856C5CD2BFD6.quest_desc: ["&bGloomgourd Pie&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fGlitterkelp&r, &fGloomgourd&r."]
+	quest.5C84856C5CD2BFD6.quest_subtitle: "Deep Cavern Metals"
+	quest.5C84856C5CD2BFD6.title: "Gloomgourd Pie"
+	quest.5D1A4D7E7C78E41B.quest_desc: ["&bSkyroot Stick&r - part of the &eAether Sky Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5D1A4D7E7C78E41B.quest_subtitle: "Aether Sky Relics"
+	quest.5D1A4D7E7C78E41B.title: "Skyroot Stick"
+	quest.5D2A7B7719038F30.quest_desc: ["&bUncrafting Table&r - part of the &eTwilight Artifacts&r progression track.\\n\\nRecipe ingredients include: &fMaze Map Focus&r."]
+	quest.5D2A7B7719038F30.quest_subtitle: "Twilight Artifacts"
+	quest.5D2A7B7719038F30.title: "Uncrafting Table"
+	quest.5D67DD85D8895691.quest_desc: ["&bMagenta String Curtain&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5D67DD85D8895691.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.5D67DD85D8895691.title: "Magenta String Curtain"
+	quest.5E203E41CA11E13D.quest_desc: ["&bYellow Super Candle&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5E203E41CA11E13D.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.5E203E41CA11E13D.title: "Yellow Super Candle"
+	quest.5EAFB7272B1CAF6F.quest_desc: ["&bSmooth Gloomslate&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fGloomslate&r."]
+	quest.5EAFB7272B1CAF6F.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.5EAFB7272B1CAF6F.title: "Smooth Gloomslate"
+	quest.5EDADB464491DBA2.quest_desc: ["&bHolystone Axe&r - part of the &eAether Sky Relics&r progression track.\\n\\nRecipe ingredients include: &fHolystone&r."]
+	quest.5EDADB464491DBA2.quest_subtitle: "Aether Sky Relics"
+	quest.5EDADB464491DBA2.title: "Holystone Axe"
+	quest.5F23F58F6D3D8FDC.quest_desc: ["&bGolden Parachute&r - part of the &eAether Sky Relics&r progression track.\\n\\nRecipe ingredients include: &fGolden Aercloud&r."]
+	quest.5F23F58F6D3D8FDC.quest_subtitle: "Aether Sky Relics"
+	quest.5F23F58F6D3D8FDC.title: "Golden Parachute"
+	quest.5F53558DF0FB142A.quest_desc: ["&bYellow String Curtain&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5F53558DF0FB142A.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.5F53558DF0FB142A.title: "Yellow String Curtain"
+	quest.60A77D50CD0FB434.quest_desc: ["&bResonarium Chestplate&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fResonarium Plate&r, &fSmithing Template&r."]
+	quest.60A77D50CD0FB434.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.60A77D50CD0FB434.title: "Resonarium Chestplate"
+	quest.624D7B782E66417C.quest_desc: ["&bLuminescent Wax Node Green&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fLuminescent Wax Channel Green&r, &fLuminescent Wax Corner Green&r."]
+	quest.624D7B782E66417C.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.624D7B782E66417C.title: "Luminescent Wax Node Green"
+	quest.627E39D5CC2286AB.quest_desc: ["&bCrimson Drying Rack&r - part of the &eTwilight Artifacts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.627E39D5CC2286AB.quest_subtitle: "Twilight Artifacts"
+	quest.627E39D5CC2286AB.title: "Crimson Drying Rack"
+	quest.62FA27E17B5095BF.quest_desc: ["&bSlop Bowl&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fBlue Mogmoss&r, &fMogmoss&r, &fUnderbeans&r."]
+	quest.62FA27E17B5095BF.quest_subtitle: "Deep Cavern Metals"
+	quest.62FA27E17B5095BF.title: "Slop Bowl"
+	quest.631D529184051AAE.quest_desc: ["&bRed Super Candle&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.631D529184051AAE.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.631D529184051AAE.title: "Red Super Candle"
+	quest.63326BCEE9D7A055.quest_desc: ["&bGolden Gloves&r - part of the &eAether Sky Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.63326BCEE9D7A055.quest_subtitle: "Aether Sky Relics"
+	quest.63326BCEE9D7A055.title: "Golden Gloves"
+	quest.637A882C2F7A9299.quest_desc: ["&bLuminescent Wax Corner Red&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fLuminescent Wax Channel Red&r, &fLuminescent Wax Node Red&r."]
+	quest.637A882C2F7A9299.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.637A882C2F7A9299.title: "Luminescent Wax Corner Red"
+	quest.6382A0FABF4EA3DA.quest_desc: ["&bGleam Gel Block&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fGleam Gel&r."]
+	quest.6382A0FABF4EA3DA.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.6382A0FABF4EA3DA.title: "Gleam Gel Block"
+	quest.64294284DB4872D3.quest_desc: ["&bTrapped Sortingwood Chest&r - part of the &eTwilight Artifacts&r progression track.\\n\\nRecipe ingredients include: &fSortingwood Planks&r."]
+	quest.64294284DB4872D3.quest_subtitle: "Twilight Artifacts"
+	quest.64294284DB4872D3.title: "Trapped Sortingwood Chest"
+	quest.64D109873C1A963F.quest_desc: ["&bDark Oak Drying Rack&r - part of the &eTwilight Artifacts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.64D109873C1A963F.quest_subtitle: "Twilight Artifacts"
+	quest.64D109873C1A963F.title: "Dark Oak Drying Rack"
+	quest.654353CCD77372D0.quest_desc: ["&bRogdorium Nugget&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fRogdorium&r."]
+	quest.654353CCD77372D0.quest_subtitle: "Deep Cavern Metals"
+	quest.654353CCD77372D0.title: "Rogdorium Nugget"
+	quest.658E219E7E2D7AE4.quest_desc: ["&bCracked Etched Nagastone&r - part of the &eTwilight Artifacts&r progression track.\\n\\nRecipe ingredients include: &fEtched Nagastone&r."]
+	quest.658E219E7E2D7AE4.quest_subtitle: "Twilight Artifacts"
+	quest.658E219E7E2D7AE4.title: "Cracked Etched Nagastone"
+	quest.660F147FE1F5614D.quest_desc: ["&bBlack Super Candle&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.660F147FE1F5614D.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.660F147FE1F5614D.title: "Black Super Candle"
+	quest.6643603380CDAD8B.quest_desc: ["&bIce Ring&r - part of the &eAether Sky Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6643603380CDAD8B.quest_subtitle: "Aether Sky Relics"
+	quest.6643603380CDAD8B.title: "Ice Ring"
+	quest.66A21EAE57B79DB3.quest_desc: ["&bBlock of Raw Froststeel&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fRaw Froststeel&r."]
+	quest.66A21EAE57B79DB3.quest_subtitle: "Deep Cavern Metals"
+	quest.66A21EAE57B79DB3.title: "Block of Raw Froststeel"
+	quest.6702736C05C0A353.quest_desc: ["&bCanopy Planks&r - part of the &eTwilight Artifacts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6702736C05C0A353.quest_subtitle: "Twilight Artifacts"
+	quest.6702736C05C0A353.title: "Canopy Planks"
+	quest.6747A01C2C13FD45.quest_desc: ["&bWarden Shovel&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fReinforced Echo Shard&r, &fSmithing Template&r."]
+	quest.6747A01C2C13FD45.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.6747A01C2C13FD45.title: "Warden Shovel"
+	quest.67ED771F0DD61A36.quest_desc: ["&bCold Parachute&r - part of the &eAether Sky Relics&r progression track.\\n\\nRecipe ingredients include: &fCold Aercloud&r."]
+	quest.67ED771F0DD61A36.quest_subtitle: "Aether Sky Relics"
+	quest.67ED771F0DD61A36.title: "Cold Parachute"
+	quest.688B503DF50764CC.quest_desc: ["&bDepthrock Bed&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fDepthrock&r, &fMogmoss&r."]
+	quest.688B503DF50764CC.quest_subtitle: "Deep Cavern Metals"
+	quest.688B503DF50764CC.title: "Depthrock Bed"
+	quest.68D91AEB80057E38.quest_desc: ["&bSmogstem Wood&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fSmogstem Log&r."]
+	quest.68D91AEB80057E38.quest_subtitle: "Deep Cavern Metals"
+	quest.68D91AEB80057E38.title: "Smogstem Wood"
+	quest.694B910E4AD6FE90.quest_desc: ["&bGravitite Hoe&r - part of the &eAether Sky Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.694B910E4AD6FE90.quest_subtitle: "Aether Sky Relics"
+	quest.694B910E4AD6FE90.title: "Gravitite Hoe"
+	quest.699EB63D4972B047.quest_desc: ["&bSkyroot Wood&r - part of the &eAether Sky Relics&r progression track.\\n\\nRecipe ingredients include: &fSkyroot Log&r."]
+	quest.699EB63D4972B047.quest_subtitle: "Aether Sky Relics"
+	quest.699EB63D4972B047.title: "Skyroot Wood"
+	quest.69B9B009FDF250C5.quest_desc: ["&bCanopy Banister&r - part of the &eTwilight Artifacts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.69B9B009FDF250C5.quest_subtitle: "Twilight Artifacts"
+	quest.69B9B009FDF250C5.title: "Canopy Banister"
+	quest.6B2906A376197433.quest_desc: ["&bPolished Gloomslate&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fCobbled Gloomslate&r."]
+	quest.6B2906A376197433.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.6B2906A376197433.title: "Polished Gloomslate"
+	quest.6BB94470C9B5BD65.quest_desc: ["&bShard o'Lantern&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fCarved Gloomgourd&r, &fShard Torch&r."]
+	quest.6BB94470C9B5BD65.quest_subtitle: "Deep Cavern Metals"
+	quest.6BB94470C9B5BD65.title: "Shard o'Lantern"
+	quest.6C1D04F8B5FBBD39.quest_desc: ["&bCut Sculk Stone&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fSmooth Sculk Stone&r."]
+	quest.6C1D04F8B5FBBD39.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.6C1D04F8B5FBBD39.title: "Cut Sculk Stone"
+	quest.6CB1E93F5E15C080.quest_desc: ["&bBlackened Music Disc&r - part of the &eAether Sky Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6CB1E93F5E15C080.quest_subtitle: "Aether Sky Relics"
+	quest.6CB1E93F5E15C080.title: "Blackened Music Disc"
+	quest.6F03645D3CCA018B.quest_desc: ["&bGolden Pendant&r - part of the &eAether Sky Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6F03645D3CCA018B.quest_subtitle: "Aether Sky Relics"
+	quest.6F03645D3CCA018B.title: "Golden Pendant"
+	quest.6F10A931A2766067.quest_desc: ["&bBirch Drying Rack&r - part of the &eTwilight Artifacts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6F10A931A2766067.quest_subtitle: "Twilight Artifacts"
+	quest.6F10A931A2766067.title: "Birch Drying Rack"
+	quest.7042D1AE630A7EBF.quest_desc: ["&bCyan Super Candle&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7042D1AE630A7EBF.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.7042D1AE630A7EBF.title: "Cyan Super Candle"
+	quest.7081101911591D5A.quest_desc: ["&bBrown String Curtain&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7081101911591D5A.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.7081101911591D5A.title: "Brown String Curtain"
+	quest.70B3D5434D2886A7.quest_desc: ["&bChiseled Shiverstone Bricks&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fShiverstone&r, &fShiverstone Bricks&r."]
+	quest.70B3D5434D2886A7.quest_subtitle: "Deep Cavern Metals"
+	quest.70B3D5434D2886A7.title: "Chiseled Shiverstone Bricks"
+	quest.717A2F000C2EF833.quest_desc: ["&bCut Gloomslate&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fSmooth Gloomslate&r."]
+	quest.717A2F000C2EF833.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.717A2F000C2EF833.title: "Cut Gloomslate"
+	quest.718E8BBA45A456AF.quest_desc: ["&bRaw Cloggrum&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Raw Cloggrum&r."]
+	quest.718E8BBA45A456AF.quest_subtitle: "Deep Cavern Metals"
+	quest.718E8BBA45A456AF.title: "Raw Cloggrum"
+	quest.719B5ABAB3568588.quest_desc: ["&bBlue Cape&r - part of the &eAether Sky Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.719B5ABAB3568588.quest_subtitle: "Aether Sky Relics"
+	quest.719B5ABAB3568588.title: "Blue Cape"
+	quest.733356558B836530.quest_desc: ["&bRainbow Oak Sapling&r - part of the &eTwilight Artifacts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.733356558B836530.quest_subtitle: "Twilight Artifacts"
+	quest.733356558B836530.title: "Rainbow Oak Sapling"
+	quest.735E22BBAD338E20.quest_desc: ["&bCracked Shiverstone Bricks&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fShiverstone Bricks&r."]
+	quest.735E22BBAD338E20.quest_subtitle: "Deep Cavern Metals"
+	quest.735E22BBAD338E20.title: "Cracked Shiverstone Bricks"
+	quest.73801F48E3028ADE.quest_desc: ["&bCherry Banister&r - part of the &eTwilight Artifacts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.73801F48E3028ADE.quest_subtitle: "Twilight Artifacts"
+	quest.73801F48E3028ADE.title: "Cherry Banister"
+	quest.73BFF626E3A21416.quest_desc: ["&bSortingwood Banister&r - part of the &eTwilight Artifacts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.73BFF626E3A21416.quest_subtitle: "Twilight Artifacts"
+	quest.73BFF626E3A21416.title: "Sortingwood Banister"
+	quest.74CBF97454189B38.quest_desc: ["&bBlock of Lite&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fLite&r."]
+	quest.74CBF97454189B38.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.74CBF97454189B38.title: "Block of Lite"
+	quest.756A0A5B768B6772.quest_desc: ["&bBamboo Drying Rack&r - part of the &eTwilight Artifacts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.756A0A5B768B6772.quest_subtitle: "Twilight Artifacts"
+	quest.756A0A5B768B6772.title: "Bamboo Drying Rack"
+	quest.75A2EC2CCCFFA710.quest_desc: ["&bCracked Nagastone Stairs (Left)&r - part of the &eTwilight Artifacts&r progression track.\\n\\nRecipe ingredients include: &fCracked Etched Nagastone&r, &fCracked Nagastone Stairs (Right)&r."]
+	quest.75A2EC2CCCFFA710.quest_subtitle: "Twilight Artifacts"
+	quest.75A2EC2CCCFFA710.title: "Cracked Nagastone Stairs (Left)"
+	quest.75DC6B1E9D529BFC.quest_desc: ["&bCloggrum Tiles&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fCloggrum Ingot&r."]
+	quest.75DC6B1E9D529BFC.quest_subtitle: "Deep Cavern Metals"
+	quest.75DC6B1E9D529BFC.title: "Cloggrum Tiles"
+	quest.75EA06DD56CE72AD.quest_desc: ["&bSteeleaf Hoe&r - part of the &eTwilight Artifacts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.75EA06DD56CE72AD.quest_subtitle: "Twilight Artifacts"
+	quest.75EA06DD56CE72AD.title: "Steeleaf Hoe"
+	quest.76A9CC5404E1E786.quest_desc: ["&bBlue Super Candle&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.76A9CC5404E1E786.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.76A9CC5404E1E786.title: "Blue Super Candle"
+	quest.7749CCAFE0BEB287.quest_desc: ["&bBlock of Regalium&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fRegalium Crystal&r."]
+	quest.7749CCAFE0BEB287.quest_subtitle: "Deep Cavern Metals"
+	quest.7749CCAFE0BEB287.title: "Block of Regalium"
+	quest.7782873FE68F362A.quest_desc: ["&bWhite String Curtain&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7782873FE68F362A.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.7782873FE68F362A.title: "White String Curtain"
+	quest.7782BCDE1C12A2D1.quest_desc: ["&bBeef Jerky&r - part of the &eTwilight Artifacts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7782BCDE1C12A2D1.quest_subtitle: "Twilight Artifacts"
+	quest.7782BCDE1C12A2D1.title: "Beef Jerky"
+	quest.78209FD249A6F056.quest_desc: ["&bSmithing Template&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fDepthrock&r."]
+	quest.78209FD249A6F056.quest_subtitle: "Deep Cavern Metals"
+	quest.78209FD249A6F056.title: "Smithing Template"
+	quest.7857884CE623D163.quest_desc: ["&bLuminescent Wax Corner Green&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fLuminescent Wax Channel Green&r, &fLuminescent Wax Node Green&r."]
+	quest.7857884CE623D163.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.7857884CE623D163.title: "Luminescent Wax Corner Green"
+	quest.785C26208108D5C4.quest_desc: ["&bCanopy Drying Rack&r - part of the &eTwilight Artifacts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.785C26208108D5C4.quest_subtitle: "Twilight Artifacts"
+	quest.785C26208108D5C4.title: "Canopy Drying Rack"
+	quest.78B9B882D3222498.quest_desc: ["&bMossy Nagastone Pillar&r - part of the &eTwilight Artifacts&r progression track.\\n\\nRecipe ingredients include: &fNagastone Pillar&r."]
+	quest.78B9B882D3222498.quest_subtitle: "Twilight Artifacts"
+	quest.78B9B882D3222498.title: "Mossy Nagastone Pillar"
+	quest.79E4C46FE83008E6.quest_desc: ["&bGolden Dart Shooter&r - part of the &eAether Sky Relics&r progression track.\\n\\nRecipe ingredients include: &fGolden Amber&r, &fSkyroot Planks&r."]
+	quest.79E4C46FE83008E6.quest_subtitle: "Aether Sky Relics"
+	quest.79E4C46FE83008E6.title: "Golden Dart Shooter"
+	quest.7A370AD59C58142E.quest_desc: ["&bOrange String Curtain&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7A370AD59C58142E.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.7A370AD59C58142E.title: "Orange String Curtain"
+	quest.7AEF8EACF8142013.quest_desc: ["&bGreen Super Candle&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7AEF8EACF8142013.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.7AEF8EACF8142013.title: "Green Super Candle"
+	quest.7AFF338536F055B7.quest_desc: ["&bBloom Planks&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7AFF338536F055B7.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.7AFF338536F055B7.title: "Bloom Planks"
+	quest.7B02600DCEE53178.quest_desc: ["&bCod Jerky&r - part of the &eTwilight Artifacts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7B02600DCEE53178.quest_subtitle: "Twilight Artifacts"
+	quest.7B02600DCEE53178.title: "Cod Jerky"
+	quest.7B40CAD6BD9B5168.quest_desc: ["&bBlock of Cloggrum&r - part of the &eDeep Cavern Metals&r progression track.\\n\\nRecipe ingredients include: &fCloggrum Ingot&r."]
+	quest.7B40CAD6BD9B5168.quest_subtitle: "Deep Cavern Metals"
+	quest.7B40CAD6BD9B5168.title: "Block of Cloggrum"
+	quest.7C1E83C33AC36175.quest_desc: ["&bBlack String Curtain&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7C1E83C33AC36175.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.7C1E83C33AC36175.title: "Black String Curtain"
+	quest.7D648D0E046B5ED7.quest_desc: ["&bGolden Ring&r - part of the &eAether Sky Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7D648D0E046B5ED7.quest_subtitle: "Aether Sky Relics"
+	quest.7D648D0E046B5ED7.title: "Golden Ring"
+	quest.7D789B2AAC71E882.quest_desc: ["&bLuminescent Wax Node Blue&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nRecipe ingredients include: &fLuminescent Wax Channel Blue&r, &fLuminescent Wax Corner Blue&r."]
+	quest.7D789B2AAC71E882.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.7D789B2AAC71E882.title: "Luminescent Wax Node Blue"
+	quest.7E8827644CA7EA2B.quest_desc: ["&bPillar&r - part of the &eAether Sky Relics&r progression track.\\n\\nRecipe ingredients include: &fAngelic Stone&r, &fPillar Top&r."]
+	quest.7E8827644CA7EA2B.quest_subtitle: "Aether Sky Relics"
+	quest.7E8827644CA7EA2B.title: "Pillar"
+	quest.7F508736E871CC2B.quest_desc: ["&bEnchanted Berry&r - part of the &eAether Sky Relics&r progression track.\\n\\nRecipe ingredients include: &fBlue Berry&r."]
+	quest.7F508736E871CC2B.quest_subtitle: "Aether Sky Relics"
+	quest.7F508736E871CC2B.title: "Enchanted Berry"
+	quest.7F864F844040D3F9.quest_desc: ["&bEcho Planks&r - part of the &eWarden \\& Honeycomb Realms&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7F864F844040D3F9.quest_subtitle: "Warden \\& Honeycomb Realms"
+	quest.7F864F844040D3F9.title: "Echo Planks"
+}

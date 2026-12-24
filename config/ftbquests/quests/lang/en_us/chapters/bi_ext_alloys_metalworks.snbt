@@ -1,0 +1,854 @@
+{
+	quest.015A9E9C09EC5CDF.quest_desc: ["&bBrown Foundry Tank&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.015A9E9C09EC5CDF.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.015A9E9C09EC5CDF.title: "Brown Foundry Tank"
+	quest.01CA25D8F65A2376.quest_desc: ["&bRed Mossy Stone Bricks&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fRed Xychorium Gem&r."]
+	quest.01CA25D8F65A2376.quest_subtitle: "XyCraft Engineering"
+	quest.01CA25D8F65A2376.title: "Red Mossy Stone Bricks"
+	quest.0201D1A655A039AA.quest_desc: ["&bLight Blue Foundry Capacitor&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0201D1A655A039AA.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.0201D1A655A039AA.title: "Light Blue Foundry Capacitor"
+	quest.04BBD419ED74BA26.quest_desc: ["&bAdvanced Upgrade Base&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nRecipe ingredients include: &fUpgrade Base&r."]
+	quest.04BBD419ED74BA26.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.04BBD419ED74BA26.title: "Advanced Upgrade Base"
+	quest.04BEE21B3E6CE71C.quest_desc: ["&bRaw Aluminum&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fBlock of Raw Aluminum&r."]
+	quest.04BEE21B3E6CE71C.quest_subtitle: "XyCraft Engineering"
+	quest.04BEE21B3E6CE71C.title: "Raw Aluminum"
+	quest.04F8F4A5020F4B5F.quest_desc: ["&bGreen Chiseled Stone Bricks&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fGreen Xychorium Gem&r."]
+	quest.04F8F4A5020F4B5F.quest_subtitle: "XyCraft Engineering"
+	quest.04F8F4A5020F4B5F.title: "Green Chiseled Stone Bricks"
+	quest.053252E035133702.quest_desc: ["&bPlatinum Block&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fPlatinum Block 1x&r."]
+	quest.053252E035133702.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.053252E035133702.title: "Platinum Block"
+	quest.05375469C3C5EF30.quest_desc: ["&bBlue Aluminum Tiles&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fBlue Aluminum Bricks&r."]
+	quest.05375469C3C5EF30.quest_subtitle: "XyCraft Engineering"
+	quest.05375469C3C5EF30.title: "Blue Aluminum Tiles"
+	quest.0583123433D812D1.quest_desc: ["&bDirty Platinum Dust&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0583123433D812D1.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.0583123433D812D1.title: "Dirty Platinum Dust"
+	quest.0586B4F1CB4CBDCD.quest_desc: ["&bBronze Rod&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0586B4F1CB4CBDCD.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.0586B4F1CB4CBDCD.title: "Bronze Rod"
+	quest.07B32C2FF5427A02.quest_desc: ["&bPlatinum Rod&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.07B32C2FF5427A02.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.07B32C2FF5427A02.title: "Platinum Rod"
+	quest.07BD46A0FC25CBD3.quest_desc: ["&bGreen Stone Bricks&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fGreen Xychorium Gem&r."]
+	quest.07BD46A0FC25CBD3.quest_subtitle: "XyCraft Engineering"
+	quest.07BD46A0FC25CBD3.title: "Green Stone Bricks"
+	quest.07E1A88AB9ACE7D7.quest_desc: ["&bBlue Chiseled Red Sandstone&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fBlue Xychorium Gem&r."]
+	quest.07E1A88AB9ACE7D7.quest_subtitle: "XyCraft Engineering"
+	quest.07E1A88AB9ACE7D7.title: "Blue Chiseled Red Sandstone"
+	quest.088DA58DC8E98124.quest_desc: ["&bDark Aluminum Trim&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.088DA58DC8E98124.quest_subtitle: "XyCraft Engineering"
+	quest.088DA58DC8E98124.title: "Dark Aluminum Trim"
+	quest.094CC0A31C8A2A3D.quest_desc: ["&bCrude Repair Kit&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.094CC0A31C8A2A3D.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.094CC0A31C8A2A3D.title: "Crude Repair Kit"
+	quest.09AC6999F1B5C930.quest_desc: ["&bCopper Chain&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.09AC6999F1B5C930.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.09AC6999F1B5C930.title: "Copper Chain"
+	quest.0A1C51ED56FCC864.quest_desc: ["&bPlatinum Gear&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0A1C51ED56FCC864.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.0A1C51ED56FCC864.title: "Platinum Gear"
+	quest.0B398146331E1D4B.quest_desc: ["&bCrimson Steel Dust&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0B398146331E1D4B.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.0B398146331E1D4B.title: "Crimson Steel Dust"
+	quest.0BDD24AA167B0760.quest_desc: ["&bMolten Refined Glowstone&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0BDD24AA167B0760.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.0BDD24AA167B0760.title: "Molten Refined Glowstone"
+	quest.0BFC0C21C282DCE5.quest_desc: ["&bDemonic Wooden Slab&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0BFC0C21C282DCE5.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.0BFC0C21C282DCE5.title: "Demonic Wooden Slab"
+	quest.0C28C6D3E6874C55.quest_desc: ["&bAllthemodium Crystal&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0C28C6D3E6874C55.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.0C28C6D3E6874C55.title: "Allthemodium Crystal"
+	quest.0CAA3FAF3A37A12B.quest_desc: ["&bRaw Tin Block&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fRaw Tin Block 1x&r."]
+	quest.0CAA3FAF3A37A12B.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.0CAA3FAF3A37A12B.title: "Raw Tin Block"
+	quest.0D7ACA3F6436A819.quest_desc: ["&bMolten Blaze Gold&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0D7ACA3F6436A819.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.0D7ACA3F6436A819.title: "Molten Blaze Gold"
+	quest.0D7C0D48D1CE78B5.quest_desc: ["&bGreen Fire Bricks&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0D7C0D48D1CE78B5.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.0D7C0D48D1CE78B5.title: "Green Fire Bricks"
+	quest.0D8815E6F05799D5.quest_desc: ["&bDark Gilded Blackstone&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fDark Xychorium Gem&r."]
+	quest.0D8815E6F05799D5.quest_subtitle: "XyCraft Engineering"
+	quest.0D8815E6F05799D5.title: "Dark Gilded Blackstone"
+	quest.0E7A66726EAE5E38.quest_desc: ["&bBrown Foundry Capacitor&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0E7A66726EAE5E38.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.0E7A66726EAE5E38.title: "Brown Foundry Capacitor"
+	quest.0E90DF0F41EE7534.quest_desc: ["&bSmooth Smooth Stone&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0E90DF0F41EE7534.quest_subtitle: "XyCraft Engineering"
+	quest.0E90DF0F41EE7534.title: "Smooth Smooth Stone"
+	quest.0E9319D73FDD7167.quest_desc: ["&bAzure Electrum Nugget&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nRecipe ingredients include: &fAzure Electrum Ingot&r."]
+	quest.0E9319D73FDD7167.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.0E9319D73FDD7167.title: "Azure Electrum Nugget"
+	quest.0F0DB88709C12E17.quest_desc: ["&bInvar Ore Hammer&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0F0DB88709C12E17.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.0F0DB88709C12E17.title: "Invar Ore Hammer"
+	quest.0F94DD93D15CDDE3.quest_desc: ["&b%s&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0F94DD93D15CDDE3.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.0F94DD93D15CDDE3.title: "%s"
+	quest.101CA0F0DECC184D.quest_desc: ["&bAncient Stone Slab&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fAncient Stone&r."]
+	quest.101CA0F0DECC184D.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.101CA0F0DECC184D.title: "Ancient Stone Slab"
+	quest.101DDA23F8DFE955.quest_desc: ["&bRaw Platinum Block&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fRaw Platinum Block 1x&r."]
+	quest.101DDA23F8DFE955.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.101DDA23F8DFE955.title: "Raw Platinum Block"
+	quest.10A0B91CEECE3FE9.quest_desc: ["&bAluminum Sheet&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.10A0B91CEECE3FE9.quest_subtitle: "XyCraft Engineering"
+	quest.10A0B91CEECE3FE9.title: "Aluminum Sheet"
+	quest.11070AD2B4119442.quest_desc: ["&bCrude Hammer&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nRecipe ingredients include: &fCrude Tool Parts&r."]
+	quest.11070AD2B4119442.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.11070AD2B4119442.title: "Crude Hammer"
+	quest.110FE82AB6BBB961.quest_desc: ["&bLead Block&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fLead Block 1x&r."]
+	quest.110FE82AB6BBB961.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.110FE82AB6BBB961.title: "Lead Block"
+	quest.11CA11E1E91FCB4E.quest_desc: ["&bCopper Soul Lantern&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.11CA11E1E91FCB4E.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.11CA11E1E91FCB4E.title: "Copper Soul Lantern"
+	quest.11EEF086CE1D255B.quest_desc: ["&bLead Dust&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.11EEF086CE1D255B.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.11EEF086CE1D255B.title: "Lead Dust"
+	quest.1217DEDEB9C80BBD.quest_desc: ["&bDirty Uranium Dust&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1217DEDEB9C80BBD.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.1217DEDEB9C80BBD.title: "Dirty Uranium Dust"
+	quest.129AC23FFFF7F893.quest_desc: ["&bRed Immortal Aluminum&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.129AC23FFFF7F893.quest_subtitle: "XyCraft Engineering"
+	quest.129AC23FFFF7F893.title: "Red Immortal Aluminum"
+	quest.1304B19B4F38EEA6.quest_desc: ["&bRed Polished Blackstone Bricks&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fRed Xychorium Gem&r."]
+	quest.1304B19B4F38EEA6.quest_subtitle: "XyCraft Engineering"
+	quest.1304B19B4F38EEA6.title: "Red Polished Blackstone Bricks"
+	quest.1366A0884FDD9BDD.quest_desc: ["&bDirty Iridium Dust&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1366A0884FDD9BDD.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.1366A0884FDD9BDD.title: "Dirty Iridium Dust"
+	quest.13FBCF36486F50FB.quest_desc: ["&bAluminum Nugget&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fAluminum Ingot&r."]
+	quest.13FBCF36486F50FB.quest_subtitle: "XyCraft Engineering"
+	quest.13FBCF36486F50FB.title: "Aluminum Nugget"
+	quest.1446E13C1868917B.quest_desc: ["&bGreen Chiseled Red Sandstone&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fGreen Xychorium Gem&r."]
+	quest.1446E13C1868917B.quest_subtitle: "XyCraft Engineering"
+	quest.1446E13C1868917B.title: "Green Chiseled Red Sandstone"
+	quest.149383D3A1227F5D.quest_desc: ["&bCopper Gear&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.149383D3A1227F5D.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.149383D3A1227F5D.title: "Copper Gear"
+	quest.14EF7A3EBE57C14D.quest_desc: ["&bRaw Iridium&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.14EF7A3EBE57C14D.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.14EF7A3EBE57C14D.title: "Raw Iridium"
+	quest.154DB736903C7A98.quest_desc: ["&bBlack Foundry Capacitor&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.154DB736903C7A98.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.154DB736903C7A98.title: "Black Foundry Capacitor"
+	quest.15AF236EF4AAF935.quest_desc: ["&bSoul Wooden Slab&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.15AF236EF4AAF935.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.15AF236EF4AAF935.title: "Soul Wooden Slab"
+	quest.15B3A5AAEB267EE1.quest_desc: ["&bBlue Polished Blackstone Bricks&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fBlue Xychorium Gem&r."]
+	quest.15B3A5AAEB267EE1.quest_subtitle: "XyCraft Engineering"
+	quest.15B3A5AAEB267EE1.title: "Blue Polished Blackstone Bricks"
+	quest.15C10D0E743F34FF.quest_desc: ["&bGray Foundry Window&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.15C10D0E743F34FF.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.15C10D0E743F34FF.title: "Gray Foundry Window"
+	quest.171BDA5F62414338.quest_desc: ["&bAluminum Dust&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.171BDA5F62414338.quest_subtitle: "XyCraft Engineering"
+	quest.171BDA5F62414338.title: "Aluminum Dust"
+	quest.175BDA4F20A1A6D3.quest_desc: ["&bLight Immortal Stone&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.175BDA4F20A1A6D3.quest_subtitle: "XyCraft Engineering"
+	quest.175BDA4F20A1A6D3.title: "Light Immortal Stone"
+	quest.178857C5A3A0BBCE.quest_desc: ["&bAluminum Ore&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.178857C5A3A0BBCE.quest_subtitle: "XyCraft Engineering"
+	quest.178857C5A3A0BBCE.title: "Aluminum Ore"
+	quest.1913ABD4D75CB366.quest_desc: ["&bDirty Osmium Dust&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1913ABD4D75CB366.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.1913ABD4D75CB366.title: "Dirty Osmium Dust"
+	quest.19A8EB4CE023F4D5.quest_desc: ["&bBlock of Azure Silver&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nRecipe ingredients include: &fAzure Silver Ingot&r."]
+	quest.19A8EB4CE023F4D5.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.19A8EB4CE023F4D5.title: "Block of Azure Silver"
+	quest.1A3D822BF685ECE9.quest_desc: ["&bRaw Aluminum Block&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fRaw Aluminum Block 1x&r."]
+	quest.1A3D822BF685ECE9.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.1A3D822BF685ECE9.title: "Raw Aluminum Block"
+	quest.1A735821B401FC3C.quest_desc: ["&bRed Gilded Blackstone&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fRed Xychorium Gem&r."]
+	quest.1A735821B401FC3C.quest_subtitle: "XyCraft Engineering"
+	quest.1A735821B401FC3C.title: "Red Gilded Blackstone"
+	quest.1AA796D64A34C403.quest_desc: ["&bCrude Mixer&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nRecipe ingredients include: &fFlax String&r."]
+	quest.1AA796D64A34C403.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.1AA796D64A34C403.title: "Crude Mixer"
+	quest.1AF06CBAC4B0843E.quest_desc: ["&b%s Ingot&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1AF06CBAC4B0843E.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.1AF06CBAC4B0843E.title: "%s Ingot"
+	quest.1B15F7F6B8E48ADF.quest_desc: ["&bLight Immortal Aluminum&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1B15F7F6B8E48ADF.quest_subtitle: "XyCraft Engineering"
+	quest.1B15F7F6B8E48ADF.title: "Light Immortal Aluminum"
+	quest.1B94B9914A11BBFA.quest_desc: ["&bBlock of Raw Aluminum&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fRaw Aluminum&r."]
+	quest.1B94B9914A11BBFA.quest_subtitle: "XyCraft Engineering"
+	quest.1B94B9914A11BBFA.title: "Block of Raw Aluminum"
+	quest.1BB8832539068C8F.quest_desc: ["&bDark Aluminum Bricks&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fAluminum Bricks&r."]
+	quest.1BB8832539068C8F.quest_subtitle: "XyCraft Engineering"
+	quest.1BB8832539068C8F.title: "Dark Aluminum Bricks"
+	quest.1C43B4A15BF32053.quest_desc: ["&bRaw Lead&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1C43B4A15BF32053.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.1C43B4A15BF32053.title: "Raw Lead"
+	quest.1C9260525877BB56.quest_desc: ["&bMolten Steel&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1C9260525877BB56.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.1C9260525877BB56.title: "Molten Steel"
+	quest.1CB4FB5EE8042D42.quest_desc: ["&bRaw Tin&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1CB4FB5EE8042D42.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.1CB4FB5EE8042D42.title: "Raw Tin"
+	quest.1CB59BC6371A69C8.quest_desc: ["&bBronze Ore Hammer&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1CB59BC6371A69C8.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.1CB59BC6371A69C8.title: "Bronze Ore Hammer"
+	quest.1E4A258771D68DEB.quest_desc: ["&bCopper Lantern&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1E4A258771D68DEB.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.1E4A258771D68DEB.title: "Copper Lantern"
+	quest.1E5A9F8055203990.quest_desc: ["&bDark Chiseled Sandstone&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fDark Xychorium Gem&r."]
+	quest.1E5A9F8055203990.quest_subtitle: "XyCraft Engineering"
+	quest.1E5A9F8055203990.title: "Dark Chiseled Sandstone"
+	quest.1E68F96D4697056D.quest_desc: ["&bLight Blue Fire Bricks&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1E68F96D4697056D.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.1E68F96D4697056D.title: "Light Blue Fire Bricks"
+	quest.1F0E644450F2CCAD.quest_desc: ["&bBlock of Silver&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nRecipe ingredients include: &fSilver Ingot&r."]
+	quest.1F0E644450F2CCAD.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.1F0E644450F2CCAD.title: "Block of Silver"
+	quest.1FD4C84288FD94D5.quest_desc: ["&bDark Immortal Stone&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1FD4C84288FD94D5.quest_subtitle: "XyCraft Engineering"
+	quest.1FD4C84288FD94D5.title: "Dark Immortal Stone"
+	quest.1FECC87EF6440170.quest_desc: ["&bCopper Rail&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1FECC87EF6440170.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.1FECC87EF6440170.title: "Copper Rail"
+	quest.1FFF72ECDF69C26F.quest_desc: ["&bRaw Osmium&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1FFF72ECDF69C26F.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.1FFF72ECDF69C26F.title: "Raw Osmium"
+	quest.206ED0D18EAE1F68.quest_desc: ["&bGreen Foundry Capacitor&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.206ED0D18EAE1F68.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.206ED0D18EAE1F68.title: "Green Foundry Capacitor"
+	quest.20A20DCE6FB00C9F.quest_desc: ["&bLight Gray Foundry Tank&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.20A20DCE6FB00C9F.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.20A20DCE6FB00C9F.title: "Light Gray Foundry Tank"
+	quest.216F0E8367869F5E.quest_desc: ["&bStone Torch&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.216F0E8367869F5E.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.216F0E8367869F5E.title: "Stone Torch"
+	quest.21F8054FE969852B.quest_desc: ["&bBlue Gilded Blackstone&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fBlue Xychorium Gem&r."]
+	quest.21F8054FE969852B.quest_subtitle: "XyCraft Engineering"
+	quest.21F8054FE969852B.title: "Blue Gilded Blackstone"
+	quest.2224F1CE48165157.quest_desc: ["&bBlue End Stone Bricks&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fBlue Xychorium Gem&r."]
+	quest.2224F1CE48165157.quest_subtitle: "XyCraft Engineering"
+	quest.2224F1CE48165157.title: "Blue End Stone Bricks"
+	quest.2238F8D341A19D88.quest_desc: ["&bAluminum Storage&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fAluminum Ingot&r."]
+	quest.2238F8D341A19D88.quest_subtitle: "XyCraft Engineering"
+	quest.2238F8D341A19D88.title: "Aluminum Storage"
+	quest.238C2F61F15A49D5.quest_desc: ["&bDirty Zinc Dust&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.238C2F61F15A49D5.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.238C2F61F15A49D5.title: "Dirty Zinc Dust"
+	quest.2441E0A19D55BDDA.quest_desc: ["&bBrown Fire Bricks&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2441E0A19D55BDDA.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.2441E0A19D55BDDA.title: "Brown Fire Bricks"
+	quest.24A9679384A9A383.quest_desc: ["&bStone Anvil&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.24A9679384A9A383.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.24A9679384A9A383.title: "Stone Anvil"
+	quest.24D4E979B3E03D94.quest_desc: ["&bDark Stone Bricks&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fDark Xychorium Gem&r."]
+	quest.24D4E979B3E03D94.quest_subtitle: "XyCraft Engineering"
+	quest.24D4E979B3E03D94.title: "Dark Stone Bricks"
+	quest.24D86F4E0D764D77.quest_desc: ["&bStone Rod&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.24D86F4E0D764D77.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.24D86F4E0D764D77.title: "Stone Rod"
+	quest.2514B651DFBF034F.quest_desc: ["&bMace Core&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nRecipe ingredients include: &f%s Alloy&r, &fCrude %s Alloy&r, &f%s Hybrid Gem&r, &f%s Super Alloy&r."]
+	quest.2514B651DFBF034F.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.2514B651DFBF034F.title: "Mace Core"
+	quest.256F3A52B67FAE8B.quest_desc: ["&bCoating Smithing Template&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.256F3A52B67FAE8B.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.256F3A52B67FAE8B.title: "Coating Smithing Template"
+	quest.26B9D1B420E65BFB.quest_desc: ["&bRed Stone Bricks&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fRed Xychorium Gem&r."]
+	quest.26B9D1B420E65BFB.quest_subtitle: "XyCraft Engineering"
+	quest.26B9D1B420E65BFB.title: "Red Stone Bricks"
+	quest.27E8FC4385B278D0.quest_desc: ["&bFluffy Seeds&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nRecipe ingredients include: &fFluffy Puff&r."]
+	quest.27E8FC4385B278D0.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.27E8FC4385B278D0.title: "Fluffy Seeds"
+	quest.2895C29775C7C9CD.quest_desc: ["&bLight End Stone Bricks&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fLight Xychorium Gem&r."]
+	quest.2895C29775C7C9CD.quest_subtitle: "XyCraft Engineering"
+	quest.2895C29775C7C9CD.title: "Light End Stone Bricks"
+	quest.28B748C9F38449F6.quest_desc: ["&bDirty Vibranium Dust&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.28B748C9F38449F6.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.28B748C9F38449F6.title: "Dirty Vibranium Dust"
+	quest.2A1E580ADE08C0B2.quest_desc: ["&bDirty Aluminum Dust&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2A1E580ADE08C0B2.quest_subtitle: "XyCraft Engineering"
+	quest.2A1E580ADE08C0B2.title: "Dirty Aluminum Dust"
+	quest.2A674B57C11CD48B.quest_desc: ["&bDark Aluminum Pillar&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2A674B57C11CD48B.quest_subtitle: "XyCraft Engineering"
+	quest.2A674B57C11CD48B.title: "Dark Aluminum Pillar"
+	quest.2A85498BEA593DA8.quest_desc: ["&bAzure Silver Nugget&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nRecipe ingredients include: &fAzure Silver Ingot&r."]
+	quest.2A85498BEA593DA8.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.2A85498BEA593DA8.title: "Azure Silver Nugget"
+	quest.2AA052FCBCA8A869.quest_desc: ["&bRed Immortal Stone&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2AA052FCBCA8A869.quest_subtitle: "XyCraft Engineering"
+	quest.2AA052FCBCA8A869.title: "Red Immortal Stone"
+	quest.2B314925E1477CB8.quest_desc: ["&bGreen Gilded Blackstone&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fGreen Xychorium Gem&r."]
+	quest.2B314925E1477CB8.quest_subtitle: "XyCraft Engineering"
+	quest.2B314925E1477CB8.title: "Green Gilded Blackstone"
+	quest.2B906D68E5A5B783.quest_desc: ["&bDeepslate Aluminum Ore&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2B906D68E5A5B783.quest_subtitle: "XyCraft Engineering"
+	quest.2B906D68E5A5B783.title: "Deepslate Aluminum Ore"
+	quest.2BCB67000AD2DA9D.quest_desc: ["&bGreen Aluminum Bricks&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fAluminum Bricks&r."]
+	quest.2BCB67000AD2DA9D.quest_subtitle: "XyCraft Engineering"
+	quest.2BCB67000AD2DA9D.title: "Green Aluminum Bricks"
+	quest.2BDF659F8C16F198.quest_desc: ["&bGray Foundry Tank&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2BDF659F8C16F198.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.2BDF659F8C16F198.title: "Gray Foundry Tank"
+	quest.2BFB8EDA5AC92554.quest_desc: ["&bAzure Electrum Dust&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2BFB8EDA5AC92554.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.2BFB8EDA5AC92554.title: "Azure Electrum Dust"
+	quest.2C2C39DC97CA79FD.quest_desc: ["&bCopper Nugget&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2C2C39DC97CA79FD.quest_subtitle: "XyCraft Engineering"
+	quest.2C2C39DC97CA79FD.title: "Copper Nugget"
+	quest.2C42E50739598A2C.quest_desc: ["&bGolden Nether Banana&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nRecipe ingredients include: &fNether Banana&r."]
+	quest.2C42E50739598A2C.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.2C42E50739598A2C.title: "Golden Nether Banana"
+	quest.2C46A70D74010DC9.quest_desc: ["&bBlue Mossy Stone Bricks&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fBlue Xychorium Gem&r."]
+	quest.2C46A70D74010DC9.quest_subtitle: "XyCraft Engineering"
+	quest.2C46A70D74010DC9.title: "Blue Mossy Stone Bricks"
+	quest.2C75DC04ABFDA7B6.quest_desc: ["&bCopper Anvil&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2C75DC04ABFDA7B6.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.2C75DC04ABFDA7B6.title: "Copper Anvil"
+	quest.2CC080FCDE35DD8C.quest_desc: ["&bRed Aluminum Bricks&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fAluminum Bricks&r."]
+	quest.2CC080FCDE35DD8C.quest_subtitle: "XyCraft Engineering"
+	quest.2CC080FCDE35DD8C.title: "Red Aluminum Bricks"
+	quest.2D676C50F190AF5C.quest_desc: ["&bBlue Immortal Stone&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2D676C50F190AF5C.quest_subtitle: "XyCraft Engineering"
+	quest.2D676C50F190AF5C.title: "Blue Immortal Stone"
+	quest.2DB4A5DC4697D900.quest_desc: ["&bRaw Osmium Block&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fRaw Osmium Block 1x&r."]
+	quest.2DB4A5DC4697D900.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.2DB4A5DC4697D900.title: "Raw Osmium Block"
+	quest.2DFC0F1B83AF7114.quest_desc: ["&bDark Xychorium Ore&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2DFC0F1B83AF7114.quest_subtitle: "XyCraft Engineering"
+	quest.2DFC0F1B83AF7114.title: "Dark Xychorium Ore"
+	quest.2E5B1F4036184AD3.quest_desc: ["&bAncient Smooth Stone Slab&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fAncient Smooth Stone&r."]
+	quest.2E5B1F4036184AD3.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.2E5B1F4036184AD3.title: "Ancient Smooth Stone Slab"
+	quest.2E8A2AE4E688014A.quest_desc: ["&bDark Immortal Aluminum&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2E8A2AE4E688014A.quest_subtitle: "XyCraft Engineering"
+	quest.2E8A2AE4E688014A.title: "Dark Immortal Aluminum"
+	quest.2EB0EBE792651D7C.quest_desc: ["&bReinforced Silver Rod&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nRecipe ingredients include: &fChaos Essence&r."]
+	quest.2EB0EBE792651D7C.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.2EB0EBE792651D7C.title: "Reinforced Silver Rod"
+	quest.311F321C740573A0.quest_desc: ["Grow Xychorium crystals, build Fabricators, Hydro Pumps, and colorful XyCraft tech."]
+	quest.311F321C740573A0.quest_subtitle: "XyCraft Engineering"
+	quest.311F321C740573A0.title: "&bIII. XyCraft Xychorium, Extractors \\& Fabricators"
+	quest.31C6BD8A928499F5.quest_desc: ["&bMolten Invar&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.31C6BD8A928499F5.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.31C6BD8A928499F5.title: "Molten Invar"
+	quest.31CF9B2F037C5ED0.quest_desc: ["&bCopper Bars&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.31CF9B2F037C5ED0.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.31CF9B2F037C5ED0.title: "Copper Bars"
+	quest.3244B663FDD52A58.quest_desc: ["&bLight Blue Foundry Window&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3244B663FDD52A58.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.3244B663FDD52A58.title: "Light Blue Foundry Window"
+	quest.324AA82DA5EA4A6F.quest_desc: ["&bLight Chiseled Red Sandstone&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fLight Xychorium Gem&r."]
+	quest.324AA82DA5EA4A6F.quest_subtitle: "XyCraft Engineering"
+	quest.324AA82DA5EA4A6F.title: "Light Chiseled Red Sandstone"
+	quest.329780C5BCA80561.quest_desc: ["&bDirty Allthemodium Dust&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.329780C5BCA80561.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.329780C5BCA80561.title: "Dirty Allthemodium Dust"
+	quest.32A79AE420D02641.quest_desc: ["&bRaw Zinc&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.32A79AE420D02641.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.32A79AE420D02641.title: "Raw Zinc"
+	quest.336C7E4D04EE6CD4.quest_desc: ["&bCrude Knife&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nRecipe ingredients include: &fCrude Tool Parts&r."]
+	quest.336C7E4D04EE6CD4.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.336C7E4D04EE6CD4.title: "Crude Knife"
+	quest.3380701B2E7AA18B.quest_desc: ["&bRed Aluminum Pillar&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3380701B2E7AA18B.quest_subtitle: "XyCraft Engineering"
+	quest.3380701B2E7AA18B.title: "Red Aluminum Pillar"
+	quest.3427EF65A83799BD.quest_desc: ["&bCrimson Iron Dust&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3427EF65A83799BD.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.3427EF65A83799BD.title: "Crimson Iron Dust"
+	quest.346FDCEBAAADEA1A.quest_desc: ["&bGreen End Stone Bricks&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fGreen Xychorium Gem&r."]
+	quest.346FDCEBAAADEA1A.quest_subtitle: "XyCraft Engineering"
+	quest.346FDCEBAAADEA1A.title: "Green End Stone Bricks"
+	quest.352D1A95EB5B7EC4.quest_desc: ["&bTyrian Steel Nugget&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nRecipe ingredients include: &fTyrian Steel Ingot&r."]
+	quest.352D1A95EB5B7EC4.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.352D1A95EB5B7EC4.title: "Tyrian Steel Nugget"
+	quest.354098857C03BC1B.quest_desc: ["&bAncient Wooden Slab&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.354098857C03BC1B.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.354098857C03BC1B.title: "Ancient Wooden Slab"
+	quest.3551C675FD777512.quest_desc: ["&bUnobtainium Shard&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3551C675FD777512.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.3551C675FD777512.title: "Unobtainium Shard"
+	quest.3552DEEC7F4CA50C.quest_desc: ["&bIron Rod&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3552DEEC7F4CA50C.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.3552DEEC7F4CA50C.title: "Iron Rod"
+	quest.35B875CE34C9B4D7.quest_desc: ["&bLight Aluminum Bricks&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fAluminum Bricks&r."]
+	quest.35B875CE34C9B4D7.quest_subtitle: "XyCraft Engineering"
+	quest.35B875CE34C9B4D7.title: "Light Aluminum Bricks"
+	quest.35CE4F9546550CFB.quest_desc: ["&bCyan Foundry Capacitor&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.35CE4F9546550CFB.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.35CE4F9546550CFB.title: "Cyan Foundry Capacitor"
+	quest.35EACEF824C22BF7.quest_desc: ["&bTyrian Steel Dust&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.35EACEF824C22BF7.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.35EACEF824C22BF7.title: "Tyrian Steel Dust"
+	quest.3630C99E57926370.quest_desc: ["&bRaw Platinum&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3630C99E57926370.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.3630C99E57926370.title: "Raw Platinum"
+	quest.3820FBB7247B69F0.quest_desc: ["&bSilver Ingot&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nRecipe ingredients include: &fRaw Silver&r, &fBlock of Silver&r, &fSilver Nugget&r."]
+	quest.3820FBB7247B69F0.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.3820FBB7247B69F0.title: "Silver Ingot"
+	quest.38FFBAC0FA5C6C03.quest_desc: ["&bAluminum Wrench&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.38FFBAC0FA5C6C03.quest_subtitle: "XyCraft Engineering"
+	quest.38FFBAC0FA5C6C03.title: "Aluminum Wrench"
+	quest.3910F534F3235E58.quest_desc: ["&bRaw Lead Block&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fRaw Lead Block 1x&r."]
+	quest.3910F534F3235E58.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.3910F534F3235E58.title: "Raw Lead Block"
+	quest.39FAEFF501792B21.quest_desc: ["&bAluminum Bricks&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.39FAEFF501792B21.quest_subtitle: "XyCraft Engineering"
+	quest.39FAEFF501792B21.title: "Aluminum Bricks"
+	quest.3A69F1F214AAAE87.quest_desc: ["&bBrown Foundry Window&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3A69F1F214AAAE87.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.3A69F1F214AAAE87.title: "Brown Foundry Window"
+	quest.3A87FA6C0F652576.quest_desc: ["&bLight Stone Bricks&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fLight Xychorium Gem&r."]
+	quest.3A87FA6C0F652576.quest_subtitle: "XyCraft Engineering"
+	quest.3A87FA6C0F652576.title: "Light Stone Bricks"
+	quest.3ABBD4B00AB18F21.quest_desc: ["&bDirty Nickel Dust&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3ABBD4B00AB18F21.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.3ABBD4B00AB18F21.title: "Dirty Nickel Dust"
+	quest.3B92D133EA97B363.quest_desc: ["&bInvar Dust&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fIron Dust&r."]
+	quest.3B92D133EA97B363.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.3B92D133EA97B363.title: "Invar Dust"
+	quest.3BF8EFEBEA09A2A7.quest_desc: ["&bLight Aluminum Trim&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3BF8EFEBEA09A2A7.quest_subtitle: "XyCraft Engineering"
+	quest.3BF8EFEBEA09A2A7.title: "Light Aluminum Trim"
+	quest.3C300CEEEEE368C2.quest_desc: ["&bAluminum Torch&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3C300CEEEEE368C2.quest_subtitle: "XyCraft Engineering"
+	quest.3C300CEEEEE368C2.title: "Aluminum Torch"
+	quest.3CF94C54F23622C2.quest_desc: ["Refine AllTheOres metals, Allthemodium alloys, Silent Gear \\& Productive Metalworks foundry castings, Silent Gems, and XyCraft machines."]
+	quest.3CF94C54F23622C2.quest_subtitle: "Alloys, Foundries, Blueprints \\& XyCraft Fabricators"
+	quest.3CF94C54F23622C2.title: "&6AllTheOres, Metalworks \\& XyCraft"
+	quest.3E38AA7E02A038F3.quest_desc: ["&bCyan Fire Bricks&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3E38AA7E02A038F3.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.3E38AA7E02A038F3.title: "Cyan Fire Bricks"
+	quest.3E63DF332B40171E.quest_desc: ["&bRed Aluminum Trim&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3E63DF332B40171E.quest_subtitle: "XyCraft Engineering"
+	quest.3E63DF332B40171E.title: "Red Aluminum Trim"
+	quest.3E64AC0E27F984A2.quest_desc: ["&bAluminum Tiles&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fAluminum Bricks&r."]
+	quest.3E64AC0E27F984A2.quest_subtitle: "XyCraft Engineering"
+	quest.3E64AC0E27F984A2.title: "Aluminum Tiles"
+	quest.3F9E439C9ABE6AF1.quest_desc: ["&bBrown Foundry Drain&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3F9E439C9ABE6AF1.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.3F9E439C9ABE6AF1.title: "Brown Foundry Drain"
+	quest.40D2FB93191150C8.quest_desc: ["&bAncient Cracked Stone Brick Slab&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fAncient Cracked Stone Bricks&r."]
+	quest.40D2FB93191150C8.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.40D2FB93191150C8.title: "Ancient Cracked Stone Brick Slab"
+	quest.4105B30A2B53DCB7.quest_desc: ["&bLight Polished Blackstone Bricks&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fLight Xychorium Gem&r."]
+	quest.4105B30A2B53DCB7.quest_subtitle: "XyCraft Engineering"
+	quest.4105B30A2B53DCB7.title: "Light Polished Blackstone Bricks"
+	quest.437B7BEB00D9AC58.quest_desc: ["&bGold Sheet&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.437B7BEB00D9AC58.quest_subtitle: "XyCraft Engineering"
+	quest.437B7BEB00D9AC58.title: "Gold Sheet"
+	quest.43B6820B1C2CA505.quest_desc: ["&bDirty Lead Dust&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.43B6820B1C2CA505.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.43B6820B1C2CA505.title: "Dirty Lead Dust"
+	quest.43D76A3CE2C17080.quest_desc: ["Blocks, ingots, dusts, gears, plates, and ATM superalloys."]
+	quest.43D76A3CE2C17080.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.43D76A3CE2C17080.title: "&6I. AllTheOres \\& Allthemodium Metallurgy"
+	quest.442EC01740EAABED.quest_desc: ["&bRaw Crimson Iron&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nRecipe ingredients include: &fRaw Crimson Iron Block&r."]
+	quest.442EC01740EAABED.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.442EC01740EAABED.title: "Raw Crimson Iron"
+	quest.4466D608D7396761.quest_desc: ["&bBlue Foundry Window&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4466D608D7396761.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.4466D608D7396761.title: "Blue Foundry Window"
+	quest.44DC9E23F07ED00F.quest_desc: ["&bLight Gray Foundry Window&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.44DC9E23F07ED00F.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.44DC9E23F07ED00F.title: "Light Gray Foundry Window"
+	quest.4545122806C9DBDE.quest_desc: ["&bRed Chiseled Stone Bricks&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fRed Xychorium Gem&r."]
+	quest.4545122806C9DBDE.quest_subtitle: "XyCraft Engineering"
+	quest.4545122806C9DBDE.title: "Red Chiseled Stone Bricks"
+	quest.45816128EB3E1868.quest_desc: ["&bOsmium Dust&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.45816128EB3E1868.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.45816128EB3E1868.title: "Osmium Dust"
+	quest.45C5B05CAF0E4E7F.quest_desc: ["&bDirty Silver Dust&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.45C5B05CAF0E4E7F.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.45C5B05CAF0E4E7F.title: "Dirty Silver Dust"
+	quest.477A40B646F84F2F.quest_desc: ["&bBlue Xychorium Ore&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.477A40B646F84F2F.quest_subtitle: "XyCraft Engineering"
+	quest.477A40B646F84F2F.title: "Blue Xychorium Ore"
+	quest.47992CD29DABB629.quest_desc: ["&bDirty Tin Dust&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.47992CD29DABB629.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.47992CD29DABB629.title: "Dirty Tin Dust"
+	quest.47BD4BAA595AB192.quest_desc: ["&bGreen Foundry Drain&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.47BD4BAA595AB192.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.47BD4BAA595AB192.title: "Green Foundry Drain"
+	quest.47EB39C42D6169A4.quest_desc: ["&bIron Ore Hammer&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.47EB39C42D6169A4.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.47EB39C42D6169A4.title: "Iron Ore Hammer"
+	quest.483CB245C9DE7278.quest_desc: ["&bAncient Stone Brick Slab&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fAncient Stone Bricks&r."]
+	quest.483CB245C9DE7278.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.483CB245C9DE7278.title: "Ancient Stone Brick Slab"
+	quest.48A5C5583C634CC4.quest_desc: ["&bBlue Aluminum Pillar&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.48A5C5583C634CC4.quest_subtitle: "XyCraft Engineering"
+	quest.48A5C5583C634CC4.title: "Blue Aluminum Pillar"
+	quest.492242C072563BD7.quest_desc: ["&bMolten Azure Electrum&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.492242C072563BD7.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.492242C072563BD7.title: "Molten Azure Electrum"
+	quest.499A520064B9B258.quest_desc: ["&bCinnabar Dust&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.499A520064B9B258.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.499A520064B9B258.title: "Cinnabar Dust"
+	quest.49CD6E05706552B8.quest_desc: ["&bAncient Mossy Stone Slab&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fAncient Mossy Stone&r."]
+	quest.49CD6E05706552B8.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.49CD6E05706552B8.title: "Ancient Mossy Stone Slab"
+	quest.49D5C18A9521EF6D.quest_desc: ["&bIron Sheet&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.49D5C18A9521EF6D.quest_subtitle: "XyCraft Engineering"
+	quest.49D5C18A9521EF6D.title: "Iron Sheet"
+	quest.49F3B91F684DD407.quest_desc: ["&bRed Chiseled Sandstone&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fRed Xychorium Gem&r."]
+	quest.49F3B91F684DD407.quest_subtitle: "XyCraft Engineering"
+	quest.49F3B91F684DD407.title: "Red Chiseled Sandstone"
+	quest.4A1969D1B1D02498.quest_desc: ["&bGreen Immortal Aluminum&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4A1969D1B1D02498.quest_subtitle: "XyCraft Engineering"
+	quest.4A1969D1B1D02498.title: "Green Immortal Aluminum"
+	quest.4A27D105D0AC0A1D.quest_desc: ["&bRaw Silver&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4A27D105D0AC0A1D.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.4A27D105D0AC0A1D.title: "Raw Silver"
+	quest.4B2C22EF36F86CD1.quest_desc: ["&bDark Polished Blackstone Bricks&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fDark Xychorium Gem&r."]
+	quest.4B2C22EF36F86CD1.quest_subtitle: "XyCraft Engineering"
+	quest.4B2C22EF36F86CD1.title: "Dark Polished Blackstone Bricks"
+	quest.4B435B7B548E3DE6.quest_desc: ["&bCrude Tool Parts&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4B435B7B548E3DE6.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.4B435B7B548E3DE6.title: "Crude Tool Parts"
+	quest.4B667CE03A69EBFC.quest_desc: ["&bBlock of Blaze Gold&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nRecipe ingredients include: &fBlaze Gold Ingot&r."]
+	quest.4B667CE03A69EBFC.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.4B667CE03A69EBFC.title: "Block of Blaze Gold"
+	quest.4BA6D13BD9C22962.quest_desc: ["&bUnobtainium Crystal&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4BA6D13BD9C22962.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.4BA6D13BD9C22962.title: "Unobtainium Crystal"
+	quest.4BF0A8AFB45F8808.quest_desc: ["&bBlue Aluminum Trim&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4BF0A8AFB45F8808.quest_subtitle: "XyCraft Engineering"
+	quest.4BF0A8AFB45F8808.title: "Blue Aluminum Trim"
+	quest.4C1845D1FA29B517.quest_desc: ["&bRaw Azure Silver Block&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nRecipe ingredients include: &fRaw Azure Silver&r."]
+	quest.4C1845D1FA29B517.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.4C1845D1FA29B517.title: "Raw Azure Silver Block"
+	quest.4C8538EEFFFCC9EC.quest_desc: ["&bCrimson Iron Nugget&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nRecipe ingredients include: &fCrimson Iron Ingot&r."]
+	quest.4C8538EEFFFCC9EC.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.4C8538EEFFFCC9EC.title: "Crimson Iron Nugget"
+	quest.4D5B005909050D3C.quest_desc: ["&bGreen Foundry Tank&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4D5B005909050D3C.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.4D5B005909050D3C.title: "Green Foundry Tank"
+	quest.4DB193C67D4F8F3D.quest_desc: ["&bCopper Ladder&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4DB193C67D4F8F3D.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.4DB193C67D4F8F3D.title: "Copper Ladder"
+	quest.4DF03F7DC786FEEC.quest_desc: ["&bBlaze Gold Nugget&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nRecipe ingredients include: &fBlaze Gold Ingot&r."]
+	quest.4DF03F7DC786FEEC.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.4DF03F7DC786FEEC.title: "Blaze Gold Nugget"
+	quest.4E28539E50310A88.quest_desc: ["&bGreen Xychorium Ore&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4E28539E50310A88.quest_subtitle: "XyCraft Engineering"
+	quest.4E28539E50310A88.title: "Green Xychorium Ore"
+	quest.4E751B326646A94A.quest_desc: ["&bCopper Nugget&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4E751B326646A94A.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.4E751B326646A94A.title: "Copper Nugget"
+	quest.4EFCAE271A8DDD53.quest_desc: ["&bVibranium Shard&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4EFCAE271A8DDD53.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.4EFCAE271A8DDD53.title: "Vibranium Shard"
+	quest.4F417B90E37AA913.quest_desc: ["&bVibranium Crystal&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4F417B90E37AA913.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.4F417B90E37AA913.title: "Vibranium Crystal"
+	quest.4F49ADBB9CD554F2.quest_desc: ["&bBlue Immortal Aluminum&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4F49ADBB9CD554F2.quest_subtitle: "XyCraft Engineering"
+	quest.4F49ADBB9CD554F2.title: "Blue Immortal Aluminum"
+	quest.5058A62D29EF0A0C.quest_desc: ["&bIridium Dust&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5058A62D29EF0A0C.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.5058A62D29EF0A0C.title: "Iridium Dust"
+	quest.5066DA4F08030151.quest_desc: ["&bVery Crude Repair Kit&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5066DA4F08030151.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.5066DA4F08030151.title: "Very Crude Repair Kit"
+	quest.508AB6D59E3ABA48.quest_desc: ["&bAncient Cracked Stone Bricks&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.508AB6D59E3ABA48.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.508AB6D59E3ABA48.title: "Ancient Cracked Stone Bricks"
+	quest.508E0E8ECEF0B0AE.quest_desc: ["&bAluminum Clump&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.508E0E8ECEF0B0AE.quest_subtitle: "XyCraft Engineering"
+	quest.508E0E8ECEF0B0AE.title: "Aluminum Clump"
+	quest.50F3E6D6192AEE07.quest_desc: ["&bIron Potato&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.50F3E6D6192AEE07.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.50F3E6D6192AEE07.title: "Iron Potato"
+	quest.51120FA03E14A9E7.quest_desc: ["&bRaw Crimson Iron Block&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nRecipe ingredients include: &fRaw Crimson Iron&r."]
+	quest.51120FA03E14A9E7.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.51120FA03E14A9E7.title: "Raw Crimson Iron Block"
+	quest.517502D204560FDC.quest_desc: ["&bLight Blue Foundry Drain&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.517502D204560FDC.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.517502D204560FDC.title: "Light Blue Foundry Drain"
+	quest.51C3C153E5F7EE4B.quest_desc: ["&bMolten Bronze&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.51C3C153E5F7EE4B.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.51C3C153E5F7EE4B.title: "Molten Bronze"
+	quest.51DC46FC8AEAC981.quest_desc: ["&bTin Block&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fTin Block 1x&r."]
+	quest.51DC46FC8AEAC981.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.51DC46FC8AEAC981.title: "Tin Block"
+	quest.5234E5AB9168EA1E.quest_desc: ["&bPlatinum Dust&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5234E5AB9168EA1E.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.5234E5AB9168EA1E.title: "Platinum Dust"
+	quest.524C8537B04AEA70.quest_desc: ["&bCopper Ore Hammer&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.524C8537B04AEA70.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.524C8537B04AEA70.title: "Copper Ore Hammer"
+	quest.52FB006AB30D913C.quest_desc: ["&bDark Mossy Stone Bricks&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fDark Xychorium Gem&r."]
+	quest.52FB006AB30D913C.quest_subtitle: "XyCraft Engineering"
+	quest.52FB006AB30D913C.title: "Dark Mossy Stone Bricks"
+	quest.53BAB664662E71DA.quest_desc: ["&bPeridot Dust&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.53BAB664662E71DA.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.53BAB664662E71DA.title: "Peridot Dust"
+	quest.540F11A416DE5EBC.quest_desc: ["&bSilver Block&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fSilver Block 1x&r."]
+	quest.540F11A416DE5EBC.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.540F11A416DE5EBC.title: "Silver Block"
+	quest.543F3A57F57A1AFF.quest_desc: ["&bCopper Plate&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.543F3A57F57A1AFF.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.543F3A57F57A1AFF.title: "Copper Plate"
+	quest.5469EB335463622C.quest_desc: ["&bRaw Azure Silver&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nRecipe ingredients include: &fRaw Azure Silver Block&r."]
+	quest.5469EB335463622C.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.5469EB335463622C.title: "Raw Azure Silver"
+	quest.54790F467B253195.quest_desc: ["&bDirty Gold Dust&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.54790F467B253195.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.54790F467B253195.title: "Dirty Gold Dust"
+	quest.548556A4CFA99D1D.quest_desc: ["&bDirty Copper Dust&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.548556A4CFA99D1D.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.548556A4CFA99D1D.title: "Dirty Copper Dust"
+	quest.54D417EA6F06A2D5.quest_desc: ["&bAluminum Ingot&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fAluminum Nugget&r, &fAluminum Storage&r."]
+	quest.54D417EA6F06A2D5.quest_subtitle: "XyCraft Engineering"
+	quest.54D417EA6F06A2D5.title: "Aluminum Ingot"
+	quest.564C3AD0BECC89CB.quest_desc: ["&bLight Gilded Blackstone&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fLight Xychorium Gem&r."]
+	quest.564C3AD0BECC89CB.quest_subtitle: "XyCraft Engineering"
+	quest.564C3AD0BECC89CB.title: "Light Gilded Blackstone"
+	quest.5718305BFCD1739A.quest_desc: ["&bRed Chiseled Red Sandstone&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fRed Xychorium Gem&r."]
+	quest.5718305BFCD1739A.quest_subtitle: "XyCraft Engineering"
+	quest.5718305BFCD1739A.title: "Red Chiseled Red Sandstone"
+	quest.5735573E9851B752.quest_desc: ["&bDark End Stone Bricks&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fDark Xychorium Gem&r."]
+	quest.5735573E9851B752.quest_subtitle: "XyCraft Engineering"
+	quest.5735573E9851B752.title: "Dark End Stone Bricks"
+	quest.579C26ECE9AED521.quest_desc: ["&bLight Gray Foundry Drain&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.579C26ECE9AED521.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.579C26ECE9AED521.title: "Light Gray Foundry Drain"
+	quest.5863B3D751FEDDCF.quest_desc: ["&bDirty Iron Dust&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5863B3D751FEDDCF.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.5863B3D751FEDDCF.title: "Dirty Iron Dust"
+	quest.5881F874DDA9E987.quest_desc: ["&bBlue Stone Bricks&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fBlue Xychorium Gem&r."]
+	quest.5881F874DDA9E987.quest_subtitle: "XyCraft Engineering"
+	quest.5881F874DDA9E987.title: "Blue Stone Bricks"
+	quest.59389E94F96410DF.quest_desc: ["&bCyan Foundry Tank&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.59389E94F96410DF.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.59389E94F96410DF.title: "Cyan Foundry Tank"
+	quest.5952F057E757B188.quest_desc: ["&bLight Mossy Stone Bricks&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fLight Xychorium Gem&r."]
+	quest.5952F057E757B188.quest_subtitle: "XyCraft Engineering"
+	quest.5952F057E757B188.title: "Light Mossy Stone Bricks"
+	quest.59C059663D179FBE.quest_desc: ["&bMolten Electrum&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.59C059663D179FBE.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.59C059663D179FBE.title: "Molten Electrum"
+	quest.59F3309ED70EF438.quest_desc: ["&bAncient Mossy Stone&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fAncient Stone&r."]
+	quest.59F3309ED70EF438.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.59F3309ED70EF438.title: "Ancient Mossy Stone"
+	quest.5B45B8488CBCEB4E.quest_desc: ["&bGray Foundry Capacitor&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5B45B8488CBCEB4E.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.5B45B8488CBCEB4E.title: "Gray Foundry Capacitor"
+	quest.5BDA5B1872B3BA03.quest_desc: ["&bDark Chiseled Stone Bricks&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fDark Xychorium Gem&r."]
+	quest.5BDA5B1872B3BA03.quest_subtitle: "XyCraft Engineering"
+	quest.5BDA5B1872B3BA03.title: "Dark Chiseled Stone Bricks"
+	quest.5BE8CD1C2E175D83.quest_desc: ["&bCopper Hopper&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5BE8CD1C2E175D83.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.5BE8CD1C2E175D83.title: "Copper Hopper"
+	quest.5D938D1213242EB0.quest_desc: ["&bGreen Polished Blackstone Bricks&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fGreen Xychorium Gem&r."]
+	quest.5D938D1213242EB0.quest_subtitle: "XyCraft Engineering"
+	quest.5D938D1213242EB0.title: "Green Polished Blackstone Bricks"
+	quest.5DCF51645F0856B4.quest_desc: ["&bGray Foundry Drain&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5DCF51645F0856B4.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.5DCF51645F0856B4.title: "Gray Foundry Drain"
+	quest.5DD80A666092FAC6.quest_desc: ["&bLight Aluminum Pillar&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5DD80A666092FAC6.quest_subtitle: "XyCraft Engineering"
+	quest.5DD80A666092FAC6.title: "Light Aluminum Pillar"
+	quest.5DDA4862F27DC2D1.quest_desc: ["&bSilver Nugget&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nRecipe ingredients include: &fSilver Ingot&r."]
+	quest.5DDA4862F27DC2D1.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.5DDA4862F27DC2D1.title: "Silver Nugget"
+	quest.5EA5A64994AD7FBB.quest_desc: ["&bLight Xychorium Ore&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5EA5A64994AD7FBB.quest_subtitle: "XyCraft Engineering"
+	quest.5EA5A64994AD7FBB.title: "Light Xychorium Ore"
+	quest.5F50A5B613B62834.quest_desc: ["&bLight Gray Fire Bricks&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5F50A5B613B62834.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.5F50A5B613B62834.title: "Light Gray Fire Bricks"
+	quest.5F8F67A6E2EFCC49.quest_desc: ["&bBronze Plate&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5F8F67A6E2EFCC49.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.5F8F67A6E2EFCC49.title: "Bronze Plate"
+	quest.5FB5F94952473288.quest_desc: ["Metalworks foundry casts, Silent Gear templates, starlight/crimson tools, and Silent Gems."]
+	quest.5FB5F94952473288.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.5FB5F94952473288.title: "&eII. Silent Gear, Gems \\& Productive Metalworks"
+	quest.60A4C2CECEE4DE92.quest_desc: ["&bBronze Gear&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.60A4C2CECEE4DE92.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.60A4C2CECEE4DE92.title: "Bronze Gear"
+	quest.60E8C95C8E1458ED.quest_desc: ["&bCoating&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.60E8C95C8E1458ED.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.60E8C95C8E1458ED.title: "Coating"
+	quest.613922B247D86AE2.quest_desc: ["&bGreen Chiseled Sandstone&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fGreen Xychorium Gem&r."]
+	quest.613922B247D86AE2.quest_subtitle: "XyCraft Engineering"
+	quest.613922B247D86AE2.title: "Green Chiseled Sandstone"
+	quest.6193C309C19C885C.quest_desc: ["&bGreen Aluminum Trim&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6193C309C19C885C.quest_subtitle: "XyCraft Engineering"
+	quest.6193C309C19C885C.title: "Green Aluminum Trim"
+	quest.61BBC55F74BB2FD2.quest_desc: ["&bLight Blue Foundry Tank&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.61BBC55F74BB2FD2.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.61BBC55F74BB2FD2.title: "Light Blue Foundry Tank"
+	quest.61D8DCEB1AA6C61C.quest_desc: ["&bPlatinum Plate&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.61D8DCEB1AA6C61C.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.61D8DCEB1AA6C61C.title: "Platinum Plate"
+	quest.61D910FE9F6DAA19.quest_desc: ["&bMolten Crimson Steel&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.61D910FE9F6DAA19.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.61D910FE9F6DAA19.title: "Molten Crimson Steel"
+	quest.61E7642B40EFCCE9.quest_desc: ["&bLime Fire Bricks&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.61E7642B40EFCCE9.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.61E7642B40EFCCE9.title: "Lime Fire Bricks"
+	quest.6295465E1A2020B2.quest_desc: ["&bAluminum Crystal&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6295465E1A2020B2.quest_subtitle: "XyCraft Engineering"
+	quest.6295465E1A2020B2.title: "Aluminum Crystal"
+	quest.630B6B0888C45C1A.quest_desc: ["&bPowered Heating Coil&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nRecipe ingredients include: &fFire Brick&r."]
+	quest.630B6B0888C45C1A.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.630B6B0888C45C1A.title: "Powered Heating Coil"
+	quest.632E23A40DC87310.quest_desc: ["&bGray Fire Bricks&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.632E23A40DC87310.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.632E23A40DC87310.title: "Gray Fire Bricks"
+	quest.634C4FEED2C6CD4C.quest_desc: ["&bShiny Meat Ingot&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.634C4FEED2C6CD4C.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.634C4FEED2C6CD4C.title: "Shiny Meat Ingot"
+	quest.635C0EBE307881DD.quest_desc: ["&bFluorite Dust&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.635C0EBE307881DD.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.635C0EBE307881DD.title: "Fluorite Dust"
+	quest.64400642A46B956D.quest_desc: ["&bBlue Foundry Capacitor&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.64400642A46B956D.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.64400642A46B956D.title: "Blue Foundry Capacitor"
+	quest.654295E352C44B54.quest_desc: ["&bBlue Foundry Tank&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.654295E352C44B54.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.654295E352C44B54.title: "Blue Foundry Tank"
+	quest.6551A9B1588BB56F.quest_desc: ["&bTin Plate&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6551A9B1588BB56F.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.6551A9B1588BB56F.title: "Tin Plate"
+	quest.6600DF49BADB5145.quest_desc: ["&bHigh Powered Heating Coil&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6600DF49BADB5145.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.6600DF49BADB5145.title: "High Powered Heating Coil"
+	quest.671EA652687DEE3A.quest_desc: ["&bBlue Fire Bricks&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.671EA652687DEE3A.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.671EA652687DEE3A.title: "Blue Fire Bricks"
+	quest.68B15C521ED30F9D.quest_desc: ["&bDiamond Shard&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.68B15C521ED30F9D.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.68B15C521ED30F9D.title: "Diamond Shard"
+	quest.692BFE638567CC89.quest_desc: ["&bLight Chiseled Stone Bricks&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fLight Xychorium Gem&r."]
+	quest.692BFE638567CC89.quest_subtitle: "XyCraft Engineering"
+	quest.692BFE638567CC89.title: "Light Chiseled Stone Bricks"
+	quest.69FE4FEF349410F9.quest_desc: ["&bCrimson Steel Nugget&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nRecipe ingredients include: &fCrimson Steel Ingot&r."]
+	quest.69FE4FEF349410F9.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.69FE4FEF349410F9.title: "Crimson Steel Nugget"
+	quest.69FFCA66D61F88D8.quest_desc: ["&bBlue Chiseled Sandstone&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fBlue Xychorium Gem&r."]
+	quest.69FFCA66D61F88D8.quest_subtitle: "XyCraft Engineering"
+	quest.69FFCA66D61F88D8.title: "Blue Chiseled Sandstone"
+	quest.6A61CA95FA62567D.quest_desc: ["&bPlatinum Ore Hammer&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6A61CA95FA62567D.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.6A61CA95FA62567D.title: "Platinum Ore Hammer"
+	quest.6A7F1E032DEC383D.quest_desc: ["&bElectrum Dust&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fGold Dust&r."]
+	quest.6A7F1E032DEC383D.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.6A7F1E032DEC383D.title: "Electrum Dust"
+	quest.6AC3C5833948859A.quest_desc: ["&bGreen Aluminum Pillar&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6AC3C5833948859A.quest_subtitle: "XyCraft Engineering"
+	quest.6AC3C5833948859A.title: "Green Aluminum Pillar"
+	quest.6ACDCC50348B2278.quest_desc: ["&bDirty Aluminum Dust&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6ACDCC50348B2278.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.6ACDCC50348B2278.title: "Dirty Aluminum Dust"
+	quest.6B59F0EB3B40E956.quest_desc: ["&bAncient Stone&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fAncient Stone 1x&r."]
+	quest.6B59F0EB3B40E956.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.6B59F0EB3B40E956.title: "Ancient Stone"
+	quest.6C4E097EF6E7B4B8.quest_desc: ["&bAluminum Dust&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6C4E097EF6E7B4B8.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.6C4E097EF6E7B4B8.title: "Aluminum Dust"
+	quest.6CFF6843F7F50C71.quest_desc: ["&bDark Chiseled Red Sandstone&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fDark Xychorium Gem&r."]
+	quest.6CFF6843F7F50C71.quest_subtitle: "XyCraft Engineering"
+	quest.6CFF6843F7F50C71.title: "Dark Chiseled Red Sandstone"
+	quest.6D4600B08A6D5B2E.quest_desc: ["&bCopper Sheet&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6D4600B08A6D5B2E.quest_subtitle: "XyCraft Engineering"
+	quest.6D4600B08A6D5B2E.title: "Copper Sheet"
+	quest.6DB754324FFE16EA.quest_desc: ["&bNickel Dust&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6DB754324FFE16EA.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.6DB754324FFE16EA.title: "Nickel Dust"
+	quest.6EF35B001CAF34A0.quest_desc: ["&bCyan Foundry Drain&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6EF35B001CAF34A0.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.6EF35B001CAF34A0.title: "Cyan Foundry Drain"
+	quest.7074B8D3DE77896D.quest_desc: ["&bAllthemodium Shard&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7074B8D3DE77896D.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.7074B8D3DE77896D.title: "Allthemodium Shard"
+	quest.7097F2FF5B54C7B3.quest_desc: ["&bReinforced Gold Rod&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nRecipe ingredients include: &fChaos Essence&r."]
+	quest.7097F2FF5B54C7B3.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.7097F2FF5B54C7B3.title: "Reinforced Gold Rod"
+	quest.70AF755AE0C91B40.quest_desc: ["&bRaw Aluminum&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.70AF755AE0C91B40.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.70AF755AE0C91B40.title: "Raw Aluminum"
+	quest.70B708F277D8E66C.quest_desc: ["&bDark Aluminum Tiles&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fDark Aluminum Bricks&r."]
+	quest.70B708F277D8E66C.quest_subtitle: "XyCraft Engineering"
+	quest.70B708F277D8E66C.title: "Dark Aluminum Tiles"
+	quest.718A4D7E291C7D57.quest_desc: ["&bRed Xychorium Ore&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.718A4D7E291C7D57.quest_subtitle: "XyCraft Engineering"
+	quest.718A4D7E291C7D57.title: "Red Xychorium Ore"
+	quest.71B476095E362F60.quest_desc: ["&bCopper Rod&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.71B476095E362F60.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.71B476095E362F60.title: "Copper Rod"
+	quest.71F2D1B6CF188AD5.quest_desc: ["&bLight Gray Foundry Capacitor&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.71F2D1B6CF188AD5.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.71F2D1B6CF188AD5.title: "Light Gray Foundry Capacitor"
+	quest.72DBC842690A453C.quest_desc: ["&bLight Chiseled Sandstone&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fLight Xychorium Gem&r."]
+	quest.72DBC842690A453C.quest_subtitle: "XyCraft Engineering"
+	quest.72DBC842690A453C.title: "Light Chiseled Sandstone"
+	quest.741001A92A93FAFF.quest_desc: ["&bAzure Silver Ingot&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nRecipe ingredients include: &fBlock of Azure Silver&r, &fAzure Silver Nugget&r, &fRaw Azure Silver&r."]
+	quest.741001A92A93FAFF.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.741001A92A93FAFF.title: "Azure Silver Ingot"
+	quest.756137520A23DE1E.quest_desc: ["&bBlue Aluminum Bricks&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fAluminum Bricks&r."]
+	quest.756137520A23DE1E.quest_subtitle: "XyCraft Engineering"
+	quest.756137520A23DE1E.title: "Blue Aluminum Bricks"
+	quest.75748F1CC04A24D4.quest_desc: ["&bBlue Chiseled Stone Bricks&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fBlue Xychorium Gem&r."]
+	quest.75748F1CC04A24D4.quest_subtitle: "XyCraft Engineering"
+	quest.75748F1CC04A24D4.title: "Blue Chiseled Stone Bricks"
+	quest.763C973B2540FE1D.quest_desc: ["&bGreen Immortal Stone&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.763C973B2540FE1D.quest_subtitle: "XyCraft Engineering"
+	quest.763C973B2540FE1D.title: "Green Immortal Stone"
+	quest.76AF1048B33CC6BB.quest_desc: ["&bAncient Smooth Stone&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fAncient Stone&r."]
+	quest.76AF1048B33CC6BB.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.76AF1048B33CC6BB.title: "Ancient Smooth Stone"
+	quest.77DE407C73FB6475.quest_desc: ["&bRed End Stone Bricks&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fRed Xychorium Gem&r."]
+	quest.77DE407C73FB6475.quest_subtitle: "XyCraft Engineering"
+	quest.77DE407C73FB6475.title: "Red End Stone Bricks"
+	quest.78227D14E5D32087.quest_desc: ["&bBlue Foundry Drain&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.78227D14E5D32087.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.78227D14E5D32087.title: "Blue Foundry Drain"
+	quest.79A6216A962E7BC3.quest_desc: ["&bGreen Mossy Stone Bricks&r - part of the &eXyCraft Engineering&r progression track.\\n\\nRecipe ingredients include: &fGreen Xychorium Gem&r."]
+	quest.79A6216A962E7BC3.quest_subtitle: "XyCraft Engineering"
+	quest.79A6216A962E7BC3.title: "Green Mossy Stone Bricks"
+	quest.79C790BA6FE3F342.quest_desc: ["&bRaw Nickel&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.79C790BA6FE3F342.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.79C790BA6FE3F342.title: "Raw Nickel"
+	quest.79D2D71946E383E5.quest_desc: ["&bDirty Unobtainium Dust&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.79D2D71946E383E5.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.79D2D71946E383E5.title: "Dirty Unobtainium Dust"
+	quest.7AAD1B63050CBBEA.quest_desc: ["&bMolten Tyrian Steel&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7AAD1B63050CBBEA.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.7AAD1B63050CBBEA.title: "Molten Tyrian Steel"
+	quest.7B9D9AAC01F63FFB.quest_desc: ["&bCopper Torch&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7B9D9AAC01F63FFB.quest_subtitle: "XyCraft Engineering"
+	quest.7B9D9AAC01F63FFB.title: "Copper Torch"
+	quest.7BAABFC3CFB2F797.quest_desc: ["&bMeat Ingot&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nRecipe ingredients include: &fMeat Block&r, &fMeat Nugget&r."]
+	quest.7BAABFC3CFB2F797.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.7BAABFC3CFB2F797.title: "Meat Ingot"
+	quest.7DAF11A273539672.quest_desc: ["&bJewelry Setting&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nRecipe ingredients include: &fBort&r."]
+	quest.7DAF11A273539672.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.7DAF11A273539672.title: "Jewelry Setting"
+	quest.7DE48B67CD6A59FF.quest_desc: ["&bAluminum Shard&r - part of the &eXyCraft Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7DE48B67CD6A59FF.quest_subtitle: "XyCraft Engineering"
+	quest.7DE48B67CD6A59FF.title: "Aluminum Shard"
+	quest.7DF507410BECA358.quest_desc: ["&bSilver Rod&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7DF507410BECA358.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.7DF507410BECA358.title: "Silver Rod"
+	quest.7E4D3D4B2812E426.quest_desc: ["&bBlock of Crimson Iron&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nRecipe ingredients include: &fCrimson Iron Ingot&r."]
+	quest.7E4D3D4B2812E426.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.7E4D3D4B2812E426.title: "Block of Crimson Iron"
+	quest.7E69DB2A9EBA5B34.quest_desc: ["&bRaw Vibranium Ore&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7E69DB2A9EBA5B34.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.7E69DB2A9EBA5B34.title: "Raw Vibranium Ore"
+	quest.7E97B79ECEE7DB4B.quest_desc: ["&bGreen Foundry Window&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7E97B79ECEE7DB4B.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.7E97B79ECEE7DB4B.title: "Green Foundry Window"
+	quest.7F32C39B70D33C51.quest_desc: ["&bTin Rod&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7F32C39B70D33C51.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.7F32C39B70D33C51.title: "Tin Rod"
+	quest.7F813C201613C889.quest_desc: ["&bTin Gear&r - part of the &eOre Processing \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7F813C201613C889.quest_subtitle: "Ore Processing \\& Alloys"
+	quest.7F813C201613C889.title: "Tin Gear"
+	quest.7FE51897888387D5.quest_desc: ["&bCyan Foundry Window&r - part of the &eBlueprints \\& Smeltery Casts&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7FE51897888387D5.quest_subtitle: "Blueprints \\& Smeltery Casts"
+	quest.7FE51897888387D5.title: "Cyan Foundry Window"
+}

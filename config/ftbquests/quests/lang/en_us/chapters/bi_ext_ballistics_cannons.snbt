@@ -1,0 +1,824 @@
+{
+	quest.0042F2BFE188DB32.quest_desc: ["&bUnbored Bronze Cannon Barrel&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0042F2BFE188DB32.quest_subtitle: "Heavy Siege Cannons"
+	quest.0042F2BFE188DB32.title: "Unbored Bronze Cannon Barrel"
+	quest.0090666D8E8B6E96.quest_desc: ["&bReinforced Asgharian Tiles&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0090666D8E8B6E96.quest_subtitle: "Scorched Arsenal"
+	quest.0090666D8E8B6E96.title: "Reinforced Asgharian Tiles"
+	quest.014A662444B0E480.quest_desc: ["&bMagenta Niter Glass&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.014A662444B0E480.quest_subtitle: "Scorched Arsenal"
+	quest.014A662444B0E480.title: "Magenta Niter Glass"
+	quest.01B0E4292FA3C158.quest_desc: ["&bMortar Stone Projectile&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.01B0E4292FA3C158.quest_subtitle: "Heavy Siege Cannons"
+	quest.01B0E4292FA3C158.title: "Mortar Stone Projectile"
+	quest.02F1A7BFAB8A4BA9.quest_desc: ["&bPinch of Gunpowder&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.02F1A7BFAB8A4BA9.quest_subtitle: "Heavy Siege Cannons"
+	quest.02F1A7BFAB8A4BA9.title: "Pinch of Gunpowder"
+	quest.03EA02412AE06432.quest_desc: ["&bPhosphor Dust&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fBat Guano&r, &fRaw Phosphor&r."]
+	quest.03EA02412AE06432.quest_subtitle: "Scorched Arsenal"
+	quest.03EA02412AE06432.title: "Phosphor Dust"
+	quest.045289F399046900.quest_desc: ["&bVertical Grip&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fAnthralite Nugget&r."]
+	quest.045289F399046900.quest_subtitle: "Ballistics Foundry"
+	quest.045289F399046900.title: "Vertical Grip"
+	quest.04563859C9689E31.quest_desc: ["&bLime Niter Glass&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.04563859C9689E31.quest_subtitle: "Scorched Arsenal"
+	quest.04563859C9689E31.title: "Lime Niter Glass"
+	quest.048A8A306B471283.quest_desc: ["&bCannon Loader&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fAndesite Casing&r, &fPiston Extension Pole&r."]
+	quest.048A8A306B471283.quest_subtitle: "Heavy Siege Cannons"
+	quest.048A8A306B471283.title: "Cannon Loader"
+	quest.0559A38ADB9205C7.quest_desc: ["&bShotgun Ammo Box&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0559A38ADB9205C7.quest_subtitle: "Scorched Arsenal"
+	quest.0559A38ADB9205C7.title: "Shotgun Ammo Box"
+	quest.05B395F79E9841D0.quest_desc: ["&bDeepslate Anthralite Ore&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.05B395F79E9841D0.quest_subtitle: "Scorched Arsenal"
+	quest.05B395F79E9841D0.title: "Deepslate Anthralite Ore"
+	quest.05D23CE577B263F7.quest_desc: ["&bBlock of Bronze&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fBronze Ingot&r."]
+	quest.05D23CE577B263F7.quest_subtitle: "Heavy Siege Cannons"
+	quest.05D23CE577B263F7.title: "Block of Bronze"
+	quest.0650C2FBC4290FC3.quest_desc: ["&bPowder Charge&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fEmpty Powder Charge&r, &fPacked Gunpowder&r."]
+	quest.0650C2FBC4290FC3.quest_subtitle: "Heavy Siege Cannons"
+	quest.0650C2FBC4290FC3.title: "Powder Charge"
+	quest.06612DFAEFC91A37.quest_desc: ["&bPlayer Turret Targeting Module&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fAnthralite Ingot&r."]
+	quest.06612DFAEFC91A37.quest_subtitle: "Scorched Arsenal"
+	quest.06612DFAEFC91A37.title: "Player Turret Targeting Module"
+	quest.06C018BB99121932.quest_desc: ["&bGibbs Round&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fMedium Diamond Steel Casing&r."]
+	quest.06C018BB99121932.quest_subtitle: "Ballistics Foundry"
+	quest.06C018BB99121932.title: "Gibbs Round"
+	quest.0707CF4D70B33D22.quest_desc: ["&bAnthralite Hammer&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fAnthralite Ingot&r."]
+	quest.0707CF4D70B33D22.quest_subtitle: "Scorched Arsenal"
+	quest.0707CF4D70B33D22.title: "Anthralite Hammer"
+	quest.08734CECCA8D275D.quest_desc: ["&bSheol Dust&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fSheol&r."]
+	quest.08734CECCA8D275D.quest_subtitle: "Scorched Arsenal"
+	quest.08734CECCA8D275D.title: "Sheol Dust"
+	quest.088C0C661EC4E6A1.quest_desc: ["&bShard Culler&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fDiamond Steel Blueprint&r, &fDiamond Steel Gun Frame&r, &fEnergy Core&r, &fGun Barrel&r, &fGun Grip&r."]
+	quest.088C0C661EC4E6A1.quest_subtitle: "Scorched Arsenal"
+	quest.088C0C661EC4E6A1.title: "Shard Culler"
+	quest.08EDA4AAB4C51627.quest_desc: ["&bNiter Dust&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fNiter Block&r."]
+	quest.08EDA4AAB4C51627.quest_subtitle: "Scorched Arsenal"
+	quest.08EDA4AAB4C51627.title: "Niter Dust"
+	quest.09430802E62CB41C.quest_desc: ["&bHoney Sulfur Poultice&r - part of the &eBallistics Foundry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.09430802E62CB41C.quest_subtitle: "Ballistics Foundry"
+	quest.09430802E62CB41C.title: "Honey Sulfur Poultice"
+	quest.0A076D89DC06CED7.quest_desc: ["&bMolotov Cocktail&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0A076D89DC06CED7.quest_subtitle: "Scorched Arsenal"
+	quest.0A076D89DC06CED7.title: "Molotov Cocktail"
+	quest.0A7EEC587E3B05C9.quest_desc: ["&bGold Flare&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fGunpowder Dust&r, &fLarge Brass Casing&r."]
+	quest.0A7EEC587E3B05C9.quest_subtitle: "Scorched Arsenal"
+	quest.0A7EEC587E3B05C9.title: "Gold Flare"
+	quest.0AE3F614FB4C596B.quest_desc: ["&bUnbored Cast Iron Cannon Chamber&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0AE3F614FB4C596B.quest_subtitle: "Heavy Siege Cannons"
+	quest.0AE3F614FB4C596B.title: "Unbored Cast Iron Cannon Chamber"
+	quest.0BB717568A1D2349.quest_desc: ["&bBronze Ingot&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fBlock of Bronze&r, &fBronze Scrap&r."]
+	quest.0BB717568A1D2349.quest_subtitle: "Heavy Siege Cannons"
+	quest.0BB717568A1D2349.title: "Bronze Ingot"
+	quest.0BF49DE871DB0492.quest_desc: ["&bAncient Brass Block&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fAncient Brass&r."]
+	quest.0BF49DE871DB0492.quest_subtitle: "Scorched Arsenal"
+	quest.0BF49DE871DB0492.title: "Ancient Brass Block"
+	quest.0BFE8DDB0AF0F32D.quest_desc: ["&bRam Head&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fPiston Extension Pole&r."]
+	quest.0BFE8DDB0AF0F32D.quest_subtitle: "Heavy Siege Cannons"
+	quest.0BFE8DDB0AF0F32D.title: "Ram Head"
+	quest.0C1C9D252FF16F16.quest_desc: ["&bHE Grenade Round&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fLarge Brass Casing&r, &fSheol&r."]
+	quest.0C1C9D252FF16F16.quest_subtitle: "Ballistics Foundry"
+	quest.0C1C9D252FF16F16.title: "HE Grenade Round"
+	quest.0C4462774E46D204.quest_desc: ["&bSandbag&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0C4462774E46D204.quest_subtitle: "Scorched Arsenal"
+	quest.0C4462774E46D204.title: "Sandbag"
+	quest.0C92F39672EB739B.quest_desc: ["&bHardened Bullet&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fDepleted Diamond Steel Ingot&r."]
+	quest.0C92F39672EB739B.quest_subtitle: "Ballistics Foundry"
+	quest.0C92F39672EB739B.title: "Hardened Bullet"
+	quest.0CAB67ACEA0D1B44.quest_desc: ["&bTreated Brass Blueprint&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fBlueprint Scrap&r, &fCog Heart&r."]
+	quest.0CAB67ACEA0D1B44.quest_subtitle: "Ballistics Foundry"
+	quest.0CAB67ACEA0D1B44.title: "Treated Brass Blueprint"
+	quest.0D8B4BCA8E0BB831.quest_desc: ["&bWooden Stock&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fAnthralite Ingot&r."]
+	quest.0D8B4BCA8E0BB831.quest_subtitle: "Ballistics Foundry"
+	quest.0D8B4BCA8E0BB831.title: "Wooden Stock"
+	quest.0DC376284BDF5352.quest_desc: ["&bPowder and Ball&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fGunpowder Dust&r, &fPebbles&r."]
+	quest.0DC376284BDF5352.quest_subtitle: "Ballistics Foundry"
+	quest.0DC376284BDF5352.title: "Powder and Ball"
+	quest.0DE0189E31B3E83A.quest_desc: ["&bSaketini Ironport&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fFiring Unit&r, &fFrontier Blueprint&r, &fGun Barrel&r, &fGun Grip&r, &fGun Magazine&r."]
+	quest.0DE0189E31B3E83A.quest_subtitle: "Scorched Arsenal"
+	quest.0DE0189E31B3E83A.title: "Saketini Ironport"
+	quest.0FD52BD67B1B44D7.quest_desc: ["&bSolid Shot&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0FD52BD67B1B44D7.quest_subtitle: "Heavy Siege Cannons"
+	quest.0FD52BD67B1B44D7.title: "Solid Shot"
+	quest.0FFE6E117FEF4C4A.quest_desc: ["&bExoSuit Core&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fPlasma Cell&r, &fPlasma&r, &fTreated Brass Ingot&r."]
+	quest.0FFE6E117FEF4C4A.quest_subtitle: "Scorched Arsenal"
+	quest.0FFE6E117FEF4C4A.title: "ExoSuit Core"
+	quest.1000A9A5D9FF9CF5.quest_desc: ["&bProximity Fuze&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1000A9A5D9FF9CF5.quest_subtitle: "Heavy Siege Cannons"
+	quest.1000A9A5D9FF9CF5.title: "Proximity Fuze"
+	quest.1039E92C8310D6B3.quest_desc: ["&bShell Catcher Turret Module&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fAnthralite Ingot&r, &fTreated Iron Ingot&r."]
+	quest.1039E92C8310D6B3.quest_subtitle: "Ballistics Foundry"
+	quest.1039E92C8310D6B3.title: "Shell Catcher Turret Module"
+	quest.106F86D03444FAD2.quest_desc: ["&bLight Gray Niter Glass&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.106F86D03444FAD2.quest_subtitle: "Scorched Arsenal"
+	quest.106F86D03444FAD2.title: "Light Gray Niter Glass"
+	quest.109BD3DD897F6194.quest_desc: ["&bUnbored Bronze Autocannon Recoil Spring&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.109BD3DD897F6194.quest_subtitle: "Heavy Siege Cannons"
+	quest.109BD3DD897F6194.title: "Unbored Bronze Autocannon Recoil Spring"
+	quest.11A8063D8CC443C3.quest_desc: ["&bCompact Advanced Round&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fSmall Brass Casing&r."]
+	quest.11A8063D8CC443C3.quest_subtitle: "Ballistics Foundry"
+	quest.11A8063D8CC443C3.title: "Compact Advanced Round"
+	quest.11CFB43B4D80F5F0.quest_desc: ["&bIron Bayonet&r - part of the &eBallistics Foundry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.11CFB43B4D80F5F0.quest_subtitle: "Ballistics Foundry"
+	quest.11CFB43B4D80F5F0.title: "Iron Bayonet"
+	quest.11FCB597025A0F55.quest_desc: ["&bMachine Gun Round&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fEmpty Machine Gun Round&r."]
+	quest.11FCB597025A0F55.quest_subtitle: "Heavy Siege Cannons"
+	quest.11FCB597025A0F55.title: "Machine Gun Round"
+	quest.1206B8B828E7158A.quest_desc: ["&bUnbored Cast Iron Autocannon Breech&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1206B8B828E7158A.quest_subtitle: "Heavy Siege Cannons"
+	quest.1206B8B828E7158A.title: "Unbored Cast Iron Autocannon Breech"
+	quest.128CD77FDE6F5466.quest_desc: ["&bTreated Iron Grate&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fTreated Iron Block&r."]
+	quest.128CD77FDE6F5466.quest_subtitle: "Scorched Arsenal"
+	quest.128CD77FDE6F5466.title: "Treated Iron Grate"
+	quest.12AA6B9A158EBEEA.quest_desc: ["&bSyringe&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.12AA6B9A158EBEEA.quest_subtitle: "Scorched Arsenal"
+	quest.12AA6B9A158EBEEA.title: "Syringe"
+	quest.1340F9AA1F7236B0.quest_desc: ["&bUniversal Turret Targeting Module&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fAnthralite Ingot&r, &fTreated Iron Ingot&r."]
+	quest.1340F9AA1F7236B0.quest_subtitle: "Scorched Arsenal"
+	quest.1340F9AA1F7236B0.title: "Universal Turret Targeting Module"
+	quest.134A65C9AD7A8EDF.quest_desc: ["&bTreated Iron Bars&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fTreated Iron Ingot&r."]
+	quest.134A65C9AD7A8EDF.quest_subtitle: "Scorched Arsenal"
+	quest.134A65C9AD7A8EDF.title: "Treated Iron Bars"
+	quest.140098FE2582165E.quest_desc: ["&bMedium Diamond Steel Casing&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fDepleted Diamond Steel Ingot&r."]
+	quest.140098FE2582165E.quest_subtitle: "Ballistics Foundry"
+	quest.140098FE2582165E.title: "Medium Diamond Steel Casing"
+	quest.150D05E5DFBEFE74.quest_desc: ["&bBasic Turret&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fAnthralite Ingot&r, &fFiring Unit&r, &fGun Barrel&r, &fGun Parts&r, &fHeavy Gun Barrel&r."]
+	quest.150D05E5DFBEFE74.quest_subtitle: "Scorched Arsenal"
+	quest.150D05E5DFBEFE74.title: "Basic Turret"
+	quest.16436589FAAF7329.quest_desc: ["&bBlock of Steel&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fSteel Ingot&r."]
+	quest.16436589FAAF7329.quest_subtitle: "Heavy Siege Cannons"
+	quest.16436589FAAF7329.title: "Block of Steel"
+	quest.16C1F0449036BD39.quest_desc: ["&bCopper Gun Frame&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.16C1F0449036BD39.quest_subtitle: "Scorched Arsenal"
+	quest.16C1F0449036BD39.title: "Copper Gun Frame"
+	quest.182A1440AEAB4295.quest_desc: ["&bSulfur Dust&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fSulfur Chunk&r."]
+	quest.182A1440AEAB4295.quest_subtitle: "Ballistics Foundry"
+	quest.182A1440AEAB4295.title: "Sulfur Dust"
+	quest.18318D0FFEE71E80.quest_desc: ["&bShulker Casing&r - part of the &eBallistics Foundry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.18318D0FFEE71E80.quest_subtitle: "Ballistics Foundry"
+	quest.18318D0FFEE71E80.title: "Shulker Casing"
+	quest.18C02596E19F0D2C.quest_desc: ["&bWorm&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fWorm Head&r."]
+	quest.18C02596E19F0D2C.quest_subtitle: "Heavy Siege Cannons"
+	quest.18C02596E19F0D2C.title: "Worm"
+	quest.191146901765F52A.quest_desc: ["&bBlock of Nethersteel&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fNethersteel Ingot&r."]
+	quest.191146901765F52A.quest_subtitle: "Heavy Siege Cannons"
+	quest.191146901765F52A.title: "Block of Nethersteel"
+	quest.19209D141D1259BA.quest_desc: ["&bDirty Anthralite Dust&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.19209D141D1259BA.quest_subtitle: "Scorched Arsenal"
+	quest.19209D141D1259BA.title: "Dirty Anthralite Dust"
+	quest.1961D896C5C335E9.quest_desc: ["&bStun Grenade&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1961D896C5C335E9.quest_subtitle: "Scorched Arsenal"
+	quest.1961D896C5C335E9.title: "Stun Grenade"
+	quest.1963218052782FA9.quest_desc: ["&bFixed Cannon Mount&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fAndesite Casing&r."]
+	quest.1963218052782FA9.quest_subtitle: "Heavy Siege Cannons"
+	quest.1963218052782FA9.title: "Fixed Cannon Mount"
+	quest.1A2E07A4B81E29D3.quest_desc: ["&bUnbored Bronze Autocannon Breech&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1A2E07A4B81E29D3.quest_subtitle: "Heavy Siege Cannons"
+	quest.1A2E07A4B81E29D3.title: "Unbored Bronze Autocannon Breech"
+	quest.1A80B2883AF476B9.quest_desc: ["&bAncient Brass&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fAncient Brass Block&r."]
+	quest.1A80B2883AF476B9.quest_subtitle: "Scorched Arsenal"
+	quest.1A80B2883AF476B9.title: "Ancient Brass"
+	quest.1B72078DB3E2D235.quest_desc: ["&bUnbored Cast Iron Cannon Barrel&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1B72078DB3E2D235.quest_subtitle: "Heavy Siege Cannons"
+	quest.1B72078DB3E2D235.title: "Unbored Cast Iron Cannon Barrel"
+	quest.1BC61FD3CE74B6B5.quest_desc: ["&bUnbored Large Steel Cannon Layer&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1BC61FD3CE74B6B5.quest_subtitle: "Heavy Siege Cannons"
+	quest.1BC61FD3CE74B6B5.title: "Unbored Large Steel Cannon Layer"
+	quest.1BEB1A71F963EF65.quest_desc: ["&bMedium Casing Mold&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fBlank Mold&r."]
+	quest.1BEB1A71F963EF65.quest_subtitle: "Ballistics Foundry"
+	quest.1BEB1A71F963EF65.title: "Medium Casing Mold"
+	quest.1C1062E403C244F0.quest_desc: ["&bBullet Mold&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fBlank Mold&r."]
+	quest.1C1062E403C244F0.quest_subtitle: "Ballistics Foundry"
+	quest.1C1062E403C244F0.title: "Bullet Mold"
+	quest.1C7B6BCCE7FFBD23.quest_desc: ["&bTracer Tip&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1C7B6BCCE7FFBD23.quest_subtitle: "Heavy Siege Cannons"
+	quest.1C7B6BCCE7FFBD23.title: "Tracer Tip"
+	quest.1CB76633A6F9D285.quest_desc: ["&bDelayed Inertia Fuze&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fInertia Fuze&r, &fTimed Fuze&r."]
+	quest.1CB76633A6F9D285.quest_subtitle: "Heavy Siege Cannons"
+	quest.1CB76633A6F9D285.title: "Delayed Inertia Fuze"
+	quest.1D3C66B98DCCD20C.quest_desc: ["&bRaw Phosphor&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fRaw Phosphor Block&r, &fRich Phosphorite&r."]
+	quest.1D3C66B98DCCD20C.quest_subtitle: "Scorched Arsenal"
+	quest.1D3C66B98DCCD20C.title: "Raw Phosphor"
+	quest.1DFE7CC45BED72BF.quest_desc: ["&bNitro Powder Dust&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fNitro Powder&r, &fVehement Coal&r."]
+	quest.1DFE7CC45BED72BF.quest_subtitle: "Ballistics Foundry"
+	quest.1DFE7CC45BED72BF.title: "Nitro Powder Dust"
+	quest.1EBBF28959360BA0.quest_desc: ["&bBouncy Grenade Round&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fLarge Brass Casing&r, &fSheol&r."]
+	quest.1EBBF28959360BA0.quest_subtitle: "Ballistics Foundry"
+	quest.1EBBF28959360BA0.title: "Bouncy Grenade Round"
+	quest.202266A1F674E7AD.quest_desc: ["&bOcean Blueprint&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fBlueprint Scrap&r, &fLeviathan Tooth&r."]
+	quest.202266A1F674E7AD.quest_subtitle: "Ballistics Foundry"
+	quest.202266A1F674E7AD.title: "Ocean Blueprint"
+	quest.214531F289786F19.quest_desc: ["&bShrapnel Shell&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fShot Balls&r."]
+	quest.214531F289786F19.quest_subtitle: "Heavy Siege Cannons"
+	quest.214531F289786F19.title: "Shrapnel Shell"
+	quest.21AC4CB571334F30.quest_desc: ["&bPowder Keg&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fBuckshot&r."]
+	quest.21AC4CB571334F30.quest_subtitle: "Ballistics Foundry"
+	quest.21AC4CB571334F30.title: "Powder Keg"
+	quest.2292F759B1D891C4.quest_desc: ["&bFluid Shell&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fFluid Pipe&r."]
+	quest.2292F759B1D891C4.quest_subtitle: "Heavy Siege Cannons"
+	quest.2292F759B1D891C4.title: "Fluid Shell"
+	quest.22B500DFD49792FD.quest_desc: ["&bBig Cartridge Sheet&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.22B500DFD49792FD.quest_subtitle: "Heavy Siege Cannons"
+	quest.22B500DFD49792FD.title: "Big Cartridge Sheet"
+	quest.231F15055687624F.quest_desc: ["&bEmpty Cell&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.231F15055687624F.quest_subtitle: "Scorched Arsenal"
+	quest.231F15055687624F.title: "Empty Cell"
+	quest.23AB6CB6C96342F2.quest_desc: ["&bIron Blueprint&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fBlueprint Scrap&r, &fLabor Trophy&r."]
+	quest.23AB6CB6C96342F2.quest_subtitle: "Ballistics Foundry"
+	quest.23AB6CB6C96342F2.title: "Iron Blueprint"
+	quest.23E952FE0B77387B.quest_desc: ["&bBasic Poultice&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.23E952FE0B77387B.quest_subtitle: "Scorched Arsenal"
+	quest.23E952FE0B77387B.title: "Basic Poultice"
+	quest.2439BE68C3FFF7E3.quest_desc: ["&bGun Parts&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2439BE68C3FFF7E3.quest_subtitle: "Scorched Arsenal"
+	quest.2439BE68C3FFF7E3.title: "Gun Parts"
+	quest.2613F5CB0DABFF04.quest_desc: ["&bPowered Macerator&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fLightning Battery&r."]
+	quest.2613F5CB0DABFF04.quest_subtitle: "Ballistics Foundry"
+	quest.2613F5CB0DABFF04.title: "Powered Macerator"
+	quest.261A456344DCC168.quest_desc: ["&bDiamond Steel Blueprint&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fBlueprint Scrap&r, &fCeremonial Cod&r."]
+	quest.261A456344DCC168.quest_subtitle: "Ballistics Foundry"
+	quest.261A456344DCC168.title: "Diamond Steel Blueprint"
+	quest.264127FD702AFD56.quest_desc: ["&bPlasma Core&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fEnergy Core&r."]
+	quest.264127FD702AFD56.quest_subtitle: "Scorched Arsenal"
+	quest.264127FD702AFD56.title: "Plasma Core"
+	quest.2659D81A534F3EB7.quest_desc: ["&bBlock Armor Inspection Tool&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fPrecision Mechanism&r, &fRecoil Spring&r."]
+	quest.2659D81A534F3EB7.quest_subtitle: "Heavy Siege Cannons"
+	quest.2659D81A534F3EB7.title: "Block Armor Inspection Tool"
+	quest.2671685BD818E57D.quest_desc: ["&bCharged Amethyst Shard&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2671685BD818E57D.quest_subtitle: "Scorched Arsenal"
+	quest.2671685BD818E57D.title: "Charged Amethyst Shard"
+	quest.270E6C6BE0CC292B.quest_desc: ["&bBuckshot&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.270E6C6BE0CC292B.quest_subtitle: "Scorched Arsenal"
+	quest.270E6C6BE0CC292B.title: "Buckshot"
+	quest.273BDB2885302930.quest_desc: ["&bNitro Powder&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fNetherite Scrap Chunk&r, &fNitro Powder Dust&r, &fPeal&r, &fSheol&r."]
+	quest.273BDB2885302930.quest_subtitle: "Ballistics Foundry"
+	quest.273BDB2885302930.title: "Nitro Powder"
+	quest.2761422C13D554ED.quest_desc: ["&bArmor Piercing (AP) Autocannon Round&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2761422C13D554ED.quest_subtitle: "Heavy Siege Cannons"
+	quest.2761422C13D554ED.title: "Armor Piercing (AP) Autocannon Round"
+	quest.28882E8FD228704F.quest_desc: ["&bDeep Dark Blueprint&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fBlueprint Scrap&r, &fSculk Tome&r."]
+	quest.28882E8FD228704F.quest_subtitle: "Ballistics Foundry"
+	quest.28882E8FD228704F.title: "Deep Dark Blueprint"
+	quest.289D2E76B239E366.quest_desc: ["&bAnthralite Tiles&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fAnthralite Block&r."]
+	quest.289D2E76B239E366.quest_subtitle: "Scorched Arsenal"
+	quest.289D2E76B239E366.title: "Anthralite Tiles"
+	quest.28EF874E50369DDA.quest_desc: ["&bStandard Bullet&r - part of the &eBallistics Foundry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.28EF874E50369DDA.quest_subtitle: "Ballistics Foundry"
+	quest.28EF874E50369DDA.title: "Standard Bullet"
+	quest.2978E8F5F01246B3.quest_desc: ["&bStandard Copper Round&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fMedium Copper Casing&r."]
+	quest.2978E8F5F01246B3.quest_subtitle: "Ballistics Foundry"
+	quest.2978E8F5F01246B3.title: "Standard Copper Round"
+	quest.29A410F6CC335E4D.quest_desc: ["&bRamrod Round&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fPeal Dust&r, &fSmall Iron Casing&r."]
+	quest.29A410F6CC335E4D.quest_subtitle: "Ballistics Foundry"
+	quest.29A410F6CC335E4D.title: "Ramrod Round"
+	quest.2A5F5AF3E4AC7384.quest_desc: ["&bEnergy Core&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fCharged Amethyst Shard&r, &fDepleted Energy Core&r, &fEmpty Core&r."]
+	quest.2A5F5AF3E4AC7384.quest_subtitle: "Scorched Arsenal"
+	quest.2A5F5AF3E4AC7384.title: "Energy Core"
+	quest.2AF6EC9831997C5E.quest_desc: ["&bChiseled Anthralite Block&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fAnthralite Block&r."]
+	quest.2AF6EC9831997C5E.quest_subtitle: "Scorched Arsenal"
+	quest.2AF6EC9831997C5E.title: "Chiseled Anthralite Block"
+	quest.2BBF882CC149B5F7.quest_desc: ["&bSmoke Shell&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2BBF882CC149B5F7.quest_subtitle: "Heavy Siege Cannons"
+	quest.2BBF882CC149B5F7.title: "Smoke Shell"
+	quest.2BD4AC4622B05777.quest_desc: ["&bDrop Mortar Shell&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fShaft&r, &fPowder Charge&r."]
+	quest.2BD4AC4622B05777.quest_subtitle: "Heavy Siege Cannons"
+	quest.2BD4AC4622B05777.title: "Drop Mortar Shell"
+	quest.2C1AB3840E43E2AE.quest_desc: ["&bStone Gun Barrel&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2C1AB3840E43E2AE.quest_subtitle: "Scorched Arsenal"
+	quest.2C1AB3840E43E2AE.title: "Stone Gun Barrel"
+	quest.2C79A38EAFAB0FA7.quest_desc: ["&bSteel Screw Lock&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fShaft&r."]
+	quest.2C79A38EAFAB0FA7.quest_subtitle: "Heavy Siege Cannons"
+	quest.2C79A38EAFAB0FA7.title: "Steel Screw Lock"
+	quest.2CECCAF2F06CC16C.quest_desc: ["&bSulfur Chunk&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fDeepslate Sulfur Ore&r, &fNether Sulfur Ore&r, &fSulfur Block&r, &fSulfur Ore&r."]
+	quest.2CECCAF2F06CC16C.quest_subtitle: "Ballistics Foundry"
+	quest.2CECCAF2F06CC16C.title: "Sulfur Chunk"
+	quest.2D36C1CD45E44A2B.quest_desc: ["&bEmpty Casing Pouch&r - part of the &eBallistics Foundry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2D36C1CD45E44A2B.quest_subtitle: "Ballistics Foundry"
+	quest.2D36C1CD45E44A2B.title: "Empty Casing Pouch"
+	quest.2E6A97B88F36703A.quest_desc: ["&bMedium Brass Casing&r - part of the &eBallistics Foundry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2E6A97B88F36703A.quest_subtitle: "Ballistics Foundry"
+	quest.2E6A97B88F36703A.title: "Medium Brass Casing"
+	quest.30A78E40857EE7B1.quest_desc: ["&bPeal Dust&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fPeal&r."]
+	quest.30A78E40857EE7B1.quest_subtitle: "Scorched Arsenal"
+	quest.30A78E40857EE7B1.title: "Peal Dust"
+	quest.32192FCA96464D6F.quest_desc: ["&bArmor Pouches&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fAnthralite Nugget&r."]
+	quest.32192FCA96464D6F.quest_subtitle: "Scorched Arsenal"
+	quest.32192FCA96464D6F.title: "Armor Pouches"
+	quest.327101E93395097E.quest_desc: ["&bUnbored Bronze Sliding Breech&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.327101E93395097E.quest_subtitle: "Heavy Siege Cannons"
+	quest.327101E93395097E.title: "Unbored Bronze Sliding Breech"
+	quest.32C3BC4DE2D5AF6F.quest_desc: ["&bIron Spear&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fFiring Unit&r, &fGun Barrel&r, &fGun Grip&r, &fHeavy Gun Barrel&r, &fHeavy Gun Parts&r."]
+	quest.32C3BC4DE2D5AF6F.quest_subtitle: "Scorched Arsenal"
+	quest.32C3BC4DE2D5AF6F.title: "Iron Spear"
+	quest.32E1569426BD5430.quest_desc: ["&bDelayed Impact Fuze&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fImpact Fuze&r, &fTimed Fuze&r."]
+	quest.32E1569426BD5430.quest_subtitle: "Heavy Siege Cannons"
+	quest.32E1569426BD5430.title: "Delayed Impact Fuze"
+	quest.330EAEA287BB3165.quest_desc: ["&bGun Shelf&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.330EAEA287BB3165.quest_subtitle: "Scorched Arsenal"
+	quest.330EAEA287BB3165.title: "Gun Shelf"
+	quest.332F57CDACEC22B5.quest_desc: ["&bFelix Memorial&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.332F57CDACEC22B5.quest_subtitle: "Scorched Arsenal"
+	quest.332F57CDACEC22B5.title: "Felix Memorial"
+	quest.33A33BA066CDA33A.quest_desc: ["&bTreated Brass Lamp&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.33A33BA066CDA33A.quest_subtitle: "Scorched Arsenal"
+	quest.33A33BA066CDA33A.title: "Treated Brass Lamp"
+	quest.34013ED714D5CB8C.quest_desc: ["&bAsgharian Pillar&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fAsgharian Bricks&r."]
+	quest.34013ED714D5CB8C.quest_subtitle: "Scorched Arsenal"
+	quest.34013ED714D5CB8C.title: "Asgharian Pillar"
+	quest.34295AF6ABCB3095.quest_desc: ["&bBlaze Fuel&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fEmpty Tank&r."]
+	quest.34295AF6ABCB3095.quest_subtitle: "Scorched Arsenal"
+	quest.34295AF6ABCB3095.title: "Blaze Fuel"
+	quest.3468527B420E712D.quest_desc: ["&bTreated Brass Ingot&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fTreated Brass Blend&r, &fTreated Brass Block&r."]
+	quest.3468527B420E712D.quest_subtitle: "Scorched Arsenal"
+	quest.3468527B420E712D.title: "Treated Brass Ingot"
+	quest.3520C4CA75513118.quest_desc: ["&bShotgun Shell&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fBuckshot&r, &fSmall Copper Casing&r."]
+	quest.3520C4CA75513118.quest_subtitle: "Ballistics Foundry"
+	quest.3520C4CA75513118.title: "Shotgun Shell"
+	quest.352B91BDAC81B5D0.quest_desc: ["&bEnd Blueprint&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fBlueprint Scrap&r, &fShulker Core&r."]
+	quest.352B91BDAC81B5D0.quest_subtitle: "Ballistics Foundry"
+	quest.352B91BDAC81B5D0.title: "End Blueprint"
+	quest.3673609763C81ED3.quest_desc: ["&bWrecker Blueprint&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fBlueprint Scrap&r, &fSnapped Cogwheel&r."]
+	quest.3673609763C81ED3.quest_subtitle: "Ballistics Foundry"
+	quest.3673609763C81ED3.title: "Wrecker Blueprint"
+	quest.368C0AC422B6EC45.quest_desc: ["&bChoke Bomb&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.368C0AC422B6EC45.quest_subtitle: "Scorched Arsenal"
+	quest.368C0AC422B6EC45.title: "Choke Bomb"
+	quest.36BEDFCD9425E378.quest_desc: ["&bHardened Nitro&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fCongealed Nitro&r."]
+	quest.36BEDFCD9425E378.quest_subtitle: "Heavy Siege Cannons"
+	quest.36BEDFCD9425E378.title: "Hardened Nitro"
+	quest.3764D2BA136BFE7B.quest_desc: ["&bRidgetop&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3764D2BA136BFE7B.quest_subtitle: "Scorched Arsenal"
+	quest.3764D2BA136BFE7B.title: "Ridgetop"
+	quest.37FC422CFFAEE87E.quest_desc: ["&bAnthralite Shovel&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fAnthralite Ingot&r."]
+	quest.37FC422CFFAEE87E.quest_subtitle: "Scorched Arsenal"
+	quest.37FC422CFFAEE87E.title: "Anthralite Shovel"
+	quest.383EBD5E0B1EC5D6.quest_desc: ["&bShellurker&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fDiamond Steel Gun Frame&r, &fEnd Blueprint&r, &fFiring Unit&r, &fGun Barrel&r, &fGun Grip&r."]
+	quest.383EBD5E0B1EC5D6.quest_subtitle: "Ballistics Foundry"
+	quest.383EBD5E0B1EC5D6.title: "Shellurker"
+	quest.38B884531D3292BA.quest_desc: ["Gun benches, macerators, brass casings, advanced rounds, and magazines."]
+	quest.38B884531D3292BA.quest_subtitle: "Ballistics Foundry"
+	quest.38B884531D3292BA.title: "&eI. Blueprints, Casings, Propellants \\& Ammo"
+	quest.3908B831600591BC.quest_desc: ["&bSteel Sliding Breechblock&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fCogwheel&r."]
+	quest.3908B831600591BC.quest_subtitle: "Heavy Siege Cannons"
+	quest.3908B831600591BC.title: "Steel Sliding Breechblock"
+	quest.3A5F815560DCAE81.quest_desc: ["&bHellfire Bomb&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3A5F815560DCAE81.quest_subtitle: "Scorched Arsenal"
+	quest.3A5F815560DCAE81.title: "Hellfire Bomb"
+	quest.3A8B8E44CC9CBEE6.quest_desc: ["&bQuick-Firing Mechanism&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fCogwheel&r, &fLarge Cogwheel&r."]
+	quest.3A8B8E44CC9CBEE6.quest_subtitle: "Heavy Siege Cannons"
+	quest.3A8B8E44CC9CBEE6.title: "Quick-Firing Mechanism"
+	quest.3AB80B1731B3D00D.quest_desc: ["&bNethersteel Screw Lock&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fShaft&r, &fNethersteel Ingot&r."]
+	quest.3AB80B1731B3D00D.quest_subtitle: "Heavy Siege Cannons"
+	quest.3AB80B1731B3D00D.title: "Nethersteel Screw Lock"
+	quest.3B33FDDD22D6AB8B.quest_desc: ["&bBlank Mold&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fAnthralite Ingot&r."]
+	quest.3B33FDDD22D6AB8B.quest_subtitle: "Scorched Arsenal"
+	quest.3B33FDDD22D6AB8B.title: "Blank Mold"
+	quest.3B684FB5BDC491A7.quest_desc: ["&bSilencer&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fTreated Iron Ingot&r."]
+	quest.3B684FB5BDC491A7.quest_subtitle: "Ballistics Foundry"
+	quest.3B684FB5BDC491A7.title: "Silencer"
+	quest.3BAB6AB692C740F8.quest_desc: ["&bLarge Casing Mold&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fBlank Mold&r."]
+	quest.3BAB6AB692C740F8.quest_subtitle: "Ballistics Foundry"
+	quest.3BAB6AB692C740F8.title: "Large Casing Mold"
+	quest.3C72C3D31C18EC4A.quest_desc: ["&bBlack Niter Glass&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3C72C3D31C18EC4A.quest_subtitle: "Scorched Arsenal"
+	quest.3C72C3D31C18EC4A.title: "Black Niter Glass"
+	quest.3D6F8A165836742C.quest_desc: ["&bAutocannon Ammo Container&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3D6F8A165836742C.quest_subtitle: "Heavy Siege Cannons"
+	quest.3D6F8A165836742C.title: "Autocannon Ammo Container"
+	quest.3DCFF2EEEC510254.quest_desc: ["&bComposite Filter&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3DCFF2EEEC510254.quest_subtitle: "Scorched Arsenal"
+	quest.3DCFF2EEEC510254.title: "Composite Filter"
+	quest.3DFDA098DC448AEC.quest_desc: ["&bWhite Niter Glass&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3DFDA098DC448AEC.quest_subtitle: "Scorched Arsenal"
+	quest.3DFDA098DC448AEC.title: "White Niter Glass"
+	quest.3E556D1F7DE4E650.quest_desc: ["&bTreated Iron Lamp&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3E556D1F7DE4E650.quest_subtitle: "Scorched Arsenal"
+	quest.3E556D1F7DE4E650.title: "Treated Iron Lamp"
+	quest.40904B843DF43B60.quest_desc: ["&bBig Bore Rifle&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fFiring Unit&r, &fFrontier Blueprint&r, &fGun Grip&r, &fHeavy Gun Barrel&r, &fHeavy Gun Parts&r."]
+	quest.40904B843DF43B60.quest_subtitle: "Scorched Arsenal"
+	quest.40904B843DF43B60.title: "Big Bore Rifle"
+	quest.41D5768178C256E2.quest_desc: ["&bCannon Drill&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fAndesite Casing&r, &fFluid Pipe&r, &fPiston Extension Pole&r."]
+	quest.41D5768178C256E2.quest_subtitle: "Heavy Siege Cannons"
+	quest.41D5768178C256E2.title: "Cannon Drill"
+	quest.41E004074D8CF287.quest_desc: ["&bWhite Flag&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.41E004074D8CF287.quest_subtitle: "Scorched Arsenal"
+	quest.41E004074D8CF287.title: "White Flag"
+	quest.421C85E84D2470B7.quest_desc: ["&bTimed Fuze&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.421C85E84D2470B7.quest_subtitle: "Heavy Siege Cannons"
+	quest.421C85E84D2470B7.title: "Timed Fuze"
+	quest.42F8DE5D02FF19C2.quest_desc: ["&bTreated Iron Nugget&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fTreated Iron Ingot&r."]
+	quest.42F8DE5D02FF19C2.quest_subtitle: "Scorched Arsenal"
+	quest.42F8DE5D02FF19C2.title: "Treated Iron Nugget"
+	quest.434EB37A9D1F418D.quest_desc: ["&bCompact Copper Round&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fSmall Copper Casing&r."]
+	quest.434EB37A9D1F418D.quest_subtitle: "Ballistics Foundry"
+	quest.434EB37A9D1F418D.title: "Compact Copper Round"
+	quest.43C6194A77D0005C.quest_desc: ["&bWired Fuze&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.43C6194A77D0005C.quest_subtitle: "Heavy Siege Cannons"
+	quest.43C6194A77D0005C.title: "Wired Fuze"
+	quest.444299036162AD4C.quest_desc: ["&bAdvanced Composter&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fTreated Iron Ingot&r."]
+	quest.444299036162AD4C.quest_subtitle: "Scorched Arsenal"
+	quest.444299036162AD4C.title: "Advanced Composter"
+	quest.44C8DE6EBC35832B.quest_desc: ["&bBlock of Cast Iron&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fCast Iron Ingot&r."]
+	quest.44C8DE6EBC35832B.quest_subtitle: "Heavy Siege Cannons"
+	quest.44C8DE6EBC35832B.title: "Block of Cast Iron"
+	quest.458BD513E05D96C4.quest_desc: ["&bSulfur Block&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fSulfur Chunk&r."]
+	quest.458BD513E05D96C4.quest_subtitle: "Ballistics Foundry"
+	quest.458BD513E05D96C4.title: "Sulfur Block"
+	quest.45AF1178A759B94D.quest_desc: ["&bPhosphorite&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.45AF1178A759B94D.quest_subtitle: "Scorched Arsenal"
+	quest.45AF1178A759B94D.title: "Phosphorite"
+	quest.46467E0032259E41.quest_desc: ["&bImpact Fuze&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.46467E0032259E41.quest_subtitle: "Heavy Siege Cannons"
+	quest.46467E0032259E41.title: "Impact Fuze"
+	quest.468062F686DD6F86.quest_desc: ["&bAnthralite Pillar&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fAnthralite Block&r."]
+	quest.468062F686DD6F86.quest_subtitle: "Scorched Arsenal"
+	quest.468062F686DD6F86.title: "Anthralite Pillar"
+	quest.4728ED156E2F3B4A.quest_desc: ["&bCannon Carriage&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fShaft&r, &fPair of Cannon Wheels&r."]
+	quest.4728ED156E2F3B4A.quest_subtitle: "Heavy Siege Cannons"
+	quest.4728ED156E2F3B4A.title: "Cannon Carriage"
+	quest.47E48D6615DEF90D.quest_desc: ["&bWrought Iron Cannon End&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.47E48D6615DEF90D.quest_subtitle: "Heavy Siege Cannons"
+	quest.47E48D6615DEF90D.title: "Wrought Iron Cannon End"
+	quest.484FFA1EFAB57E30.quest_desc: ["&bUnbored Large Nethersteel Cannon Layer&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.484FFA1EFAB57E30.quest_subtitle: "Heavy Siege Cannons"
+	quest.484FFA1EFAB57E30.title: "Unbored Large Nethersteel Cannon Layer"
+	quest.48B73E688EF01924.quest_desc: ["&bAnthralite Ore&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.48B73E688EF01924.quest_subtitle: "Scorched Arsenal"
+	quest.48B73E688EF01924.title: "Anthralite Ore"
+	quest.494B60DF17DEA9E6.quest_desc: ["&bGas Mask&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.494B60DF17DEA9E6.quest_subtitle: "Heavy Siege Cannons"
+	quest.494B60DF17DEA9E6.title: "Gas Mask"
+	quest.495B1E4E930ED5B2.quest_desc: ["&bLog Cannon End&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.495B1E4E930ED5B2.quest_subtitle: "Heavy Siege Cannons"
+	quest.495B1E4E930ED5B2.title: "Log Cannon End"
+	quest.4AF4562215BA222C.quest_desc: ["&bHigh Explosive (HE) Shell&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4AF4562215BA222C.quest_subtitle: "Heavy Siege Cannons"
+	quest.4AF4562215BA222C.title: "High Explosive (HE) Shell"
+	quest.4AFDEA21B0B066A0.quest_desc: ["&bCannon Mount&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fAndesite Casing&r, &fShaft&r."]
+	quest.4AFDEA21B0B066A0.quest_subtitle: "Heavy Siege Cannons"
+	quest.4AFDEA21B0B066A0.title: "Cannon Mount"
+	quest.4B163ED066930CB6.quest_desc: ["&bCast Iron Ingot&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fBlock of Cast Iron&r, &fCast Iron Nugget&r."]
+	quest.4B163ED066930CB6.quest_subtitle: "Heavy Siege Cannons"
+	quest.4B163ED066930CB6.title: "Cast Iron Ingot"
+	quest.4B24F7A631348CEF.quest_desc: ["&bRock Pouch&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4B24F7A631348CEF.quest_subtitle: "Scorched Arsenal"
+	quest.4B24F7A631348CEF.title: "Rock Pouch"
+	quest.4B7DFB02D1F2B76A.quest_desc: ["&bInertia Fuze&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fRecoil Spring&r."]
+	quest.4B7DFB02D1F2B76A.quest_subtitle: "Heavy Siege Cannons"
+	quest.4B7DFB02D1F2B76A.title: "Inertia Fuze"
+	quest.4C4A1C208126519B.quest_desc: ["&bShot Balls&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4C4A1C208126519B.quest_subtitle: "Heavy Siege Cannons"
+	quest.4C4A1C208126519B.title: "Shot Balls"
+	quest.4C54E8F309BFCEA8.quest_desc: ["&bFlak Autocannon Round&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fShot Balls&r."]
+	quest.4C54E8F309BFCEA8.quest_subtitle: "Heavy Siege Cannons"
+	quest.4C54E8F309BFCEA8.title: "Flak Autocannon Round"
+	quest.4C68E3E0FC6E95EC.quest_desc: ["&bSpecial Ammo Box&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4C68E3E0FC6E95EC.quest_subtitle: "Scorched Arsenal"
+	quest.4C68E3E0FC6E95EC.title: "Special Ammo Box"
+	quest.4C7BBD833635BE4C.quest_desc: ["&bWorm Head&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fPiston Extension Pole&r."]
+	quest.4C7BBD833635BE4C.quest_subtitle: "Heavy Siege Cannons"
+	quest.4C7BBD833635BE4C.title: "Worm Head"
+	quest.4D733903BD3392CF.quest_desc: ["&bSaketini&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fFiring Unit&r, &fFrontier Blueprint&r, &fGun Barrel&r, &fGun Grip&r, &fGun Parts&r."]
+	quest.4D733903BD3392CF.quest_subtitle: "Scorched Arsenal"
+	quest.4D733903BD3392CF.title: "Saketini"
+	quest.4E190DAAC83C3AA4.quest_desc: ["&bBump Stock&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fAnthralite Ingot&r, &fHeavy Gun Parts&r."]
+	quest.4E190DAAC83C3AA4.quest_subtitle: "Ballistics Foundry"
+	quest.4E190DAAC83C3AA4.title: "Bump Stock"
+	quest.4EA7ABCEFC525D71.quest_desc: ["Pistols, rifles, shotguns, ExoSuit armor, and Wasteland weaponry."]
+	quest.4EA7ABCEFC525D71.quest_subtitle: "Scorched Arsenal"
+	quest.4EA7ABCEFC525D71.title: "&cII. Firearms, ExoSuits \\& Energy Weapons"
+	quest.4EF064F448F4A1C2.quest_desc: ["&bIron Javelin&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fFiring Unit&r, &fGun Barrel&r, &fGun Grip&r, &fGun Parts&r, &fIron Blueprint&r."]
+	quest.4EF064F448F4A1C2.quest_subtitle: "Scorched Arsenal"
+	quest.4EF064F448F4A1C2.title: "Iron Javelin"
+	quest.4F226742B74DA121.quest_desc: ["&bPowered Stamping Press&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fLightning Battery&r, &fTreated Iron Ingot&r."]
+	quest.4F226742B74DA121.quest_subtitle: "Ballistics Foundry"
+	quest.4F226742B74DA121.title: "Powered Stamping Press"
+	quest.4F72BB1FD3A0D581.quest_desc: ["&bBearpack Shell&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fMedium Brass Casing&r, &fNitro Buckshot&r."]
+	quest.4F72BB1FD3A0D581.quest_subtitle: "Ballistics Foundry"
+	quest.4F72BB1FD3A0D581.title: "Bearpack Shell"
+	quest.4F75A9CDD6DAE549.quest_desc: ["&bShatter Round&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fFlechette&r, &fMedium Brass Casing&r."]
+	quest.4F75A9CDD6DAE549.quest_subtitle: "Ballistics Foundry"
+	quest.4F75A9CDD6DAE549.title: "Shatter Round"
+	quest.4FC35A9B25AC47A2.quest_desc: ["&bSmall Diamond Steel Casing&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fDepleted Diamond Steel Ingot&r."]
+	quest.4FC35A9B25AC47A2.quest_subtitle: "Ballistics Foundry"
+	quest.4FC35A9B25AC47A2.title: "Small Diamond Steel Casing"
+	quest.50E0F8757438EA4B.quest_desc: ["&bArmor Piercing (AP) Shot&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.50E0F8757438EA4B.quest_subtitle: "Heavy Siege Cannons"
+	quest.50E0F8757438EA4B.title: "Armor Piercing (AP) Shot"
+	quest.50FFCABD3DCA63CE.quest_desc: ["&bBlue Niter Glass&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.50FFCABD3DCA63CE.quest_subtitle: "Scorched Arsenal"
+	quest.50FFCABD3DCA63CE.title: "Blue Niter Glass"
+	quest.517C73A54D243673.quest_desc: ["&bCopper Disc&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.517C73A54D243673.quest_subtitle: "Scorched Arsenal"
+	quest.517C73A54D243673.title: "Copper Disc"
+	quest.5199520B8D88BE77.quest_desc: ["&bOrange Niter Glass&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5199520B8D88BE77.quest_subtitle: "Scorched Arsenal"
+	quest.5199520B8D88BE77.title: "Orange Niter Glass"
+	quest.525E6404A40658B9.quest_desc: ["&bCopper Blueprint&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fBlueprint Scrap&r, &fRusty Medal&r."]
+	quest.525E6404A40658B9.quest_subtitle: "Ballistics Foundry"
+	quest.525E6404A40658B9.title: "Copper Blueprint"
+	quest.52769F0E9A9585A3.quest_desc: ["&bCannon Welder&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fBlaze Burner&r."]
+	quest.52769F0E9A9585A3.quest_subtitle: "Heavy Siege Cannons"
+	quest.52769F0E9A9585A3.title: "Cannon Welder"
+	quest.52877792B43D4E98.quest_desc: ["&bAdvanced Round&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fMedium Brass Casing&r."]
+	quest.52877792B43D4E98.quest_subtitle: "Ballistics Foundry"
+	quest.52877792B43D4E98.title: "Advanced Round"
+	quest.52A6DA96EC2AF7B9.quest_desc: ["&bAir Canister&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fEmpty Tank&r."]
+	quest.52A6DA96EC2AF7B9.quest_subtitle: "Scorched Arsenal"
+	quest.52A6DA96EC2AF7B9.title: "Air Canister"
+	quest.535B8C86B38E54C1.quest_desc: ["&bSmall Casing Mold&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fBlank Mold&r."]
+	quest.535B8C86B38E54C1.quest_subtitle: "Ballistics Foundry"
+	quest.535B8C86B38E54C1.title: "Small Casing Mold"
+	quest.536811CD8BF743D3.quest_desc: ["&bRepeating Musket&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fAntique Blueprint&r, &fFiring Unit&r, &fGun Magazine&r, &fGun Parts&r, &fStone Gun Barrel&r."]
+	quest.536811CD8BF743D3.quest_subtitle: "Scorched Arsenal"
+	quest.536811CD8BF743D3.title: "Repeating Musket"
+	quest.539B3CA21F2693C8.quest_desc: ["&bPink Niter Glass&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.539B3CA21F2693C8.quest_subtitle: "Scorched Arsenal"
+	quest.539B3CA21F2693C8.title: "Pink Niter Glass"
+	quest.53BF5EC9B575EBFD.quest_desc: ["&bFire Grenade Round&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fLarge Brass Casing&r."]
+	quest.53BF5EC9B575EBFD.quest_subtitle: "Ballistics Foundry"
+	quest.53BF5EC9B575EBFD.title: "Fire Grenade Round"
+	quest.53F6B8E65F2C2A47.quest_desc: ["&bDishes Pouch&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.53F6B8E65F2C2A47.quest_subtitle: "Scorched Arsenal"
+	quest.53F6B8E65F2C2A47.title: "Dishes Pouch"
+	quest.547D37EF83575736.quest_desc: ["&bCast Iron Sliding Breechblock&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fCogwheel&r."]
+	quest.547D37EF83575736.quest_subtitle: "Heavy Siege Cannons"
+	quest.547D37EF83575736.title: "Cast Iron Sliding Breechblock"
+	quest.5534DA171B3B40EE.quest_desc: ["&bCharged Amethyst Relay&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fCharged Amethyst Shard&r."]
+	quest.5534DA171B3B40EE.quest_subtitle: "Scorched Arsenal"
+	quest.5534DA171B3B40EE.title: "Charged Amethyst Relay"
+	quest.55EFEB88F711B89E.quest_desc: ["&bUnbored Bronze Autocannon Barrel&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.55EFEB88F711B89E.quest_subtitle: "Heavy Siege Cannons"
+	quest.55EFEB88F711B89E.title: "Unbored Bronze Autocannon Barrel"
+	quest.5763CB3A9D19117C.quest_desc: ["&bSteel Scrap&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fSteel Ingot&r."]
+	quest.5763CB3A9D19117C.quest_subtitle: "Heavy Siege Cannons"
+	quest.5763CB3A9D19117C.title: "Steel Scrap"
+	quest.57A8AF4DF04E7C7D.quest_desc: ["&bAnthralite Grate&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fAnthralite Block&r."]
+	quest.57A8AF4DF04E7C7D.quest_subtitle: "Scorched Arsenal"
+	quest.57A8AF4DF04E7C7D.title: "Anthralite Grate"
+	quest.58085092AC821778.quest_desc: ["&bPebbles&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.58085092AC821778.quest_subtitle: "Scorched Arsenal"
+	quest.58085092AC821778.title: "Pebbles"
+	quest.586814A50382E5F5.quest_desc: ["&bIron Flare&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fGunpowder Dust&r, &fLarge Brass Casing&r."]
+	quest.586814A50382E5F5.quest_subtitle: "Scorched Arsenal"
+	quest.586814A50382E5F5.title: "Iron Flare"
+	quest.58B3284A3D0E0297.quest_desc: ["&bMacerator&r - part of the &eBallistics Foundry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.58B3284A3D0E0297.quest_subtitle: "Ballistics Foundry"
+	quest.58B3284A3D0E0297.title: "Macerator"
+	quest.58DEC31A311B51C3.quest_desc: ["&bMedium Copper Casing&r - part of the &eBallistics Foundry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.58DEC31A311B51C3.quest_subtitle: "Ballistics Foundry"
+	quest.58DEC31A311B51C3.title: "Medium Copper Casing"
+	quest.59C94925CF292ED6.quest_desc: ["&bSmall Copper Casing&r - part of the &eBallistics Foundry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.59C94925CF292ED6.quest_subtitle: "Ballistics Foundry"
+	quest.59C94925CF292ED6.title: "Small Copper Casing"
+	quest.5B42E0815C6E41FD.quest_desc: ["&bCopper Flare&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fGunpowder Dust&r, &fLarge Brass Casing&r."]
+	quest.5B42E0815C6E41FD.quest_subtitle: "Scorched Arsenal"
+	quest.5B42E0815C6E41FD.title: "Copper Flare"
+	quest.5BB97250DDD05F0F.quest_desc: ["&bWeighted Stock&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fAnthralite Ingot&r."]
+	quest.5BB97250DDD05F0F.quest_subtitle: "Ballistics Foundry"
+	quest.5BB97250DDD05F0F.title: "Weighted Stock"
+	quest.5BBF210731338997.quest_desc: ["&bUnbored Bronze Cannon Chamber&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5BBF210731338997.quest_subtitle: "Heavy Siege Cannons"
+	quest.5BBF210731338997.title: "Unbored Bronze Cannon Chamber"
+	quest.5BE3BDD9176973A4.quest_desc: ["&bIron Gun Frame&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5BE3BDD9176973A4.quest_subtitle: "Scorched Arsenal"
+	quest.5BE3BDD9176973A4.title: "Iron Gun Frame"
+	quest.5BEB1BC1275291A3.quest_desc: ["&bGunpowder Dust&r - part of the &eBallistics Foundry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5BEB1BC1275291A3.quest_subtitle: "Ballistics Foundry"
+	quest.5BEB1BC1275291A3.title: "Gunpowder Dust"
+	quest.5C2523FF49EC5B1E.quest_desc: ["&bTreated Iron Block&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fTreated Iron Ingot&r."]
+	quest.5C2523FF49EC5B1E.quest_subtitle: "Scorched Arsenal"
+	quest.5C2523FF49EC5B1E.title: "Treated Iron Block"
+	quest.5C6FB05142D5E6C2.quest_desc: ["&bNiter Glass&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5C6FB05142D5E6C2.quest_subtitle: "Scorched Arsenal"
+	quest.5C6FB05142D5E6C2.title: "Niter Glass"
+	quest.5CD4445C7DF00F76.quest_desc: ["&bRam Rod&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fRam Head&r."]
+	quest.5CD4445C7DF00F76.quest_subtitle: "Heavy Siege Cannons"
+	quest.5CD4445C7DF00F76.title: "Ram Rod"
+	quest.5D0794881712BE5A.quest_desc: ["&bSmall Iron Casing&r - part of the &eBallistics Foundry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5D0794881712BE5A.quest_subtitle: "Ballistics Foundry"
+	quest.5D0794881712BE5A.title: "Small Iron Casing"
+	quest.5D93834B676B3341.quest_desc: ["&bBronze Sliding Breechblock&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fCogwheel&r."]
+	quest.5D93834B676B3341.quest_subtitle: "Heavy Siege Cannons"
+	quest.5D93834B676B3341.title: "Bronze Sliding Breechblock"
+	quest.5D9503B2142D1FFD.quest_desc: ["&bUnbored Cast Iron Sliding Breech&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5D9503B2142D1FFD.quest_subtitle: "Heavy Siege Cannons"
+	quest.5D9503B2142D1FFD.title: "Unbored Cast Iron Sliding Breech"
+	quest.5DCD9E5EEA04B01F.quest_desc: ["&bSmall Brass Casing&r - part of the &eBallistics Foundry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5DCD9E5EEA04B01F.quest_subtitle: "Ballistics Foundry"
+	quest.5DCD9E5EEA04B01F.title: "Small Brass Casing"
+	quest.5DF5D18B736409AF.quest_desc: ["&bYellow Niter Glass&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5DF5D18B736409AF.quest_subtitle: "Scorched Arsenal"
+	quest.5DF5D18B736409AF.title: "Yellow Niter Glass"
+	quest.5E6224CB57883F58.quest_desc: ["&bPair of Cannon Wheels&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5E6224CB57883F58.quest_subtitle: "Heavy Siege Cannons"
+	quest.5E6224CB57883F58.title: "Pair of Cannon Wheels"
+	quest.5F11269AE1E73A10.quest_desc: ["&bGun Grip&r - part of the &eBallistics Foundry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5F11269AE1E73A10.quest_subtitle: "Ballistics Foundry"
+	quest.5F11269AE1E73A10.title: "Gun Grip"
+	quest.5F272AC2AF4AC281.quest_desc: ["&bUnbored Cast Iron Autocannon Barrel&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5F272AC2AF4AC281.quest_subtitle: "Heavy Siege Cannons"
+	quest.5F272AC2AF4AC281.title: "Unbored Cast Iron Autocannon Barrel"
+	quest.5F3D551C4773DEA2.quest_desc: ["&bBrown Niter Glass&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5F3D551C4773DEA2.quest_subtitle: "Scorched Arsenal"
+	quest.5F3D551C4773DEA2.title: "Brown Niter Glass"
+	quest.5FB47F9D5B05D22F.quest_desc: ["&bBeowulf Round&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fNitro Powder Dust&r, &fSmall Diamond Steel Casing&r."]
+	quest.5FB47F9D5B05D22F.quest_subtitle: "Ballistics Foundry"
+	quest.5FB47F9D5B05D22F.title: "Beowulf Round"
+	quest.5FF796116FA4B0F1.quest_desc: ["&bGreen Niter Glass&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5FF796116FA4B0F1.quest_subtitle: "Scorched Arsenal"
+	quest.5FF796116FA4B0F1.title: "Green Niter Glass"
+	quest.604832A1FD7DCAA1.quest_desc: ["&bKrahg Round&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fLarge Brass Casing&r, &fNitro Powder Dust&r."]
+	quest.604832A1FD7DCAA1.quest_subtitle: "Ballistics Foundry"
+	quest.604832A1FD7DCAA1.title: "Krahg Round"
+	quest.609F30151FCD9726.quest_desc: ["&bNethersteel Nugget&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fNethersteel Ingot&r."]
+	quest.609F30151FCD9726.quest_subtitle: "Heavy Siege Cannons"
+	quest.609F30151FCD9726.title: "Nethersteel Nugget"
+	quest.60C3AD7758C44855.quest_desc: ["&bTreated Iron Ingot&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fTreated Iron Blend&r, &fTreated Iron Block&r, &fTreated Iron Nugget&r."]
+	quest.60C3AD7758C44855.quest_subtitle: "Scorched Arsenal"
+	quest.60C3AD7758C44855.title: "Treated Iron Ingot"
+	quest.6102514AD8F2C0AE.quest_desc: ["&bEmpty Tank&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6102514AD8F2C0AE.quest_subtitle: "Scorched Arsenal"
+	quest.6102514AD8F2C0AE.title: "Empty Tank"
+	quest.615019029CCA96B8.quest_desc: ["&bLight Stock&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fAnthralite Ingot&r."]
+	quest.615019029CCA96B8.quest_subtitle: "Ballistics Foundry"
+	quest.615019029CCA96B8.title: "Light Stock"
+	quest.61523DF4FE71A15D.quest_desc: ["&bMedium Scope&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fAnthralite Ingot&r, &fAnthralite Nugget&r."]
+	quest.61523DF4FE71A15D.quest_subtitle: "Ballistics Foundry"
+	quest.61523DF4FE71A15D.title: "Medium Scope"
+	quest.615E72BBBE8F6960.quest_desc: ["&bGray Niter Glass&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.615E72BBBE8F6960.quest_subtitle: "Scorched Arsenal"
+	quest.615E72BBBE8F6960.title: "Gray Niter Glass"
+	quest.6171778136B9F8DA.quest_desc: ["&bAnthralite Clump&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6171778136B9F8DA.quest_subtitle: "Scorched Arsenal"
+	quest.6171778136B9F8DA.title: "Anthralite Clump"
+	quest.618296EFF886AA8E.quest_desc: ["&bLarge Iron Casing&r - part of the &eBallistics Foundry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.618296EFF886AA8E.quest_subtitle: "Ballistics Foundry"
+	quest.618296EFF886AA8E.title: "Large Iron Casing"
+	quest.61D5590879436F2B.quest_desc: ["&bHog Round&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fSheol Dust&r, &fSmall Iron Casing&r."]
+	quest.61D5590879436F2B.quest_subtitle: "Ballistics Foundry"
+	quest.61D5590879436F2B.title: "Hog Round"
+	quest.624580698B2AF4B7.quest_desc: ["&bAdvanced Silencer&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fAnthralite Ingot&r."]
+	quest.624580698B2AF4B7.quest_subtitle: "Ballistics Foundry"
+	quest.624580698B2AF4B7.title: "Advanced Silencer"
+	quest.628BDD8A0ED75211.quest_desc: ["&bAnthralite Dust&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.628BDD8A0ED75211.quest_subtitle: "Scorched Arsenal"
+	quest.628BDD8A0ED75211.title: "Anthralite Dust"
+	quest.62FA7DF2F1BA9A59.quest_desc: ["&bRaw Anthralite&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fRaw Anthralite Block&r."]
+	quest.62FA7DF2F1BA9A59.quest_subtitle: "Scorched Arsenal"
+	quest.62FA7DF2F1BA9A59.title: "Raw Anthralite"
+	quest.63B0DC949F4DC58D.quest_desc: ["&bLog Cannon Chamber&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.63B0DC949F4DC58D.quest_subtitle: "Heavy Siege Cannons"
+	quest.63B0DC949F4DC58D.title: "Log Cannon Chamber"
+	quest.63F7E097857FDF2C.quest_desc: ["&bGun Magazine&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fAnthralite Ingot&r."]
+	quest.63F7E097857FDF2C.quest_subtitle: "Ballistics Foundry"
+	quest.63F7E097857FDF2C.title: "Gun Magazine"
+	quest.645DCEB78B9F1C5A.quest_desc: ["&bMortar Stone&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.645DCEB78B9F1C5A.quest_subtitle: "Heavy Siege Cannons"
+	quest.645DCEB78B9F1C5A.title: "Mortar Stone"
+	quest.6499DE3218D221D1.quest_desc: ["&bRaw Phosphor Block&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fRaw Phosphor&r."]
+	quest.6499DE3218D221D1.quest_subtitle: "Scorched Arsenal"
+	quest.6499DE3218D221D1.title: "Raw Phosphor Block"
+	quest.64F523FCA37DE346.quest_desc: ["&bEmpty Core&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fTreated Iron Ingot&r, &fTreated Iron Nugget&r."]
+	quest.64F523FCA37DE346.quest_subtitle: "Scorched Arsenal"
+	quest.64F523FCA37DE346.title: "Empty Core"
+	quest.64F5833D0CF7186F.quest_desc: ["&bCasting Sand&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.64F5833D0CF7186F.quest_subtitle: "Heavy Siege Cannons"
+	quest.64F5833D0CF7186F.title: "Casting Sand"
+	quest.654FB9957BB09150.quest_desc: ["&bScorched Ingot&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fScorched Blend&r, &fScorched Block&r."]
+	quest.654FB9957BB09150.quest_subtitle: "Scorched Arsenal"
+	quest.654FB9957BB09150.title: "Scorched Ingot"
+	quest.66245B0521730C12.quest_desc: ["&bGas Grenade Round&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fLarge Brass Casing&r, &fSulfur Dust&r."]
+	quest.66245B0521730C12.quest_subtitle: "Ballistics Foundry"
+	quest.66245B0521730C12.title: "Gas Grenade Round"
+	quest.66439B090D7DEB69.quest_desc: ["&bRaw Anthralite Block&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fRaw Anthralite&r."]
+	quest.66439B090D7DEB69.quest_subtitle: "Scorched Arsenal"
+	quest.66439B090D7DEB69.title: "Raw Anthralite Block"
+	quest.67044B87AD97B508.quest_desc: ["&bLong Scope&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fAnthralite Ingot&r, &fAnthralite Nugget&r."]
+	quest.67044B87AD97B508.quest_subtitle: "Ballistics Foundry"
+	quest.67044B87AD97B508.title: "Long Scope"
+	quest.676E19ADA8849152.quest_desc: ["&bAnthralite Block&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fAnthralite Ingot&r."]
+	quest.676E19ADA8849152.quest_subtitle: "Scorched Arsenal"
+	quest.676E19ADA8849152.title: "Anthralite Block"
+	quest.685BB874F5FC85D8.quest_desc: ["&bCold Pack&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.685BB874F5FC85D8.quest_subtitle: "Scorched Arsenal"
+	quest.685BB874F5FC85D8.title: "Cold Pack"
+	quest.69433C2A56C41F55.quest_desc: ["&bTreated Iron Gun Frame&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fTreated Iron Ingot&r."]
+	quest.69433C2A56C41F55.quest_subtitle: "Scorched Arsenal"
+	quest.69433C2A56C41F55.title: "Treated Iron Gun Frame"
+	quest.69668DCB89F842D6.quest_desc: ["&bAnthralite Hoe&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fAnthralite Ingot&r."]
+	quest.69668DCB89F842D6.quest_subtitle: "Scorched Arsenal"
+	quest.69668DCB89F842D6.title: "Anthralite Hoe"
+	quest.6C09BE3D7BA8737C.quest_desc: ["Manufacture Scorched Guns blueprints, firearms, sulfur-powered ExoSuits, plasma weaponry, and Create Big Cannons steel/nethersteel artillery."]
+	quest.6C09BE3D7BA8737C.quest_subtitle: "Firearms, ExoSuits, Ammunition \\& Heavy Artillery"
+	quest.6C09BE3D7BA8737C.title: "&cScorched Guns \\& Create Big Cannons"
+	quest.6D059547EA2AAA02.quest_desc: ["&bHostile Turret Targeting Module&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fAnthralite Ingot&r, &fTreated Iron Ingot&r."]
+	quest.6D059547EA2AAA02.quest_subtitle: "Scorched Arsenal"
+	quest.6D059547EA2AAA02.title: "Hostile Turret Targeting Module"
+	quest.6DDE97A682C5FAD7.quest_desc: ["&bEnchanted Bandage&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6DDE97A682C5FAD7.quest_subtitle: "Scorched Arsenal"
+	quest.6DDE97A682C5FAD7.title: "Enchanted Bandage"
+	quest.6E3AC388854131A1.quest_desc: ["&bMuzzle Brake&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6E3AC388854131A1.quest_subtitle: "Scorched Arsenal"
+	quest.6E3AC388854131A1.title: "Muzzle Brake"
+	quest.6EACDE738C537F33.quest_desc: ["&bCannon Mount Extension&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fAndesite Casing&r, &fShaft&r."]
+	quest.6EACDE738C537F33.quest_subtitle: "Heavy Siege Cannons"
+	quest.6EACDE738C537F33.title: "Cannon Mount Extension"
+	quest.6F410880B3C8779B.quest_desc: ["&bPurple Niter Glass&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6F410880B3C8779B.quest_subtitle: "Scorched Arsenal"
+	quest.6F410880B3C8779B.title: "Purple Niter Glass"
+	quest.71108D60FC4A8653.quest_desc: ["&bSteel Ingot&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fBlock of Steel&r, &fSteel Scrap&r."]
+	quest.71108D60FC4A8653.quest_subtitle: "Heavy Siege Cannons"
+	quest.71108D60FC4A8653.title: "Steel Ingot"
+	quest.71254619E370DA29.quest_desc: ["&bBronze Scrap&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fBronze Ingot&r."]
+	quest.71254619E370DA29.quest_subtitle: "Heavy Siege Cannons"
+	quest.71254619E370DA29.title: "Bronze Scrap"
+	quest.7183D30C75B1881C.quest_desc: ["Cast iron, bronze, steel, and nethersteel barrels, breeches, shells, and powder charges."]
+	quest.7183D30C75B1881C.quest_subtitle: "Heavy Siege Cannons"
+	quest.7183D30C75B1881C.title: "&8III. Create Big Cannons Siege Artillery"
+	quest.718A34B00E222243.quest_desc: ["&bScorched Blueprint&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fCopper Blueprint&r, &fDeep Dark Blueprint&r, &fDiamond Steel Blueprint&r, &fEnd Blueprint&r, &fIron Blueprint&r."]
+	quest.718A34B00E222243.quest_subtitle: "Ballistics Foundry"
+	quest.718A34B00E222243.title: "Scorched Blueprint"
+	quest.71B28974A77898D2.quest_desc: ["&bDiamond Bayonet&r - part of the &eBallistics Foundry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.71B28974A77898D2.quest_subtitle: "Ballistics Foundry"
+	quest.71B28974A77898D2.title: "Diamond Bayonet"
+	quest.71CED09AAA9A4A1F.quest_desc: ["&bEmpty Powder Charge&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.71CED09AAA9A4A1F.quest_subtitle: "Heavy Siege Cannons"
+	quest.71CED09AAA9A4A1F.title: "Empty Powder Charge"
+	quest.7201396D2A630963.quest_desc: ["&bRed Niter Glass&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7201396D2A630963.quest_subtitle: "Scorched Arsenal"
+	quest.7201396D2A630963.title: "Red Niter Glass"
+	quest.728DEFD3D7509698.quest_desc: ["&bWrought Iron Cannon Chamber&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.728DEFD3D7509698.quest_subtitle: "Heavy Siege Cannons"
+	quest.728DEFD3D7509698.title: "Wrought Iron Cannon Chamber"
+	quest.72DEAC88CB97D028.quest_desc: ["&bArmor Piercing (AP) Shell&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.72DEAC88CB97D028.quest_subtitle: "Heavy Siege Cannons"
+	quest.72DEAC88CB97D028.title: "Armor Piercing (AP) Shell"
+	quest.7364F3677FEB0ACC.quest_desc: ["&bUnbored Cast Iron Autocannon Recoil Spring&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7364F3677FEB0ACC.quest_subtitle: "Heavy Siege Cannons"
+	quest.7364F3677FEB0ACC.title: "Unbored Cast Iron Autocannon Recoil Spring"
+	quest.73ECAE41D1B9F0AA.quest_desc: ["&bCut Treated Iron&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fTreated Iron Block&r."]
+	quest.73ECAE41D1B9F0AA.quest_subtitle: "Scorched Arsenal"
+	quest.73ECAE41D1B9F0AA.title: "Cut Treated Iron"
+	quest.749C0BCC5D234977.quest_desc: ["&bChiseled Treated Iron Block&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fTreated Iron Block&r."]
+	quest.749C0BCC5D234977.quest_subtitle: "Scorched Arsenal"
+	quest.749C0BCC5D234977.title: "Chiseled Treated Iron Block"
+	quest.74ED79F77FA4B159.quest_desc: ["&bAnthralite Shard&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.74ED79F77FA4B159.quest_subtitle: "Scorched Arsenal"
+	quest.74ED79F77FA4B159.title: "Anthralite Shard"
+	quest.753034F87922B81B.quest_desc: ["&bBag of Grapeshot&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fShot Balls&r."]
+	quest.753034F87922B81B.quest_subtitle: "Heavy Siege Cannons"
+	quest.753034F87922B81B.title: "Bag of Grapeshot"
+	quest.7558D59FFF3505DE.quest_desc: ["&bAnthralite Bayonet&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fAnthralite Ingot&r, &fIron Bayonet&r."]
+	quest.7558D59FFF3505DE.quest_subtitle: "Ballistics Foundry"
+	quest.7558D59FFF3505DE.title: "Anthralite Bayonet"
+	quest.75F88E656D661C66.quest_desc: ["&bSwarm Bomb&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.75F88E656D661C66.quest_subtitle: "Scorched Arsenal"
+	quest.75F88E656D661C66.title: "Swarm Bomb"
+	quest.7606F7BD16637CA4.quest_desc: ["&bLarge Brass Casing&r - part of the &eBallistics Foundry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7606F7BD16637CA4.quest_subtitle: "Ballistics Foundry"
+	quest.7606F7BD16637CA4.title: "Large Brass Casing"
+	quest.770C10C9FF4719CE.quest_desc: ["&bWrought Iron Drop Mortar End&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fWrought Iron Cannon End&r."]
+	quest.770C10C9FF4719CE.quest_subtitle: "Heavy Siege Cannons"
+	quest.770C10C9FF4719CE.title: "Wrought Iron Drop Mortar End"
+	quest.773A0A4F360DDAB6.quest_desc: ["&bEnemy Log&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.773A0A4F360DDAB6.quest_subtitle: "Scorched Arsenal"
+	quest.773A0A4F360DDAB6.title: "Enemy Log"
+	quest.77F840076C805489.quest_desc: ["&bCast Iron Nugget&r - part of the &eHeavy Siege Cannons&r progression track.\\n\\nRecipe ingredients include: &fCast Iron Ingot&r."]
+	quest.77F840076C805489.quest_subtitle: "Heavy Siege Cannons"
+	quest.77F840076C805489.title: "Cast Iron Nugget"
+	quest.781118E3930E9E4F.quest_desc: ["&bLight Grip&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fAnthralite Nugget&r."]
+	quest.781118E3930E9E4F.quest_subtitle: "Ballistics Foundry"
+	quest.781118E3930E9E4F.title: "Light Grip"
+	quest.795F76E7C15397BF.quest_desc: ["&bCyan Niter Glass&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.795F76E7C15397BF.quest_subtitle: "Scorched Arsenal"
+	quest.795F76E7C15397BF.title: "Cyan Niter Glass"
+	quest.79E1F0C0135DC2E2.quest_desc: ["&bFrontier Blueprint&r - part of the &eBallistics Foundry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.79E1F0C0135DC2E2.quest_subtitle: "Ballistics Foundry"
+	quest.79E1F0C0135DC2E2.title: "Frontier Blueprint"
+	quest.79E6A0809835F596.quest_desc: ["&bStamping Press&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fTreated Iron Ingot&r."]
+	quest.79E6A0809835F596.quest_subtitle: "Ballistics Foundry"
+	quest.79E6A0809835F596.title: "Stamping Press"
+	quest.7A12C8853E161A7F.quest_desc: ["&bAnthralite Lamp&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fPlasma Block&r."]
+	quest.7A12C8853E161A7F.quest_subtitle: "Scorched Arsenal"
+	quest.7A12C8853E161A7F.title: "Anthralite Lamp"
+	quest.7A15CB70D2731C69.quest_desc: ["&bLight Blue Niter Glass&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7A15CB70D2731C69.quest_subtitle: "Scorched Arsenal"
+	quest.7A15CB70D2731C69.title: "Light Blue Niter Glass"
+	quest.7AF9B47A4FB24715.quest_desc: ["&bTreated Iron Blend&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7AF9B47A4FB24715.quest_subtitle: "Scorched Arsenal"
+	quest.7AF9B47A4FB24715.title: "Treated Iron Blend"
+	quest.7BE96421BB5EFB40.quest_desc: ["&bAntique Blueprint&r - part of the &eBallistics Foundry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7BE96421BB5EFB40.quest_subtitle: "Ballistics Foundry"
+	quest.7BE96421BB5EFB40.title: "Antique Blueprint"
+	quest.7C0397711D0EE569.quest_desc: ["&bTreated Iron Plates&r - part of the &eScorched Arsenal&r progression track.\\n\\nRecipe ingredients include: &fTreated Iron Block&r."]
+	quest.7C0397711D0EE569.quest_subtitle: "Scorched Arsenal"
+	quest.7C0397711D0EE569.title: "Treated Iron Plates"
+	quest.7D5DBEC844E20E80.quest_desc: ["&bPiglin Blueprint&r - part of the &eBallistics Foundry&r progression track.\\n\\nRecipe ingredients include: &fBlueprint Scrap&r, &fGold Idol&r."]
+	quest.7D5DBEC844E20E80.quest_subtitle: "Ballistics Foundry"
+	quest.7D5DBEC844E20E80.title: "Piglin Blueprint"
+	quest.7F5DDBD87B43505C.quest_desc: ["&bPistol Ammo Box&r - part of the &eScorched Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7F5DDBD87B43505C.quest_subtitle: "Scorched Arsenal"
+	quest.7F5DDBD87B43505C.title: "Pistol Ammo Box"
+}

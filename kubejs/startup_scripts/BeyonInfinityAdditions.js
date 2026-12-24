@@ -16,10 +16,56 @@ const STARS = [
 
 const BOSS_REMNANT_ITEMS = [
   { id: 'withered_sovereign_core', name: 'Withered Sovereign Core', rarity: 'epic' },
-  { id: 'twilight_crown_shard', name: 'Twilight Crown Shard', rarity: 'rare' },
-  { id: 'cataclysmic_ember', name: 'Cataclysmic Ember', rarity: 'epic' },
-  { id: 'celestial_aegis_shard', name: 'Celestial Aegis Shard', rarity: 'rare' },
-  { id: 'chaos_heart_remnant', name: 'Chaotic Heart Remnant', rarity: 'epic' },
+  { id: 'twilight_crown_shard', name: 'Twilight Crown Core', rarity: 'epic' },
+  { id: 'cataclysmic_ember', name: 'Cataclysmic Ember Core', rarity: 'epic' },
+  { id: 'celestial_aegis_shard', name: 'Celestial Aegis Core', rarity: 'epic' },
+  { id: 'chaos_heart_remnant', name: 'Chaotic Heart Core', rarity: 'epic' },
+]
+
+// 37 Individual Per-Boss Shards required to craft each Boss Core
+const BOSS_SHARD_ITEMS = [
+  // Withered Sovereign Core (4 bosses)
+  { id: 'wither_shard', name: 'Wither Sovereign Shard', rarity: 'rare' },
+  { id: 'stalker_shard', name: 'Deep Stalker Shard', rarity: 'rare' },
+  { id: 'dead_king_shard', name: 'Dead King Shard', rarity: 'epic' },
+  { id: 'flamebearer_shard', name: 'Echo of Tyros Shard', rarity: 'epic' },
+  // Twilight Crown Core (8 bosses)
+  { id: 'naga_shard', name: 'Naga Scale Shard', rarity: 'uncommon' },
+  { id: 'lich_shard', name: 'Twilight Lich Shard', rarity: 'rare' },
+  { id: 'minoshroom_shard', name: 'Minoshroom Shard', rarity: 'rare' },
+  { id: 'hydra_shard', name: 'Hydra Flame Shard', rarity: 'rare' },
+  { id: 'knight_phantom_shard', name: 'Knight Phantom Shard', rarity: 'rare' },
+  { id: 'ur_ghast_shard', name: 'Ur-Ghast Carminite Shard', rarity: 'rare' },
+  { id: 'alpha_yeti_shard', name: 'Alpha Yeti Shard', rarity: 'rare' },
+  { id: 'snow_queen_shard', name: 'Snow Queen Shard', rarity: 'epic' },
+  // Cataclysmic Ember Core (8 bosses)
+  { id: 'ender_guardian_shard', name: 'Ender Guardian Shard', rarity: 'epic' },
+  { id: 'netherite_monstrosity_shard', name: 'Netherite Monstrosity Shard', rarity: 'epic' },
+  { id: 'ignis_shard', name: 'Ignis Ember Shard', rarity: 'epic' },
+  { id: 'harbinger_shard', name: 'Harbinger Core Shard', rarity: 'epic' },
+  { id: 'leviathan_shard', name: 'Abyssal Leviathan Shard', rarity: 'epic' },
+  { id: 'ancient_remnant_shard', name: 'Ancient Remnant Shard', rarity: 'epic' },
+  { id: 'maledictus_shard', name: 'Maledictus Cursed Shard', rarity: 'epic' },
+  { id: 'scylla_shard', name: 'Scylla Storm Shard', rarity: 'epic' },
+  // Celestial Aegis Core (9 bosses)
+  { id: 'ender_dragon_shard', name: 'Ender Dragon Shard', rarity: 'rare' },
+  { id: 'slider_shard', name: 'Aether Slider Shard', rarity: 'rare' },
+  { id: 'valkyrie_queen_shard', name: 'Valkyrie Queen Shard', rarity: 'rare' },
+  { id: 'sun_spirit_shard', name: 'Sun Spirit Shard', rarity: 'rare' },
+  { id: 'forgotten_guardian_shard', name: 'Forgotten Guardian Shard', rarity: 'rare' },
+  { id: 'wilden_chimera_shard', name: 'Wilden Chimera Shard', rarity: 'rare' },
+  { id: 'gatekeeper_shard', name: 'Gatekeeper Star Shard', rarity: 'epic' },
+  { id: 'starlight_golem_shard', name: 'Starlight Golem Shard', rarity: 'epic' },
+  { id: 'lunar_monstrosity_shard', name: 'Lunar Monstrosity Shard', rarity: 'epic' },
+  // Chaotic Heart Core (8 bosses)
+  { id: 'chaos_guardian_shard', name: 'Chaos Guardian Shard', rarity: 'epic' },
+  { id: 'captain_cornelia_shard', name: 'Captain Cornelia Shard', rarity: 'epic' },
+  { id: 'lord_pumpkinhead_shard', name: 'Lord Pumpkinhead Shard', rarity: 'epic' },
+  { id: 'sir_pumpkinhead_shard', name: 'Sir Pumpkinhead Shard', rarity: 'rare' },
+  { id: 'krampus_shard', name: 'Krampus Shard', rarity: 'rare' },
+  { id: 'prosector_shard', name: 'Prosector Void Shard', rarity: 'epic' },
+  { id: 'spectrum_monstrosity_shard', name: 'Chromatic Monstrosity Shard', rarity: 'epic' },
+  { id: 'feral_ghoul_shard', name: 'Wasteland Ghoul Shard', rarity: 'rare' },
 ]
 
 StartupEvents.registry('item', event => {
@@ -32,6 +78,14 @@ StartupEvents.registry('item', event => {
   })
 
   BOSS_REMNANT_ITEMS.forEach(item => {
+    event.create(`beyond_infinity:${item.id}`)
+      .displayName(item.name)
+      .rarity(item.rarity)
+      .fireResistant(true)
+      .texture(`beyond_infinity:item/${item.id}`)
+  })
+
+  BOSS_SHARD_ITEMS.forEach(item => {
     event.create(`beyond_infinity:${item.id}`)
       .displayName(item.name)
       .rarity(item.rarity)

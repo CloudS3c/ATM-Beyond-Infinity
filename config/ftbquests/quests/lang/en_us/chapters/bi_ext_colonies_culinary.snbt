@@ -1,0 +1,764 @@
+{
+	quest.0044E5BD7F4A033B.quest_desc: ["&bAsparagus Seeds&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fAsparagus&r."]
+	quest.0044E5BD7F4A033B.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.0044E5BD7F4A033B.title: "Asparagus Seeds"
+	quest.00ACD79B31ECF9D3.quest_desc: ["&bBarley Seed&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fBarley&r."]
+	quest.00ACD79B31ECF9D3.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.00ACD79B31ECF9D3.title: "Barley Seed"
+	quest.00C5B7EDCF343920.quest_desc: ["&bBlackberry Seed&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fBlackberry&r."]
+	quest.00C5B7EDCF343920.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.00C5B7EDCF343920.title: "Blackberry Seed"
+	quest.00FEAAD8E7CA65F5.quest_desc: ["&bNether Mine&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.00FEAAD8E7CA65F5.quest_subtitle: "Town Governance"
+	quest.00FEAAD8E7CA65F5.title: "Nether Mine"
+	quest.02871793A87B3F74.quest_desc: ["&bCandleberry Seed&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fCandleberry&r."]
+	quest.02871793A87B3F74.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.02871793A87B3F74.title: "Candleberry Seed"
+	quest.03BDBCAF8ED39795.quest_desc: ["&bSupply Camp&r - part of the &eTown Governance&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.03BDBCAF8ED39795.quest_subtitle: "Town Governance"
+	quest.03BDBCAF8ED39795.title: "Supply Camp"
+	quest.0436C5367CAF6412.quest_desc: ["&bGreen Pepper Seeds&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fGreen Pepper&r."]
+	quest.0436C5367CAF6412.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.0436C5367CAF6412.title: "Green Pepper Seeds"
+	quest.04A433F11B6AA9F8.quest_desc: ["&bGlassblower's Hut&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.04A433F11B6AA9F8.quest_subtitle: "Town Governance"
+	quest.04A433F11B6AA9F8.title: "Glassblower's Hut"
+	quest.04ABD91C8DBF8A04.quest_desc: ["&bMechanic's Hut&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.04ABD91C8DBF8A04.quest_subtitle: "Town Governance"
+	quest.04ABD91C8DBF8A04.title: "Mechanic's Hut"
+	quest.04CCE9756F0AE669.quest_desc: ["&bApiary&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.04CCE9756F0AE669.quest_subtitle: "Town Governance"
+	quest.04CCE9756F0AE669.title: "Apiary"
+	quest.057009E0BA0D78C7.quest_desc: ["&bSpiderweb Sapling&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.057009E0BA0D78C7.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.057009E0BA0D78C7.title: "Spiderweb Sapling"
+	quest.060749BBC67453B8.quest_desc: ["&bWhite Mangrove Crafting Table&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fWhite Mangrove Planks&r."]
+	quest.060749BBC67453B8.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.060749BBC67453B8.title: "White Mangrove Crafting Table"
+	quest.0617EC92150FA48D.quest_desc: ["&bCut Black Sandstone&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fBlack Sandstone&r."]
+	quest.0617EC92150FA48D.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.0617EC92150FA48D.title: "Cut Black Sandstone"
+	quest.062EE81CD412D259.quest_desc: ["&bCutting Board&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.062EE81CD412D259.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.062EE81CD412D259.title: "Cutting Board"
+	quest.0650E65C98474519.quest_desc: ["&bCelery Seed&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fCelery&r."]
+	quest.0650E65C98474519.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.0650E65C98474519.title: "Celery Seed"
+	quest.06BFAC796AC12DF6.quest_desc: ["&bBlack Sandstone&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fBlack Sand&r."]
+	quest.06BFAC796AC12DF6.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.06BFAC796AC12DF6.title: "Black Sandstone"
+	quest.079565D605BFF656.quest_desc: ["&bSilver Birch Branch&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fSilver Birch Log&r."]
+	quest.079565D605BFF656.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.079565D605BFF656.title: "Silver Birch Branch"
+	quest.07993E563E14F863.quest_desc: ["&bBasic Fish Sandwich&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.07993E563E14F863.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.07993E563E14F863.title: "Basic Fish Sandwich"
+	quest.07EEDF8094553E23.quest_desc: ["&bBlue Sandstone&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fBlue Sand&r."]
+	quest.07EEDF8094553E23.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.07EEDF8094553E23.title: "Blue Sandstone"
+	quest.0840B11932F06D52.quest_desc: ["&bBlue Enchanted Crafting Table&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fBlue Enchanted Planks&r."]
+	quest.0840B11932F06D52.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.0840B11932F06D52.title: "Blue Enchanted Crafting Table"
+	quest.087F59B180826204.quest_desc: ["&bBasic Mutton Sandwich&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.087F59B180826204.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.087F59B180826204.title: "Basic Mutton Sandwich"
+	quest.09CDA93BBC97E766.quest_desc: ["&bEbony Crafting Table&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fEbony Planks&r."]
+	quest.09CDA93BBC97E766.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.09CDA93BBC97E766.title: "Ebony Crafting Table"
+	quest.0A33FB8D8BB82269.quest_desc: ["&bRack&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.0A33FB8D8BB82269.quest_subtitle: "Town Governance"
+	quest.0A33FB8D8BB82269.title: "Rack"
+	quest.0A960168A775889D.quest_desc: ["&bManchet Bread&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fManchet Dough&r."]
+	quest.0A960168A775889D.quest_subtitle: "Town Governance"
+	quest.0A960168A775889D.title: "Manchet Bread"
+	quest.0AD4098DFA863931.quest_desc: ["&bRaspberry Seeds&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fRaspberry&r."]
+	quest.0AD4098DFA863931.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.0AD4098DFA863931.title: "Raspberry Seeds"
+	quest.0B3B60CFAB05092C.quest_desc: ["&bAlchemist Tower&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.0B3B60CFAB05092C.quest_subtitle: "Town Governance"
+	quest.0B3B60CFAB05092C.title: "Alchemist Tower"
+	quest.0B57D8C2FC7ED76F.quest_desc: ["&bCabbage Seeds&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fCabbage&r."]
+	quest.0B57D8C2FC7ED76F.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.0B57D8C2FC7ED76F.title: "Cabbage Seeds"
+	quest.0B9D44F2ACC68E13.quest_desc: ["&bMystical Site&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.0B9D44F2ACC68E13.quest_subtitle: "Town Governance"
+	quest.0B9D44F2ACC68E13.title: "Mystical Site"
+	quest.0BAF90FA950F2915.quest_desc: ["&bSilver Birch Wood&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fSilver Birch Log&r."]
+	quest.0BAF90FA950F2915.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.0BAF90FA950F2915.title: "Silver Birch Wood"
+	quest.0BDCF46FD8222420.quest_desc: ["&bChickpea Seed&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fChickpea&r."]
+	quest.0BDCF46FD8222420.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.0BDCF46FD8222420.title: "Chickpea Seed"
+	quest.0BFDA861E2F1A231.quest_desc: ["&bStraw Bale&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fStraw&r."]
+	quest.0BFDA861E2F1A231.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.0BFDA861E2F1A231.title: "Straw Bale"
+	quest.0C862D0A0EC58C51.quest_desc: ["&bCypress Crafting Table&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fCypress Planks&r."]
+	quest.0C862D0A0EC58C51.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.0C862D0A0EC58C51.title: "Cypress Crafting Table"
+	quest.0D2690CB92DCCDE6.quest_desc: ["&bIronwood Wood&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fIronwood Log&r."]
+	quest.0D2690CB92DCCDE6.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.0D2690CB92DCCDE6.title: "Ironwood Wood"
+	quest.0D2A11E5F78CA65C.quest_desc: ["&bAloe Seed&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fAloe&r."]
+	quest.0D2A11E5F78CA65C.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.0D2A11E5F78CA65C.title: "Aloe Seed"
+	quest.0D49C5B4D269CB7B.quest_desc: ["&bStrawberry Seeds&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fStrawberry&r."]
+	quest.0D49C5B4D269CB7B.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.0D49C5B4D269CB7B.title: "Strawberry Seeds"
+	quest.0D4A608B676EE5A2.quest_desc: ["&bMine&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.0D4A608B676EE5A2.quest_subtitle: "Town Governance"
+	quest.0D4A608B676EE5A2.title: "Mine"
+	quest.0D888FE33EF72C58.quest_desc: ["&bRaw Noodles&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fDurum Wheat&r."]
+	quest.0D888FE33EF72C58.quest_subtitle: "Town Governance"
+	quest.0D888FE33EF72C58.title: "Raw Noodles"
+	quest.0DDB6B9673463E2F.quest_desc: ["&bSmooth Blue Sandstone&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fBlue Sandstone&r."]
+	quest.0DDB6B9673463E2F.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.0DDB6B9673463E2F.title: "Smooth Blue Sandstone"
+	quest.0DF9CC1A70C049CA.quest_desc: ["&bSeed Soup&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0DF9CC1A70C049CA.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.0DF9CC1A70C049CA.title: "Seed Soup"
+	quest.0E4E07F5C9D2067D.quest_desc: ["&bIndigo Jacaranda Sapling&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0E4E07F5C9D2067D.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.0E4E07F5C9D2067D.title: "Indigo Jacaranda Sapling"
+	quest.0F2F15B51559C7E2.quest_desc: ["&bGatehouse&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.0F2F15B51559C7E2.quest_subtitle: "Town Governance"
+	quest.0F2F15B51559C7E2.title: "Gatehouse"
+	quest.0F69163192AE3A4A.quest_desc: ["&bSunflower Seeds Butter&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0F69163192AE3A4A.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.0F69163192AE3A4A.title: "Sunflower Seeds Butter"
+	quest.0F6F7C803A6C15A7.quest_desc: ["&bSmores&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0F6F7C803A6C15A7.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.0F6F7C803A6C15A7.title: "Smores"
+	quest.10854E637DF82C22.quest_desc: ["&bSpirit Crafting Table&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fSpirit Planks&r."]
+	quest.10854E637DF82C22.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.10854E637DF82C22.title: "Spirit Crafting Table"
+	quest.113F77CEA1CF530E.quest_desc: ["&bSakura Crafting Table&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fSakura Planks&r."]
+	quest.113F77CEA1CF530E.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.113F77CEA1CF530E.title: "Sakura Crafting Table"
+	quest.114EDB988EF1F78E.quest_desc: ["&bSmooth Windswept Sandstone&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fWindswept Sandstone&r."]
+	quest.114EDB988EF1F78E.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.114EDB988EF1F78E.title: "Smooth Windswept Sandstone"
+	quest.11D6A81CE036BB65.quest_desc: ["&bDyer's Hut&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.11D6A81CE036BB65.quest_subtitle: "Town Governance"
+	quest.11D6A81CE036BB65.title: "Dyer's Hut"
+	quest.120F7F3C27E48B0F.quest_desc: ["&bZucchini Seeds&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fZucchini&r."]
+	quest.120F7F3C27E48B0F.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.120F7F3C27E48B0F.title: "Zucchini Seeds"
+	quest.121A8BA0514AF497.quest_desc: ["&bSunflower Seeds&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.121A8BA0514AF497.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.121A8BA0514AF497.title: "Sunflower Seeds"
+	quest.12B6E7B57DEF3B6F.quest_desc: ["&bChopped Oregano&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.12B6E7B57DEF3B6F.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.12B6E7B57DEF3B6F.title: "Chopped Oregano"
+	quest.1353344501BED3A8.quest_desc: ["&bCranberry Seed&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fCranberry&r."]
+	quest.1353344501BED3A8.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.1353344501BED3A8.title: "Cranberry Seed"
+	quest.138A907DEE976AF9.quest_desc: ["&bComposted Dirt&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fCompost&r."]
+	quest.138A907DEE976AF9.quest_subtitle: "Town Governance"
+	quest.138A907DEE976AF9.title: "Composted Dirt"
+	quest.139AA5B4FFDD715C.quest_desc: ["&bBasic Pork Sandwich&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.139AA5B4FFDD715C.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.139AA5B4FFDD715C.title: "Basic Pork Sandwich"
+	quest.142E6C7717873C21.quest_desc: ["&bChiseled Blue Sandstone&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fBlue Sandstone&r."]
+	quest.142E6C7717873C21.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.142E6C7717873C21.title: "Chiseled Blue Sandstone"
+	quest.14734C6C44BE9888.quest_desc: ["&bCowhand's Hut&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.14734C6C44BE9888.quest_subtitle: "Town Governance"
+	quest.14734C6C44BE9888.title: "Cowhand's Hut"
+	quest.147F1B4D447991A8.quest_desc: ["&bFletcher's Hut&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.147F1B4D447991A8.quest_subtitle: "Town Governance"
+	quest.147F1B4D447991A8.title: "Fletcher's Hut"
+	quest.15A80FE2AC2538ED.quest_desc: ["Govern thriving MineColonies towns, master Farmer's Delight, Pam's HarvestCraft, Herbs \\& Harvest, Sushi Go Crafting, Aquaculture fishing, and explore Overworld biomes."]
+	quest.15A80FE2AC2538ED.quest_subtitle: "Civic Huts, Gourmet Cuisine, Aquaculture \\& Expeditions"
+	quest.15A80FE2AC2538ED.title: "&6MineColonies, Culinary Mastery \\& Exploration"
+	quest.16149DCF4E7F9D9E.quest_desc: ["&bGolden Larch Sapling&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fGolden Larch Shrub&r."]
+	quest.16149DCF4E7F9D9E.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.16149DCF4E7F9D9E.title: "Golden Larch Sapling"
+	quest.171FB803A9FDD566.quest_desc: ["&bCombat Academy&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.171FB803A9FDD566.quest_subtitle: "Town Governance"
+	quest.171FB803A9FDD566.title: "Combat Academy"
+	quest.174EAFEEFEDDCD4F.quest_desc: ["&bRallying Banner&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fGuard Tower&r."]
+	quest.174EAFEEFEDDCD4F.quest_subtitle: "Town Governance"
+	quest.174EAFEEFEDDCD4F.title: "Rallying Banner"
+	quest.17F00D36758E4660.quest_desc: ["&bCotton Seed&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fCotton&r."]
+	quest.17F00D36758E4660.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.17F00D36758E4660.title: "Cotton Seed"
+	quest.17F4F63095079F80.quest_desc: ["&bHospital&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.17F4F63095079F80.quest_subtitle: "Town Governance"
+	quest.17F4F63095079F80.title: "Hospital"
+	quest.181C15572F244DA9.quest_desc: ["&bWitch Hazel Crafting Table&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fWitch Hazel Planks&r."]
+	quest.181C15572F244DA9.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.181C15572F244DA9.title: "Witch Hazel Crafting Table"
+	quest.18DF1EF0478D8B95.quest_desc: ["&bChicken Farmer's Hut&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.18DF1EF0478D8B95.quest_subtitle: "Town Governance"
+	quest.18DF1EF0478D8B95.title: "Chicken Farmer's Hut"
+	quest.18F98627644C0A5C.quest_desc: ["&bPaperbark Sapling &r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.18F98627644C0A5C.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.18F98627644C0A5C.title: "Paperbark Sapling "
+	quest.19E7212A2A3F1448.quest_desc: ["&bBuilder's Hut&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.19E7212A2A3F1448.quest_subtitle: "Town Governance"
+	quest.19E7212A2A3F1448.title: "Builder's Hut"
+	quest.1A62A42D6068E30C.quest_desc: ["&bBaobab Crafting Table&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fBaobab Planks&r."]
+	quest.1A62A42D6068E30C.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.1A62A42D6068E30C.title: "Baobab Crafting Table"
+	quest.1A98BCA56F070FFD.quest_desc: ["&bStone Fillet Knife&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1A98BCA56F070FFD.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.1A98BCA56F070FFD.title: "Stone Fillet Knife"
+	quest.1AA59F5EF6ABBC47.quest_desc: ["&bSmooth Pink Sandstone&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fPink Sandstone&r."]
+	quest.1AA59F5EF6ABBC47.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.1AA59F5EF6ABBC47.title: "Smooth Pink Sandstone"
+	quest.1B3E345780043EDE.quest_desc: ["&bBuilder's Goggles&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.1B3E345780043EDE.quest_subtitle: "Town Governance"
+	quest.1B3E345780043EDE.title: "Builder's Goggles"
+	quest.1C713A1876614956.quest_desc: ["&bFlower Shop&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.1C713A1876614956.quest_subtitle: "Town Governance"
+	quest.1C713A1876614956.title: "Flower Shop"
+	quest.1D0220FE30EBBDD6.quest_desc: ["&bBlackstone Cluster&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1D0220FE30EBBDD6.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.1D0220FE30EBBDD6.title: "Blackstone Cluster"
+	quest.1D0D73BCF0951F7C.quest_desc: ["&bMaple Sapling &r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1D0D73BCF0951F7C.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.1D0D73BCF0951F7C.title: "Maple Sapling "
+	quest.1DBBE30A057711EC.quest_desc: ["&bCheddar Cheese&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fLarge Milk Bottle&r."]
+	quest.1DBBE30A057711EC.quest_subtitle: "Town Governance"
+	quest.1DBBE30A057711EC.title: "Cheddar Cheese"
+	quest.1DC3EF76780C8B19.quest_desc: ["&bShepherd's Hut&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.1DC3EF76780C8B19.quest_subtitle: "Town Governance"
+	quest.1DC3EF76780C8B19.title: "Shepherd's Hut"
+	quest.1E24A63D41DA9A12.quest_desc: ["&bSmooth Black Sandstone&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fBlack Sandstone&r."]
+	quest.1E24A63D41DA9A12.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.1E24A63D41DA9A12.title: "Smooth Black Sandstone"
+	quest.1E43AA6081C3CA8E.quest_desc: ["&bSupply Ship&r - part of the &eTown Governance&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1E43AA6081C3CA8E.quest_subtitle: "Town Governance"
+	quest.1E43AA6081C3CA8E.title: "Supply Ship"
+	quest.1F437653886A6FED.quest_desc: ["&bBrick yard&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.1F437653886A6FED.quest_subtitle: "Town Governance"
+	quest.1F437653886A6FED.title: "Brick yard"
+	quest.1F73802D52F3DCD9.quest_desc: ["&bStable&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.1F73802D52F3DCD9.quest_subtitle: "Town Governance"
+	quest.1F73802D52F3DCD9.title: "Stable"
+	quest.1F96658EF4266C39.quest_desc: ["&bCucumber Seed&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fCucumber&r."]
+	quest.1F96658EF4266C39.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.1F96658EF4266C39.title: "Cucumber Seed"
+	quest.21559EC840BA0ED0.quest_desc: ["&bRaw Redstone Block&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.21559EC840BA0ED0.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.21559EC840BA0ED0.title: "Raw Redstone Block"
+	quest.223AB3E52B0FCECC.quest_desc: ["&bLarge Water Bottle&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fLarge Bottle&r."]
+	quest.223AB3E52B0FCECC.quest_subtitle: "Town Governance"
+	quest.223AB3E52B0FCECC.title: "Large Water Bottle"
+	quest.226B8E4E740E6285.quest_desc: ["&bConstruction Tape&r - part of the &eTown Governance&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.226B8E4E740E6285.quest_subtitle: "Town Governance"
+	quest.226B8E4E740E6285.title: "Construction Tape"
+	quest.22EC1D8C845620F5.quest_desc: ["&bGreen Bean Seeds&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fGreen Beans&r."]
+	quest.22EC1D8C845620F5.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.22EC1D8C845620F5.title: "Green Bean Seeds"
+	quest.238FDB8F9B171B1F.quest_desc: ["&bCut Pink Sandstone&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fPink Sandstone&r."]
+	quest.238FDB8F9B171B1F.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.238FDB8F9B171B1F.title: "Cut Pink Sandstone"
+	quest.245296816DAF0405.quest_desc: ["&bBasket&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fCanvas&r."]
+	quest.245296816DAF0405.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.245296816DAF0405.title: "Basket"
+	quest.2513C4DB33627A4B.quest_desc: ["&bCrusher&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.2513C4DB33627A4B.quest_subtitle: "Town Governance"
+	quest.2513C4DB33627A4B.title: "Crusher"
+	quest.2528CB46AF102DE7.quest_desc: ["&bChiseled Pink Sandstone&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fPink Sandstone&r."]
+	quest.2528CB46AF102DE7.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.2528CB46AF102DE7.title: "Chiseled Pink Sandstone"
+	quest.2627EF2A447149FD.quest_desc: ["&bBarracks&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.2627EF2A447149FD.quest_subtitle: "Town Governance"
+	quest.2627EF2A447149FD.title: "Barracks"
+	quest.26371EB6B590EC8D.quest_desc: ["&bMeat Ravioli&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fDurum Wheat&r."]
+	quest.26371EB6B590EC8D.quest_subtitle: "Town Governance"
+	quest.26371EB6B590EC8D.title: "Meat Ravioli"
+	quest.268151B1EECBE718.quest_desc: ["&bIronwood Planks&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.268151B1EECBE718.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.268151B1EECBE718.title: "Ironwood Planks"
+	quest.26D5A14F25016CEE.quest_desc: ["&bBasic Rabbit Sandwich&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.26D5A14F25016CEE.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.26D5A14F25016CEE.title: "Basic Rabbit Sandwich"
+	quest.272D18E2D262AFE4.quest_desc: ["&bCattail Seed&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fCattail&r."]
+	quest.272D18E2D262AFE4.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.272D18E2D262AFE4.title: "Cattail Seed"
+	quest.2781531BB3135A5E.quest_desc: ["&bCutting Board&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2781531BB3135A5E.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.2781531BB3135A5E.title: "Cutting Board"
+	quest.27D24E7705E4ED4D.quest_desc: ["&bBakery&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.27D24E7705E4ED4D.quest_subtitle: "Town Governance"
+	quest.27D24E7705E4ED4D.title: "Bakery"
+	quest.27E01D6DD86B3F7F.quest_desc: ["&bUniversity&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.27E01D6DD86B3F7F.quest_subtitle: "Town Governance"
+	quest.27E01D6DD86B3F7F.title: "University"
+	quest.27E0702BA35DF0A3.quest_desc: ["&bBasic Veggie Burger&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.27E0702BA35DF0A3.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.27E0702BA35DF0A3.title: "Basic Veggie Burger"
+	quest.284F8CCD3B62F985.quest_desc: ["&bBroccoli Seeds&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fBroccoli&r."]
+	quest.284F8CCD3B62F985.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.284F8CCD3B62F985.title: "Broccoli Seeds"
+	quest.285C0B4B55CEB43A.quest_desc: ["&bCourier's Hut&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.285C0B4B55CEB43A.quest_subtitle: "Town Governance"
+	quest.285C0B4B55CEB43A.title: "Courier's Hut"
+	quest.296509F5169DE413.quest_desc: ["&bRadish Seeds&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fRadish&r."]
+	quest.296509F5169DE413.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.296509F5169DE413.title: "Radish Seeds"
+	quest.298CD836F2BF9192.quest_desc: ["&bIron Hook&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.298CD836F2BF9192.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.298CD836F2BF9192.title: "Iron Hook"
+	quest.29A6B59FFC6E873C.quest_desc: ["&bPalm Crafting Table&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fPalm Planks&r."]
+	quest.29A6B59FFC6E873C.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.29A6B59FFC6E873C.title: "Palm Crafting Table"
+	quest.2A8038D9B142BA6E.quest_desc: ["&bAsparagus Seed&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fAsparagus&r."]
+	quest.2A8038D9B142BA6E.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.2A8038D9B142BA6E.title: "Asparagus Seed"
+	quest.2ABDC08ABBB1FAC7.quest_desc: ["&bAspen Crafting Table&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fAspen Planks&r."]
+	quest.2ABDC08ABBB1FAC7.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.2ABDC08ABBB1FAC7.title: "Aspen Crafting Table"
+	quest.2B959BA896762468.quest_desc: ["&bCabbage Seed&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fCabbage&r."]
+	quest.2B959BA896762468.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.2B959BA896762468.title: "Cabbage Seed"
+	quest.2BAE36B22233A09F.quest_desc: ["&bBlack Forest Cake&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fOil&r."]
+	quest.2BAE36B22233A09F.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.2BAE36B22233A09F.title: "Black Forest Cake"
+	quest.2C82D924F27D4F55.quest_desc: ["&bHolly Crafting Table&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fHolly Planks&r."]
+	quest.2C82D924F27D4F55.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.2C82D924F27D4F55.title: "Holly Crafting Table"
+	quest.2D380CEC17E5763D.quest_desc: ["&bCucumber Seeds&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fCucumber&r."]
+	quest.2D380CEC17E5763D.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.2D380CEC17E5763D.title: "Cucumber Seeds"
+	quest.2DA8E7C834773D74.quest_desc: ["&bArtichoke Seed&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fArtichoke&r."]
+	quest.2DA8E7C834773D74.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.2DA8E7C834773D74.title: "Artichoke Seed"
+	quest.3081B88F9577FDC2.quest_desc: ["&bBasic Chicken Sandwich&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3081B88F9577FDC2.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.3081B88F9577FDC2.title: "Basic Chicken Sandwich"
+	quest.316BBAB255F8B4DC.quest_desc: ["&bSquash Seeds&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fSquash&r."]
+	quest.316BBAB255F8B4DC.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.316BBAB255F8B4DC.title: "Squash Seeds"
+	quest.3296FC4F784A0BB8.quest_desc: ["&bBrusselsprout Seed&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fBrusselsprout&r."]
+	quest.3296FC4F784A0BB8.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.3296FC4F784A0BB8.title: "Brusselsprout Seed"
+	quest.329FCD367D993549.quest_desc: ["&bChia Seed&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fChia&r."]
+	quest.329FCD367D993549.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.329FCD367D993549.title: "Chia Seed"
+	quest.32B036D06626E050.quest_desc: ["Builders, Couriers, Universities, Barracks, Crafters, and Colony Scrolls."]
+	quest.32B036D06626E050.quest_subtitle: "Town Governance"
+	quest.32B036D06626E050.title: "&6I. MineColonies Blueprints \\& Civic Huts"
+	quest.331B04AFFEB52A49.quest_desc: ["&bBlack Forest Cupcake&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fOil&r."]
+	quest.331B04AFFEB52A49.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.331B04AFFEB52A49.title: "Black Forest Cupcake"
+	quest.3432E9A44F157FFD.quest_desc: ["&bLarge Bottle&r - part of the &eTown Governance&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3432E9A44F157FFD.quest_subtitle: "Town Governance"
+	quest.3432E9A44F157FFD.title: "Large Bottle"
+	quest.3454DA94E6C3A40D.quest_desc: ["&bEbony Sapling&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3454DA94E6C3A40D.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.3454DA94E6C3A40D.title: "Ebony Sapling"
+	quest.34D4ECE79E5CBA0C.quest_desc: ["&bBlueberry Seed&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fBlueberry&r."]
+	quest.34D4ECE79E5CBA0C.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.34D4ECE79E5CBA0C.title: "Blueberry Seed"
+	quest.34D740CA5E1C3046.quest_desc: ["&bFeta Cheese&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fLarge Milk Bottle&r."]
+	quest.34D740CA5E1C3046.quest_subtitle: "Town Governance"
+	quest.34D740CA5E1C3046.title: "Feta Cheese"
+	quest.360077A3FDB62BC1.quest_desc: ["&bAmaranth Seed&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fAmaranth&r."]
+	quest.360077A3FDB62BC1.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.360077A3FDB62BC1.title: "Amaranth Seed"
+	quest.36A06C1ED9A220B4.quest_desc: ["&bMaple Sapling&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.36A06C1ED9A220B4.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.36A06C1ED9A220B4.title: "Maple Sapling"
+	quest.36D288E8C6DA04DD.quest_desc: ["&bDacite Cobblestone&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.36D288E8C6DA04DD.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.36D288E8C6DA04DD.title: "Dacite Cobblestone"
+	quest.37D609CF07C277F5.quest_desc: ["&bWillow Crafting Table&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fWillow Planks&r."]
+	quest.37D609CF07C277F5.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.37D609CF07C277F5.title: "Willow Crafting Table"
+	quest.3857B3ACBAEB250E.quest_desc: ["&bApple Pie&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fDurum Wheat&r."]
+	quest.3857B3ACBAEB250E.quest_subtitle: "Town Governance"
+	quest.3857B3ACBAEB250E.title: "Apple Pie"
+	quest.387B50A732C3DA6E.quest_desc: ["&bCompost Barrel&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.387B50A732C3DA6E.quest_subtitle: "Town Governance"
+	quest.387B50A732C3DA6E.title: "Compost Barrel"
+	quest.3907C91D49D73384.quest_desc: ["&bMahogany Crafting Table&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fMahogany Planks&r."]
+	quest.3907C91D49D73384.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.3907C91D49D73384.title: "Mahogany Crafting Table"
+	quest.3A13ADB451CACB6A.quest_desc: ["&bGraveyard&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.3A13ADB451CACB6A.quest_subtitle: "Town Governance"
+	quest.3A13ADB451CACB6A.title: "Graveyard"
+	quest.3A5D361CD3BBB109.quest_desc: ["&bArrowroot Seed&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fArrowroot&r."]
+	quest.3A5D361CD3BBB109.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.3A5D361CD3BBB109.title: "Arrowroot Seed"
+	quest.3AA010CA34167B65.quest_desc: ["&bCut White Sandstone&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fWhite Sandstone&r."]
+	quest.3AA010CA34167B65.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.3AA010CA34167B65.title: "Cut White Sandstone"
+	quest.3ADF830EF420AA9D.quest_desc: ["&bLettuce Seeds&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fLettuce&r."]
+	quest.3ADF830EF420AA9D.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.3ADF830EF420AA9D.title: "Lettuce Seeds"
+	quest.3C706FF05B5F843D.quest_desc: ["&bFlorus Crafting Table&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fFlorus Planks&r."]
+	quest.3C706FF05B5F843D.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.3C706FF05B5F843D.title: "Florus Crafting Table"
+	quest.3EBE24C1B05F1734.quest_desc: ["&bSilver Birch Shrub&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fSilver Birch Sapling&r."]
+	quest.3EBE24C1B05F1734.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.3EBE24C1B05F1734.title: "Silver Birch Shrub"
+	quest.3F1080226A9B4D2C.quest_desc: ["&bSifter&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.3F1080226A9B4D2C.quest_subtitle: "Town Governance"
+	quest.3F1080226A9B4D2C.title: "Sifter"
+	quest.3F41DF8FC4F864C3.quest_desc: ["&bChiseled White Sandstone&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fWhite Sandstone&r."]
+	quest.3F41DF8FC4F864C3.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.3F41DF8FC4F864C3.title: "Chiseled White Sandstone"
+	quest.3FC973312DE1DC2A.quest_desc: ["&bLibrary&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.3FC973312DE1DC2A.quest_subtitle: "Town Governance"
+	quest.3FC973312DE1DC2A.title: "Library"
+	quest.3FE9F64684E83CA2.quest_desc: ["&bClipboard&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.3FE9F64684E83CA2.quest_subtitle: "Town Governance"
+	quest.3FE9F64684E83CA2.title: "Clipboard"
+	quest.4098E07B28F4A81B.quest_desc: ["&bRedstone Bud&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4098E07B28F4A81B.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.4098E07B28F4A81B.title: "Redstone Bud"
+	quest.411A85AF5D6C7C48.quest_desc: ["&bPlantation&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.411A85AF5D6C7C48.quest_subtitle: "Town Governance"
+	quest.411A85AF5D6C7C48.title: "Plantation"
+	quest.41E15C6CCAB3B5A3.quest_desc: ["&bRed Maple Sapling&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.41E15C6CCAB3B5A3.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.41E15C6CCAB3B5A3.title: "Red Maple Sapling"
+	quest.425A5586D37F5D5E.quest_desc: ["&bCauliflower Seeds&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fCauliflower&r."]
+	quest.425A5586D37F5D5E.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.425A5586D37F5D5E.title: "Cauliflower Seeds"
+	quest.42F07EF84985893F.quest_desc: ["&bOrchard Sapling&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.42F07EF84985893F.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.42F07EF84985893F.title: "Orchard Sapling"
+	quest.43868A9CBC9AC389.quest_desc: ["&bMaple Crafting Table&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fMaple Planks&r."]
+	quest.43868A9CBC9AC389.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.43868A9CBC9AC389.title: "Maple Crafting Table"
+	quest.43FB5014AA8A7C50.quest_desc: ["&bRabbit Hutch&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.43FB5014AA8A7C50.quest_subtitle: "Town Governance"
+	quest.43FB5014AA8A7C50.title: "Rabbit Hutch"
+	quest.443137DF46A322B5.quest_desc: ["&bSwineherd's Hut&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.443137DF46A322B5.quest_subtitle: "Town Governance"
+	quest.443137DF46A322B5.title: "Swineherd's Hut"
+	quest.45B4B171788E71B6.quest_desc: ["&bResidence&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.45B4B171788E71B6.quest_subtitle: "Town Governance"
+	quest.45B4B171788E71B6.title: "Residence"
+	quest.46127760974E4238.quest_desc: ["&bBean Seed&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fBean&r."]
+	quest.46127760974E4238.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.46127760974E4238.title: "Bean Seed"
+	quest.464BB22D226D1C9B.quest_desc: ["&bIronwood Sapling&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.464BB22D226D1C9B.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.464BB22D226D1C9B.title: "Ironwood Sapling"
+	quest.4681FF64A8A86E65.quest_desc: ["&bSilver Maple Sapling&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4681FF64A8A86E65.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.4681FF64A8A86E65.title: "Silver Maple Sapling"
+	quest.47859EC6BD481D24.quest_desc: ["&bZelkova Crafting Table&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fZelkova Planks&r."]
+	quest.47859EC6BD481D24.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.47859EC6BD481D24.title: "Zelkova Crafting Table"
+	quest.47EA4013F809AA2E.quest_desc: ["&bCelery Seeds&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fCelery&r."]
+	quest.47EA4013F809AA2E.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.47EA4013F809AA2E.title: "Celery Seeds"
+	quest.4875D4D30E2A59BF.quest_desc: ["&bChiseled Windswept Sandstone&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fWindswept Sandstone&r."]
+	quest.4875D4D30E2A59BF.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.4875D4D30E2A59BF.title: "Chiseled Windswept Sandstone"
+	quest.4AF3A8DFE9179E9A.quest_desc: ["&bChiseled Black Sandstone&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fBlack Sandstone&r."]
+	quest.4AF3A8DFE9179E9A.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.4AF3A8DFE9179E9A.title: "Chiseled Black Sandstone"
+	quest.4D764B7211F7E03A.quest_desc: ["&bMossy Stone&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4D764B7211F7E03A.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.4D764B7211F7E03A.title: "Mossy Stone"
+	quest.4E9D401145BC4803.quest_desc: ["&bStash&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.4E9D401145BC4803.quest_subtitle: "Town Governance"
+	quest.4E9D401145BC4803.title: "Stash"
+	quest.4FD96E884FBA4FA2.quest_desc: ["&bPoutine&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fFries&r, &fGravy&r."]
+	quest.4FD96E884FBA4FA2.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.4FD96E884FBA4FA2.title: "Poutine"
+	quest.505AF8DF0D02C25C.quest_desc: ["&bGolden Builder's Assistant Hammer&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.505AF8DF0D02C25C.quest_subtitle: "Town Governance"
+	quest.505AF8DF0D02C25C.title: "Golden Builder's Assistant Hammer"
+	quest.5109B4FEE85CB949.quest_desc: ["&bColony Map&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.5109B4FEE85CB949.quest_subtitle: "Town Governance"
+	quest.5109B4FEE85CB949.title: "Colony Map"
+	quest.518F84371092A6FB.quest_desc: ["&bFisher's Hut&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.518F84371092A6FB.quest_subtitle: "Town Governance"
+	quest.518F84371092A6FB.title: "Fisher's Hut"
+	quest.51F348CF84C780DB.quest_desc: ["&bSkyris Crafting Table&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fSkyris Planks&r."]
+	quest.51F348CF84C780DB.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.51F348CF84C780DB.title: "Skyris Crafting Table"
+	quest.5467DA7C5AFE24E3.quest_desc: ["&bGuard Tower&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.5467DA7C5AFE24E3.quest_subtitle: "Town Governance"
+	quest.5467DA7C5AFE24E3.title: "Guard Tower"
+	quest.54F813034BFE7F9A.quest_desc: ["&bChiseled Purple Sandstone&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fPurple Sandstone&r."]
+	quest.54F813034BFE7F9A.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.54F813034BFE7F9A.title: "Chiseled Purple Sandstone"
+	quest.55AC12BC3CF00F22.quest_desc: ["&bTown Hall&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.55AC12BC3CF00F22.quest_subtitle: "Town Governance"
+	quest.55AC12BC3CF00F22.title: "Town Hall"
+	quest.55C7F1FF87D08DB0.quest_desc: ["&bPink Sandstone&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fPink Sand&r."]
+	quest.55C7F1FF87D08DB0.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.55C7F1FF87D08DB0.title: "Pink Sandstone"
+	quest.5630682518DA07BA.quest_desc: ["&bBellpepper Seed&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fBellpepper&r."]
+	quest.5630682518DA07BA.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.5630682518DA07BA.title: "Bellpepper Seed"
+	quest.56A53148195A2AD2.quest_desc: ["&bSmeltery&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.56A53148195A2AD2.quest_subtitle: "Town Governance"
+	quest.56A53148195A2AD2.title: "Smeltery"
+	quest.5767392E7F6200AF.quest_desc: ["&bChef's Kitchen&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.5767392E7F6200AF.quest_subtitle: "Town Governance"
+	quest.5767392E7F6200AF.title: "Chef's Kitchen"
+	quest.57695CACCCDAA6F0.quest_desc: ["&bWindswept Sandstone Pillar&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fWindswept Sandstone&r."]
+	quest.57695CACCCDAA6F0.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.57695CACCCDAA6F0.title: "Windswept Sandstone Pillar"
+	quest.584785E9AD40F631.quest_desc: ["&bSawmill&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.584785E9AD40F631.quest_subtitle: "Town Governance"
+	quest.584785E9AD40F631.title: "Sawmill"
+	quest.584FEC3DF67E30FC.quest_desc: ["Neptunium tackle boxes, legendary fish, Comforts sleeping bags, and exotic biome flora."]
+	quest.584FEC3DF67E30FC.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.584FEC3DF67E30FC.title: "&bIII. Aquaculture, Biomes We've Gone \\& Expeditions"
+	quest.58D99AAFDB804DDB.quest_desc: ["&bChilipepper Seed&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fChilipepper&r."]
+	quest.58D99AAFDB804DDB.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.58D99AAFDB804DDB.title: "Chilipepper Seed"
+	quest.58EB2F4880F6AF42.quest_desc: ["&bBasic Cheeseburger&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.58EB2F4880F6AF42.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.58EB2F4880F6AF42.title: "Basic Cheeseburger"
+	quest.597EADB680190A11.quest_desc: ["&bApple Sapling&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.597EADB680190A11.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.597EADB680190A11.title: "Apple Sapling"
+	quest.59C89623AFC88834.quest_desc: ["&bForester's Hut&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.59C89623AFC88834.quest_subtitle: "Town Governance"
+	quest.59C89623AFC88834.title: "Forester's Hut"
+	quest.59E1363F3AA59679.quest_desc: ["&bBarley Seeds&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fBarley&r."]
+	quest.59E1363F3AA59679.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.59E1363F3AA59679.title: "Barley Seeds"
+	quest.5AB64B3C6D551B28.quest_desc: ["&bCoffeebean Seed&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fCoffeebean&r."]
+	quest.5AB64B3C6D551B28.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.5AB64B3C6D551B28.title: "Coffeebean Seed"
+	quest.5ADCA628EC5AFFAF.quest_desc: ["&bCassava Seed&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fCassava&r."]
+	quest.5ADCA628EC5AFFAF.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.5ADCA628EC5AFFAF.title: "Cassava Seed"
+	quest.5B1B0EB3AA650A9F.quest_desc: ["&bEnchanter's Tower&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.5B1B0EB3AA650A9F.quest_subtitle: "Town Governance"
+	quest.5B1B0EB3AA650A9F.title: "Enchanter's Tower"
+	quest.5C0C96FE32F3A095.quest_desc: ["&bPostbox&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.5C0C96FE32F3A095.quest_subtitle: "Town Governance"
+	quest.5C0C96FE32F3A095.title: "Postbox"
+	quest.5C22F14ABAF4A46B.quest_desc: ["&bArchery&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.5C22F14ABAF4A46B.quest_subtitle: "Town Governance"
+	quest.5C22F14ABAF4A46B.title: "Archery"
+	quest.5C6D6B5691C5E983.quest_desc: ["&bSilver Birch Sapling&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fSilver Birch Shrub&r."]
+	quest.5C6D6B5691C5E983.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.5C6D6B5691C5E983.title: "Silver Birch Sapling"
+	quest.5CDA0A9C0B60A910.quest_desc: ["&bBlackberry Seeds&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fBlackberry&r."]
+	quest.5CDA0A9C0B60A910.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.5CDA0A9C0B60A910.title: "Blackberry Seeds"
+	quest.5D4ADB0895193432.quest_desc: ["&bJacaranda Crafting Table&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fJacaranda Planks&r."]
+	quest.5D4ADB0895193432.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.5D4ADB0895193432.title: "Jacaranda Crafting Table"
+	quest.5D53F3B7F1F35142.quest_desc: ["&bCutting Board&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5D53F3B7F1F35142.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.5D53F3B7F1F35142.title: "Cutting Board"
+	quest.5DDFDC3ECA31BF61.quest_desc: ["&bTavern&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.5DDFDC3ECA31BF61.quest_subtitle: "Town Governance"
+	quest.5DDFDC3ECA31BF61.title: "Tavern"
+	quest.5E4329254701A0A8.quest_desc: ["&bCutting Board&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5E4329254701A0A8.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.5E4329254701A0A8.title: "Cutting Board"
+	quest.5F11E7A80305FB7D.quest_desc: ["&bJacaranda Sapling&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5F11E7A80305FB7D.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.5F11E7A80305FB7D.title: "Jacaranda Sapling"
+	quest.60254263E586B0E0.quest_desc: ["&bFir Crafting Table&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fFir Planks&r."]
+	quest.60254263E586B0E0.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.60254263E586B0E0.title: "Fir Crafting Table"
+	quest.60AD5472C4C27752.quest_desc: ["&bCanola Seed&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fCanola&r."]
+	quest.60AD5472C4C27752.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.60AD5472C4C27752.title: "Canola Seed"
+	quest.60D6FF07153B7E5D.quest_desc: ["&bRedstone Hook&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fIron Hook&r."]
+	quest.60D6FF07153B7E5D.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.60D6FF07153B7E5D.title: "Redstone Hook"
+	quest.61C5E02180499754.quest_desc: ["&bWhite Dacite Cobblestone&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.61C5E02180499754.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.61C5E02180499754.title: "White Dacite Cobblestone"
+	quest.61ED5E57050407DD.quest_desc: ["&bMahogany Sapling&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.61ED5E57050407DD.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.61ED5E57050407DD.title: "Mahogany Sapling"
+	quest.6244D92A2D8366BA.quest_desc: ["&bAlfalfa Seed&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fAlfalfa&r."]
+	quest.6244D92A2D8366BA.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.6244D92A2D8366BA.title: "Alfalfa Seed"
+	quest.62773DE2FAC6BC45.quest_desc: ["&bOrange Birch Sapling&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.62773DE2FAC6BC45.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.62773DE2FAC6BC45.title: "Orange Birch Sapling"
+	quest.63BCA20C29311A8E.quest_desc: ["&bIron Knife&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.63BCA20C29311A8E.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.63BCA20C29311A8E.title: "Iron Knife"
+	quest.6470C18F7FFD15CA.quest_desc: ["&bSmooth Purple Sandstone&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fPurple Sandstone&r."]
+	quest.6470C18F7FFD15CA.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.6470C18F7FFD15CA.title: "Smooth Purple Sandstone"
+	quest.659ABF2E2972F3A1.quest_desc: ["Pots, cutting boards, Pam's crops/feasts, Sushi rolling, Cooking for Blockheads, and Herbs."]
+	quest.659ABF2E2972F3A1.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.659ABF2E2972F3A1.title: "&cII. Farmer's Delight, Pam's, Sushi \\& Kitchens"
+	quest.67E4CC8A8C842EBA.quest_desc: ["&bPine Crafting Table&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fPine Planks&r."]
+	quest.67E4CC8A8C842EBA.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.67E4CC8A8C842EBA.title: "Pine Crafting Table"
+	quest.68A45F85C3CD4BB2.quest_desc: ["&bBlacksmith's Hut&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.68A45F85C3CD4BB2.quest_subtitle: "Town Governance"
+	quest.68A45F85C3CD4BB2.title: "Blacksmith's Hut"
+	quest.68AB550259D6482A.quest_desc: ["&bIron Fillet Knife&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.68AB550259D6482A.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.68AB550259D6482A.title: "Iron Fillet Knife"
+	quest.68DD7023ECDE51DB.quest_desc: ["&bSchool&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.68DD7023ECDE51DB.quest_subtitle: "Town Governance"
+	quest.68DD7023ECDE51DB.title: "School"
+	quest.6920896B2260A18D.quest_desc: ["&bCabbage Seeds&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6920896B2260A18D.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.6920896B2260A18D.title: "Cabbage Seeds"
+	quest.69669D43CCD1EB2F.quest_desc: ["&bStonemason's Hut&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.69669D43CCD1EB2F.quest_subtitle: "Town Governance"
+	quest.69669D43CCD1EB2F.title: "Stonemason's Hut"
+	quest.6A13F37C9BD2E805.quest_desc: ["&bRed Birch Sapling&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6A13F37C9BD2E805.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.6A13F37C9BD2E805.title: "Red Birch Sapling"
+	quest.6A66EAFF55469AF8.quest_desc: ["&bDining Hall&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.6A66EAFF55469AF8.quest_subtitle: "Town Governance"
+	quest.6A66EAFF55469AF8.title: "Dining Hall"
+	quest.6AB43C2CDBAED676.quest_desc: ["&bBlueberry Seeds&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fBlueberry&r."]
+	quest.6AB43C2CDBAED676.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.6AB43C2CDBAED676.title: "Blueberry Seeds"
+	quest.6BD8627156D70B70.quest_desc: ["&bWooden Fillet Knife&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6BD8627156D70B70.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.6BD8627156D70B70.title: "Wooden Fillet Knife"
+	quest.6C534F207435246E.quest_desc: ["&bIronwood Crafting Table&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fIronwood Planks&r."]
+	quest.6C534F207435246E.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.6C534F207435246E.title: "Ironwood Crafting Table"
+	quest.6D615BE4E3EC9E29.quest_desc: ["&bRye Seeds&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fRye&r."]
+	quest.6D615BE4E3EC9E29.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.6D615BE4E3EC9E29.title: "Rye Seeds"
+	quest.6DB43503E9C529CC.quest_desc: ["&bWindswept Sandstone&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fWindswept Sand&r."]
+	quest.6DB43503E9C529CC.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.6DB43503E9C529CC.title: "Windswept Sandstone"
+	quest.6E2450678C41F8DA.quest_desc: ["&bField&r - part of the &eTown Governance&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6E2450678C41F8DA.quest_subtitle: "Town Governance"
+	quest.6E2450678C41F8DA.title: "Field"
+	quest.6E53002FC1931C9C.quest_desc: ["&bCorn Seed&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fCorn&r."]
+	quest.6E53002FC1931C9C.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.6E53002FC1931C9C.title: "Corn Seed"
+	quest.6F005EAD1BABF4FE.quest_desc: ["&bSilver Vase Flower&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6F005EAD1BABF4FE.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.6F005EAD1BABF4FE.title: "Silver Vase Flower"
+	quest.6FCB50D7EAFBB6FC.quest_desc: ["&bBok Choy Seed&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fBok Choy&r."]
+	quest.6FCB50D7EAFBB6FC.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.6FCB50D7EAFBB6FC.title: "Bok Choy Seed"
+	quest.6FDD29C3AFDC9AFB.quest_desc: ["&bPineapple Seeds&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fPineapple&r."]
+	quest.6FDD29C3AFDC9AFB.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.6FDD29C3AFDC9AFB.title: "Pineapple Seeds"
+	quest.709FDC638318D4A6.quest_desc: ["&bTomato Seeds&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fTomato&r."]
+	quest.709FDC638318D4A6.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.709FDC638318D4A6.title: "Tomato Seeds"
+	quest.70E6D472434FBBE7.quest_desc: ["&bCut Windswept Sandstone&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fWindswept Sandstone&r."]
+	quest.70E6D472434FBBE7.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.70E6D472434FBBE7.title: "Cut Windswept Sandstone"
+	quest.7140A4CC513E0776.quest_desc: ["&bPalm Sapling&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7140A4CC513E0776.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.7140A4CC513E0776.title: "Palm Sapling"
+	quest.71968EB4EB4AA0ED.quest_desc: ["&bSmooth White Sandstone&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fWhite Sandstone&r."]
+	quest.71968EB4EB4AA0ED.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.71968EB4EB4AA0ED.title: "Smooth White Sandstone"
+	quest.71D443F9B65120FE.quest_desc: ["&bWarehouse&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.71D443F9B65120FE.quest_subtitle: "Town Governance"
+	quest.71D443F9B65120FE.title: "Warehouse"
+	quest.71F1410E46005575.quest_desc: ["&bCactusfruit Seed&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fCactusfruit&r."]
+	quest.71F1410E46005575.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.71F1410E46005575.title: "Cactusfruit Seed"
+	quest.72C830D3AE61D9B8.quest_desc: ["&bCornmeal&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fCorn&r."]
+	quest.72C830D3AE61D9B8.quest_subtitle: "Town Governance"
+	quest.72C830D3AE61D9B8.title: "Cornmeal"
+	quest.7320621B15432465.quest_desc: ["&bRainbow Eucalyptus Sapling&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7320621B15432465.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.7320621B15432465.title: "Rainbow Eucalyptus Sapling"
+	quest.73CC576B12A8AA4B.quest_desc: ["&bWaypoint Placeholder&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.73CC576B12A8AA4B.quest_subtitle: "Town Governance"
+	quest.73CC576B12A8AA4B.title: "Waypoint Placeholder"
+	quest.74265AE9F91D0420.quest_desc: ["&bPine Sapling&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.74265AE9F91D0420.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.74265AE9F91D0420.title: "Pine Sapling"
+	quest.7464E8479C1FED97.quest_desc: ["&bCalabash Seed&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fCalabash&r."]
+	quest.7464E8479C1FED97.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.7464E8479C1FED97.title: "Calabash Seed"
+	quest.746A805F3D24BE4D.quest_desc: ["&bPlantation Field&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.746A805F3D24BE4D.quest_subtitle: "Town Governance"
+	quest.746A805F3D24BE4D.title: "Plantation Field"
+	quest.7488070B2FD87F40.quest_desc: ["&bFir Sapling&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7488070B2FD87F40.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.7488070B2FD87F40.title: "Fir Sapling"
+	quest.74F1E5F3514E8CEA.quest_desc: ["&bPurple Sandstone&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fPurple Sand&r."]
+	quest.74F1E5F3514E8CEA.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.74F1E5F3514E8CEA.title: "Purple Sandstone"
+	quest.753DE121EBE1789D.quest_desc: ["&bPalo Verde Sapling&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.753DE121EBE1789D.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.753DE121EBE1789D.title: "Palo Verde Sapling"
+	quest.757CB30123D33716.quest_desc: ["&bFarm&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.757CB30123D33716.quest_subtitle: "Town Governance"
+	quest.757CB30123D33716.title: "Farm"
+	quest.758279485B55541A.quest_desc: ["&bCika Crafting Table&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fCika Planks&r."]
+	quest.758279485B55541A.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.758279485B55541A.title: "Cika Crafting Table"
+	quest.75DA7BF5AC7E3636.quest_desc: ["&bEggplant Seeds&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fEggplant&r."]
+	quest.75DA7BF5AC7E3636.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.75DA7BF5AC7E3636.title: "Eggplant Seeds"
+	quest.768B170DD9748245.quest_desc: ["&bCauliflower Seed&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fCauliflower&r."]
+	quest.768B170DD9748245.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.768B170DD9748245.title: "Cauliflower Seed"
+	quest.768B6442C4816F18.quest_desc: ["&bGreen Enchanted Sapling&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.768B6442C4816F18.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.768B6442C4816F18.title: "Green Enchanted Sapling"
+	quest.76C46F84309E120E.quest_desc: ["&bConcrete Mixer's Hut&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.76C46F84309E120E.quest_subtitle: "Town Governance"
+	quest.76C46F84309E120E.title: "Concrete Mixer's Hut"
+	quest.776FD20FF5C8C2FB.quest_desc: ["&bHolly Sapling&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.776FD20FF5C8C2FB.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.776FD20FF5C8C2FB.title: "Holly Sapling"
+	quest.77A43236C5DFD4B0.quest_desc: ["&bGreen Enchanted Crafting Table&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fGreen Enchanted Planks&r."]
+	quest.77A43236C5DFD4B0.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.77A43236C5DFD4B0.title: "Green Enchanted Crafting Table"
+	quest.77CB4A0A405C7372.quest_desc: ["&bCypress Sapling&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.77CB4A0A405C7372.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.77CB4A0A405C7372.title: "Cypress Sapling"
+	quest.785F6CFB53C906A1.quest_desc: ["&bOrange Oak Sapling&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.785F6CFB53C906A1.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.785F6CFB53C906A1.title: "Orange Oak Sapling"
+	quest.796937DB02E6BBFD.quest_desc: ["&bAgave Seed&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fAgave&r."]
+	quest.796937DB02E6BBFD.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.796937DB02E6BBFD.title: "Agave Seed"
+	quest.79AFD14A57BC0C85.quest_desc: ["&bCut Blue Sandstone&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fBlue Sandstone&r."]
+	quest.79AFD14A57BC0C85.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.79AFD14A57BC0C85.title: "Cut Blue Sandstone"
+	quest.7A68BA91E7587FED.quest_desc: ["&bCloudberry Seed&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fCloudberry&r."]
+	quest.7A68BA91E7587FED.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.7A68BA91E7587FED.title: "Cloudberry Seed"
+	quest.7AF5ED6A14E26CAD.quest_desc: ["&bCooked Rice&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fRice&r."]
+	quest.7AF5ED6A14E26CAD.quest_subtitle: "Town Governance"
+	quest.7AF5ED6A14E26CAD.title: "Cooked Rice"
+	quest.7B8276D88A2C0379.quest_desc: ["&bOrange Spruce Sapling&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7B8276D88A2C0379.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.7B8276D88A2C0379.title: "Orange Spruce Sapling"
+	quest.7B9A7D77980C49B9.quest_desc: ["&bCut Purple Sandstone&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fPurple Sandstone&r."]
+	quest.7B9A7D77980C49B9.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.7B9A7D77980C49B9.title: "Cut Purple Sandstone"
+	quest.7BDED3F6644B55F2.quest_desc: ["&bColony Sign&r - part of the &eTown Governance&r progression track.\\n\\nRecipe ingredients include: &fBuild Tool&r."]
+	quest.7BDED3F6644B55F2.quest_subtitle: "Town Governance"
+	quest.7BDED3F6644B55F2.title: "Colony Sign"
+	quest.7C71191213F40EF7.quest_desc: ["&bBroccoli Seed&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fBroccoli&r."]
+	quest.7C71191213F40EF7.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.7C71191213F40EF7.title: "Broccoli Seed"
+	quest.7D2F392E7B585712.quest_desc: ["&bStone Grass Block&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7D2F392E7B585712.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.7D2F392E7B585712.title: "Stone Grass Block"
+	quest.7D4176AA40F55C1A.quest_desc: ["&bRedwood Crafting Table&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fRedwood Planks&r."]
+	quest.7D4176AA40F55C1A.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.7D4176AA40F55C1A.title: "Redwood Crafting Table"
+	quest.7D730276E49F56A9.quest_desc: ["&bTurnip Seeds&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fTurnip&r."]
+	quest.7D730276E49F56A9.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.7D730276E49F56A9.title: "Turnip Seeds"
+	quest.7E240EC1E071D882.quest_desc: ["&bWhite Sandstone&r - part of the &eAngling \\& Expedition Travel&r progression track.\\n\\nRecipe ingredients include: &fWhite Sand&r."]
+	quest.7E240EC1E071D882.quest_subtitle: "Angling \\& Expedition Travel"
+	quest.7E240EC1E071D882.title: "White Sandstone"
+	quest.7E9AC85B93864A79.quest_desc: ["&bCantaloupe Seed&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fCantaloupe&r."]
+	quest.7E9AC85B93864A79.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.7E9AC85B93864A79.title: "Cantaloupe Seed"
+	quest.7EA6F7A136A16026.quest_desc: ["&bBasic Hamburger&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7EA6F7A136A16026.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.7EA6F7A136A16026.title: "Basic Hamburger"
+	quest.7FCB279C4DBDEA75.quest_desc: ["&bBarrel Cactus Seed&r - part of the &eGourmet \\& Spice of Life&r progression track.\\n\\nRecipe ingredients include: &fBarrel Cactus&r."]
+	quest.7FCB279C4DBDEA75.quest_subtitle: "Gourmet \\& Spice of Life"
+	quest.7FCB279C4DBDEA75.title: "Barrel Cactus Seed"
+}

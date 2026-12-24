@@ -1,0 +1,230 @@
+{
+	quest.021E32454C095340.quest_desc: ["Collect Neutron Piles, forge Neutronium Ingots, Crystal Matrix, and cosmic alloys."]
+	quest.021E32454C095340.quest_subtitle: "Re-Avaritia Materials"
+	quest.021E32454C095340.title: "&bII. Neutronium \\& Crystal Matrix"
+	quest.03A87DEB651FCD97.quest_desc: ["&bCrystal Matrix&r - part of the &eRe-Avaritia Materials&r progression track.\\n\\nRecipe ingredients include: &fCrystal Matrix Ingot&r."]
+	quest.03A87DEB651FCD97.quest_subtitle: "Re-Avaritia Materials"
+	quest.03A87DEB651FCD97.title: "Crystal Matrix"
+	quest.0423197C8162CC88.quest_desc: ["&bInfinity Chestplate&r - part of the &eInfinity Weapons \\& Armor&r progression track.\\n\\nRecipe ingredients include: &fCrystal Matrix&r, &fInfinity Ingot&r, &fNeutronium Ingot&r."]
+	quest.0423197C8162CC88.quest_subtitle: "Infinity Weapons \\& Armor"
+	quest.0423197C8162CC88.title: "Infinity Chestplate"
+	quest.04573B690D53F49E.quest_desc: ["Craft Re-Avaritia armor, tools, and cosmic weapons."]
+	quest.04573B690D53F49E.quest_subtitle: "Infinity Weapons \\& Armor"
+	quest.04573B690D53F49E.title: "&fIV. Infinity \\& Blaze Arsenal"
+	quest.04C3FCF472349CC3.quest_desc: ["&bCrystal Pickaxe&r - part of the &eInfinity Weapons \\& Armor&r progression track.\\n\\nRecipe ingredients include: &fCrystal Matrix&r, &fCrystal Matrix Ingot&r, &fNeutronium Block&r, &fNeutronium Ingot&r."]
+	quest.04C3FCF472349CC3.quest_subtitle: "Infinity Weapons \\& Armor"
+	quest.04C3FCF472349CC3.title: "Crystal Pickaxe"
+	quest.0A15A6D491318BFF.quest_desc: ["&bBlaze Skull Sword&r - part of the &eInfinity Weapons \\& Armor&r progression track.\\n\\nRecipe ingredients include: &fBlaze Cube&r, &fDiamond Lattice&r."]
+	quest.0A15A6D491318BFF.quest_subtitle: "Infinity Weapons \\& Armor"
+	quest.0A15A6D491318BFF.title: "Blaze Skull Sword"
+	quest.0BB6666B1C16E95D.quest_desc: ["&bInfinity Ingot&r - part of the &eRe-Avaritia Materials&r progression track.\\n\\nRecipe ingredients include: &fCrystal Matrix Ingot&r, &fInfinity Block&r, &fInfinity Catalyst&r, &fInfinity Nugget&r, &fNeutronium Ingot&r."]
+	quest.0BB6666B1C16E95D.quest_subtitle: "Re-Avaritia Materials"
+	quest.0BB6666B1C16E95D.title: "Infinity Ingot"
+	quest.0D6EAB406CB0AEE9.quest_desc: ["&bInfinity Nugget&r - part of the &eRe-Avaritia Materials&r progression track.\\n\\nRecipe ingredients include: &fInfinity Ingot&r."]
+	quest.0D6EAB406CB0AEE9.quest_subtitle: "Re-Avaritia Materials"
+	quest.0D6EAB406CB0AEE9.title: "Infinity Nugget"
+	quest.111B8D66F28FD50F.quest_desc: ["&bEternal Fertility&r - part of the &eInfinity Weapons \\& Armor&r progression track.\\n\\nRecipe ingredients include: &fCrystal Matrix&r, &fInfinity Catalyst&r, &fInfinity Ingot&r, &fNeutronium Ingot&r."]
+	quest.111B8D66F28FD50F.quest_subtitle: "Infinity Weapons \\& Armor"
+	quest.111B8D66F28FD50F.title: "Eternal Fertility"
+	quest.11442FD02C3F26CB.quest_desc: ["&bNeutronium Collector&r - part of the &eAnti-Skip Crafting Gates&r progression track.\\n\\nRecipe ingredients include: &fCrystal Matrix Ingot&r."]
+	quest.11442FD02C3F26CB.quest_subtitle: "Anti-Skip Crafting Gates"
+	quest.11442FD02C3F26CB.title: "Neutronium Collector"
+	quest.11D95198041D0011.quest_desc: ["&bCrystal Matrix Ingot&r - part of the &eRe-Avaritia Materials&r progression track.\\n\\nRecipe ingredients include: &fCrystal Matrix&r, &fDiamond Lattice&r."]
+	quest.11D95198041D0011.quest_subtitle: "Re-Avaritia Materials"
+	quest.11D95198041D0011.title: "Crystal Matrix Ingot"
+	quest.12C1456A615773F0.quest_desc: ["&bExtreme Anvil&r - part of the &eRe-Avaritia Materials&r progression track.\\n\\nRecipe ingredients include: &fEnhancement Core&r, &fFull Matter Cluster&r, &fNeutronium Block&r, &fUpgrade Smithing Template&r."]
+	quest.12C1456A615773F0.quest_subtitle: "Re-Avaritia Materials"
+	quest.12C1456A615773F0.title: "Extreme Anvil"
+	quest.16C3F5087EDF7FC0.quest_desc: ["&b%s Singularity&r - part of the &eRe-Avaritia Singularities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.16C3F5087EDF7FC0.quest_subtitle: "Re-Avaritia Singularities"
+	quest.16C3F5087EDF7FC0.title: "%s Singularity"
+	quest.17263E48DD7AA6B0.quest_desc: ["&bBlaze Shining Bow&r - part of the &eInfinity Weapons \\& Armor&r progression track.\\n\\nRecipe ingredients include: &fBlaze Cube&r, &fDiamond Lattice&r."]
+	quest.17263E48DD7AA6B0.quest_subtitle: "Infinity Weapons \\& Armor"
+	quest.17263E48DD7AA6B0.title: "Blaze Shining Bow"
+	quest.174720EE6A99DAEB.quest_desc: ["&bDenser Neutronium Compressor&r - part of the &eRe-Avaritia Materials&r progression track.\\n\\nRecipe ingredients include: &fBlaze Cube&r, &fBlaze Cube Block&r, &fDense Neutronium Compressor&r, &fNeutronium Gear&r, &fPile of Neutrons&r."]
+	quest.174720EE6A99DAEB.quest_subtitle: "Re-Avaritia Materials"
+	quest.174720EE6A99DAEB.title: "Denser Neutronium Compressor"
+	quest.1873940B33FF0588.quest_desc: ["&bUpgrade Smithing Template&r - part of the &eRe-Avaritia Materials&r progression track.\\n\\nRecipe ingredients include: &fCrystal Matrix&r, &fCrystal Matrix Ingot&r, &fInfinity Catalyst&r, &fInfinity Ingot&r, &fInfinity Nugget&r."]
+	quest.1873940B33FF0588.quest_subtitle: "Re-Avaritia Materials"
+	quest.1873940B33FF0588.title: "Upgrade Smithing Template"
+	quest.1A9AF9A2E9AA417B.quest_desc: ["&bCrystal Hoe&r - part of the &eInfinity Weapons \\& Armor&r progression track.\\n\\nRecipe ingredients include: &fCrystal Matrix&r, &fCrystal Matrix Ingot&r, &fNeutronium Ingot&r."]
+	quest.1A9AF9A2E9AA417B.quest_subtitle: "Infinity Weapons \\& Armor"
+	quest.1A9AF9A2E9AA417B.title: "Crystal Hoe"
+	quest.1CC25B0E67317966.quest_desc: ["&bDiamond Lattice Block&r - part of the &eRe-Avaritia Materials&r progression track.\\n\\nRecipe ingredients include: &fDiamond Lattice&r."]
+	quest.1CC25B0E67317966.quest_subtitle: "Re-Avaritia Materials"
+	quest.1CC25B0E67317966.title: "Diamond Lattice Block"
+	quest.1D810B143083D194.quest_desc: ["&bNeutronium Nugget&r - part of the &eRe-Avaritia Materials&r progression track.\\n\\nRecipe ingredients include: &fNeutronium Ingot&r, &fPile of Neutrons&r."]
+	quest.1D810B143083D194.quest_subtitle: "Re-Avaritia Materials"
+	quest.1D810B143083D194.title: "Neutronium Nugget"
+	quest.202C4ED75883EBAF.quest_desc: ["&bEternal Singularity&r - part of the &eRe-Avaritia Singularities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.202C4ED75883EBAF.quest_subtitle: "Re-Avaritia Singularities"
+	quest.202C4ED75883EBAF.title: "Eternal Singularity"
+	quest.20EB01422FE65C82.quest_desc: ["&bBlaze Lava Pickaxe&r - part of the &eInfinity Weapons \\& Armor&r progression track.\\n\\nRecipe ingredients include: &fBlaze Cube&r, &fDiamond Lattice&r."]
+	quest.20EB01422FE65C82.quest_subtitle: "Infinity Weapons \\& Armor"
+	quest.20EB01422FE65C82.title: "Blaze Lava Pickaxe"
+	quest.2142B9EB93377462.quest_desc: ["&bCrystal Shovel&r - part of the &eInfinity Weapons \\& Armor&r progression track.\\n\\nRecipe ingredients include: &fCrystal Matrix&r, &fCrystal Matrix Ingot&r, &fNeutronium Ingot&r."]
+	quest.2142B9EB93377462.quest_subtitle: "Infinity Weapons \\& Armor"
+	quest.2142B9EB93377462.title: "Crystal Shovel"
+	quest.23BE9883A72429C9.quest_desc: ["&bStar Fuel Block&r - part of the &eRe-Avaritia Materials&r progression track.\\n\\nRecipe ingredients include: &fStar Fuel&r."]
+	quest.23BE9883A72429C9.quest_subtitle: "Re-Avaritia Materials"
+	quest.23BE9883A72429C9.title: "Star Fuel Block"
+	quest.26DDDD83B885BE35.quest_desc: ["&bDiamond Lattice&r - part of the &eRe-Avaritia Materials&r progression track.\\n\\nRecipe ingredients include: &fDiamond Lattice Block&r."]
+	quest.26DDDD83B885BE35.quest_subtitle: "Re-Avaritia Materials"
+	quest.26DDDD83B885BE35.title: "Diamond Lattice"
+	quest.28B1738393975EF6.quest_desc: ["&bRefined Coal Block&r - part of the &eRe-Avaritia Materials&r progression track.\\n\\nRecipe ingredients include: &fRefined Coal&r."]
+	quest.28B1738393975EF6.quest_subtitle: "Re-Avaritia Materials"
+	quest.28B1738393975EF6.title: "Refined Coal Block"
+	quest.29F8ADF9F4504AB0.quest_desc: ["&bNeutronium Block&r - part of the &eRe-Avaritia Materials&r progression track.\\n\\nRecipe ingredients include: &fNeutronium Ingot&r."]
+	quest.29F8ADF9F4504AB0.quest_subtitle: "Re-Avaritia Materials"
+	quest.29F8ADF9F4504AB0.title: "Neutronium Block"
+	quest.2A453B0F787D0E14.quest_desc: ["&bBlaze Cube&r - part of the &eRe-Avaritia Materials&r progression track.\\n\\nRecipe ingredients include: &fBlaze Cube Block&r."]
+	quest.2A453B0F787D0E14.quest_subtitle: "Re-Avaritia Materials"
+	quest.2A453B0F787D0E14.title: "Blaze Cube"
+	quest.2B87F38EF57306B9.quest_desc: ["&bCrystal Axe&r - part of the &eInfinity Weapons \\& Armor&r progression track.\\n\\nRecipe ingredients include: &fCrystal Matrix&r, &fCrystal Matrix Ingot&r, &fNeutronium Block&r, &fNeutronium Ingot&r."]
+	quest.2B87F38EF57306B9.quest_subtitle: "Infinity Weapons \\& Armor"
+	quest.2B87F38EF57306B9.title: "Crystal Axe"
+	quest.2D0A8087B214F969.quest_desc: ["&bInfinity Totem&r - part of the &eInfinity Weapons \\& Armor&r progression track.\\n\\nRecipe ingredients include: &fEnhancement Core&r, &fUpgrade Smithing Template&r."]
+	quest.2D0A8087B214F969.quest_subtitle: "Infinity Weapons \\& Armor"
+	quest.2D0A8087B214F969.title: "Infinity Totem"
+	quest.30277D8F3D85086D.quest_desc: ["&bCrossbow of the Inferno&r - part of the &eInfinity Weapons \\& Armor&r progression track.\\n\\nRecipe ingredients include: &fCrystal Matrix&r, &fCrystal Matrix Ingot&r, &fInfinity Catalyst&r, &fInfinity Ingot&r, &fNeutronium Ingot&r."]
+	quest.30277D8F3D85086D.quest_subtitle: "Infinity Weapons \\& Armor"
+	quest.30277D8F3D85086D.title: "Crossbow of the Inferno"
+	quest.3039476E48677671.quest_desc: ["&bNether Crafting Table&r - part of the &eAnti-Skip Crafting Gates&r progression track.\\n\\nRecipe ingredients include: &fDouble Compressed Crafting Table&r."]
+	quest.3039476E48677671.quest_subtitle: "Anti-Skip Crafting Gates"
+	quest.3039476E48677671.title: "Nether Crafting Table"
+	quest.3062813B32FE86FA.quest_desc: ["&bCrystal Sword&r - part of the &eInfinity Weapons \\& Armor&r progression track.\\n\\nRecipe ingredients include: &fCrystal Matrix&r, &fCrystal Matrix Ingot&r, &fNeutronium Block&r."]
+	quest.3062813B32FE86FA.quest_subtitle: "Infinity Weapons \\& Armor"
+	quest.3062813B32FE86FA.title: "Crystal Sword"
+	quest.320A270919362519.quest_desc: ["&bRefined Coal&r - part of the &eRe-Avaritia Materials&r progression track.\\n\\nRecipe ingredients include: &fNeutronium Nugget&r, &fRefined Coal Block&r."]
+	quest.320A270919362519.quest_subtitle: "Re-Avaritia Materials"
+	quest.320A270919362519.title: "Refined Coal"
+	quest.324ABDA49BB5BED3.quest_desc: ["&bExtreme Crafting Table&r - part of the &eAnti-Skip Crafting Gates&r progression track.\\n\\nRecipe ingredients include: &fCrystal Matrix&r, &fCrystal Matrix Ingot&r, &fDiamond Lattice&r, &fDouble Compressed Crafting Table&r."]
+	quest.324ABDA49BB5BED3.quest_subtitle: "Anti-Skip Crafting Gates"
+	quest.324ABDA49BB5BED3.title: "Extreme Crafting Table"
+	quest.32A67C3EF89EFDBA.quest_desc: ["&bDenser Neutronium Collector&r - part of the &eAnti-Skip Crafting Gates&r progression track.\\n\\nRecipe ingredients include: &fBlaze Cube&r, &fBlaze Cube Block&r, &fDense Neutronium Collector&r, &fNeutronium Gear&r, &fPile of Neutrons&r."]
+	quest.32A67C3EF89EFDBA.quest_subtitle: "Anti-Skip Crafting Gates"
+	quest.32A67C3EF89EFDBA.title: "Denser Neutronium Collector"
+	quest.32E6EFD47A989F44.quest_desc: ["&bDense Neutronium Collector&r - part of the &eAnti-Skip Crafting Gates&r progression track.\\n\\nRecipe ingredients include: &fDiamond Lattice&r, &fEndest Pearl&r, &fNeutronium Collector&r, &fNeutronium Ingot&r."]
+	quest.32E6EFD47A989F44.quest_subtitle: "Anti-Skip Crafting Gates"
+	quest.32E6EFD47A989F44.title: "Dense Neutronium Collector"
+	quest.3438B7E633D888AB.quest_desc: ["&bBlaze Soul Hoe&r - part of the &eInfinity Weapons \\& Armor&r progression track.\\n\\nRecipe ingredients include: &fBlaze Cube&r, &fDiamond Lattice&r."]
+	quest.3438B7E633D888AB.quest_subtitle: "Infinity Weapons \\& Armor"
+	quest.3438B7E633D888AB.title: "Blaze Soul Hoe"
+	quest.353A4D42E2F0A018.quest_desc: ["&bNeutronium Compressor&r - part of the &eAnti-Skip Crafting Gates&r progression track.\\n\\nRecipe ingredients include: &fCrystal Matrix Ingot&r, &fNeutronium Block&r, &fNeutronium Ingot&r."]
+	quest.353A4D42E2F0A018.quest_subtitle: "Anti-Skip Crafting Gates"
+	quest.353A4D42E2F0A018.title: "Neutronium Compressor"
+	quest.387F8AD9387EB1FE.quest_desc: ["&bSculk Crafting Table&r - part of the &eAnti-Skip Crafting Gates&r progression track.\\n\\nRecipe ingredients include: &fDouble Compressed Crafting Table&r."]
+	quest.387F8AD9387EB1FE.quest_subtitle: "Anti-Skip Crafting Gates"
+	quest.387F8AD9387EB1FE.title: "Sculk Crafting Table"
+	quest.3955C5F1511039AE.quest_desc: ["&bDensest Neutronium Collector&r - part of the &eAnti-Skip Crafting Gates&r progression track.\\n\\nRecipe ingredients include: &fDenser Neutronium Collector&r, &fNeutronium Gear&r, &fNeutronium Ingot&r, &f%s Singularity&r."]
+	quest.3955C5F1511039AE.quest_subtitle: "Anti-Skip Crafting Gates"
+	quest.3955C5F1511039AE.title: "Densest Neutronium Collector"
+	quest.3BCFAFDF0DD880DB.quest_desc: ["&bSword of the Cosmos&r - part of the &eInfinity Weapons \\& Armor&r progression track.\\n\\nRecipe ingredients include: &fCrystal Matrix&r, &fCrystal Matrix Ingot&r, &fInfinity Catalyst&r, &fInfinity Ingot&r, &fNeutronium Ingot&r."]
+	quest.3BCFAFDF0DD880DB.quest_subtitle: "Infinity Weapons \\& Armor"
+	quest.3BCFAFDF0DD880DB.title: "Sword of the Cosmos"
+	quest.3E6A82C2AF8C8AD1.quest_desc: ["Compress vast quantities of metals, gems, and mod materials into Cosmic Singularities."]
+	quest.3E6A82C2AF8C8AD1.quest_subtitle: "Re-Avaritia Singularities"
+	quest.3E6A82C2AF8C8AD1.title: "&dIII. Compressed Singularities"
+	quest.3F62114614725769.quest_desc: ["&bFull Matter Cluster&r - part of the &eRe-Avaritia Materials&r progression track.\\n\\nRecipe ingredients include: &fNeutronium Ingot&r."]
+	quest.3F62114614725769.quest_subtitle: "Re-Avaritia Materials"
+	quest.3F62114614725769.title: "Full Matter Cluster"
+	quest.3F8749C315795BBD.quest_desc: ["&bCondensed Star Core&r - part of the &eAnti-Skip Crafting Gates&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3F8749C315795BBD.quest_subtitle: "Anti-Skip Crafting Gates"
+	quest.3F8749C315795BBD.title: "Condensed Star Core"
+	quest.422C88661CE68F00.quest_desc: ["&bEndless Cake&r - part of the &eRe-Avaritia Materials&r progression track.\\n\\nRecipe ingredients include: &fEnhancement Core&r, &fUpgrade Smithing Template&r."]
+	quest.422C88661CE68F00.quest_subtitle: "Re-Avaritia Materials"
+	quest.422C88661CE68F00.title: "Endless Cake"
+	quest.436DA0AE4CC9D55D.quest_desc: ["&bNature's Ruin&r - part of the &eInfinity Weapons \\& Armor&r progression track.\\n\\nRecipe ingredients include: &fCrystal Matrix&r, &fInfinity Catalyst&r, &fInfinity Ingot&r, &fNeutronium Block&r, &fNeutronium Ingot&r."]
+	quest.436DA0AE4CC9D55D.quest_subtitle: "Infinity Weapons \\& Armor"
+	quest.436DA0AE4CC9D55D.title: "Nature's Ruin"
+	quest.45A96B5F6B2E0E6A.quest_desc: ["&bPile of Neutrons&r - part of the &eRe-Avaritia Materials&r progression track.\\n\\nRecipe ingredients include: &fNeutronium Nugget&r."]
+	quest.45A96B5F6B2E0E6A.quest_subtitle: "Re-Avaritia Materials"
+	quest.45A96B5F6B2E0E6A.title: "Pile of Neutrons"
+	quest.45B85C7D8B95E768.quest_desc: ["&bRecord Fragment&r - part of the &eRe-Avaritia Materials&r progression track.\\n\\nRecipe ingredients include: &fPile of Neutrons&r."]
+	quest.45B85C7D8B95E768.quest_subtitle: "Re-Avaritia Materials"
+	quest.45B85C7D8B95E768.title: "Record Fragment"
+	quest.4A7223C7E7547FE1.quest_desc: ["&bEndest Pearl&r - part of the &eRe-Avaritia Materials&r progression track.\\n\\nRecipe ingredients include: &fNeutronium Ingot&r."]
+	quest.4A7223C7E7547FE1.quest_subtitle: "Re-Avaritia Materials"
+	quest.4A7223C7E7547FE1.title: "Endest Pearl"
+	quest.4DAB79490A590D4E.quest_desc: ["&bBlaze Fire Shovel&r - part of the &eInfinity Weapons \\& Armor&r progression track.\\n\\nRecipe ingredients include: &fBlaze Cube&r, &fDiamond Lattice&r."]
+	quest.4DAB79490A590D4E.quest_subtitle: "Infinity Weapons \\& Armor"
+	quest.4DAB79490A590D4E.title: "Blaze Fire Shovel"
+	quest.4E207D4086A45C16.quest_desc: ["&bNeutronium Ring&r - part of the &eRe-Avaritia Materials&r progression track.\\n\\nRecipe ingredients include: &fCrystal Matrix Ingot&r, &fDiamond Lattice Block&r, &fEndest Pearl&r, &fInfinity Catalyst&r, &fNeutronium Ingot&r."]
+	quest.4E207D4086A45C16.quest_subtitle: "Re-Avaritia Materials"
+	quest.4E207D4086A45C16.title: "Neutronium Ring"
+	quest.4E68B2D28971DD1B.quest_desc: ["&bLongbow of the Heavens&r - part of the &eInfinity Weapons \\& Armor&r progression track.\\n\\nRecipe ingredients include: &fCrystal Matrix&r, &fCrystal Matrix Ingot&r, &fInfinity Catalyst&r, &fInfinity Ingot&r, &fNeutronium Ingot&r."]
+	quest.4E68B2D28971DD1B.quest_subtitle: "Infinity Weapons \\& Armor"
+	quest.4E68B2D28971DD1B.title: "Longbow of the Heavens"
+	quest.4F9E29D3E8A11FCF.quest_desc: ["&bInfinity Block&r - part of the &eRe-Avaritia Materials&r progression track.\\n\\nRecipe ingredients include: &fInfinity Ingot&r."]
+	quest.4F9E29D3E8A11FCF.quest_subtitle: "Re-Avaritia Materials"
+	quest.4F9E29D3E8A11FCF.title: "Infinity Block"
+	quest.546009045251835E.quest_desc: ["&bNeutronium Ingot&r - part of the &eRe-Avaritia Materials&r progression track.\\n\\nRecipe ingredients include: &fNeutronium Block&r, &fNeutronium Nugget&r."]
+	quest.546009045251835E.quest_subtitle: "Re-Avaritia Materials"
+	quest.546009045251835E.title: "Neutronium Ingot"
+	quest.5AB26C38A5FB28AB.quest_desc: ["&bInfinity Boots&r - part of the &eInfinity Weapons \\& Armor&r progression track.\\n\\nRecipe ingredients include: &fInfinity Ingot&r, &fNeutronium Ingot&r."]
+	quest.5AB26C38A5FB28AB.quest_subtitle: "Infinity Weapons \\& Armor"
+	quest.5AB26C38A5FB28AB.title: "Infinity Boots"
+	quest.5AF4EBC765BA3BEE.quest_desc: ["&bCrystal Bow&r - part of the &eInfinity Weapons \\& Armor&r progression track.\\n\\nRecipe ingredients include: &fCrystal Matrix&r, &fCrystal Matrix Ingot&r, &fDiamond Lattice&r, &fNeutronium Ingot&r."]
+	quest.5AF4EBC765BA3BEE.quest_subtitle: "Infinity Weapons \\& Armor"
+	quest.5AF4EBC765BA3BEE.title: "Crystal Bow"
+	quest.5B72D17794F48302.quest_desc: ["&bCompressed Chest&r - part of the &eRe-Avaritia Materials&r progression track.\\n\\nRecipe ingredients include: &fNeutronium Gear&r."]
+	quest.5B72D17794F48302.quest_subtitle: "Re-Avaritia Materials"
+	quest.5B72D17794F48302.title: "Compressed Chest"
+	quest.5F2EE1C7B4BC06D4.quest_desc: ["Step cleanly through the custom Re-Avaritia crafting table progression."]
+	quest.5F2EE1C7B4BC06D4.quest_subtitle: "Anti-Skip Crafting Gates"
+	quest.5F2EE1C7B4BC06D4.title: "&eI. Anti-Skip Gate Tables \\& Star Cores"
+	quest.5FBE56439B73C0C5.quest_desc: ["&bNeutronium Horse Armor&r - part of the &eRe-Avaritia Materials&r progression track.\\n\\nRecipe ingredients include: &fEnhancement Core&r, &fUpgrade Smithing Template&r."]
+	quest.5FBE56439B73C0C5.quest_subtitle: "Re-Avaritia Materials"
+	quest.5FBE56439B73C0C5.title: "Neutronium Horse Armor"
+	quest.6138F0C7ED07A5C2.quest_desc: ["&bInfinity Catalyst&r - part of the &eRe-Avaritia Singularities&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6138F0C7ED07A5C2.quest_subtitle: "Re-Avaritia Singularities"
+	quest.6138F0C7ED07A5C2.title: "Infinity Catalyst"
+	quest.62F4AB4A3D20182C.quest_desc: ["&bCosmic Meatballs&r - part of the &eRe-Avaritia Materials&r progression track.\\n\\nRecipe ingredients include: &fNeutronium Nugget&r."]
+	quest.62F4AB4A3D20182C.quest_subtitle: "Re-Avaritia Materials"
+	quest.62F4AB4A3D20182C.title: "Cosmic Meatballs"
+	quest.6375CFAFA8A6EEB3.quest_desc: ["Re-Avaritia progression is gated across all of ATM Beyond Infinity:\\n\\n1. Condensed Star Cores -> Sculk Crafting Table (80 ATM Star Blocks)\\n2. Nether Crafting Table (3x3) -> Withered Sovereign Core + Dark Metal + Soul-Stained Steel\\n3. End Crafting Table (5x5) -> Twilight Crown \\& Celestial Aegis Cores + Cordium + Plaslitherite\\n4. Extreme Crafting Table (7x7) -> Cataclysmic Ember \\& Chaotic Heart Cores + Astral Neutronium \\& Eldritch Voidsteel\\n5. Neutron Collector (9x9) -> Neutronium + Naquadah + Exoversal Alloy + Bedrock Dust + Radiant Alloy"]
+	quest.6375CFAFA8A6EEB3.quest_subtitle: "Tables, Neutron Collectors \\& Infinity"
+	quest.6375CFAFA8A6EEB3.title: "&fRe-Avaritia Anti-Skip Progression"
+	quest.6662BE81DA755F5F.quest_desc: ["&bNeutronium Gear&r - part of the &eRe-Avaritia Materials&r progression track.\\n\\nRecipe ingredients include: &fCrystal Matrix Ingot&r, &fNeutronium Ingot&r."]
+	quest.6662BE81DA755F5F.quest_subtitle: "Re-Avaritia Materials"
+	quest.6662BE81DA755F5F.title: "Neutronium Gear"
+	quest.6675B2E29F5FBD71.quest_desc: ["&bEnhancement Core&r - part of the &eRe-Avaritia Materials&r progression track.\\n\\nRecipe ingredients include: &fCrystal Matrix&r, &fCrystal Matrix Ingot&r, &fEndest Pearl&r, &fInfinity Catalyst&r, &fInfinity Nugget&r."]
+	quest.6675B2E29F5FBD71.quest_subtitle: "Re-Avaritia Materials"
+	quest.6675B2E29F5FBD71.title: "Enhancement Core"
+	quest.690EBB4C392A9221.quest_desc: ["&bDense Neutronium Compressor&r - part of the &eRe-Avaritia Materials&r progression track.\\n\\nRecipe ingredients include: &fDiamond Lattice&r, &fEndest Pearl&r, &fNeutronium Compressor&r, &fNeutronium Ingot&r."]
+	quest.690EBB4C392A9221.quest_subtitle: "Re-Avaritia Materials"
+	quest.690EBB4C392A9221.title: "Dense Neutronium Compressor"
+	quest.6CFAF805FE44CEFD.quest_desc: ["&bStar Fuel&r - part of the &eRe-Avaritia Materials&r progression track.\\n\\nRecipe ingredients include: &fEternal Singularity&r, &fRefined Coal Block&r, &fStar Fuel Block&r."]
+	quest.6CFAF805FE44CEFD.quest_subtitle: "Re-Avaritia Materials"
+	quest.6CFAF805FE44CEFD.title: "Star Fuel"
+	quest.6F0C4A15742EA98A.quest_desc: ["&bEnd Crafting Table&r - part of the &eAnti-Skip Crafting Gates&r progression track.\\n\\nRecipe ingredients include: &fDouble Compressed Crafting Table&r."]
+	quest.6F0C4A15742EA98A.quest_subtitle: "Anti-Skip Crafting Gates"
+	quest.6F0C4A15742EA98A.title: "End Crafting Table"
+	quest.6F4D784A9DF49CBE.quest_desc: ["&bWorld Breaker&r - part of the &eInfinity Weapons \\& Armor&r progression track.\\n\\nRecipe ingredients include: &fCrystal Matrix&r, &fInfinity Catalyst&r, &fInfinity Ingot&r, &fNeutronium Block&r, &fNeutronium Ingot&r."]
+	quest.6F4D784A9DF49CBE.quest_subtitle: "Infinity Weapons \\& Armor"
+	quest.6F4D784A9DF49CBE.title: "World Breaker"
+	quest.6FF995BE1A6B51DA.quest_desc: ["&bUltimate Stew&r - part of the &eRe-Avaritia Materials&r progression track.\\n\\nRecipe ingredients include: &fNeutronium Nugget&r."]
+	quest.6FF995BE1A6B51DA.quest_subtitle: "Re-Avaritia Materials"
+	quest.6FF995BE1A6B51DA.title: "Ultimate Stew"
+	quest.75D36C155B3EAB63.quest_desc: ["&bSide Configuration Card&r - part of the &eRe-Avaritia Materials&r progression track.\\n\\nRecipe ingredients include: &fDiamond Lattice&r."]
+	quest.75D36C155B3EAB63.quest_subtitle: "Re-Avaritia Materials"
+	quest.75D36C155B3EAB63.title: "Side Configuration Card"
+	quest.76E78EEADD3DD054.quest_desc: ["&bNeutronium Wolf Armor&r - part of the &eRe-Avaritia Materials&r progression track.\\n\\nRecipe ingredients include: &fEnhancement Core&r, &fUpgrade Smithing Template&r."]
+	quest.76E78EEADD3DD054.quest_subtitle: "Re-Avaritia Materials"
+	quest.76E78EEADD3DD054.title: "Neutronium Wolf Armor"
+	quest.786C06D5DB7D57DB.quest_desc: ["&bPlanet Eater&r - part of the &eInfinity Weapons \\& Armor&r progression track.\\n\\nRecipe ingredients include: &fCrystal Matrix&r, &fCrystal Matrix Ingot&r, &fInfinity Catalyst&r, &fInfinity Ingot&r, &fNeutronium Ingot&r."]
+	quest.786C06D5DB7D57DB.quest_subtitle: "Infinity Weapons \\& Armor"
+	quest.786C06D5DB7D57DB.title: "Planet Eater"
+	quest.7BF58A7E07EBF733.quest_desc: ["&bDensest Neutronium Compressor&r - part of the &eRe-Avaritia Materials&r progression track.\\n\\nRecipe ingredients include: &fDenser Neutronium Compressor&r, &fNeutronium Gear&r, &fNeutronium Ingot&r, &f%s Singularity&r."]
+	quest.7BF58A7E07EBF733.quest_subtitle: "Re-Avaritia Materials"
+	quest.7BF58A7E07EBF733.title: "Densest Neutronium Compressor"
+	quest.7D6057F93D1B8DC6.quest_desc: ["&bInfinity Helmet&r - part of the &eInfinity Weapons \\& Armor&r progression track.\\n\\nRecipe ingredients include: &fInfinity Catalyst&r, &fInfinity Ingot&r, &fNeutronium Ingot&r."]
+	quest.7D6057F93D1B8DC6.quest_subtitle: "Infinity Weapons \\& Armor"
+	quest.7D6057F93D1B8DC6.title: "Infinity Helmet"
+	quest.7DD9897745C8AEED.quest_desc: ["&bBlaze Cube Block&r - part of the &eRe-Avaritia Materials&r progression track.\\n\\nRecipe ingredients include: &fBlaze Cube&r."]
+	quest.7DD9897745C8AEED.quest_subtitle: "Re-Avaritia Materials"
+	quest.7DD9897745C8AEED.title: "Blaze Cube Block"
+	quest.7F44B5920EBCD4AB.quest_desc: ["&bBlaze Bush Axe&r - part of the &eInfinity Weapons \\& Armor&r progression track.\\n\\nRecipe ingredients include: &fBlaze Cube&r, &fDiamond Lattice&r."]
+	quest.7F44B5920EBCD4AB.quest_subtitle: "Infinity Weapons \\& Armor"
+	quest.7F44B5920EBCD4AB.title: "Blaze Bush Axe"
+}

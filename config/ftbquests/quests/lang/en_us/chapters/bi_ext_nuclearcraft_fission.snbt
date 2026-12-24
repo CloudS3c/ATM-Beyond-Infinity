@@ -1,0 +1,857 @@
+{
+	quest.00197207D4A7C2CF.quest_desc: ["&bDepleted Plutonium LEP-241 ZA&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.00197207D4A7C2CF.quest_subtitle: "Actinide Breeding"
+	quest.00197207D4A7C2CF.title: "Depleted Plutonium LEP-241 ZA"
+	quest.024E1A1BB78EE72C.quest_desc: ["&bFuel Americium LEA-242 OX&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fAmericium 242 Ox&r, &fAmericium 243 Ox&r, &fFuel Americium LEA-242&r."]
+	quest.024E1A1BB78EE72C.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.024E1A1BB78EE72C.title: "Fuel Americium LEA-242 OX"
+	quest.02686A85EDD3838A.quest_desc: ["&bActive Cryotheum Heat Sink&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Active Heat Sink&r."]
+	quest.02686A85EDD3838A.quest_subtitle: "Fission Engineering"
+	quest.02686A85EDD3838A.title: "Active Cryotheum Heat Sink"
+	quest.02B056AF7B316E29.quest_desc: ["&bCopper Cooler&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Cooler&r."]
+	quest.02B056AF7B316E29.quest_subtitle: "Fission Engineering"
+	quest.02B056AF7B316E29.title: "Copper Cooler"
+	quest.034BABA95533EB70.quest_desc: ["&bAmericium 243 Ni&r - part of the &eActinide Breeding&r progression track.\\n\\nRecipe ingredients include: &fAmericium 243&r."]
+	quest.034BABA95533EB70.quest_subtitle: "Actinide Breeding"
+	quest.034BABA95533EB70.title: "Americium 243 Ni"
+	quest.03D53B955211CCD6.quest_desc: ["&bDepleted Plutonium LEP-241 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Plutonium LEP-241 TR&r."]
+	quest.03D53B955211CCD6.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.03D53B955211CCD6.title: "Depleted Plutonium LEP-241 TR"
+	quest.0418996943A3DC62.quest_desc: ["&bRedstone Heat Sink&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Heat Sink&r."]
+	quest.0418996943A3DC62.quest_subtitle: "Fission Engineering"
+	quest.0418996943A3DC62.title: "Redstone Heat Sink"
+	quest.0509BA9B565BC7E0.quest_desc: ["&bDepleted Curium HECM-243 NI&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0509BA9B565BC7E0.quest_subtitle: "Actinide Breeding"
+	quest.0509BA9B565BC7E0.title: "Depleted Curium HECM-243 NI"
+	quest.058CCEDB10820381.quest_desc: ["&bDepleted Uranium HEU-235 TR&r - part of the &eNuclear Isotopes&r progression track.\\n\\nRecipe ingredients include: &fFuel Uranium HEU-235 TR&r."]
+	quest.058CCEDB10820381.quest_subtitle: "Nuclear Isotopes"
+	quest.058CCEDB10820381.title: "Depleted Uranium HEU-235 TR"
+	quest.05C3B1E7577B9B2F.quest_desc: ["&bDepleted Uranium HEU-235 ZA&r - part of the &eNuclear Isotopes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.05C3B1E7577B9B2F.quest_subtitle: "Nuclear Isotopes"
+	quest.05C3B1E7577B9B2F.title: "Depleted Uranium HEU-235 ZA"
+	quest.06491F2FB18FBA58.quest_desc: ["&bDepleted Plutonium HEP-239 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Plutonium HEP-239 TR&r."]
+	quest.06491F2FB18FBA58.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.06491F2FB18FBA58.title: "Depleted Plutonium HEP-239 TR"
+	quest.07B501E157AB052A.quest_desc: ["&bDepleted Americium LEA-242&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fDepleted Americium LEA-242 NI&r, &fDepleted Americium LEA-242 OX&r, &fDepleted Americium LEA-242 ZA&r."]
+	quest.07B501E157AB052A.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.07B501E157AB052A.title: "Depleted Americium LEA-242"
+	quest.08370AFDEC231AC7.quest_desc: ["&bCobalt Heat Sink&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Heat Sink&r."]
+	quest.08370AFDEC231AC7.quest_subtitle: "Fission Engineering"
+	quest.08370AFDEC231AC7.title: "Cobalt Heat Sink"
+	quest.083FAAB61A960916.quest_desc: ["&bDepleted Americium HEA-242 NI&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.083FAAB61A960916.quest_subtitle: "Actinide Breeding"
+	quest.083FAAB61A960916.title: "Depleted Americium HEA-242 NI"
+	quest.0848ABF8639747DB.quest_desc: ["&bDepleted Neptunium LEN-236 NI&r - part of the &eNuclear Isotopes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0848ABF8639747DB.quest_subtitle: "Nuclear Isotopes"
+	quest.0848ABF8639747DB.title: "Depleted Neptunium LEN-236 NI"
+	quest.08846EAD04616564.quest_desc: ["&bDepleted Californium LECF-249 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Californium LECF-249 TR&r."]
+	quest.08846EAD04616564.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.08846EAD04616564.title: "Depleted Californium LECF-249 TR"
+	quest.08E98414D860BCD0.quest_desc: ["&bDepleted Curium HECM-247 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Curium HECM-247 TR&r."]
+	quest.08E98414D860BCD0.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.08E98414D860BCD0.title: "Depleted Curium HECM-247 TR"
+	quest.0915FA036B444E4E.quest_desc: ["&bNeptunium 237 Ox&r - part of the &eNuclear Isotopes&r progression track.\\n\\nRecipe ingredients include: &fNeptunium 237&r."]
+	quest.0915FA036B444E4E.quest_subtitle: "Nuclear Isotopes"
+	quest.0915FA036B444E4E.title: "Neptunium 237 Ox"
+	quest.094E0805580FF446.quest_desc: ["&bCalifornium 251 Ox&r - part of the &eActinide Breeding&r progression track.\\n\\nRecipe ingredients include: &fCalifornium 251&r."]
+	quest.094E0805580FF446.quest_subtitle: "Actinide Breeding"
+	quest.094E0805580FF446.title: "Californium 251 Ox"
+	quest.095685A705200DF6.quest_desc: ["&bDepleted Americium LEA-242 ZA&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.095685A705200DF6.quest_subtitle: "Actinide Breeding"
+	quest.095685A705200DF6.title: "Depleted Americium LEA-242 ZA"
+	quest.096CC231E4C20235.quest_desc: ["&bLithium 7 Za&r - part of the &eNuclear Isotopes&r progression track.\\n\\nRecipe ingredients include: &fLithium 7&r."]
+	quest.096CC231E4C20235.quest_subtitle: "Nuclear Isotopes"
+	quest.096CC231E4C20235.title: "Lithium 7 Za"
+	quest.09BF226EF32FD08B.quest_desc: ["&bDepleted Berkelium LEB-248 OX&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.09BF226EF32FD08B.quest_subtitle: "Actinide Breeding"
+	quest.09BF226EF32FD08B.title: "Depleted Berkelium LEB-248 OX"
+	quest.09D7D8CD7A023FFE.quest_desc: ["&bDepleted Plutonium HEP-239&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fDepleted Plutonium HEP-239 NI&r, &fDepleted Plutonium HEP-239 OX&r, &fDepleted Plutonium HEP-239 ZA&r."]
+	quest.09D7D8CD7A023FFE.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.09D7D8CD7A023FFE.title: "Depleted Plutonium HEP-239"
+	quest.0A4E941081DF3F74.quest_desc: ["&bDepleted Plutonium HEP-241 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Plutonium HEP-241 TR&r."]
+	quest.0A4E941081DF3F74.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.0A4E941081DF3F74.title: "Depleted Plutonium HEP-241 TR"
+	quest.0AC932EA74CFF0DD.quest_desc: ["&bDepleted Californium HECF-251&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fDepleted Californium HECF-251 NI&r, &fDepleted Californium HECF-251 OX&r, &fDepleted Californium HECF-251 ZA&r."]
+	quest.0AC932EA74CFF0DD.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.0AC932EA74CFF0DD.title: "Depleted Californium HECF-251"
+	quest.0B954F497166B6C3.quest_desc: ["&bFuel Plutonium LEP-241 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Plutonium LEP-241&r."]
+	quest.0B954F497166B6C3.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.0B954F497166B6C3.title: "Fuel Plutonium LEP-241 TR"
+	quest.0BA9ED55E6DF0B50.quest_desc: ["&bDepleted Neptunium HEN-236 ZA&r - part of the &eNuclear Isotopes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0BA9ED55E6DF0B50.quest_subtitle: "Nuclear Isotopes"
+	quest.0BA9ED55E6DF0B50.title: "Depleted Neptunium HEN-236 ZA"
+	quest.0C249380B970AE7E.quest_desc: ["&bDepleted Mixed MIX-241 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Mixed MIX-241 TR&r."]
+	quest.0C249380B970AE7E.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.0C249380B970AE7E.title: "Depleted Mixed MIX-241 TR"
+	quest.0C34CB881C7EACCB.quest_desc: ["&bThorium Ingot&r - part of the &eNuclear Isotopes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0C34CB881C7EACCB.quest_subtitle: "Nuclear Isotopes"
+	quest.0C34CB881C7EACCB.title: "Thorium Ingot"
+	quest.0CD393E473342373.quest_desc: ["&bDepleted Curium LECM-243&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fDepleted Curium LECM-243 NI&r, &fDepleted Curium LECM-243 OX&r, &fDepleted Curium LECM-243 ZA&r."]
+	quest.0CD393E473342373.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.0CD393E473342373.title: "Depleted Curium LECM-243"
+	quest.0D14516E9E120144.quest_desc: ["&bDepleted Americium LEA-242 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Americium LEA-242 TR&r."]
+	quest.0D14516E9E120144.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.0D14516E9E120144.title: "Depleted Americium LEA-242 TR"
+	quest.0D166E81E770E3E1.quest_desc: ["&bFuel Californium HECF-249 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Californium HECF-249&r."]
+	quest.0D166E81E770E3E1.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.0D166E81E770E3E1.title: "Fuel Californium HECF-249 TR"
+	quest.0D38C776B3C20443.quest_desc: ["&bDepleted Uranium LEU-233 ZA&r - part of the &eNuclear Isotopes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0D38C776B3C20443.quest_subtitle: "Nuclear Isotopes"
+	quest.0D38C776B3C20443.title: "Depleted Uranium LEU-233 ZA"
+	quest.0E16416BBA4E6FF6.quest_desc: ["&bAluminum Heat Sink&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Heat Sink&r."]
+	quest.0E16416BBA4E6FF6.quest_subtitle: "Fission Engineering"
+	quest.0E16416BBA4E6FF6.title: "Aluminum Heat Sink"
+	quest.0E2F2381EA76543F.quest_desc: ["&bDepleted Neptunium LEN-236&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fDepleted Neptunium LEN-236 NI&r, &fDepleted Neptunium LEN-236 OX&r, &fDepleted Neptunium LEN-236 ZA&r."]
+	quest.0E2F2381EA76543F.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.0E2F2381EA76543F.title: "Depleted Neptunium LEN-236"
+	quest.0E3CDAAC50FB5076.quest_desc: ["&bEnd Stone Heat Sink&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Heat Sink&r."]
+	quest.0E3CDAAC50FB5076.quest_subtitle: "Fission Engineering"
+	quest.0E3CDAAC50FB5076.title: "End Stone Heat Sink"
+	quest.0E5774CD94EEB21C.quest_desc: ["&bDepleted Plutonium LEP-239 OX&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0E5774CD94EEB21C.quest_subtitle: "Actinide Breeding"
+	quest.0E5774CD94EEB21C.title: "Depleted Plutonium LEP-239 OX"
+	quest.0E5C1B0D04FE7A6F.quest_desc: ["&bFuel Americium HEA-242 ZA&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fAmericium 242 Za&r, &fAmericium 243 Za&r, &fFuel Americium HEA-242&r."]
+	quest.0E5C1B0D04FE7A6F.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.0E5C1B0D04FE7A6F.title: "Fuel Americium HEA-242 ZA"
+	quest.0ED394B6CAFB387B.quest_desc: ["&bAluminum Cooler&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Cooler&r."]
+	quest.0ED394B6CAFB387B.quest_subtitle: "Fission Engineering"
+	quest.0ED394B6CAFB387B.title: "Aluminum Cooler"
+	quest.0EEA74FE118508C0.quest_desc: ["&bDepleted Uranium HEU-235 NI&r - part of the &eNuclear Isotopes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0EEA74FE118508C0.quest_subtitle: "Nuclear Isotopes"
+	quest.0EEA74FE118508C0.title: "Depleted Uranium HEU-235 NI"
+	quest.0F0D0CB11891C1C2.quest_desc: ["&bRedstone Cooler&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Cooler&r."]
+	quest.0F0D0CB11891C1C2.quest_subtitle: "Fission Engineering"
+	quest.0F0D0CB11891C1C2.title: "Redstone Cooler"
+	quest.0F667F3ADE02A869.quest_desc: ["&bAmericium 242 Za&r - part of the &eActinide Breeding&r progression track.\\n\\nRecipe ingredients include: &fAmericium 242&r."]
+	quest.0F667F3ADE02A869.quest_subtitle: "Actinide Breeding"
+	quest.0F667F3ADE02A869.title: "Americium 242 Za"
+	quest.1025874BE31BEC7D.quest_desc: ["&bLead Heat Sink&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Heat Sink&r."]
+	quest.1025874BE31BEC7D.quest_subtitle: "Fission Engineering"
+	quest.1025874BE31BEC7D.title: "Lead Heat Sink"
+	quest.106F77B1706EB906.quest_desc: ["&bFuel Curium LECM-247 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Curium LECM-247&r."]
+	quest.106F77B1706EB906.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.106F77B1706EB906.title: "Fuel Curium LECM-247 TR"
+	quest.11D7520935188A61.quest_desc: ["&bDepleted Curium LECM-243 OX&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.11D7520935188A61.quest_subtitle: "Actinide Breeding"
+	quest.11D7520935188A61.title: "Depleted Curium LECM-243 OX"
+	quest.12E8D4A0B4E2BADD.quest_desc: ["&bCalifornium 250 Ox&r - part of the &eActinide Breeding&r progression track.\\n\\nRecipe ingredients include: &fCalifornium 250&r."]
+	quest.12E8D4A0B4E2BADD.quest_subtitle: "Actinide Breeding"
+	quest.12E8D4A0B4E2BADD.title: "Californium 250 Ox"
+	quest.138AD9906B024997.quest_desc: ["&bDepleted Californium HECF-251 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Californium HECF-251 TR&r."]
+	quest.138AD9906B024997.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.138AD9906B024997.title: "Depleted Californium HECF-251 TR"
+	quest.13A7DBB049E656FA.quest_desc: ["&bLithium 6 Ni&r - part of the &eNuclear Isotopes&r progression track.\\n\\nRecipe ingredients include: &fLithium 6&r."]
+	quest.13A7DBB049E656FA.quest_subtitle: "Nuclear Isotopes"
+	quest.13A7DBB049E656FA.title: "Lithium 6 Ni"
+	quest.1485F94E1D568E50.quest_desc: ["&bTin Cooler&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Cooler&r."]
+	quest.1485F94E1D568E50.quest_subtitle: "Fission Engineering"
+	quest.1485F94E1D568E50.title: "Tin Cooler"
+	quest.152FBCF4E193D317.quest_desc: ["&bThorium Nugget&r - part of the &eNuclear Isotopes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.152FBCF4E193D317.quest_subtitle: "Nuclear Isotopes"
+	quest.152FBCF4E193D317.title: "Thorium Nugget"
+	quest.1579FB5ACDEF10F8.quest_desc: ["&bDepleted Uranium LEU-233 NI&r - part of the &eNuclear Isotopes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1579FB5ACDEF10F8.quest_subtitle: "Nuclear Isotopes"
+	quest.1579FB5ACDEF10F8.title: "Depleted Uranium LEU-233 NI"
+	quest.1580F75196F97A73.quest_desc: ["&bDepleted Curium LECM-245 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Curium LECM-245 TR&r."]
+	quest.1580F75196F97A73.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.1580F75196F97A73.title: "Depleted Curium LECM-245 TR"
+	quest.16168A0296E9C9BA.quest_desc: ["&bDepleted Americium HEA-242 OX&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.16168A0296E9C9BA.quest_subtitle: "Actinide Breeding"
+	quest.16168A0296E9C9BA.title: "Depleted Americium HEA-242 OX"
+	quest.1633F6EAB96E59AF.quest_desc: ["&bBerkelium 247 Ni&r - part of the &eActinide Breeding&r progression track.\\n\\nRecipe ingredients include: &fBerkelium 247&r."]
+	quest.1633F6EAB96E59AF.quest_subtitle: "Actinide Breeding"
+	quest.1633F6EAB96E59AF.title: "Berkelium 247 Ni"
+	quest.167FA90C0B3E9A57.quest_desc: ["&bNeptunium 236 Ni&r - part of the &eNuclear Isotopes&r progression track.\\n\\nRecipe ingredients include: &fNeptunium 236&r."]
+	quest.167FA90C0B3E9A57.quest_subtitle: "Nuclear Isotopes"
+	quest.167FA90C0B3E9A57.title: "Neptunium 236 Ni"
+	quest.168455D78A48C4FE.quest_desc: ["&bDepleted Berkelium LEB-248 NI&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.168455D78A48C4FE.quest_subtitle: "Actinide Breeding"
+	quest.168455D78A48C4FE.title: "Depleted Berkelium LEB-248 NI"
+	quest.1708C171526540F1.quest_desc: ["&bDepleted Curium LECM-243 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Curium LECM-243 TR&r."]
+	quest.1708C171526540F1.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.1708C171526540F1.title: "Depleted Curium LECM-243 TR"
+	quest.170D6748D9A897E1.quest_desc: ["&bDepleted Curium LECM-247 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Curium LECM-247 TR&r."]
+	quest.170D6748D9A897E1.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.170D6748D9A897E1.title: "Depleted Curium LECM-247 TR"
+	quest.17E947585D10985A.quest_desc: ["&bDepleted Plutonium HEP-239 ZA&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.17E947585D10985A.quest_subtitle: "Actinide Breeding"
+	quest.17E947585D10985A.title: "Depleted Plutonium HEP-239 ZA"
+	quest.18112FB2DE788E3A.quest_desc: ["&bDepleted Berkelium HEB-248 NI&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.18112FB2DE788E3A.quest_subtitle: "Actinide Breeding"
+	quest.18112FB2DE788E3A.title: "Depleted Berkelium HEB-248 NI"
+	quest.18B0E5554F0EA713.quest_desc: ["&bDepleted Curium HECM-245&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fDepleted Curium HECM-245 NI&r, &fDepleted Curium HECM-245 OX&r, &fDepleted Curium HECM-245 ZA&r."]
+	quest.18B0E5554F0EA713.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.18B0E5554F0EA713.title: "Depleted Curium HECM-245"
+	quest.18C8F6A36E31089F.quest_desc: ["&bFuel Neptunium LEN-236 TR&r - part of the &eNuclear Isotopes&r progression track.\\n\\nRecipe ingredients include: &fFuel Neptunium LEN-236&r."]
+	quest.18C8F6A36E31089F.quest_subtitle: "Nuclear Isotopes"
+	quest.18C8F6A36E31089F.title: "Fuel Neptunium LEN-236 TR"
+	quest.190E74CC980260D4.quest_desc: ["&bDepleted Americium HEA-242 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Americium HEA-242 TR&r."]
+	quest.190E74CC980260D4.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.190E74CC980260D4.title: "Depleted Americium HEA-242 TR"
+	quest.19F870CC4C63282A.quest_desc: ["&bCalifornium 249 Ni&r - part of the &eActinide Breeding&r progression track.\\n\\nRecipe ingredients include: &fCalifornium 249&r."]
+	quest.19F870CC4C63282A.quest_subtitle: "Actinide Breeding"
+	quest.19F870CC4C63282A.title: "Californium 249 Ni"
+	quest.1A514AED7CFABBA7.quest_desc: ["&bDepleted Curium HECM-243&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fDepleted Curium HECM-243 NI&r, &fDepleted Curium HECM-243 OX&r, &fDepleted Curium HECM-243 ZA&r."]
+	quest.1A514AED7CFABBA7.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.1A514AED7CFABBA7.title: "Depleted Curium HECM-243"
+	quest.1B36B62F420C3F77.quest_desc: ["&bCryotheum Heat Sink&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Heat Sink&r."]
+	quest.1B36B62F420C3F77.quest_subtitle: "Fission Engineering"
+	quest.1B36B62F420C3F77.title: "Cryotheum Heat Sink"
+	quest.1B3F123276FADE66.quest_desc: ["&bLithium Manganese Dioxide Ingot&r - part of the &eNuclear Isotopes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1B3F123276FADE66.quest_subtitle: "Nuclear Isotopes"
+	quest.1B3F123276FADE66.title: "Lithium Manganese Dioxide Ingot"
+	quest.1B5105FAA25B9AFD.quest_desc: ["&bFuel Uranium LEU-233 TR&r - part of the &eNuclear Isotopes&r progression track.\\n\\nRecipe ingredients include: &fFuel Uranium LEU-233&r."]
+	quest.1B5105FAA25B9AFD.quest_subtitle: "Nuclear Isotopes"
+	quest.1B5105FAA25B9AFD.title: "Fuel Uranium LEU-233 TR"
+	quest.1B9E63DA9E057DF4.quest_desc: ["&bDepleted Plutonium LEP-239 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Plutonium LEP-239 TR&r."]
+	quest.1B9E63DA9E057DF4.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.1B9E63DA9E057DF4.title: "Depleted Plutonium LEP-239 TR"
+	quest.1C0229C7A46C8A90.quest_desc: ["&bDepleted Californium HECF-249 OX&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1C0229C7A46C8A90.quest_subtitle: "Actinide Breeding"
+	quest.1C0229C7A46C8A90.title: "Depleted Californium HECF-249 OX"
+	quest.1C7F96BBCC6B1D61.quest_desc: ["&bAmericium 242 Ox&r - part of the &eActinide Breeding&r progression track.\\n\\nRecipe ingredients include: &fAmericium 242&r."]
+	quest.1C7F96BBCC6B1D61.quest_subtitle: "Actinide Breeding"
+	quest.1C7F96BBCC6B1D61.title: "Americium 242 Ox"
+	quest.1DA00A1DD6F74F8E.quest_desc: ["&bLiquid Helium Heat Sink&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Heat Sink&r."]
+	quest.1DA00A1DD6F74F8E.quest_subtitle: "Fission Engineering"
+	quest.1DA00A1DD6F74F8E.title: "Liquid Helium Heat Sink"
+	quest.1DA3562B72611913.quest_desc: ["&bDepleted Curium LECM-245&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fDepleted Curium LECM-245 NI&r, &fDepleted Curium LECM-245 OX&r, &fDepleted Curium LECM-245 ZA&r."]
+	quest.1DA3562B72611913.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.1DA3562B72611913.title: "Depleted Curium LECM-245"
+	quest.1DE1AA9052D18A67.quest_desc: ["&bLithium Ingot&r - part of the &eNuclear Isotopes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1DE1AA9052D18A67.quest_subtitle: "Nuclear Isotopes"
+	quest.1DE1AA9052D18A67.title: "Lithium Ingot"
+	quest.1DE26ECFDD5E4E53.quest_desc: ["&bLead Cooler&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Cooler&r."]
+	quest.1DE26ECFDD5E4E53.quest_subtitle: "Fission Engineering"
+	quest.1DE26ECFDD5E4E53.title: "Lead Cooler"
+	quest.1E49320B991BCE35.quest_desc: ["&bLapis Cooler&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Cooler&r."]
+	quest.1E49320B991BCE35.quest_subtitle: "Fission Engineering"
+	quest.1E49320B991BCE35.title: "Lapis Cooler"
+	quest.1E969A461893FCFB.quest_desc: ["&bDepleted Neptunium LEN-236 OX&r - part of the &eNuclear Isotopes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1E969A461893FCFB.quest_subtitle: "Nuclear Isotopes"
+	quest.1E969A461893FCFB.title: "Depleted Neptunium LEN-236 OX"
+	quest.1FC50F1C40766423.quest_desc: ["&bDepleted Curium HECM-245 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Curium HECM-245 TR&r."]
+	quest.1FC50F1C40766423.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.1FC50F1C40766423.title: "Depleted Curium HECM-245 TR"
+	quest.1FD31198CFE7A5C3.quest_desc: ["&bDepleted Neptunium LEN-236 TR&r - part of the &eNuclear Isotopes&r progression track.\\n\\nRecipe ingredients include: &fFuel Neptunium LEN-236 TR&r."]
+	quest.1FD31198CFE7A5C3.quest_subtitle: "Nuclear Isotopes"
+	quest.1FD31198CFE7A5C3.title: "Depleted Neptunium LEN-236 TR"
+	quest.201B11F826C6EAD1.quest_desc: ["&bDepleted Curium HECM-245 OX&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.201B11F826C6EAD1.quest_subtitle: "Actinide Breeding"
+	quest.201B11F826C6EAD1.title: "Depleted Curium HECM-245 OX"
+	quest.20A9E61900A2F833.quest_desc: ["&bDepleted Californium HECF-251 ZA&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.20A9E61900A2F833.quest_subtitle: "Actinide Breeding"
+	quest.20A9E61900A2F833.title: "Depleted Californium HECF-251 ZA"
+	quest.20B17711502C53B9.quest_desc: ["&bLithium 7 Ox&r - part of the &eNuclear Isotopes&r progression track.\\n\\nRecipe ingredients include: &fLithium 7&r."]
+	quest.20B17711502C53B9.quest_subtitle: "Nuclear Isotopes"
+	quest.20B17711502C53B9.title: "Lithium 7 Ox"
+	quest.212D58526E09D993.quest_desc: ["&bDepleted Neptunium HEN-236 NI&r - part of the &eNuclear Isotopes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.212D58526E09D993.quest_subtitle: "Nuclear Isotopes"
+	quest.212D58526E09D993.title: "Depleted Neptunium HEN-236 NI"
+	quest.21647353834DFAAE.quest_desc: ["&bDepleted Curium HECM-247 ZA&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.21647353834DFAAE.quest_subtitle: "Actinide Breeding"
+	quest.21647353834DFAAE.title: "Depleted Curium HECM-247 ZA"
+	quest.220215615324E477.quest_desc: ["&bDepleted Mixed MIX-241&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fDepleted Mixed MIX-241 NI&r, &fDepleted Mixed MIX-241 OX&r, &fDepleted Mixed MIX-241 ZA&r."]
+	quest.220215615324E477.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.220215615324E477.title: "Depleted Mixed MIX-241"
+	quest.229C49894D245E0A.quest_desc: ["&bDepleted Neptunium LEN-236 ZA&r - part of the &eNuclear Isotopes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.229C49894D245E0A.quest_subtitle: "Nuclear Isotopes"
+	quest.229C49894D245E0A.title: "Depleted Neptunium LEN-236 ZA"
+	quest.229CA107BDF0D0C8.quest_desc: ["&bDepleted Thorium TBU NI&r - part of the &eNuclear Isotopes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.229CA107BDF0D0C8.quest_subtitle: "Nuclear Isotopes"
+	quest.229CA107BDF0D0C8.title: "Depleted Thorium TBU NI"
+	quest.233AD77FA0919E39.quest_desc: ["&bDepleted Americium HEA-242 ZA&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.233AD77FA0919E39.quest_subtitle: "Actinide Breeding"
+	quest.233AD77FA0919E39.title: "Depleted Americium HEA-242 ZA"
+	quest.236DA7A0F8C4621F.quest_desc: ["&bLapis Heat Sink&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Heat Sink&r."]
+	quest.236DA7A0F8C4621F.quest_subtitle: "Fission Engineering"
+	quest.236DA7A0F8C4621F.title: "Lapis Heat Sink"
+	quest.2488605A7196A35B.quest_desc: ["&bBoron 10 Za&r - part of the &eNuclear Isotopes&r progression track.\\n\\nRecipe ingredients include: &fBoron 10&r."]
+	quest.2488605A7196A35B.quest_subtitle: "Nuclear Isotopes"
+	quest.2488605A7196A35B.title: "Boron 10 Za"
+	quest.24AD6DD49B75AD2E.quest_desc: ["&bDepleted Berkelium LEB-248&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fDepleted Berkelium LEB-248 NI&r, &fDepleted Berkelium LEB-248 OX&r, &fDepleted Berkelium LEB-248 ZA&r."]
+	quest.24AD6DD49B75AD2E.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.24AD6DD49B75AD2E.title: "Depleted Berkelium LEB-248"
+	quest.253104B16FE74F07.quest_desc: ["&bSilver Cooler&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Cooler&r."]
+	quest.253104B16FE74F07.quest_subtitle: "Fission Engineering"
+	quest.253104B16FE74F07.title: "Silver Cooler"
+	quest.25A403289298EE54.quest_desc: ["&bBoron Block&r - part of the &eNuclear Isotopes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.25A403289298EE54.quest_subtitle: "Nuclear Isotopes"
+	quest.25A403289298EE54.title: "Boron Block"
+	quest.2613DA434F32C176.quest_desc: ["&bCalifornium 250 Ni&r - part of the &eActinide Breeding&r progression track.\\n\\nRecipe ingredients include: &fCalifornium 250&r."]
+	quest.2613DA434F32C176.quest_subtitle: "Actinide Breeding"
+	quest.2613DA434F32C176.title: "Californium 250 Ni"
+	quest.27184B5595702AA8.quest_desc: ["&bPlatinum Heat Sink&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Heat Sink&r."]
+	quest.27184B5595702AA8.quest_subtitle: "Fission Engineering"
+	quest.27184B5595702AA8.title: "Platinum Heat Sink"
+	quest.273D98BC70992D71.quest_desc: ["&bGlowstone Cooler&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Cooler&r."]
+	quest.273D98BC70992D71.quest_subtitle: "Fission Engineering"
+	quest.273D98BC70992D71.title: "Glowstone Cooler"
+	quest.27B715604465F1E9.quest_desc: ["&bDepleted Curium LECM-247 OX&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.27B715604465F1E9.quest_subtitle: "Actinide Breeding"
+	quest.27B715604465F1E9.title: "Depleted Curium LECM-247 OX"
+	quest.27C220F185CBE2C8.quest_desc: ["&bAmericium 241 Ni&r - part of the &eActinide Breeding&r progression track.\\n\\nRecipe ingredients include: &fAmericium 241&r."]
+	quest.27C220F185CBE2C8.quest_subtitle: "Actinide Breeding"
+	quest.27C220F185CBE2C8.title: "Americium 241 Ni"
+	quest.28511A371076E431.quest_desc: ["&bLithium 6 Za&r - part of the &eNuclear Isotopes&r progression track.\\n\\nRecipe ingredients include: &fLithium 6&r."]
+	quest.28511A371076E431.quest_subtitle: "Nuclear Isotopes"
+	quest.28511A371076E431.title: "Lithium 6 Za"
+	quest.2A5BD7DEC87674E0.quest_desc: ["&bDepleted Californium HECF-251 OX&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2A5BD7DEC87674E0.quest_subtitle: "Actinide Breeding"
+	quest.2A5BD7DEC87674E0.title: "Depleted Californium HECF-251 OX"
+	quest.2A791ABBFDD8DD70.quest_desc: ["&bDepleted Mixed MIX-241 OX&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2A791ABBFDD8DD70.quest_subtitle: "Actinide Breeding"
+	quest.2A791ABBFDD8DD70.title: "Depleted Mixed MIX-241 OX"
+	quest.2A97F26B2B1CA331.quest_desc: ["&bBerkelium 247 Za&r - part of the &eActinide Breeding&r progression track.\\n\\nRecipe ingredients include: &fBerkelium 247&r."]
+	quest.2A97F26B2B1CA331.quest_subtitle: "Actinide Breeding"
+	quest.2A97F26B2B1CA331.title: "Berkelium 247 Za"
+	quest.2A98CF010C677F14.quest_desc: ["&bFuel Uranium HEU-235 TR&r - part of the &eNuclear Isotopes&r progression track.\\n\\nRecipe ingredients include: &fFuel Uranium HEU-235&r."]
+	quest.2A98CF010C677F14.quest_subtitle: "Nuclear Isotopes"
+	quest.2A98CF010C677F14.title: "Fuel Uranium HEU-235 TR"
+	quest.2AE2D9B64AA5CDAB.quest_desc: ["&bGold Cooler&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Cooler&r."]
+	quest.2AE2D9B64AA5CDAB.quest_subtitle: "Fission Engineering"
+	quest.2AE2D9B64AA5CDAB.title: "Gold Cooler"
+	quest.2B0C9C451B3EE1D9.quest_desc: ["&bLiquid Helium Cooler&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Cooler&r."]
+	quest.2B0C9C451B3EE1D9.quest_subtitle: "Fission Engineering"
+	quest.2B0C9C451B3EE1D9.title: "Liquid Helium Cooler"
+	quest.2B3C33D126520DD8.quest_desc: ["&bAmericium 241 Za&r - part of the &eActinide Breeding&r progression track.\\n\\nRecipe ingredients include: &fAmericium 241&r."]
+	quest.2B3C33D126520DD8.quest_subtitle: "Actinide Breeding"
+	quest.2B3C33D126520DD8.title: "Americium 241 Za"
+	quest.2B5905A56429F8F6.quest_desc: ["&bFuel Mixed MIX-239 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Mixed MIX-239&r."]
+	quest.2B5905A56429F8F6.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.2B5905A56429F8F6.title: "Fuel Mixed MIX-239 TR"
+	quest.2C430A54D2BA8E73.quest_desc: ["&bDepleted Neptunium HEN-236 TR&r - part of the &eNuclear Isotopes&r progression track.\\n\\nRecipe ingredients include: &fFuel Neptunium HEN-236 TR&r."]
+	quest.2C430A54D2BA8E73.quest_subtitle: "Nuclear Isotopes"
+	quest.2C430A54D2BA8E73.title: "Depleted Neptunium HEN-236 TR"
+	quest.2D5AFEDAD78180AB.quest_desc: ["&bFuel Californium LECF-249 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Californium LECF-249&r."]
+	quest.2D5AFEDAD78180AB.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.2D5AFEDAD78180AB.title: "Fuel Californium LECF-249 TR"
+	quest.2D768BAC79AC99EF.quest_desc: ["&bGold Heat Sink&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Heat Sink&r."]
+	quest.2D768BAC79AC99EF.quest_subtitle: "Fission Engineering"
+	quest.2D768BAC79AC99EF.title: "Gold Heat Sink"
+	quest.2DBE49C903FF504D.quest_desc: ["&bHeat Exchanger Hot Coolant Port&r - part of the &eFission Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2DBE49C903FF504D.quest_subtitle: "Fission Engineering"
+	quest.2DBE49C903FF504D.title: "Heat Exchanger Hot Coolant Port"
+	quest.2DEB25E08753F356.quest_desc: ["&bDepleted Plutonium HEP-239 OX&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2DEB25E08753F356.quest_subtitle: "Actinide Breeding"
+	quest.2DEB25E08753F356.title: "Depleted Plutonium HEP-239 OX"
+	quest.2DF9EF6EDA5F8385.quest_desc: ["&bCalifornium 249 Ox&r - part of the &eActinide Breeding&r progression track.\\n\\nRecipe ingredients include: &fCalifornium 249&r."]
+	quest.2DF9EF6EDA5F8385.quest_subtitle: "Actinide Breeding"
+	quest.2DF9EF6EDA5F8385.title: "Californium 249 Ox"
+	quest.2EBE0D78FCE5532B.quest_desc: ["&bFuel Uranium LEU-235 TR&r - part of the &eNuclear Isotopes&r progression track.\\n\\nRecipe ingredients include: &fFuel Uranium LEU-235&r."]
+	quest.2EBE0D78FCE5532B.quest_subtitle: "Nuclear Isotopes"
+	quest.2EBE0D78FCE5532B.title: "Fuel Uranium LEU-235 TR"
+	quest.2F20B8B27B572D71.quest_desc: ["&bAmericium RTG&r - part of the &eActinide Breeding&r progression track.\\n\\nRecipe ingredients include: &fPlate Advanced&r."]
+	quest.2F20B8B27B572D71.quest_subtitle: "Actinide Breeding"
+	quest.2F20B8B27B572D71.title: "Americium RTG"
+	quest.2FA9017A48B5EE4F.quest_desc: ["&bAmericium 242 Ni&r - part of the &eActinide Breeding&r progression track.\\n\\nRecipe ingredients include: &fAmericium 242&r."]
+	quest.2FA9017A48B5EE4F.quest_subtitle: "Actinide Breeding"
+	quest.2FA9017A48B5EE4F.title: "Americium 242 Ni"
+	quest.2FDA77E0314549D1.quest_desc: ["&bDepleted Berkelium LEB-248 ZA&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2FDA77E0314549D1.quest_subtitle: "Actinide Breeding"
+	quest.2FDA77E0314549D1.title: "Depleted Berkelium LEB-248 ZA"
+	quest.3015EA0FA1BAE889.quest_desc: ["&bDepleted Berkelium HEB-248 ZA&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3015EA0FA1BAE889.quest_subtitle: "Actinide Breeding"
+	quest.3015EA0FA1BAE889.title: "Depleted Berkelium HEB-248 ZA"
+	quest.3044549C25C989A6.quest_desc: ["&bEnderium Cooler&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Cooler&r."]
+	quest.3044549C25C989A6.quest_subtitle: "Fission Engineering"
+	quest.3044549C25C989A6.title: "Enderium Cooler"
+	quest.306DF9952BD8CBA0.quest_desc: ["&bIron Heat Sink&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Heat Sink&r."]
+	quest.306DF9952BD8CBA0.quest_subtitle: "Fission Engineering"
+	quest.306DF9952BD8CBA0.title: "Iron Heat Sink"
+	quest.30EFFCEE90351AAF.quest_desc: ["&bFuel Curium HECM-247 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Curium HECM-247&r."]
+	quest.30EFFCEE90351AAF.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.30EFFCEE90351AAF.title: "Fuel Curium HECM-247 TR"
+	quest.313E184C4D59547F.quest_desc: ["&bDepleted Thorium TBU ZA&r - part of the &eNuclear Isotopes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.313E184C4D59547F.quest_subtitle: "Nuclear Isotopes"
+	quest.313E184C4D59547F.title: "Depleted Thorium TBU ZA"
+	quest.314FBA39A3FFEAB8.quest_desc: ["&bDepleted Californium LECF-251 OX&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.314FBA39A3FFEAB8.quest_subtitle: "Actinide Breeding"
+	quest.314FBA39A3FFEAB8.title: "Depleted Californium LECF-251 OX"
+	quest.31A106BFEE454474.quest_desc: ["&bDepleted Plutonium LEP-241 OX&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.31A106BFEE454474.quest_subtitle: "Actinide Breeding"
+	quest.31A106BFEE454474.title: "Depleted Plutonium LEP-241 OX"
+	quest.352910836C5D1824.quest_desc: ["&bGlowstone Heat Sink&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Heat Sink&r."]
+	quest.352910836C5D1824.quest_subtitle: "Fission Engineering"
+	quest.352910836C5D1824.title: "Glowstone Heat Sink"
+	quest.355006191D9DB209.quest_desc: ["&bDepleted Californium HECF-249 ZA&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.355006191D9DB209.quest_subtitle: "Actinide Breeding"
+	quest.355006191D9DB209.title: "Depleted Californium HECF-249 ZA"
+	quest.360C15B30F9A8593.quest_desc: ["&bDepleted Mixed MIX-241 ZA&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.360C15B30F9A8593.quest_subtitle: "Actinide Breeding"
+	quest.360C15B30F9A8593.title: "Depleted Mixed MIX-241 ZA"
+	quest.36190E83ECCA3D77.quest_desc: ["&bCalifornium 250 Za&r - part of the &eActinide Breeding&r progression track.\\n\\nRecipe ingredients include: &fCalifornium 250&r."]
+	quest.36190E83ECCA3D77.quest_subtitle: "Actinide Breeding"
+	quest.36190E83ECCA3D77.title: "Californium 250 Za"
+	quest.362C9531464F696D.quest_desc: ["&bDepleted Thorium TBU&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fDepleted Thorium TBU NI&r, &fDepleted Thorium TBU OX&r, &fDepleted Thorium TBU ZA&r."]
+	quest.362C9531464F696D.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.362C9531464F696D.title: "Depleted Thorium TBU"
+	quest.3637BE5A4EB74149.quest_desc: ["&bFuel Uranium HEU-233 TR&r - part of the &eNuclear Isotopes&r progression track.\\n\\nRecipe ingredients include: &fFuel Uranium HEU-233&r."]
+	quest.3637BE5A4EB74149.quest_subtitle: "Nuclear Isotopes"
+	quest.3637BE5A4EB74149.title: "Fuel Uranium HEU-233 TR"
+	quest.367DB10EADBCD433.quest_desc: ["&bDepleted Californium LECF-249 OX&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.367DB10EADBCD433.quest_subtitle: "Actinide Breeding"
+	quest.367DB10EADBCD433.title: "Depleted Californium LECF-249 OX"
+	quest.369CDEC96E0FB74A.quest_desc: ["&bDepleted Uranium HEU-235&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fDepleted Uranium HEU-235 NI&r, &fDepleted Uranium HEU-235 OX&r, &fDepleted Uranium HEU-235 ZA&r."]
+	quest.369CDEC96E0FB74A.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.369CDEC96E0FB74A.title: "Depleted Uranium HEU-235"
+	quest.36E5D1DE9191C823.quest_desc: ["&bFuel Neptunium HEN-236 TR&r - part of the &eNuclear Isotopes&r progression track.\\n\\nRecipe ingredients include: &fFuel Neptunium HEN-236&r."]
+	quest.36E5D1DE9191C823.quest_subtitle: "Nuclear Isotopes"
+	quest.36E5D1DE9191C823.title: "Fuel Neptunium HEN-236 TR"
+	quest.37C24878E1F583C4.quest_desc: ["&bBoron 10 Ox&r - part of the &eNuclear Isotopes&r progression track.\\n\\nRecipe ingredients include: &fBoron 10&r."]
+	quest.37C24878E1F583C4.quest_subtitle: "Nuclear Isotopes"
+	quest.37C24878E1F583C4.title: "Boron 10 Ox"
+	quest.381CF51DBBDE839A.quest_desc: ["&bDepleted Mixed MIX-239 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Mixed MIX-239 TR&r."]
+	quest.381CF51DBBDE839A.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.381CF51DBBDE839A.title: "Depleted Mixed MIX-239 TR"
+	quest.3825E0CCB43AF76D.quest_desc: ["&bEmpty Cooler&r - part of the &eFission Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3825E0CCB43AF76D.quest_subtitle: "Fission Engineering"
+	quest.3825E0CCB43AF76D.title: "Empty Cooler"
+	quest.385892E44CB2DCE4.quest_desc: ["&bAmericium 243 Za&r - part of the &eActinide Breeding&r progression track.\\n\\nRecipe ingredients include: &fAmericium 243&r."]
+	quest.385892E44CB2DCE4.quest_subtitle: "Actinide Breeding"
+	quest.385892E44CB2DCE4.title: "Americium 243 Za"
+	quest.39078CB8B9AB4423.quest_desc: ["&bLithium Ion Cell&r - part of the &eNuclear Isotopes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.39078CB8B9AB4423.quest_subtitle: "Nuclear Isotopes"
+	quest.39078CB8B9AB4423.title: "Lithium Ion Cell"
+	quest.3960D952A2A7CBF4.quest_desc: ["&bDepleted Uranium HEU-233 OX&r - part of the &eNuclear Isotopes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3960D952A2A7CBF4.quest_subtitle: "Nuclear Isotopes"
+	quest.3960D952A2A7CBF4.title: "Depleted Uranium HEU-233 OX"
+	quest.39D89DCB26465FC1.quest_desc: ["&bDepleted Curium LECM-245 NI&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.39D89DCB26465FC1.quest_subtitle: "Actinide Breeding"
+	quest.39D89DCB26465FC1.title: "Depleted Curium LECM-245 NI"
+	quest.3A05FA62F5A63903.quest_desc: ["&bCryotheum Cooler&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Cooler&r."]
+	quest.3A05FA62F5A63903.quest_subtitle: "Fission Engineering"
+	quest.3A05FA62F5A63903.title: "Cryotheum Cooler"
+	quest.3B0EC5027EAD64F3.quest_desc: ["&bDepleted Uranium LEU-233 OX&r - part of the &eNuclear Isotopes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3B0EC5027EAD64F3.quest_subtitle: "Nuclear Isotopes"
+	quest.3B0EC5027EAD64F3.title: "Depleted Uranium LEU-233 OX"
+	quest.3B7F2810A0F02129.quest_desc: ["&bCarobbiite Heat Sink&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Heat Sink&r."]
+	quest.3B7F2810A0F02129.quest_subtitle: "Fission Engineering"
+	quest.3B7F2810A0F02129.title: "Carobbiite Heat Sink"
+	quest.3B814EDD949ECCA0.quest_desc: ["&bAmericium 243 Ox&r - part of the &eActinide Breeding&r progression track.\\n\\nRecipe ingredients include: &fAmericium 243&r."]
+	quest.3B814EDD949ECCA0.quest_subtitle: "Actinide Breeding"
+	quest.3B814EDD949ECCA0.title: "Americium 243 Ox"
+	quest.3B86039AB34841A3.quest_desc: ["Breed transuranic isotopes and high-energy Californium-249 \\& Xenorium-298."]
+	quest.3B86039AB34841A3.quest_subtitle: "Actinide Breeding"
+	quest.3B86039AB34841A3.title: "&eII. Plutonium, Americium, Curium \\& Californium"
+	quest.3C44C2849F0043C6.quest_desc: ["&bFuel Reprocessor&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fChassis&r, &fCoil Copper&r."]
+	quest.3C44C2849F0043C6.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.3C44C2849F0043C6.title: "Fuel Reprocessor"
+	quest.3C4BE37EF073AA41.quest_desc: ["&bBoron Nugget&r - part of the &eNuclear Isotopes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3C4BE37EF073AA41.quest_subtitle: "Nuclear Isotopes"
+	quest.3C4BE37EF073AA41.title: "Boron Nugget"
+	quest.3C8BC31373666974.quest_desc: ["&bDepleted Curium HECM-247 NI&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3C8BC31373666974.quest_subtitle: "Actinide Breeding"
+	quest.3C8BC31373666974.title: "Depleted Curium HECM-247 NI"
+	quest.3D00F2090DFB7B71.quest_desc: ["&bDepleted Californium HECF-251 NI&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3D00F2090DFB7B71.quest_subtitle: "Actinide Breeding"
+	quest.3D00F2090DFB7B71.title: "Depleted Californium HECF-251 NI"
+	quest.3D4C581CC03B963E.quest_desc: ["&bDepleted Curium LECM-243 NI&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3D4C581CC03B963E.quest_subtitle: "Actinide Breeding"
+	quest.3D4C581CC03B963E.title: "Depleted Curium LECM-243 NI"
+	quest.3D6BDD9258AA10EA.quest_desc: ["&bDepleted Californium HECF-249 NI&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3D6BDD9258AA10EA.quest_subtitle: "Actinide Breeding"
+	quest.3D6BDD9258AA10EA.title: "Depleted Californium HECF-249 NI"
+	quest.3FE770BC0AEC2843.quest_desc: ["&bDepleted Californium LECF-251 NI&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3FE770BC0AEC2843.quest_subtitle: "Actinide Breeding"
+	quest.3FE770BC0AEC2843.title: "Depleted Californium LECF-251 NI"
+	quest.40C30068851F19DB.quest_desc: ["&bFuel Americium LEA-242 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Americium LEA-242&r."]
+	quest.40C30068851F19DB.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.40C30068851F19DB.title: "Fuel Americium LEA-242 TR"
+	quest.40CC80C7996FDDC1.quest_desc: ["&bDepleted Curium LECM-245 ZA&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.40CC80C7996FDDC1.quest_subtitle: "Actinide Breeding"
+	quest.40CC80C7996FDDC1.title: "Depleted Curium LECM-245 ZA"
+	quest.42331B79ADBB316F.quest_desc: ["&bFuel Curium LECM-245 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Curium LECM-245&r."]
+	quest.42331B79ADBB316F.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.42331B79ADBB316F.title: "Fuel Curium LECM-245 TR"
+	quest.4253D4784E9F5C55.quest_desc: ["&bLithium 6 Ox&r - part of the &eNuclear Isotopes&r progression track.\\n\\nRecipe ingredients include: &fLithium 6&r."]
+	quest.4253D4784E9F5C55.quest_subtitle: "Nuclear Isotopes"
+	quest.4253D4784E9F5C55.title: "Lithium 6 Ox"
+	quest.4344002C8C462981.quest_desc: ["&bDepleted Neptunium HEN-236&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fDepleted Neptunium HEN-236 NI&r, &fDepleted Neptunium HEN-236 OX&r, &fDepleted Neptunium HEN-236 ZA&r."]
+	quest.4344002C8C462981.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.4344002C8C462981.title: "Depleted Neptunium HEN-236"
+	quest.4451CA77E2486C3B.quest_desc: ["&bDepleted Americium HEA-242&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fDepleted Americium HEA-242 NI&r, &fDepleted Americium HEA-242 OX&r, &fDepleted Americium HEA-242 ZA&r."]
+	quest.4451CA77E2486C3B.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.4451CA77E2486C3B.title: "Depleted Americium HEA-242"
+	quest.4466DB40CFB733AC.quest_desc: ["&bUranium Nugget&r - part of the &eNuclear Isotopes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4466DB40CFB733AC.quest_subtitle: "Nuclear Isotopes"
+	quest.4466DB40CFB733AC.title: "Uranium Nugget"
+	quest.44720E2EC32D2F43.quest_desc: ["&bDepleted Plutonium LEP-241&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fDepleted Plutonium LEP-241 NI&r, &fDepleted Plutonium LEP-241 OX&r, &fDepleted Plutonium LEP-241 ZA&r."]
+	quest.44720E2EC32D2F43.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.44720E2EC32D2F43.title: "Depleted Plutonium LEP-241"
+	quest.452D86F1186765C2.quest_desc: ["&bLithium Block&r - part of the &eNuclear Isotopes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.452D86F1186765C2.quest_subtitle: "Nuclear Isotopes"
+	quest.452D86F1186765C2.title: "Lithium Block"
+	quest.4553AD039C7B2978.quest_desc: ["&bDepleted Curium HECM-247&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fDepleted Curium HECM-247 NI&r, &fDepleted Curium HECM-247 OX&r, &fDepleted Curium HECM-247 ZA&r."]
+	quest.4553AD039C7B2978.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.4553AD039C7B2978.title: "Depleted Curium HECM-247"
+	quest.45A1ADF319D95B90.quest_desc: ["&bDepleted Xenorium XEN-298&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.45A1ADF319D95B90.quest_subtitle: "Actinide Breeding"
+	quest.45A1ADF319D95B90.title: "Depleted Xenorium XEN-298"
+	quest.4612F0E4F41BFF6F.quest_desc: ["&bDepleted Mixed MIX-239 OX&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4612F0E4F41BFF6F.quest_subtitle: "Actinide Breeding"
+	quest.4612F0E4F41BFF6F.title: "Depleted Mixed MIX-239 OX"
+	quest.4615128D51C0137F.quest_desc: ["&bDepleted Uranium LEU-235 ZA&r - part of the &eNuclear Isotopes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4615128D51C0137F.quest_subtitle: "Nuclear Isotopes"
+	quest.4615128D51C0137F.title: "Depleted Uranium LEU-235 ZA"
+	quest.46A74ADC773DBDD1.quest_desc: ["&bDepleted Mixed MIX-239 NI&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.46A74ADC773DBDD1.quest_subtitle: "Actinide Breeding"
+	quest.46A74ADC773DBDD1.title: "Depleted Mixed MIX-239 NI"
+	quest.46B6EF40DA74D058.quest_desc: ["&bFuel Berkelium HEB-248 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Berkelium HEB-248&r."]
+	quest.46B6EF40DA74D058.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.46B6EF40DA74D058.title: "Fuel Berkelium HEB-248 TR"
+	quest.46C2C48F6FE6CC57.quest_desc: ["&bNeptunium 236 Ox&r - part of the &eNuclear Isotopes&r progression track.\\n\\nRecipe ingredients include: &fNeptunium 236&r."]
+	quest.46C2C48F6FE6CC57.quest_subtitle: "Nuclear Isotopes"
+	quest.46C2C48F6FE6CC57.title: "Neptunium 236 Ox"
+	quest.47D5440413275C63.quest_desc: ["Master NuclearCraft isotopes, fuel pellets, fission moderators, heat sinks, and heavy reactor casings."]
+	quest.47D5440413275C63.quest_subtitle: "Fissile Fuels \\& Reactor Architecture"
+	quest.47D5440413275C63.title: "&2NuclearCraft: Isotopes \\& Fission"
+	quest.47E17E5EDB4D08AC.quest_desc: ["&bDepleted Uranium LEU-235&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fDepleted Uranium LEU-235 NI&r, &fDepleted Uranium LEU-235 OX&r, &fDepleted Uranium LEU-235 ZA&r."]
+	quest.47E17E5EDB4D08AC.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.47E17E5EDB4D08AC.title: "Depleted Uranium LEU-235"
+	quest.48AA8F9BA79B8B16.quest_desc: ["&bBoron 11 Ni&r - part of the &eNuclear Isotopes&r progression track.\\n\\nRecipe ingredients include: &fBoron 11&r."]
+	quest.48AA8F9BA79B8B16.quest_subtitle: "Nuclear Isotopes"
+	quest.48AA8F9BA79B8B16.title: "Boron 11 Ni"
+	quest.49D6325415C0F744.quest_desc: ["&bDepleted Thorium TBU TR&r - part of the &eNuclear Isotopes&r progression track.\\n\\nRecipe ingredients include: &fFuel Thorium TBU TR&r."]
+	quest.49D6325415C0F744.quest_subtitle: "Nuclear Isotopes"
+	quest.49D6325415C0F744.title: "Depleted Thorium TBU TR"
+	quest.4A72D37EC69CBA48.quest_desc: ["&bBoron Ingot&r - part of the &eNuclear Isotopes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4A72D37EC69CBA48.quest_subtitle: "Nuclear Isotopes"
+	quest.4A72D37EC69CBA48.title: "Boron Ingot"
+	quest.4AD0AED5969C9E2E.quest_desc: ["&bDepleted Americium LEA-242 NI&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4AD0AED5969C9E2E.quest_subtitle: "Actinide Breeding"
+	quest.4AD0AED5969C9E2E.title: "Depleted Americium LEA-242 NI"
+	quest.4B7A40F99F69567D.quest_desc: ["&bDepleted Uranium LEU-235 NI&r - part of the &eNuclear Isotopes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4B7A40F99F69567D.quest_subtitle: "Nuclear Isotopes"
+	quest.4B7A40F99F69567D.title: "Depleted Uranium LEU-235 NI"
+	quest.4BAA2B9AC25AD58C.quest_desc: ["&bFuel Californium LECF-251 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Californium LECF-251&r."]
+	quest.4BAA2B9AC25AD58C.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.4BAA2B9AC25AD58C.title: "Fuel Californium LECF-251 TR"
+	quest.4BCA415E082CA080.quest_desc: ["&bFuel Curium HECM-245 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Curium HECM-245&r."]
+	quest.4BCA415E082CA080.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.4BCA415E082CA080.title: "Fuel Curium HECM-245 TR"
+	quest.4C2B5FE69363AA17.quest_desc: ["Synthesize oxide and nitride fuel pellets for Fission Reactors."]
+	quest.4C2B5FE69363AA17.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.4C2B5FE69363AA17.title: "&cIII. Fission Fuel Rods \\& Depleted Fuels"
+	quest.4D9DFD9D652DACB3.quest_desc: ["&bBoron 11 Za&r - part of the &eNuclear Isotopes&r progression track.\\n\\nRecipe ingredients include: &fBoron 11&r."]
+	quest.4D9DFD9D652DACB3.quest_subtitle: "Nuclear Isotopes"
+	quest.4D9DFD9D652DACB3.title: "Boron 11 Za"
+	quest.4ED88766FBF2C0F9.quest_desc: ["&bDepleted Plutonium HEP-241 NI&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4ED88766FBF2C0F9.quest_subtitle: "Actinide Breeding"
+	quest.4ED88766FBF2C0F9.title: "Depleted Plutonium HEP-241 NI"
+	quest.4EFA18BE18F19756.quest_desc: ["&bCalifornium 249 Za&r - part of the &eActinide Breeding&r progression track.\\n\\nRecipe ingredients include: &fCalifornium 249&r."]
+	quest.4EFA18BE18F19756.quest_subtitle: "Actinide Breeding"
+	quest.4EFA18BE18F19756.title: "Californium 249 Za"
+	quest.4F5BD35C7E6113FC.quest_desc: ["&bDepleted Uranium HEU-233 TR&r - part of the &eNuclear Isotopes&r progression track.\\n\\nRecipe ingredients include: &fFuel Uranium HEU-233 TR&r."]
+	quest.4F5BD35C7E6113FC.quest_subtitle: "Nuclear Isotopes"
+	quest.4F5BD35C7E6113FC.title: "Depleted Uranium HEU-233 TR"
+	quest.4FA3E9E1331AB01F.quest_desc: ["&bFuel Plutonium HEP-239 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Plutonium HEP-239&r."]
+	quest.4FA3E9E1331AB01F.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.4FA3E9E1331AB01F.title: "Fuel Plutonium HEP-239 TR"
+	quest.504E7E36A599565A.quest_desc: ["&bActive Redstone Heat Sink&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Heat Sink&r, &fServo&r."]
+	quest.504E7E36A599565A.quest_subtitle: "Fission Engineering"
+	quest.504E7E36A599565A.title: "Active Redstone Heat Sink"
+	quest.50C2D1A048B5CDEB.quest_desc: ["&bDepleted Berkelium HEB-248 OX&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.50C2D1A048B5CDEB.quest_subtitle: "Actinide Breeding"
+	quest.50C2D1A048B5CDEB.title: "Depleted Berkelium HEB-248 OX"
+	quest.50C39FDDC50B6D56.quest_desc: ["&bDepleted Curium LECM-247 ZA&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.50C39FDDC50B6D56.quest_subtitle: "Actinide Breeding"
+	quest.50C39FDDC50B6D56.title: "Depleted Curium LECM-247 ZA"
+	quest.50CF34B36BF9FD94.quest_desc: ["&bNeptunium 237 Ni&r - part of the &eNuclear Isotopes&r progression track.\\n\\nRecipe ingredients include: &fNeptunium 237&r."]
+	quest.50CF34B36BF9FD94.quest_subtitle: "Nuclear Isotopes"
+	quest.50CF34B36BF9FD94.title: "Neptunium 237 Ni"
+	quest.5127BF99AD86EDEE.quest_desc: ["&bBoron 11 Ox&r - part of the &eNuclear Isotopes&r progression track.\\n\\nRecipe ingredients include: &fBoron 11&r."]
+	quest.5127BF99AD86EDEE.quest_subtitle: "Nuclear Isotopes"
+	quest.5127BF99AD86EDEE.title: "Boron 11 Ox"
+	quest.5174542E3ABD63D5.quest_desc: ["Construct safe, high-efficiency Fission Reactors with active and passive heat sinks."]
+	quest.5174542E3ABD63D5.quest_subtitle: "Fission Engineering"
+	quest.5174542E3ABD63D5.title: "&bIV. Fission Reactor Casings \\& Heat Sinks"
+	quest.5242DC0D3B8B7E78.quest_desc: ["&bActive Water Heat Sink&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Active Heat Sink&r."]
+	quest.5242DC0D3B8B7E78.quest_subtitle: "Fission Engineering"
+	quest.5242DC0D3B8B7E78.title: "Active Water Heat Sink"
+	quest.524BBD83A6E7B879.quest_desc: ["&bDepleted Uranium HEU-233&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fDepleted Uranium HEU-233 NI&r, &fDepleted Uranium HEU-233 OX&r, &fDepleted Uranium HEU-233 ZA&r."]
+	quest.524BBD83A6E7B879.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.524BBD83A6E7B879.title: "Depleted Uranium HEU-233"
+	quest.52619F588B62518E.quest_desc: ["&bDepleted Thorium TBU OX&r - part of the &eNuclear Isotopes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.52619F588B62518E.quest_subtitle: "Nuclear Isotopes"
+	quest.52619F588B62518E.title: "Depleted Thorium TBU OX"
+	quest.54095248A43D0F93.quest_desc: ["&bDepleted Uranium LEU-233 TR&r - part of the &eNuclear Isotopes&r progression track.\\n\\nRecipe ingredients include: &fFuel Uranium LEU-233 TR&r."]
+	quest.54095248A43D0F93.quest_subtitle: "Nuclear Isotopes"
+	quest.54095248A43D0F93.title: "Depleted Uranium LEU-233 TR"
+	quest.5546D5A7FE2FD6C6.quest_desc: ["&bBerkelium 248 Za&r - part of the &eActinide Breeding&r progression track.\\n\\nRecipe ingredients include: &fBerkelium 248&r."]
+	quest.5546D5A7FE2FD6C6.quest_subtitle: "Actinide Breeding"
+	quest.5546D5A7FE2FD6C6.title: "Berkelium 248 Za"
+	quest.55C7ACD9C9533FFE.quest_desc: ["&bFuel Curium HECM-243 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Curium HECM-243&r."]
+	quest.55C7ACD9C9533FFE.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.55C7ACD9C9533FFE.title: "Fuel Curium HECM-243 TR"
+	quest.5625D18C84A8A7E2.quest_desc: ["&bDepleted Uranium LEU-233&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fDepleted Uranium LEU-233 NI&r, &fDepleted Uranium LEU-233 OX&r, &fDepleted Uranium LEU-233 ZA&r."]
+	quest.5625D18C84A8A7E2.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.5625D18C84A8A7E2.title: "Depleted Uranium LEU-233"
+	quest.56611756A7279595.quest_desc: ["&bDepleted Plutonium HEP-241 OX&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.56611756A7279595.quest_subtitle: "Actinide Breeding"
+	quest.56611756A7279595.title: "Depleted Plutonium HEP-241 OX"
+	quest.56F4A703E9D914C2.quest_desc: ["&bDepleted Neptunium HEN-236 OX&r - part of the &eNuclear Isotopes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.56F4A703E9D914C2.quest_subtitle: "Nuclear Isotopes"
+	quest.56F4A703E9D914C2.title: "Depleted Neptunium HEN-236 OX"
+	quest.58F01CFBB5DF5524.quest_desc: ["&bDepleted Californium HECF-249 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Californium HECF-249 TR&r."]
+	quest.58F01CFBB5DF5524.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.58F01CFBB5DF5524.title: "Depleted Californium HECF-249 TR"
+	quest.593F3CA65A4F03F9.quest_desc: ["&bLithium 7 Ni&r - part of the &eNuclear Isotopes&r progression track.\\n\\nRecipe ingredients include: &fLithium 7&r."]
+	quest.593F3CA65A4F03F9.quest_subtitle: "Nuclear Isotopes"
+	quest.593F3CA65A4F03F9.title: "Lithium 7 Ni"
+	quest.5963B70CC76B6EC0.quest_desc: ["&bLithium Heat Sink&r - part of the &eNuclear Isotopes&r progression track.\\n\\nRecipe ingredients include: &fEmpty Heat Sink&r."]
+	quest.5963B70CC76B6EC0.quest_subtitle: "Nuclear Isotopes"
+	quest.5963B70CC76B6EC0.title: "Lithium Heat Sink"
+	quest.599A4A5BC6107856.quest_desc: ["&bDepleted Plutonium LEP-239&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fDepleted Plutonium LEP-239 NI&r, &fDepleted Plutonium LEP-239 OX&r, &fDepleted Plutonium LEP-239 ZA&r."]
+	quest.599A4A5BC6107856.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.599A4A5BC6107856.title: "Depleted Plutonium LEP-239"
+	quest.59FA7FB34462B1B6.quest_desc: ["&bDepleted Californium LECF-251&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fDepleted Californium LECF-251 NI&r, &fDepleted Californium LECF-251 OX&r, &fDepleted Californium LECF-251 ZA&r."]
+	quest.59FA7FB34462B1B6.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.59FA7FB34462B1B6.title: "Depleted Californium LECF-251"
+	quest.5A46366640340AD8.quest_desc: ["&bFuel Berkelium LEB-248 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Berkelium LEB-248&r."]
+	quest.5A46366640340AD8.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.5A46366640340AD8.title: "Fuel Berkelium LEB-248 TR"
+	quest.5AE0AF96BA0B41C7.quest_desc: ["&bLithium Nugget&r - part of the &eNuclear Isotopes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5AE0AF96BA0B41C7.quest_subtitle: "Nuclear Isotopes"
+	quest.5AE0AF96BA0B41C7.title: "Lithium Nugget"
+	quest.5B03E1BB5F3E92F0.quest_desc: ["&bActive Liquid Nitrogen Heat Sink&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Active Heat Sink&r."]
+	quest.5B03E1BB5F3E92F0.quest_subtitle: "Fission Engineering"
+	quest.5B03E1BB5F3E92F0.title: "Active Liquid Nitrogen Heat Sink"
+	quest.5B93603FAF4F5043.quest_desc: ["&bBerkelium 248 Ox&r - part of the &eActinide Breeding&r progression track.\\n\\nRecipe ingredients include: &fBerkelium 248&r."]
+	quest.5B93603FAF4F5043.quest_subtitle: "Actinide Breeding"
+	quest.5B93603FAF4F5043.title: "Berkelium 248 Ox"
+	quest.5BCB62C7498DF397.quest_desc: ["&bEmpty Heat Sink&r - part of the &eFission Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5BCB62C7498DF397.quest_subtitle: "Fission Engineering"
+	quest.5BCB62C7498DF397.title: "Empty Heat Sink"
+	quest.5BD8248479E4E832.quest_desc: ["&bBoron Cooler&r - part of the &eNuclear Isotopes&r progression track.\\n\\nRecipe ingredients include: &fEmpty Cooler&r."]
+	quest.5BD8248479E4E832.quest_subtitle: "Nuclear Isotopes"
+	quest.5BD8248479E4E832.title: "Boron Cooler"
+	quest.5C187CC470B31FE3.quest_desc: ["&bMSR Fuel Cell&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5C187CC470B31FE3.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.5C187CC470B31FE3.title: "MSR Fuel Cell"
+	quest.5C5899458170D1F8.quest_desc: ["&bLithium Manganese Oxide Ingot&r - part of the &eNuclear Isotopes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5C5899458170D1F8.quest_subtitle: "Nuclear Isotopes"
+	quest.5C5899458170D1F8.title: "Lithium Manganese Oxide Ingot"
+	quest.5CDF1EF88BF1C484.quest_desc: ["&bDepleted Berkelium HEB-248 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Berkelium HEB-248 TR&r."]
+	quest.5CDF1EF88BF1C484.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.5CDF1EF88BF1C484.title: "Depleted Berkelium HEB-248 TR"
+	quest.5D151F4F84F7D525.quest_desc: ["&bDepleted Plutonium LEP-241 NI&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5D151F4F84F7D525.quest_subtitle: "Actinide Breeding"
+	quest.5D151F4F84F7D525.title: "Depleted Plutonium LEP-241 NI"
+	quest.5DADC376F48155A1.quest_desc: ["&bFuel Plutonium HEP-241 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Plutonium HEP-241&r."]
+	quest.5DADC376F48155A1.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.5DADC376F48155A1.title: "Fuel Plutonium HEP-241 TR"
+	quest.5DEA52C703FC0E58.quest_desc: ["&bFluorite Heat Sink&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Heat Sink&r."]
+	quest.5DEA52C703FC0E58.quest_subtitle: "Fission Engineering"
+	quest.5DEA52C703FC0E58.title: "Fluorite Heat Sink"
+	quest.5DEEC9AA2D576DEC.quest_desc: ["&bAdvanced Lithium Ion Battery&r - part of the &eNuclear Isotopes&r progression track.\\n\\nRecipe ingredients include: &fBasic Lithium Ion Battery&r, &fCoil Magnesium Diboride&r, &fPlate Advanced&r."]
+	quest.5DEEC9AA2D576DEC.quest_subtitle: "Nuclear Isotopes"
+	quest.5DEEC9AA2D576DEC.title: "Advanced Lithium Ion Battery"
+	quest.5E27C2B784EFE096.quest_desc: ["&bTin Heat Sink&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Heat Sink&r."]
+	quest.5E27C2B784EFE096.quest_subtitle: "Fission Engineering"
+	quest.5E27C2B784EFE096.title: "Tin Heat Sink"
+	quest.5F884641F5269B32.quest_desc: ["&bArsenic Cooler&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Cooler&r."]
+	quest.5F884641F5269B32.quest_subtitle: "Fission Engineering"
+	quest.5F884641F5269B32.title: "Arsenic Cooler"
+	quest.5F8DAD665367AC83.quest_desc: ["&bDepleted Californium LECF-249&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fDepleted Californium LECF-249 NI&r, &fDepleted Californium LECF-249 OX&r, &fDepleted Californium LECF-249 ZA&r."]
+	quest.5F8DAD665367AC83.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.5F8DAD665367AC83.title: "Depleted Californium LECF-249"
+	quest.5FD41FC967CC33C5.quest_desc: ["&bAmericium 241 Ox&r - part of the &eActinide Breeding&r progression track.\\n\\nRecipe ingredients include: &fAmericium 241&r."]
+	quest.5FD41FC967CC33C5.quest_subtitle: "Actinide Breeding"
+	quest.5FD41FC967CC33C5.title: "Americium 241 Ox"
+	quest.5FF76D5E1D5FB1CF.quest_desc: ["&bNeptunium 236 Za&r - part of the &eNuclear Isotopes&r progression track.\\n\\nRecipe ingredients include: &fNeptunium 236&r."]
+	quest.5FF76D5E1D5FB1CF.quest_subtitle: "Nuclear Isotopes"
+	quest.5FF76D5E1D5FB1CF.title: "Neptunium 236 Za"
+	quest.5FFCCB9062A17D34.quest_desc: ["&bDepleted Mixed MIX-239&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fDepleted Mixed MIX-239 NI&r, &fDepleted Mixed MIX-239 OX&r, &fDepleted Mixed MIX-239 ZA&r."]
+	quest.5FFCCB9062A17D34.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.5FFCCB9062A17D34.title: "Depleted Mixed MIX-239"
+	quest.6061A32263D6BA84.quest_desc: ["&bDepleted Curium LECM-247&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fDepleted Curium LECM-247 NI&r, &fDepleted Curium LECM-247 OX&r, &fDepleted Curium LECM-247 ZA&r."]
+	quest.6061A32263D6BA84.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.6061A32263D6BA84.title: "Depleted Curium LECM-247"
+	quest.61A02F10B27D6DC3.quest_desc: ["&bActive Liquid Helium Heat Sink&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Active Heat Sink&r."]
+	quest.61A02F10B27D6DC3.quest_subtitle: "Fission Engineering"
+	quest.61A02F10B27D6DC3.title: "Active Liquid Helium Heat Sink"
+	quest.61F9BCEE065906D6.quest_desc: ["&bDepleted Curium HECM-243 ZA&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.61F9BCEE065906D6.quest_subtitle: "Actinide Breeding"
+	quest.61F9BCEE065906D6.title: "Depleted Curium HECM-243 ZA"
+	quest.62E01F309EA8D3F8.quest_desc: ["&bDepleted Uranium HEU-233 NI&r - part of the &eNuclear Isotopes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.62E01F309EA8D3F8.quest_subtitle: "Nuclear Isotopes"
+	quest.62E01F309EA8D3F8.title: "Depleted Uranium HEU-233 NI"
+	quest.62F7549D834AC029.quest_desc: ["&bDepleted Curium HECM-247 OX&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.62F7549D834AC029.quest_subtitle: "Actinide Breeding"
+	quest.62F7549D834AC029.title: "Depleted Curium HECM-247 OX"
+	quest.63E21BA36628B83E.quest_desc: ["&bDepleted Berkelium LEB-248 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Berkelium LEB-248 TR&r."]
+	quest.63E21BA36628B83E.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.63E21BA36628B83E.title: "Depleted Berkelium LEB-248 TR"
+	quest.640599EB1AE8782D.quest_desc: ["&bDepleted Curium LECM-247 NI&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.640599EB1AE8782D.quest_subtitle: "Actinide Breeding"
+	quest.640599EB1AE8782D.title: "Depleted Curium LECM-247 NI"
+	quest.64620AF7191A4658.quest_desc: ["&bFuel Plutonium LEP-239 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Plutonium LEP-239&r."]
+	quest.64620AF7191A4658.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.64620AF7191A4658.title: "Fuel Plutonium LEP-239 TR"
+	quest.6533AEE72C2B1D7C.quest_desc: ["&bCalifornium 251 Ni&r - part of the &eActinide Breeding&r progression track.\\n\\nRecipe ingredients include: &fCalifornium 251&r."]
+	quest.6533AEE72C2B1D7C.quest_subtitle: "Actinide Breeding"
+	quest.6533AEE72C2B1D7C.title: "Californium 251 Ni"
+	quest.65BC46936DF1F7B0.quest_desc: ["&bDepleted Curium LECM-245 OX&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.65BC46936DF1F7B0.quest_subtitle: "Actinide Breeding"
+	quest.65BC46936DF1F7B0.title: "Depleted Curium LECM-245 OX"
+	quest.65C81D0ADC7D4451.quest_desc: ["&bDepleted Berkelium HEB-248&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fDepleted Berkelium HEB-248 NI&r, &fDepleted Berkelium HEB-248 OX&r, &fDepleted Berkelium HEB-248 ZA&r."]
+	quest.65C81D0ADC7D4451.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.65C81D0ADC7D4451.title: "Depleted Berkelium HEB-248"
+	quest.65EE9C74A71C56B5.quest_desc: ["&bFuel Americium HEA-242 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Americium HEA-242&r."]
+	quest.65EE9C74A71C56B5.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.65EE9C74A71C56B5.title: "Fuel Americium HEA-242 TR"
+	quest.6640BC901E779844.quest_desc: ["&bDepleted Plutonium LEP-239 ZA&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6640BC901E779844.quest_subtitle: "Actinide Breeding"
+	quest.6640BC901E779844.title: "Depleted Plutonium LEP-239 ZA"
+	quest.68792569D8499248.quest_desc: ["&bDepleted Californium LECF-249 ZA&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.68792569D8499248.quest_subtitle: "Actinide Breeding"
+	quest.68792569D8499248.title: "Depleted Californium LECF-249 ZA"
+	quest.68BCB2C57798494B.quest_desc: ["&bBerkelium 248 Ni&r - part of the &eActinide Breeding&r progression track.\\n\\nRecipe ingredients include: &fBerkelium 248&r."]
+	quest.68BCB2C57798494B.quest_subtitle: "Actinide Breeding"
+	quest.68BCB2C57798494B.title: "Berkelium 248 Ni"
+	quest.692E34014AAF2D08.quest_desc: ["&bEnderium Heat Sink&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Heat Sink&r."]
+	quest.692E34014AAF2D08.quest_subtitle: "Fission Engineering"
+	quest.692E34014AAF2D08.title: "Enderium Heat Sink"
+	quest.6A8A0C58D2E1E06D.quest_desc: ["&bUranium Block&r - part of the &eNuclear Isotopes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6A8A0C58D2E1E06D.quest_subtitle: "Nuclear Isotopes"
+	quest.6A8A0C58D2E1E06D.title: "Uranium Block"
+	quest.6B50F19793436661.quest_desc: ["&bDepleted Curium HECM-243 OX&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6B50F19793436661.quest_subtitle: "Actinide Breeding"
+	quest.6B50F19793436661.title: "Depleted Curium HECM-243 OX"
+	quest.6BDA080D21526662.quest_desc: ["&bDepleted Mixed MIX-239 ZA&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6BDA080D21526662.quest_subtitle: "Actinide Breeding"
+	quest.6BDA080D21526662.title: "Depleted Mixed MIX-239 ZA"
+	quest.6DC38849444810F1.quest_desc: ["&bThorium Spallation Waste&r - part of the &eNuclear Isotopes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6DC38849444810F1.quest_subtitle: "Nuclear Isotopes"
+	quest.6DC38849444810F1.title: "Thorium Spallation Waste"
+	quest.6E17B09745761C43.quest_desc: ["&bFerroboron Ingot&r - part of the &eNuclear Isotopes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6E17B09745761C43.quest_subtitle: "Nuclear Isotopes"
+	quest.6E17B09745761C43.title: "Ferroboron Ingot"
+	quest.6F26CC03488F994E.quest_desc: ["&bDepleted Plutonium LEP-239 NI&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6F26CC03488F994E.quest_subtitle: "Actinide Breeding"
+	quest.6F26CC03488F994E.title: "Depleted Plutonium LEP-239 NI"
+	quest.6F3962E224094D56.quest_desc: ["&bDepleted Plutonium HEP-239 NI&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6F3962E224094D56.quest_subtitle: "Actinide Breeding"
+	quest.6F3962E224094D56.title: "Depleted Plutonium HEP-239 NI"
+	quest.6FEE73A606E54FD9.quest_desc: ["&bDepleted Curium HECM-243 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Curium HECM-243 TR&r."]
+	quest.6FEE73A606E54FD9.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.6FEE73A606E54FD9.title: "Depleted Curium HECM-243 TR"
+	quest.7108DEC5A7AFC4B2.quest_desc: ["&bBerkelium 247 Ox&r - part of the &eActinide Breeding&r progression track.\\n\\nRecipe ingredients include: &fBerkelium 247&r."]
+	quest.7108DEC5A7AFC4B2.quest_subtitle: "Actinide Breeding"
+	quest.7108DEC5A7AFC4B2.title: "Berkelium 247 Ox"
+	quest.7118751F8F238954.quest_desc: ["&bCopper Heat Sink&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Heat Sink&r."]
+	quest.7118751F8F238954.quest_subtitle: "Fission Engineering"
+	quest.7118751F8F238954.title: "Copper Heat Sink"
+	quest.7133EC96855799E5.quest_desc: ["&bDepleted Plutonium HEP-241 ZA&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7133EC96855799E5.quest_subtitle: "Actinide Breeding"
+	quest.7133EC96855799E5.title: "Depleted Plutonium HEP-241 ZA"
+	quest.71AC61C591A644DE.quest_desc: ["Enrich and separate early fissile isotopes."]
+	quest.71AC61C591A644DE.quest_subtitle: "Nuclear Isotopes"
+	quest.71AC61C591A644DE.title: "&aI. Thorium, Uranium \\& Neptunium Isotopes"
+	quest.71CFEBF782FE5B2F.quest_desc: ["&bDepleted Uranium HEU-235 OX&r - part of the &eNuclear Isotopes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.71CFEBF782FE5B2F.quest_subtitle: "Nuclear Isotopes"
+	quest.71CFEBF782FE5B2F.title: "Depleted Uranium HEU-235 OX"
+	quest.72E17D9D15102032.quest_desc: ["&bDepleted Uranium LEU-235 OX&r - part of the &eNuclear Isotopes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.72E17D9D15102032.quest_subtitle: "Nuclear Isotopes"
+	quest.72E17D9D15102032.title: "Depleted Uranium LEU-235 OX"
+	quest.74EFF1986E086389.quest_desc: ["&bDepleted Americium LEA-242 OX&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.74EFF1986E086389.quest_subtitle: "Actinide Breeding"
+	quest.74EFF1986E086389.title: "Depleted Americium LEA-242 OX"
+	quest.7598B4DB0783FBE3.quest_desc: ["&bLithium Cooler&r - part of the &eNuclear Isotopes&r progression track.\\n\\nRecipe ingredients include: &fEmpty Cooler&r."]
+	quest.7598B4DB0783FBE3.quest_subtitle: "Nuclear Isotopes"
+	quest.7598B4DB0783FBE3.title: "Lithium Cooler"
+	quest.759A500A7FDACD60.quest_desc: ["&bDepleted Uranium HEU-233 ZA&r - part of the &eNuclear Isotopes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.759A500A7FDACD60.quest_subtitle: "Nuclear Isotopes"
+	quest.759A500A7FDACD60.title: "Depleted Uranium HEU-233 ZA"
+	quest.760CA1B4AA1C0988.quest_desc: ["&bFuel Californium HECF-251 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Californium HECF-251&r."]
+	quest.760CA1B4AA1C0988.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.760CA1B4AA1C0988.title: "Fuel Californium HECF-251 TR"
+	quest.767546DC62792A50.quest_desc: ["&bDepleted Curium HECM-245 ZA&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.767546DC62792A50.quest_subtitle: "Actinide Breeding"
+	quest.767546DC62792A50.title: "Depleted Curium HECM-245 ZA"
+	quest.76C68AE505E58A21.quest_desc: ["&bBoron Heat Sink&r - part of the &eNuclear Isotopes&r progression track.\\n\\nRecipe ingredients include: &fEmpty Heat Sink&r."]
+	quest.76C68AE505E58A21.quest_subtitle: "Nuclear Isotopes"
+	quest.76C68AE505E58A21.title: "Boron Heat Sink"
+	quest.76E3B92427D1CC59.quest_desc: ["&bDepleted Curium HECM-245 NI&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.76E3B92427D1CC59.quest_subtitle: "Actinide Breeding"
+	quest.76E3B92427D1CC59.title: "Depleted Curium HECM-245 NI"
+	quest.771F595B1C01AC25.quest_desc: ["&bFuel Americium HEA-242 NI&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fAmericium 242 Ni&r, &fAmericium 243 Ni&r, &fFuel Americium HEA-242&r."]
+	quest.771F595B1C01AC25.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.771F595B1C01AC25.title: "Fuel Americium HEA-242 NI"
+	quest.773BE1F9871F7281.quest_desc: ["&bHeat Exchanger Cold Coolant Port&r - part of the &eFission Engineering&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.773BE1F9871F7281.quest_subtitle: "Fission Engineering"
+	quest.773BE1F9871F7281.title: "Heat Exchanger Cold Coolant Port"
+	quest.781278B4C752EFBC.quest_desc: ["&bCarobbiite Cooler&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Cooler&r."]
+	quest.781278B4C752EFBC.quest_subtitle: "Fission Engineering"
+	quest.781278B4C752EFBC.title: "Carobbiite Cooler"
+	quest.7823F14243BFBBE0.quest_desc: ["&bFluorite Cooler&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Cooler&r."]
+	quest.7823F14243BFBBE0.quest_subtitle: "Fission Engineering"
+	quest.7823F14243BFBBE0.title: "Fluorite Cooler"
+	quest.78CD8E8567E1C168.quest_desc: ["&bDepleted Plutonium HEP-241&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fDepleted Plutonium HEP-241 NI&r, &fDepleted Plutonium HEP-241 OX&r, &fDepleted Plutonium HEP-241 ZA&r."]
+	quest.78CD8E8567E1C168.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.78CD8E8567E1C168.title: "Depleted Plutonium HEP-241"
+	quest.78E1E3884BF4BD68.quest_desc: ["&bDepleted Mixed MIX-241 NI&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.78E1E3884BF4BD68.quest_subtitle: "Actinide Breeding"
+	quest.78E1E3884BF4BD68.title: "Depleted Mixed MIX-241 NI"
+	quest.7944D3C30E97A90B.quest_desc: ["&bFuel Americium LEA-242 NI&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fAmericium 242 Ni&r, &fAmericium 243 Ni&r, &fFuel Americium LEA-242&r."]
+	quest.7944D3C30E97A90B.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.7944D3C30E97A90B.title: "Fuel Americium LEA-242 NI"
+	quest.7978FEA4458A9D67.quest_desc: ["&bSilver Heat Sink&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Heat Sink&r."]
+	quest.7978FEA4458A9D67.quest_subtitle: "Fission Engineering"
+	quest.7978FEA4458A9D67.title: "Silver Heat Sink"
+	quest.7A3E34FF6E043B4C.quest_desc: ["&bFuel Curium LECM-243 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Curium LECM-243&r."]
+	quest.7A3E34FF6E043B4C.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.7A3E34FF6E043B4C.title: "Fuel Curium LECM-243 TR"
+	quest.7A4ECF21280D0665.quest_desc: ["&bDepleted Californium LECF-251 ZA&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7A4ECF21280D0665.quest_subtitle: "Actinide Breeding"
+	quest.7A4ECF21280D0665.title: "Depleted Californium LECF-251 ZA"
+	quest.7A61459263BB569C.quest_desc: ["&bFuel Mixed MIX-241 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Mixed MIX-241&r."]
+	quest.7A61459263BB569C.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.7A61459263BB569C.title: "Fuel Mixed MIX-241 TR"
+	quest.7A901FAA13A4B583.quest_desc: ["&bFuel Thorium TBU TR&r - part of the &eNuclear Isotopes&r progression track.\\n\\nRecipe ingredients include: &fFuel Thorium TBU&r."]
+	quest.7A901FAA13A4B583.quest_subtitle: "Nuclear Isotopes"
+	quest.7A901FAA13A4B583.title: "Fuel Thorium TBU TR"
+	quest.7B5E75FE00A603D1.quest_desc: ["&bBasic Lithium Ion Battery&r - part of the &eNuclear Isotopes&r progression track.\\n\\nRecipe ingredients include: &fCoil Copper&r, &fLithium Ion Cell&r, &fPlate Basic&r."]
+	quest.7B5E75FE00A603D1.quest_subtitle: "Nuclear Isotopes"
+	quest.7B5E75FE00A603D1.title: "Basic Lithium Ion Battery"
+	quest.7C155A48EA5404C8.quest_desc: ["&bFuel Americium LEA-242 ZA&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fAmericium 242 Za&r, &fAmericium 243 Za&r, &fFuel Americium LEA-242&r."]
+	quest.7C155A48EA5404C8.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.7C155A48EA5404C8.title: "Fuel Americium LEA-242 ZA"
+	quest.7C5369C57B57F52C.quest_desc: ["&bFuel Americium HEA-242 OX&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fAmericium 242 Ox&r, &fAmericium 243 Ox&r, &fFuel Americium HEA-242&r."]
+	quest.7C5369C57B57F52C.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.7C5369C57B57F52C.title: "Fuel Americium HEA-242 OX"
+	quest.7D0653859656169D.quest_desc: ["&bDepleted Uranium LEU-235 TR&r - part of the &eNuclear Isotopes&r progression track.\\n\\nRecipe ingredients include: &fFuel Uranium LEU-235 TR&r."]
+	quest.7D0653859656169D.quest_subtitle: "Nuclear Isotopes"
+	quest.7D0653859656169D.title: "Depleted Uranium LEU-235 TR"
+	quest.7D0F40A360F9674A.quest_desc: ["&bEnd Stone Cooler&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Cooler&r."]
+	quest.7D0F40A360F9674A.quest_subtitle: "Fission Engineering"
+	quest.7D0F40A360F9674A.title: "End Stone Cooler"
+	quest.7D71A7F0626F753F.quest_desc: ["&bIron Cooler&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Cooler&r."]
+	quest.7D71A7F0626F753F.quest_subtitle: "Fission Engineering"
+	quest.7D71A7F0626F753F.title: "Iron Cooler"
+	quest.7D868CF877501DFC.quest_desc: ["&bDepleted Curium LECM-243 ZA&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7D868CF877501DFC.quest_subtitle: "Actinide Breeding"
+	quest.7D868CF877501DFC.title: "Depleted Curium LECM-243 ZA"
+	quest.7DCF6D0D30D74976.quest_desc: ["&bThorium Block&r - part of the &eNuclear Isotopes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7DCF6D0D30D74976.quest_subtitle: "Nuclear Isotopes"
+	quest.7DCF6D0D30D74976.title: "Thorium Block"
+	quest.7E2AFAFB4680D6A2.quest_desc: ["&bArsenic Heat Sink&r - part of the &eFission Engineering&r progression track.\\n\\nRecipe ingredients include: &fEmpty Heat Sink&r."]
+	quest.7E2AFAFB4680D6A2.quest_subtitle: "Fission Engineering"
+	quest.7E2AFAFB4680D6A2.title: "Arsenic Heat Sink"
+	quest.7E550CBBD82C2E8C.quest_desc: ["&bDepleted Californium LECF-249 NI&r - part of the &eActinide Breeding&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7E550CBBD82C2E8C.quest_subtitle: "Actinide Breeding"
+	quest.7E550CBBD82C2E8C.title: "Depleted Californium LECF-249 NI"
+	quest.7E94217F2B5340A5.quest_desc: ["&bDepleted Californium HECF-249&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fDepleted Californium HECF-249 NI&r, &fDepleted Californium HECF-249 OX&r, &fDepleted Californium HECF-249 ZA&r."]
+	quest.7E94217F2B5340A5.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.7E94217F2B5340A5.title: "Depleted Californium HECF-249"
+	quest.7F3B48A185817415.quest_desc: ["&bUranium Ingot&r - part of the &eNuclear Isotopes&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7F3B48A185817415.quest_subtitle: "Nuclear Isotopes"
+	quest.7F3B48A185817415.title: "Uranium Ingot"
+	quest.7F641E3C639B9A8E.quest_desc: ["&bDepleted Californium LECF-251 TR&r - part of the &eNuclear Fuel Cycles&r progression track.\\n\\nRecipe ingredients include: &fFuel Californium LECF-251 TR&r."]
+	quest.7F641E3C639B9A8E.quest_subtitle: "Nuclear Fuel Cycles"
+	quest.7F641E3C639B9A8E.title: "Depleted Californium LECF-251 TR"
+	quest.7F96A732456AA06F.quest_desc: ["&bBoron 10 Ni&r - part of the &eNuclear Isotopes&r progression track.\\n\\nRecipe ingredients include: &fBoron 10&r."]
+	quest.7F96A732456AA06F.quest_subtitle: "Nuclear Isotopes"
+	quest.7F96A732456AA06F.title: "Boron 10 Ni"
+}

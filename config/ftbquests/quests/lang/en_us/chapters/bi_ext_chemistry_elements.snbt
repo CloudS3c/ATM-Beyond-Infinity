@@ -1,0 +1,854 @@
+{
+	quest.003673FA4262881B.quest_desc: ["&bCarbonate Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.003673FA4262881B.quest_subtitle: "Pure Metallic Elements"
+	quest.003673FA4262881B.title: "Carbonate Dust"
+	quest.006D93B2B6955339.quest_desc: ["&bLead Carbonate&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.006D93B2B6955339.quest_subtitle: "Periodic Elements"
+	quest.006D93B2B6955339.title: "Lead Carbonate"
+	quest.00ED7D8CD7646AAE.quest_desc: ["&bCopper Ii Sulfate Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.00ED7D8CD7646AAE.quest_subtitle: "Pure Metallic Elements"
+	quest.00ED7D8CD7646AAE.title: "Copper Ii Sulfate Dust"
+	quest.01081A056CBE6A2D.quest_desc: ["&bTin&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.01081A056CBE6A2D.quest_subtitle: "Periodic Elements"
+	quest.01081A056CBE6A2D.title: "Tin"
+	quest.0115845490D5FB13.quest_desc: ["&bIron&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0115845490D5FB13.quest_subtitle: "Periodic Elements"
+	quest.0115845490D5FB13.title: "Iron"
+	quest.0146A4931115EC09.quest_desc: ["&bCadmium Carbonate Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0146A4931115EC09.quest_subtitle: "Pure Metallic Elements"
+	quest.0146A4931115EC09.title: "Cadmium Carbonate Dust"
+	quest.0155DB1910244875.quest_desc: ["&bBarium Hydroxide&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0155DB1910244875.quest_subtitle: "Periodic Elements"
+	quest.0155DB1910244875.title: "Barium Hydroxide"
+	quest.01B8005BE1C7CF9F.quest_desc: ["&bCopper Carbonate&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.01B8005BE1C7CF9F.quest_subtitle: "Periodic Elements"
+	quest.01B8005BE1C7CF9F.title: "Copper Carbonate"
+	quest.020AF73199984735.quest_desc: ["&bSodium Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fSodium Ingot&r."]
+	quest.020AF73199984735.quest_subtitle: "High-Density Element Blocks"
+	quest.020AF73199984735.title: "Sodium Block"
+	quest.032C53E6E7E4D136.quest_desc: ["&bRubidium Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fRubidium Ingot&r."]
+	quest.032C53E6E7E4D136.quest_subtitle: "High-Density Element Blocks"
+	quest.032C53E6E7E4D136.title: "Rubidium Block"
+	quest.03445B0E8562C537.quest_desc: ["&bBohrium&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.03445B0E8562C537.quest_subtitle: "Periodic Elements"
+	quest.03445B0E8562C537.title: "Bohrium"
+	quest.034BF21D8B1E16D0.quest_desc: ["Synthesize all elements of the periodic table, purify rare-earth and actinide blocks, and forge alloys like Paulius Duhas."]
+	quest.034BF21D8B1E16D0.quest_subtitle: "Periodic Table, Metals \\& Rare Actinides"
+	quest.034BF21D8B1E16D0.title: "&eChemlib \\& Atomic Synthesis"
+	quest.03C0A48F95FB12E1.quest_desc: ["&bLead Iodide&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.03C0A48F95FB12E1.quest_subtitle: "Periodic Elements"
+	quest.03C0A48F95FB12E1.title: "Lead Iodide"
+	quest.041884EA406ADCD5.quest_desc: ["&bBeryl&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.041884EA406ADCD5.quest_subtitle: "Periodic Elements"
+	quest.041884EA406ADCD5.title: "Beryl"
+	quest.041F9A9FE3E1A9FE.quest_desc: ["&bCadmium Nitrate&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.041F9A9FE3E1A9FE.quest_subtitle: "Periodic Elements"
+	quest.041F9A9FE3E1A9FE.title: "Cadmium Nitrate"
+	quest.043A4401A5FA1743.quest_desc: ["&bBarium Sulfide Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.043A4401A5FA1743.quest_subtitle: "Pure Metallic Elements"
+	quest.043A4401A5FA1743.title: "Barium Sulfide Dust"
+	quest.04511ABE5348D20E.quest_desc: ["&bLead Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fLead Ingot&r."]
+	quest.04511ABE5348D20E.quest_subtitle: "High-Density Element Blocks"
+	quest.04511ABE5348D20E.title: "Lead Nugget"
+	quest.047DA71D8D05FC23.quest_desc: ["&bAmide&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.047DA71D8D05FC23.quest_subtitle: "Periodic Elements"
+	quest.047DA71D8D05FC23.title: "Amide"
+	quest.04F1EC9C05757281.quest_desc: ["&bRubidium Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fRubidium Ingot&r."]
+	quest.04F1EC9C05757281.quest_subtitle: "High-Density Element Blocks"
+	quest.04F1EC9C05757281.title: "Rubidium Nugget"
+	quest.0532628D1B43DF13.quest_desc: ["&bTin Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0532628D1B43DF13.quest_subtitle: "Pure Metallic Elements"
+	quest.0532628D1B43DF13.title: "Tin Dust"
+	quest.05AFF825A4B96139.quest_desc: ["&bSamarium Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fSamarium Ingot&r."]
+	quest.05AFF825A4B96139.quest_subtitle: "High-Density Element Blocks"
+	quest.05AFF825A4B96139.title: "Samarium Nugget"
+	quest.0605E5F6B0AB9E52.quest_desc: ["&bActinium Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fActinium Ingot&r."]
+	quest.0605E5F6B0AB9E52.quest_subtitle: "High-Density Element Blocks"
+	quest.0605E5F6B0AB9E52.title: "Actinium Block"
+	quest.06318618022DF9D9.quest_desc: ["&bRhodium Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fRhodium Ingot&r."]
+	quest.06318618022DF9D9.quest_subtitle: "High-Density Element Blocks"
+	quest.06318618022DF9D9.title: "Rhodium Block"
+	quest.06E44241174F6418.quest_desc: ["&bIron Carbonate&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.06E44241174F6418.quest_subtitle: "Periodic Elements"
+	quest.06E44241174F6418.title: "Iron Carbonate"
+	quest.0747EBBCE93BA336.quest_desc: ["&bLead Sulfide Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0747EBBCE93BA336.quest_subtitle: "Pure Metallic Elements"
+	quest.0747EBBCE93BA336.title: "Lead Sulfide Dust"
+	quest.0753FDA07EBB8C59.quest_desc: ["&bPlatinum&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0753FDA07EBB8C59.quest_subtitle: "Periodic Elements"
+	quest.0753FDA07EBB8C59.title: "Platinum"
+	quest.07AA63272B20E067.quest_desc: ["&bPlatinum Ingot&r - part of the &ePure Metallic Elements&r progression track.\\n\\nRecipe ingredients include: &fPlatinum Dust&r, &fPlatinum Block&r, &fPlatinum Nugget&r."]
+	quest.07AA63272B20E067.quest_subtitle: "Pure Metallic Elements"
+	quest.07AA63272B20E067.title: "Platinum Ingot"
+	quest.083DB46EE4A13E67.quest_desc: ["&bScandium Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fScandium Ingot&r."]
+	quest.083DB46EE4A13E67.quest_subtitle: "High-Density Element Blocks"
+	quest.083DB46EE4A13E67.title: "Scandium Nugget"
+	quest.08C1F5705470F9A6.quest_desc: ["&bPlatinum Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.08C1F5705470F9A6.quest_subtitle: "Pure Metallic Elements"
+	quest.08C1F5705470F9A6.title: "Platinum Dust"
+	quest.08F0F3C21C11D77E.quest_desc: ["&bIron Iii Nitrate&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.08F0F3C21C11D77E.quest_subtitle: "Periodic Elements"
+	quest.08F0F3C21C11D77E.title: "Iron Iii Nitrate"
+	quest.093D9B76925491CA.quest_desc: ["&bCalcium Sulfate&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.093D9B76925491CA.quest_subtitle: "Periodic Elements"
+	quest.093D9B76925491CA.title: "Calcium Sulfate"
+	quest.09542665CA554899.quest_desc: ["&bCopper Nitrate&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.09542665CA554899.quest_subtitle: "Periodic Elements"
+	quest.09542665CA554899.title: "Copper Nitrate"
+	quest.0A2A54F116A5ABCC.quest_desc: ["&bSilver Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fSilver Ingot&r."]
+	quest.0A2A54F116A5ABCC.quest_subtitle: "High-Density Element Blocks"
+	quest.0A2A54F116A5ABCC.title: "Silver Nugget"
+	quest.0A5A95D7804D630B.quest_desc: ["&bBeryllium Oxide Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0A5A95D7804D630B.quest_subtitle: "Pure Metallic Elements"
+	quest.0A5A95D7804D630B.title: "Beryllium Oxide Dust"
+	quest.0AD2DAF2ED7EFCDF.quest_desc: ["&bSilver Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0AD2DAF2ED7EFCDF.quest_subtitle: "Pure Metallic Elements"
+	quest.0AD2DAF2ED7EFCDF.title: "Silver Dust"
+	quest.0AEA4C02E2A4A271.quest_desc: ["&bLithium Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fLithium Ingot&r."]
+	quest.0AEA4C02E2A4A271.quest_subtitle: "High-Density Element Blocks"
+	quest.0AEA4C02E2A4A271.title: "Lithium Block"
+	quest.0B9F2CBEA92F06B0.quest_desc: ["&bAntimony&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0B9F2CBEA92F06B0.quest_subtitle: "Periodic Elements"
+	quest.0B9F2CBEA92F06B0.title: "Antimony"
+	quest.0BB3C89970A6D7C3.quest_desc: ["&bAmmonium&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0BB3C89970A6D7C3.quest_subtitle: "Periodic Elements"
+	quest.0BB3C89970A6D7C3.title: "Ammonium"
+	quest.0BE8752869BD377C.quest_desc: ["&bIron Iii Nitrate Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0BE8752869BD377C.quest_subtitle: "Pure Metallic Elements"
+	quest.0BE8752869BD377C.title: "Iron Iii Nitrate Dust"
+	quest.0C01024309759C16.quest_desc: ["&bCopper I Sulfide&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0C01024309759C16.quest_subtitle: "Periodic Elements"
+	quest.0C01024309759C16.title: "Copper I Sulfide"
+	quest.0C3373B5DC8650BE.quest_desc: ["&bAluminum Nitrate Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0C3373B5DC8650BE.quest_subtitle: "Pure Metallic Elements"
+	quest.0C3373B5DC8650BE.title: "Aluminum Nitrate Dust"
+	quest.0C931FD672AF03CA.quest_desc: ["&bPotassium Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fPotassium Ingot&r."]
+	quest.0C931FD672AF03CA.quest_subtitle: "High-Density Element Blocks"
+	quest.0C931FD672AF03CA.title: "Potassium Nugget"
+	quest.0CB544D2A0B64FC3.quest_desc: ["&bIron Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0CB544D2A0B64FC3.quest_subtitle: "Pure Metallic Elements"
+	quest.0CB544D2A0B64FC3.title: "Iron Dust"
+	quest.0D075E2CA1C3D0C4.quest_desc: ["&bAluminum&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0D075E2CA1C3D0C4.quest_subtitle: "Periodic Elements"
+	quest.0D075E2CA1C3D0C4.title: "Aluminum"
+	quest.0D250829FABE5B2E.quest_desc: ["&bCerium Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0D250829FABE5B2E.quest_subtitle: "Pure Metallic Elements"
+	quest.0D250829FABE5B2E.title: "Cerium Dust"
+	quest.0E38887E91248012.quest_desc: ["&bLead Nitrate Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0E38887E91248012.quest_subtitle: "Pure Metallic Elements"
+	quest.0E38887E91248012.title: "Lead Nitrate Dust"
+	quest.0F42F0EC38F38CB3.quest_desc: ["&bCucurbitacin Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0F42F0EC38F38CB3.quest_subtitle: "Pure Metallic Elements"
+	quest.0F42F0EC38F38CB3.title: "Cucurbitacin Dust"
+	quest.0FB49D02A5269DB9.quest_desc: ["&bNickel Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fNickel Ingot&r."]
+	quest.0FB49D02A5269DB9.quest_subtitle: "High-Density Element Blocks"
+	quest.0FB49D02A5269DB9.title: "Nickel Block"
+	quest.1036DC8FF933088C.quest_desc: ["&bLead Nitrate&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1036DC8FF933088C.quest_subtitle: "Periodic Elements"
+	quest.1036DC8FF933088C.title: "Lead Nitrate"
+	quest.1067D5787CC351F9.quest_desc: ["&bRhenium Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fRhenium Ingot&r."]
+	quest.1067D5787CC351F9.quest_subtitle: "High-Density Element Blocks"
+	quest.1067D5787CC351F9.title: "Rhenium Nugget"
+	quest.11E78790A5468A1E.quest_desc: ["&bIndium Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fIndium Ingot&r."]
+	quest.11E78790A5468A1E.quest_subtitle: "High-Density Element Blocks"
+	quest.11E78790A5468A1E.title: "Indium Nugget"
+	quest.122258D4A50B51E8.quest_desc: ["&bBarium Carbonate Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.122258D4A50B51E8.quest_subtitle: "Pure Metallic Elements"
+	quest.122258D4A50B51E8.title: "Barium Carbonate Dust"
+	quest.123EDA7DBB80478D.quest_desc: ["&bGadolinium Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fGadolinium Ingot&r."]
+	quest.123EDA7DBB80478D.quest_subtitle: "High-Density Element Blocks"
+	quest.123EDA7DBB80478D.title: "Gadolinium Block"
+	quest.12E0B7D88D3B6899.quest_desc: ["&bBarium Nitrate&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.12E0B7D88D3B6899.quest_subtitle: "Periodic Elements"
+	quest.12E0B7D88D3B6899.title: "Barium Nitrate"
+	quest.132B986F0209A1D1.quest_desc: ["&bLanthanum Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fLanthanum Ingot&r."]
+	quest.132B986F0209A1D1.quest_subtitle: "High-Density Element Blocks"
+	quest.132B986F0209A1D1.title: "Lanthanum Block"
+	quest.134D6566F556AC7D.quest_desc: ["&bCadmium Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.134D6566F556AC7D.quest_subtitle: "Pure Metallic Elements"
+	quest.134D6566F556AC7D.title: "Cadmium Dust"
+	quest.137E989227B1BBBD.quest_desc: ["&bAmmonia&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.137E989227B1BBBD.quest_subtitle: "Periodic Elements"
+	quest.137E989227B1BBBD.title: "Ammonia"
+	quest.13A4216EBDF6F45A.quest_desc: ["&bCesium Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.13A4216EBDF6F45A.quest_subtitle: "Pure Metallic Elements"
+	quest.13A4216EBDF6F45A.title: "Cesium Dust"
+	quest.13E82E1D053F3BF1.quest_desc: ["&bIron Carbonate Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.13E82E1D053F3BF1.quest_subtitle: "Pure Metallic Elements"
+	quest.13E82E1D053F3BF1.title: "Iron Carbonate Dust"
+	quest.1489EBA4F93DDABC.quest_desc: ["&bNeodymium Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fNeodymium Ingot&r."]
+	quest.1489EBA4F93DDABC.quest_subtitle: "High-Density Element Blocks"
+	quest.1489EBA4F93DDABC.title: "Neodymium Block"
+	quest.148A586CEA84B082.quest_desc: ["&bCobalt Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.148A586CEA84B082.quest_subtitle: "Pure Metallic Elements"
+	quest.148A586CEA84B082.title: "Cobalt Dust"
+	quest.14923B637A43404C.quest_desc: ["&bBarium Sulfate&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.14923B637A43404C.quest_subtitle: "Periodic Elements"
+	quest.14923B637A43404C.title: "Barium Sulfate"
+	quest.14E004CF0ADC80C2.quest_desc: ["&bCadmium Hydroxide&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.14E004CF0ADC80C2.quest_subtitle: "Periodic Elements"
+	quest.14E004CF0ADC80C2.title: "Cadmium Hydroxide"
+	quest.1534F4CCCE325A29.quest_desc: ["&bCalcium Chloride Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1534F4CCCE325A29.quest_subtitle: "Pure Metallic Elements"
+	quest.1534F4CCCE325A29.title: "Calcium Chloride Dust"
+	quest.155AE263334B7557.quest_desc: ["&bSilver&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.155AE263334B7557.quest_subtitle: "Periodic Elements"
+	quest.155AE263334B7557.title: "Silver"
+	quest.15E3DD80BE7B3256.quest_desc: ["&bBeryl Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.15E3DD80BE7B3256.quest_subtitle: "Pure Metallic Elements"
+	quest.15E3DD80BE7B3256.title: "Beryl Dust"
+	quest.169F6A4BCA4BE315.quest_desc: ["&bCadmium Sulfate Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.169F6A4BCA4BE315.quest_subtitle: "Pure Metallic Elements"
+	quest.169F6A4BCA4BE315.title: "Cadmium Sulfate Dust"
+	quest.16C73C40E3117A14.quest_desc: ["&bChitin Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.16C73C40E3117A14.quest_subtitle: "Pure Metallic Elements"
+	quest.16C73C40E3117A14.title: "Chitin Dust"
+	quest.173F6A19A050A59D.quest_desc: ["&bOsmium&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.173F6A19A050A59D.quest_subtitle: "Periodic Elements"
+	quest.173F6A19A050A59D.title: "Osmium"
+	quest.17A77E3A60EE16FC.quest_desc: ["&bCalcium Hydroxide Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.17A77E3A60EE16FC.quest_subtitle: "Pure Metallic Elements"
+	quest.17A77E3A60EE16FC.title: "Calcium Hydroxide Dust"
+	quest.17BFA531943D7EE6.quest_desc: ["&bCobalt Aluminate Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.17BFA531943D7EE6.quest_subtitle: "Pure Metallic Elements"
+	quest.17BFA531943D7EE6.title: "Cobalt Aluminate Dust"
+	quest.17D47187FC2FC4B1.quest_desc: ["&bIndium Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fIndium Ingot&r."]
+	quest.17D47187FC2FC4B1.quest_subtitle: "High-Density Element Blocks"
+	quest.17D47187FC2FC4B1.title: "Indium Block"
+	quest.180F6E302370B2E7.quest_desc: ["&bBeryllium Chloride&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.180F6E302370B2E7.quest_subtitle: "Periodic Elements"
+	quest.180F6E302370B2E7.title: "Beryllium Chloride"
+	quest.1836E08C5DEE14E4.quest_desc: ["&bPraseodymium Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fPraseodymium Ingot&r."]
+	quest.1836E08C5DEE14E4.quest_subtitle: "High-Density Element Blocks"
+	quest.1836E08C5DEE14E4.title: "Praseodymium Nugget"
+	quest.190D77D68D53CE03.quest_desc: ["&bCalcium Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fCalcium Ingot&r."]
+	quest.190D77D68D53CE03.quest_subtitle: "High-Density Element Blocks"
+	quest.190D77D68D53CE03.title: "Calcium Block"
+	quest.1963AE7EF351C1BB.quest_desc: ["&bTin Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fTin Ingot&r."]
+	quest.1963AE7EF351C1BB.quest_subtitle: "High-Density Element Blocks"
+	quest.1963AE7EF351C1BB.title: "Tin Block"
+	quest.19B6D46B0176FF84.quest_desc: ["&bHafnium Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fHafnium Ingot&r."]
+	quest.19B6D46B0176FF84.quest_subtitle: "High-Density Element Blocks"
+	quest.19B6D46B0176FF84.title: "Hafnium Block"
+	quest.19BE076F59B1421C.quest_desc: ["&bBeryllium Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fBeryllium Ingot&r."]
+	quest.19BE076F59B1421C.quest_subtitle: "High-Density Element Blocks"
+	quest.19BE076F59B1421C.title: "Beryllium Nugget"
+	quest.1A1719160238DE3D.quest_desc: ["&bIron Disulfide&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1A1719160238DE3D.quest_subtitle: "Periodic Elements"
+	quest.1A1719160238DE3D.title: "Iron Disulfide"
+	quest.1A17390C56632E66.quest_desc: ["&bBromine&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1A17390C56632E66.quest_subtitle: "Periodic Elements"
+	quest.1A17390C56632E66.title: "Bromine"
+	quest.1AA3F7BD003B6A94.quest_desc: ["&bCopper Chloride&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1AA3F7BD003B6A94.quest_subtitle: "Periodic Elements"
+	quest.1AA3F7BD003B6A94.title: "Copper Chloride"
+	quest.1AC57A6F8F3952E2.quest_desc: ["&bBerkelium&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1AC57A6F8F3952E2.quest_subtitle: "Periodic Elements"
+	quest.1AC57A6F8F3952E2.title: "Berkelium"
+	quest.1AE9851AABED5F01.quest_desc: ["&bButane&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1AE9851AABED5F01.quest_subtitle: "Periodic Elements"
+	quest.1AE9851AABED5F01.title: "Butane"
+	quest.1C3579877FA1A9B8.quest_desc: ["&bAluminum Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fAluminum Ingot&r."]
+	quest.1C3579877FA1A9B8.quest_subtitle: "High-Density Element Blocks"
+	quest.1C3579877FA1A9B8.title: "Aluminum Nugget"
+	quest.1C493FE89564E503.quest_desc: ["&bCesium Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fCesium Ingot&r."]
+	quest.1C493FE89564E503.quest_subtitle: "High-Density Element Blocks"
+	quest.1C493FE89564E503.title: "Cesium Block"
+	quest.1CEDD6E663B374E4.quest_desc: ["&bCobalt Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fCobalt Ingot&r."]
+	quest.1CEDD6E663B374E4.quest_subtitle: "High-Density Element Blocks"
+	quest.1CEDD6E663B374E4.title: "Cobalt Block"
+	quest.1D4F17CB97E1337F.quest_desc: ["Smelt and compress elemental ingots required across nuclear and endgame synthesis."]
+	quest.1D4F17CB97E1337F.quest_subtitle: "Pure Metallic Elements"
+	quest.1D4F17CB97E1337F.title: "&6II. Elemental Ingots \\& Nuggets"
+	quest.1DD1EE4375869E0D.quest_desc: ["&bOsmium Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1DD1EE4375869E0D.quest_subtitle: "Pure Metallic Elements"
+	quest.1DD1EE4375869E0D.title: "Osmium Dust"
+	quest.1DD631352D065171.quest_desc: ["&bAluminum Nitrate&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1DD631352D065171.quest_subtitle: "Periodic Elements"
+	quest.1DD631352D065171.title: "Aluminum Nitrate"
+	quest.1E81671FDED25219.quest_desc: ["&bBismuth&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1E81671FDED25219.quest_subtitle: "Periodic Elements"
+	quest.1E81671FDED25219.title: "Bismuth"
+	quest.1E97C50D74D9E689.quest_desc: ["&bBeryllium Nitrate Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1E97C50D74D9E689.quest_subtitle: "Pure Metallic Elements"
+	quest.1E97C50D74D9E689.title: "Beryllium Nitrate Dust"
+	quest.1F0033C289CA9084.quest_desc: ["&bCopper I Oxide&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1F0033C289CA9084.quest_subtitle: "Periodic Elements"
+	quest.1F0033C289CA9084.title: "Copper I Oxide"
+	quest.201D7BBFEB691E67.quest_desc: ["&bCalcium Sulfate Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.201D7BBFEB691E67.quest_subtitle: "Pure Metallic Elements"
+	quest.201D7BBFEB691E67.title: "Calcium Sulfate Dust"
+	quest.203FDD232F966B30.quest_desc: ["&bPlatinum Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fPlatinum Ingot&r."]
+	quest.203FDD232F966B30.quest_subtitle: "High-Density Element Blocks"
+	quest.203FDD232F966B30.title: "Platinum Block"
+	quest.20709033FE321173.quest_desc: ["&bScandium Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fScandium Ingot&r."]
+	quest.20709033FE321173.quest_subtitle: "High-Density Element Blocks"
+	quest.20709033FE321173.title: "Scandium Block"
+	quest.20BE49B3FEF36E7B.quest_desc: ["&bCadmium Hydroxide Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.20BE49B3FEF36E7B.quest_subtitle: "Pure Metallic Elements"
+	quest.20BE49B3FEF36E7B.title: "Cadmium Hydroxide Dust"
+	quest.22C40FD5A1D0EBB6.quest_desc: ["&bTin Sulfate Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.22C40FD5A1D0EBB6.quest_subtitle: "Pure Metallic Elements"
+	quest.22C40FD5A1D0EBB6.title: "Tin Sulfate Dust"
+	quest.2391CACB6CDBC7F5.quest_desc: ["&bOsmium Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fOsmium Ingot&r."]
+	quest.2391CACB6CDBC7F5.quest_subtitle: "High-Density Element Blocks"
+	quest.2391CACB6CDBC7F5.title: "Osmium Nugget"
+	quest.23A823E4BCA029D8.quest_desc: ["&bLead Sulfide&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.23A823E4BCA029D8.quest_subtitle: "Periodic Elements"
+	quest.23A823E4BCA029D8.title: "Lead Sulfide"
+	quest.23D8C813FC2FC954.quest_desc: ["&bChitin&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.23D8C813FC2FC954.quest_subtitle: "Periodic Elements"
+	quest.23D8C813FC2FC954.title: "Chitin"
+	quest.241282437CFF22EF.quest_desc: ["&bCadmium Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fCadmium Ingot&r."]
+	quest.241282437CFF22EF.quest_subtitle: "High-Density Element Blocks"
+	quest.241282437CFF22EF.title: "Cadmium Nugget"
+	quest.24D1483B6361925F.quest_desc: ["&bCalcium&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.24D1483B6361925F.quest_subtitle: "Periodic Elements"
+	quest.24D1483B6361925F.title: "Calcium"
+	quest.253D87B38A8E117E.quest_desc: ["&bPraseodymium Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fPraseodymium Ingot&r."]
+	quest.253D87B38A8E117E.quest_subtitle: "High-Density Element Blocks"
+	quest.253D87B38A8E117E.title: "Praseodymium Block"
+	quest.254DF0161BBE1138.quest_desc: ["&bGallium Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fGallium Ingot&r."]
+	quest.254DF0161BBE1138.quest_subtitle: "High-Density Element Blocks"
+	quest.254DF0161BBE1138.title: "Gallium Nugget"
+	quest.2647E8F31C4AB6B6.quest_desc: ["&bNeodymium Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fNeodymium Ingot&r."]
+	quest.2647E8F31C4AB6B6.quest_subtitle: "High-Density Element Blocks"
+	quest.2647E8F31C4AB6B6.title: "Neodymium Nugget"
+	quest.26D76A039AFDBA35.quest_desc: ["&bActinium Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fActinium Ingot&r."]
+	quest.26D76A039AFDBA35.quest_subtitle: "High-Density Element Blocks"
+	quest.26D76A039AFDBA35.title: "Actinium Nugget"
+	quest.26DF564128CCD8D3.quest_desc: ["&bCerium Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fCerium Ingot&r."]
+	quest.26DF564128CCD8D3.quest_subtitle: "High-Density Element Blocks"
+	quest.26DF564128CCD8D3.title: "Cerium Block"
+	quest.26F3A55935130FFB.quest_desc: ["&bSamarium Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fSamarium Ingot&r."]
+	quest.26F3A55935130FFB.quest_subtitle: "High-Density Element Blocks"
+	quest.26F3A55935130FFB.title: "Samarium Block"
+	quest.2731DAEC399181F5.quest_desc: ["&bLead Oxide Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2731DAEC399181F5.quest_subtitle: "Pure Metallic Elements"
+	quest.2731DAEC399181F5.title: "Lead Oxide Dust"
+	quest.278AEDD742870E52.quest_desc: ["&bAluminum Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fAluminum Ingot&r."]
+	quest.278AEDD742870E52.quest_subtitle: "High-Density Element Blocks"
+	quest.278AEDD742870E52.title: "Aluminum Block"
+	quest.27DF149228DAE638.quest_desc: ["&bBarium Carbonate&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.27DF149228DAE638.quest_subtitle: "Periodic Elements"
+	quest.27DF149228DAE638.title: "Barium Carbonate"
+	quest.2848F5DC62092F3B.quest_desc: ["&bCopper Ii Sulfate&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2848F5DC62092F3B.quest_subtitle: "Periodic Elements"
+	quest.2848F5DC62092F3B.title: "Copper Ii Sulfate"
+	quest.2883C4222DF19451.quest_desc: ["&bArgon&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2883C4222DF19451.quest_subtitle: "Periodic Elements"
+	quest.2883C4222DF19451.title: "Argon"
+	quest.29520D7392CB6C97.quest_desc: ["&bCadmium Sulfate&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.29520D7392CB6C97.quest_subtitle: "Periodic Elements"
+	quest.29520D7392CB6C97.title: "Cadmium Sulfate"
+	quest.29A2B926C605116D.quest_desc: ["&bCalcium Sulfide&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.29A2B926C605116D.quest_subtitle: "Periodic Elements"
+	quest.29A2B926C605116D.title: "Calcium Sulfide"
+	quest.2A9F93271363421D.quest_desc: ["&bCadmium&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2A9F93271363421D.quest_subtitle: "Periodic Elements"
+	quest.2A9F93271363421D.title: "Cadmium"
+	quest.2B5645698FC3B760.quest_desc: ["&bIron Oxide&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2B5645698FC3B760.quest_subtitle: "Periodic Elements"
+	quest.2B5645698FC3B760.title: "Iron Oxide"
+	quest.2B9E9C0FE04F5B7C.quest_desc: ["&bLead Sulfate&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2B9E9C0FE04F5B7C.quest_subtitle: "Periodic Elements"
+	quest.2B9E9C0FE04F5B7C.title: "Lead Sulfate"
+	quest.2BCD059627238FB5.quest_desc: ["&bIron Ii Sulfate&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2BCD059627238FB5.quest_subtitle: "Periodic Elements"
+	quest.2BCD059627238FB5.title: "Iron Ii Sulfate"
+	quest.2BEE8E00B09F5A99.quest_desc: ["&bIridium Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fIridium Ingot&r."]
+	quest.2BEE8E00B09F5A99.quest_subtitle: "High-Density Element Blocks"
+	quest.2BEE8E00B09F5A99.title: "Iridium Block"
+	quest.2D08F28107A2C09B.quest_desc: ["&bBarium Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2D08F28107A2C09B.quest_subtitle: "Pure Metallic Elements"
+	quest.2D08F28107A2C09B.title: "Barium Dust"
+	quest.2D59EE7B7A1001C3.quest_desc: ["&bCalcium Oxide Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2D59EE7B7A1001C3.quest_subtitle: "Pure Metallic Elements"
+	quest.2D59EE7B7A1001C3.title: "Calcium Oxide Dust"
+	quest.2E2371B5579F021D.quest_desc: ["&bSilver Ingot&r - part of the &ePure Metallic Elements&r progression track.\\n\\nRecipe ingredients include: &fSilver Dust&r, &fSilver Block&r, &fSilver Nugget&r."]
+	quest.2E2371B5579F021D.quest_subtitle: "Pure Metallic Elements"
+	quest.2E2371B5579F021D.title: "Silver Ingot"
+	quest.2EBB3993E4C36058.quest_desc: ["&bAluminum Oxide&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2EBB3993E4C36058.quest_subtitle: "Periodic Elements"
+	quest.2EBB3993E4C36058.title: "Aluminum Oxide"
+	quest.2F15386A3A1DFF50.quest_desc: ["&bLead Ingot&r - part of the &ePure Metallic Elements&r progression track.\\n\\nRecipe ingredients include: &fLead Dust&r, &fLead Block&r, &fLead Nugget&r."]
+	quest.2F15386A3A1DFF50.quest_subtitle: "Pure Metallic Elements"
+	quest.2F15386A3A1DFF50.title: "Lead Ingot"
+	quest.301CAA7B1DCF1A6F.quest_desc: ["&bKeratin Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.301CAA7B1DCF1A6F.quest_subtitle: "Pure Metallic Elements"
+	quest.301CAA7B1DCF1A6F.title: "Keratin Dust"
+	quest.3168DB4CA19A6D2A.quest_desc: ["&bCalcium Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fCalcium Ingot&r."]
+	quest.3168DB4CA19A6D2A.quest_subtitle: "High-Density Element Blocks"
+	quest.3168DB4CA19A6D2A.title: "Calcium Nugget"
+	quest.31E22C518D5024E7.quest_desc: ["&bLutetium Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fLutetium Ingot&r."]
+	quest.31E22C518D5024E7.quest_subtitle: "High-Density Element Blocks"
+	quest.31E22C518D5024E7.title: "Lutetium Nugget"
+	quest.321C45827ED4C384.quest_desc: ["&bNiobium Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fNiobium Ingot&r."]
+	quest.321C45827ED4C384.quest_subtitle: "High-Density Element Blocks"
+	quest.321C45827ED4C384.title: "Niobium Nugget"
+	quest.325E317268563292.quest_desc: ["&bCobalt Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fCobalt Ingot&r."]
+	quest.325E317268563292.quest_subtitle: "High-Density Element Blocks"
+	quest.325E317268563292.title: "Cobalt Nugget"
+	quest.32C8D67C663FA916.quest_desc: ["&bBarium Chloride Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.32C8D67C663FA916.quest_subtitle: "Pure Metallic Elements"
+	quest.32C8D67C663FA916.title: "Barium Chloride Dust"
+	quest.33CA2458AC4E8995.quest_desc: ["&bBeryllium Sulfate Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.33CA2458AC4E8995.quest_subtitle: "Pure Metallic Elements"
+	quest.33CA2458AC4E8995.title: "Beryllium Sulfate Dust"
+	quest.345D9798C3AA8F7B.quest_desc: ["&bSilver Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fSilver Ingot&r."]
+	quest.345D9798C3AA8F7B.quest_subtitle: "High-Density Element Blocks"
+	quest.345D9798C3AA8F7B.title: "Silver Block"
+	quest.37255B160D2CEED0.quest_desc: ["&bCadmium Nitrate Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.37255B160D2CEED0.quest_subtitle: "Pure Metallic Elements"
+	quest.37255B160D2CEED0.title: "Cadmium Nitrate Dust"
+	quest.372672B9DEF17FFD.quest_desc: ["&bBeryllium Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fBeryllium Ingot&r."]
+	quest.372672B9DEF17FFD.quest_subtitle: "High-Density Element Blocks"
+	quest.372672B9DEF17FFD.title: "Beryllium Block"
+	quest.37FB9804DA6985CB.quest_desc: ["&bHafnium Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fHafnium Ingot&r."]
+	quest.37FB9804DA6985CB.quest_subtitle: "High-Density Element Blocks"
+	quest.37FB9804DA6985CB.title: "Hafnium Nugget"
+	quest.3886B0408C267B0D.quest_desc: ["&bTin Ingot&r - part of the &ePure Metallic Elements&r progression track.\\n\\nRecipe ingredients include: &fTin Dust&r, &fTin Block&r, &fTin Nugget&r."]
+	quest.3886B0408C267B0D.quest_subtitle: "Pure Metallic Elements"
+	quest.3886B0408C267B0D.title: "Tin Ingot"
+	quest.3B09689A26B5AD36.quest_desc: ["&bIron Ii Oxide Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3B09689A26B5AD36.quest_subtitle: "Pure Metallic Elements"
+	quest.3B09689A26B5AD36.title: "Iron Ii Oxide Dust"
+	quest.3B2A66E092A8CF78.quest_desc: ["&bPlatinum Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fPlatinum Ingot&r."]
+	quest.3B2A66E092A8CF78.quest_subtitle: "High-Density Element Blocks"
+	quest.3B2A66E092A8CF78.title: "Platinum Nugget"
+	quest.3B6A5A330B275F04.quest_desc: ["&bCalcium Chloride&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3B6A5A330B275F04.quest_subtitle: "Periodic Elements"
+	quest.3B6A5A330B275F04.title: "Calcium Chloride"
+	quest.3B77F9955092CD25.quest_desc: ["&bAluminum Ingot&r - part of the &ePure Metallic Elements&r progression track.\\n\\nRecipe ingredients include: &fAluminum Dust&r, &fAluminum Block&r, &fAluminum Nugget&r."]
+	quest.3B77F9955092CD25.quest_subtitle: "Pure Metallic Elements"
+	quest.3B77F9955092CD25.title: "Aluminum Ingot"
+	quest.3B7DF4EC8E2B8DD7.quest_desc: ["&bCobalt Carbonate Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3B7DF4EC8E2B8DD7.quest_subtitle: "Pure Metallic Elements"
+	quest.3B7DF4EC8E2B8DD7.title: "Cobalt Carbonate Dust"
+	quest.3BFC9DD248F74A49.quest_desc: ["&bChromium Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fChromium Ingot&r."]
+	quest.3BFC9DD248F74A49.quest_subtitle: "High-Density Element Blocks"
+	quest.3BFC9DD248F74A49.title: "Chromium Block"
+	quest.3C280404EEEE35F2.quest_desc: ["&bBeryllium Hydroxide&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3C280404EEEE35F2.quest_subtitle: "Periodic Elements"
+	quest.3C280404EEEE35F2.title: "Beryllium Hydroxide"
+	quest.3C619F286FC2A49E.quest_desc: ["&bCaffeine Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3C619F286FC2A49E.quest_subtitle: "Pure Metallic Elements"
+	quest.3C619F286FC2A49E.title: "Caffeine Dust"
+	quest.3CDA71255C9AA034.quest_desc: ["&bCopper Carbonate Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3CDA71255C9AA034.quest_subtitle: "Pure Metallic Elements"
+	quest.3CDA71255C9AA034.title: "Copper Carbonate Dust"
+	quest.3CEE70C4C4AF5EFF.quest_desc: ["&bHolmium Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fHolmium Ingot&r."]
+	quest.3CEE70C4C4AF5EFF.quest_subtitle: "High-Density Element Blocks"
+	quest.3CEE70C4C4AF5EFF.title: "Holmium Nugget"
+	quest.3D512EC13983C4FA.quest_desc: ["&bCalcium Nitrate&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3D512EC13983C4FA.quest_subtitle: "Periodic Elements"
+	quest.3D512EC13983C4FA.title: "Calcium Nitrate"
+	quest.3E0A99BCEAB3F22B.quest_desc: ["&bCopper I Oxide Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3E0A99BCEAB3F22B.quest_subtitle: "Pure Metallic Elements"
+	quest.3E0A99BCEAB3F22B.title: "Copper I Oxide Dust"
+	quest.3E253B0CBFB605C8.quest_desc: ["&bBarium Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fBarium Ingot&r."]
+	quest.3E253B0CBFB605C8.quest_subtitle: "High-Density Element Blocks"
+	quest.3E253B0CBFB605C8.title: "Barium Nugget"
+	quest.3E84CC174F8ED349.quest_desc: ["&bErbium Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fErbium Ingot&r."]
+	quest.3E84CC174F8ED349.quest_subtitle: "High-Density Element Blocks"
+	quest.3E84CC174F8ED349.title: "Erbium Block"
+	quest.3ECA2AFDD5B36F24.quest_desc: ["&bMagnesium Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fMagnesium Ingot&r."]
+	quest.3ECA2AFDD5B36F24.quest_subtitle: "High-Density Element Blocks"
+	quest.3ECA2AFDD5B36F24.title: "Magnesium Nugget"
+	quest.3EF729CC6541C108.quest_desc: ["&bCalcium Hydroxide&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3EF729CC6541C108.quest_subtitle: "Periodic Elements"
+	quest.3EF729CC6541C108.title: "Calcium Hydroxide"
+	quest.3F052631B4BA77E8.quest_desc: ["&bLead Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3F052631B4BA77E8.quest_subtitle: "Pure Metallic Elements"
+	quest.3F052631B4BA77E8.title: "Lead Dust"
+	quest.3F09BF8B2875991C.quest_desc: ["&bAntimony Trioxide Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3F09BF8B2875991C.quest_subtitle: "Pure Metallic Elements"
+	quest.3F09BF8B2875991C.title: "Antimony Trioxide Dust"
+	quest.407F5BE011F0CB6D.quest_desc: ["&bCalcium Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.407F5BE011F0CB6D.quest_subtitle: "Pure Metallic Elements"
+	quest.407F5BE011F0CB6D.title: "Calcium Dust"
+	quest.40BFC26C32A60461.quest_desc: ["&bRhenium Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fRhenium Ingot&r."]
+	quest.40BFC26C32A60461.quest_subtitle: "High-Density Element Blocks"
+	quest.40BFC26C32A60461.title: "Rhenium Block"
+	quest.41A723C947D5DDE3.quest_desc: ["&bBeryllium Sulfate&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.41A723C947D5DDE3.quest_subtitle: "Periodic Elements"
+	quest.41A723C947D5DDE3.title: "Beryllium Sulfate"
+	quest.4228F87F7FF13104.quest_desc: ["&bAcetic Acid&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4228F87F7FF13104.quest_subtitle: "Periodic Elements"
+	quest.4228F87F7FF13104.title: "Acetic Acid"
+	quest.4274790BA7AA381D.quest_desc: ["&bBeryllium Carbonate&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4274790BA7AA381D.quest_subtitle: "Periodic Elements"
+	quest.4274790BA7AA381D.title: "Beryllium Carbonate"
+	quest.42A10DE77F6C9FE6.quest_desc: ["&bSodium Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fSodium Ingot&r."]
+	quest.42A10DE77F6C9FE6.quest_subtitle: "High-Density Element Blocks"
+	quest.42A10DE77F6C9FE6.title: "Sodium Nugget"
+	quest.42E858C6B44618B6.quest_desc: ["&bBeryllium Chloride Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.42E858C6B44618B6.quest_subtitle: "Pure Metallic Elements"
+	quest.42E858C6B44618B6.title: "Beryllium Chloride Dust"
+	quest.432CB1DFE5B3746F.quest_desc: ["&bAntimony Trisulfide&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.432CB1DFE5B3746F.quest_subtitle: "Periodic Elements"
+	quest.432CB1DFE5B3746F.title: "Antimony Trisulfide"
+	quest.4349A07A1DF5DFFF.quest_desc: ["&bGadolinium Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fGadolinium Ingot&r."]
+	quest.4349A07A1DF5DFFF.quest_subtitle: "High-Density Element Blocks"
+	quest.4349A07A1DF5DFFF.title: "Gadolinium Nugget"
+	quest.43F8B98C2226292E.quest_desc: ["&bAntimony Trisulfide Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.43F8B98C2226292E.quest_subtitle: "Pure Metallic Elements"
+	quest.43F8B98C2226292E.title: "Antimony Trisulfide Dust"
+	quest.4483ACA24C8F8AC2.quest_desc: ["&bAmmonium Chloride&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4483ACA24C8F8AC2.quest_subtitle: "Periodic Elements"
+	quest.4483ACA24C8F8AC2.title: "Ammonium Chloride"
+	quest.44A64B24C81A4011.quest_desc: ["&bLead Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fLead Ingot&r."]
+	quest.44A64B24C81A4011.quest_subtitle: "High-Density Element Blocks"
+	quest.44A64B24C81A4011.title: "Lead Block"
+	quest.44FAC5471BAB560E.quest_desc: ["&bGold Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.44FAC5471BAB560E.quest_subtitle: "Pure Metallic Elements"
+	quest.44FAC5471BAB560E.title: "Gold Dust"
+	quest.450D6C6B25260618.quest_desc: ["&bChromium Oxide Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.450D6C6B25260618.quest_subtitle: "Pure Metallic Elements"
+	quest.450D6C6B25260618.title: "Chromium Oxide Dust"
+	quest.4558474E1A0EB731.quest_desc: ["&bIron Ii Sulfate Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4558474E1A0EB731.quest_subtitle: "Pure Metallic Elements"
+	quest.4558474E1A0EB731.title: "Iron Ii Sulfate Dust"
+	quest.45821F71591B0D68.quest_desc: ["&bFrancium Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fFrancium Ingot&r."]
+	quest.45821F71591B0D68.quest_subtitle: "High-Density Element Blocks"
+	quest.45821F71591B0D68.title: "Francium Nugget"
+	quest.45E5AD94C850710B.quest_desc: ["&bDysprosium Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fDysprosium Ingot&r."]
+	quest.45E5AD94C850710B.quest_subtitle: "High-Density Element Blocks"
+	quest.45E5AD94C850710B.title: "Dysprosium Block"
+	quest.477014C312E33162.quest_desc: ["&bProtactinium Ingot&r - part of the &ePure Metallic Elements&r progression track.\\n\\nRecipe ingredients include: &fProtactinium Dust&r, &fProtactinium Block&r, &fProtactinium Nugget&r."]
+	quest.477014C312E33162.quest_subtitle: "Pure Metallic Elements"
+	quest.477014C312E33162.title: "Protactinium Ingot"
+	quest.47DF0E73102B0E08.quest_desc: ["&bFrancium Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fFrancium Ingot&r."]
+	quest.47DF0E73102B0E08.quest_subtitle: "High-Density Element Blocks"
+	quest.47DF0E73102B0E08.title: "Francium Block"
+	quest.4AE3AB5E5C5603DA.quest_desc: ["&bPolonium Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fPolonium Ingot&r."]
+	quest.4AE3AB5E5C5603DA.quest_subtitle: "High-Density Element Blocks"
+	quest.4AE3AB5E5C5603DA.title: "Polonium Nugget"
+	quest.4BC5FAB7609BDC6C.quest_desc: ["&bCalcium Nitrate Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4BC5FAB7609BDC6C.quest_subtitle: "Pure Metallic Elements"
+	quest.4BC5FAB7609BDC6C.title: "Calcium Nitrate Dust"
+	quest.4C9A654816205A57.quest_desc: ["&bBeryllium&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4C9A654816205A57.quest_subtitle: "Periodic Elements"
+	quest.4C9A654816205A57.title: "Beryllium"
+	quest.4CBE089C73BEBB81.quest_desc: ["&bRhodium Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fRhodium Ingot&r."]
+	quest.4CBE089C73BEBB81.quest_subtitle: "High-Density Element Blocks"
+	quest.4CBE089C73BEBB81.title: "Rhodium Nugget"
+	quest.4CC4C94137111A4E.quest_desc: ["&bAluminum Oxide Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4CC4C94137111A4E.quest_subtitle: "Pure Metallic Elements"
+	quest.4CC4C94137111A4E.title: "Aluminum Oxide Dust"
+	quest.4E078465ABBD4C62.quest_desc: ["&bBarium Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fBarium Ingot&r."]
+	quest.4E078465ABBD4C62.quest_subtitle: "High-Density Element Blocks"
+	quest.4E078465ABBD4C62.title: "Barium Block"
+	quest.4E0D97F3E3C168E9.quest_desc: ["&bProtactinium Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4E0D97F3E3C168E9.quest_subtitle: "Pure Metallic Elements"
+	quest.4E0D97F3E3C168E9.title: "Protactinium Dust"
+	quest.4EA9F5922BE401B5.quest_desc: ["&bBarium Chloride&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4EA9F5922BE401B5.quest_subtitle: "Periodic Elements"
+	quest.4EA9F5922BE401B5.title: "Barium Chloride"
+	quest.4F1EE0F3B3A1F6A0.quest_desc: ["&bCalcium Carbonate&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4F1EE0F3B3A1F6A0.quest_subtitle: "Periodic Elements"
+	quest.4F1EE0F3B3A1F6A0.title: "Calcium Carbonate"
+	quest.4F24F5E2F5BEA2E8.quest_desc: ["&bNickel Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fNickel Ingot&r."]
+	quest.4F24F5E2F5BEA2E8.quest_subtitle: "High-Density Element Blocks"
+	quest.4F24F5E2F5BEA2E8.title: "Nickel Nugget"
+	quest.4F47A93C3742AB74.quest_desc: ["&bBeryllium Hydroxide Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4F47A93C3742AB74.quest_subtitle: "Pure Metallic Elements"
+	quest.4F47A93C3742AB74.title: "Beryllium Hydroxide Dust"
+	quest.4FAD4BFD4AB87653.quest_desc: ["&bCobalt Nitrate Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4FAD4BFD4AB87653.quest_subtitle: "Pure Metallic Elements"
+	quest.4FAD4BFD4AB87653.title: "Cobalt Nitrate Dust"
+	quest.5202355B4BB21B2B.quest_desc: ["&bOsmium Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fOsmium Ingot&r."]
+	quest.5202355B4BB21B2B.quest_subtitle: "High-Density Element Blocks"
+	quest.5202355B4BB21B2B.title: "Osmium Block"
+	quest.525AADDA3FFFFDC7.quest_desc: ["&bArsenic Sulfide&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.525AADDA3FFFFDC7.quest_subtitle: "Periodic Elements"
+	quest.525AADDA3FFFFDC7.title: "Arsenic Sulfide"
+	quest.5272140643CA7F98.quest_desc: ["&bActinium Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5272140643CA7F98.quest_subtitle: "Pure Metallic Elements"
+	quest.5272140643CA7F98.title: "Actinium Dust"
+	quest.531A19B963329275.quest_desc: ["&bIron Oxide Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.531A19B963329275.quest_subtitle: "Pure Metallic Elements"
+	quest.531A19B963329275.title: "Iron Oxide Dust"
+	quest.54D92ED26BEAEB2F.quest_desc: ["&bAcetylsalicylic Acid&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.54D92ED26BEAEB2F.quest_subtitle: "Periodic Elements"
+	quest.54D92ED26BEAEB2F.title: "Acetylsalicylic Acid"
+	quest.559FC68781079941.quest_desc: ["&bCadmium Carbonate&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.559FC68781079941.quest_subtitle: "Periodic Elements"
+	quest.559FC68781079941.title: "Cadmium Carbonate"
+	quest.55AC026932DBF4F9.quest_desc: ["Prepare rare-element metal blocks (Protactinium, Radium, Polonium, Thallium, Tantalum, etc.) for Paulius Duhas!"]
+	quest.55AC026932DBF4F9.quest_subtitle: "High-Density Element Blocks"
+	quest.55AC026932DBF4F9.title: "&dIII. Dense Element Metal Blocks \\& Plates"
+	quest.569221B483B27270.quest_desc: ["&bLanthanum Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fLanthanum Ingot&r."]
+	quest.569221B483B27270.quest_subtitle: "High-Density Element Blocks"
+	quest.569221B483B27270.title: "Lanthanum Nugget"
+	quest.572F09F3317B0001.quest_desc: ["&bActinium&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.572F09F3317B0001.quest_subtitle: "Periodic Elements"
+	quest.572F09F3317B0001.title: "Actinium"
+	quest.5759326CF29C7881.quest_desc: ["&bBarium Oxide&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5759326CF29C7881.quest_subtitle: "Periodic Elements"
+	quest.5759326CF29C7881.title: "Barium Oxide"
+	quest.57C68E2A77FB485E.quest_desc: ["&bAmericium&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.57C68E2A77FB485E.quest_subtitle: "Periodic Elements"
+	quest.57C68E2A77FB485E.title: "Americium"
+	quest.57EE7629BEF56BEA.quest_desc: ["&bBeryllium Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.57EE7629BEF56BEA.quest_subtitle: "Pure Metallic Elements"
+	quest.57EE7629BEF56BEA.title: "Beryllium Dust"
+	quest.58C8234835347120.quest_desc: ["&bStrontium Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fStrontium Ingot&r."]
+	quest.58C8234835347120.quest_subtitle: "High-Density Element Blocks"
+	quest.58C8234835347120.title: "Strontium Block"
+	quest.58F4D9E5E76CF6E6.quest_desc: ["&bTin Oxide&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.58F4D9E5E76CF6E6.quest_subtitle: "Periodic Elements"
+	quest.58F4D9E5E76CF6E6.title: "Tin Oxide"
+	quest.59C012D81839DD77.quest_desc: ["&bCesium Sulfate Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.59C012D81839DD77.quest_subtitle: "Pure Metallic Elements"
+	quest.59C012D81839DD77.title: "Cesium Sulfate Dust"
+	quest.59EA009542E00E0B.quest_desc: ["&bAstatine&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.59EA009542E00E0B.quest_subtitle: "Periodic Elements"
+	quest.59EA009542E00E0B.title: "Astatine"
+	quest.5A1CD52D045429AA.quest_desc: ["&bCesium Nitrate Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5A1CD52D045429AA.quest_subtitle: "Pure Metallic Elements"
+	quest.5A1CD52D045429AA.title: "Cesium Nitrate Dust"
+	quest.5A9F0F1A048B82C4.quest_desc: ["&bCesium Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fCesium Ingot&r."]
+	quest.5A9F0F1A048B82C4.quest_subtitle: "High-Density Element Blocks"
+	quest.5A9F0F1A048B82C4.title: "Cesium Nugget"
+	quest.5B5CAC9DCF8750D7.quest_desc: ["&bMolybdenum Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fMolybdenum Ingot&r."]
+	quest.5B5CAC9DCF8750D7.quest_subtitle: "High-Density Element Blocks"
+	quest.5B5CAC9DCF8750D7.title: "Molybdenum Block"
+	quest.5C2D2CAE25722240.quest_desc: ["&bCadmium Sulfide&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5C2D2CAE25722240.quest_subtitle: "Periodic Elements"
+	quest.5C2D2CAE25722240.title: "Cadmium Sulfide"
+	quest.5C8CFADD5684E330.quest_desc: ["&bManganese Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fManganese Ingot&r."]
+	quest.5C8CFADD5684E330.quest_subtitle: "High-Density Element Blocks"
+	quest.5C8CFADD5684E330.title: "Manganese Nugget"
+	quest.5CC303159FBA328B.quest_desc: ["&bChromium Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fChromium Ingot&r."]
+	quest.5CC303159FBA328B.quest_subtitle: "High-Density Element Blocks"
+	quest.5CC303159FBA328B.title: "Chromium Nugget"
+	quest.5CD699FAAC50A54A.quest_desc: ["&bCerium Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fCerium Ingot&r."]
+	quest.5CD699FAAC50A54A.quest_subtitle: "High-Density Element Blocks"
+	quest.5CD699FAAC50A54A.title: "Cerium Nugget"
+	quest.5D170AD3B82659BC.quest_desc: ["&bMagnesium Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fMagnesium Ingot&r."]
+	quest.5D170AD3B82659BC.quest_subtitle: "High-Density Element Blocks"
+	quest.5D170AD3B82659BC.title: "Magnesium Block"
+	quest.5D296A2329C5B116.quest_desc: ["&bIron Disulfide Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5D296A2329C5B116.quest_subtitle: "Pure Metallic Elements"
+	quest.5D296A2329C5B116.title: "Iron Disulfide Dust"
+	quest.5D75AAF75DD53590.quest_desc: ["&bProtactinium Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fProtactinium Ingot&r."]
+	quest.5D75AAF75DD53590.quest_subtitle: "High-Density Element Blocks"
+	quest.5D75AAF75DD53590.title: "Protactinium Nugget"
+	quest.5ED843611B14CC04.quest_desc: ["&bKeratin&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5ED843611B14CC04.quest_subtitle: "Periodic Elements"
+	quest.5ED843611B14CC04.title: "Keratin"
+	quest.5F24F2BF83925FB9.quest_desc: ["&bCesium Carbonate Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5F24F2BF83925FB9.quest_subtitle: "Pure Metallic Elements"
+	quest.5F24F2BF83925FB9.title: "Cesium Carbonate Dust"
+	quest.5F9160036CE68692.quest_desc: ["&bRuthenium Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fRuthenium Ingot&r."]
+	quest.5F9160036CE68692.quest_subtitle: "High-Density Element Blocks"
+	quest.5F9160036CE68692.title: "Ruthenium Block"
+	quest.600DF4BB64EA01BE.quest_desc: ["&bLithium Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fLithium Ingot&r."]
+	quest.600DF4BB64EA01BE.quest_subtitle: "High-Density Element Blocks"
+	quest.600DF4BB64EA01BE.title: "Lithium Nugget"
+	quest.60337924799BBAC4.quest_desc: ["&bTin Oxide Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.60337924799BBAC4.quest_subtitle: "Pure Metallic Elements"
+	quest.60337924799BBAC4.title: "Tin Oxide Dust"
+	quest.6048FB49D4A3889F.quest_desc: ["&bBeryllium Oxide&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6048FB49D4A3889F.quest_subtitle: "Periodic Elements"
+	quest.6048FB49D4A3889F.title: "Beryllium Oxide"
+	quest.60C7BA695AA304F9.quest_desc: ["&bBeryllium Carbonate Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.60C7BA695AA304F9.quest_subtitle: "Pure Metallic Elements"
+	quest.60C7BA695AA304F9.title: "Beryllium Carbonate Dust"
+	quest.6162BB39FFCC855D.quest_desc: ["&bCadmium Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fCadmium Ingot&r."]
+	quest.6162BB39FFCC855D.quest_subtitle: "High-Density Element Blocks"
+	quest.6162BB39FFCC855D.title: "Cadmium Block"
+	quest.61C8D477B3E0E2CF.quest_desc: ["&bManganese Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fManganese Ingot&r."]
+	quest.61C8D477B3E0E2CF.quest_subtitle: "High-Density Element Blocks"
+	quest.61C8D477B3E0E2CF.title: "Manganese Block"
+	quest.62316723B50FC2BD.quest_desc: ["&bIridium Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fIridium Ingot&r."]
+	quest.62316723B50FC2BD.quest_subtitle: "High-Density Element Blocks"
+	quest.62316723B50FC2BD.title: "Iridium Nugget"
+	quest.6315281CAA75D9AA.quest_desc: ["&bCesium Chloride Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6315281CAA75D9AA.quest_subtitle: "Pure Metallic Elements"
+	quest.6315281CAA75D9AA.title: "Cesium Chloride Dust"
+	quest.63B3CC1F8BA4C8CA.quest_desc: ["&bLead Carbonate Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.63B3CC1F8BA4C8CA.quest_subtitle: "Pure Metallic Elements"
+	quest.63B3CC1F8BA4C8CA.title: "Lead Carbonate Dust"
+	quest.6444215DD1A3FA4D.quest_desc: ["&bArsenic&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6444215DD1A3FA4D.quest_subtitle: "Periodic Elements"
+	quest.6444215DD1A3FA4D.title: "Arsenic"
+	quest.64673D76243E1648.quest_desc: ["&bEuropium Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fEuropium Ingot&r."]
+	quest.64673D76243E1648.quest_subtitle: "High-Density Element Blocks"
+	quest.64673D76243E1648.title: "Europium Nugget"
+	quest.65CAC44478AE24EB.quest_desc: ["&bBarium&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.65CAC44478AE24EB.quest_subtitle: "Periodic Elements"
+	quest.65CAC44478AE24EB.title: "Barium"
+	quest.65E812ED562D8678.quest_desc: ["&bGold&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.65E812ED562D8678.quest_subtitle: "Periodic Elements"
+	quest.65E812ED562D8678.title: "Gold"
+	quest.6621F4A3CF6DBA9E.quest_desc: ["&bIron Ii Oxide&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6621F4A3CF6DBA9E.quest_subtitle: "Periodic Elements"
+	quest.6621F4A3CF6DBA9E.title: "Iron Ii Oxide"
+	quest.6676ABB262D5B5AE.quest_desc: ["&bLead Sulfate Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6676ABB262D5B5AE.quest_subtitle: "Pure Metallic Elements"
+	quest.6676ABB262D5B5AE.title: "Lead Sulfate Dust"
+	quest.6782825362AB8028.quest_desc: ["&bTin Sulfate&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6782825362AB8028.quest_subtitle: "Periodic Elements"
+	quest.6782825362AB8028.title: "Tin Sulfate"
+	quest.6819719C7AB88529.quest_desc: ["&bProtactinium&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6819719C7AB88529.quest_subtitle: "Periodic Elements"
+	quest.6819719C7AB88529.title: "Protactinium"
+	quest.686D93A0D6FBA0DD.quest_desc: ["&bBeta Carotene Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.686D93A0D6FBA0DD.quest_subtitle: "Pure Metallic Elements"
+	quest.686D93A0D6FBA0DD.title: "Beta Carotene Dust"
+	quest.68A47D1D5B267AB2.quest_desc: ["&bBismuth Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fBismuth Ingot&r."]
+	quest.68A47D1D5B267AB2.quest_subtitle: "High-Density Element Blocks"
+	quest.68A47D1D5B267AB2.title: "Bismuth Block"
+	quest.6920C2D39DF1EF9C.quest_desc: ["&bAcetylsalicylic Acid Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6920C2D39DF1EF9C.quest_subtitle: "Pure Metallic Elements"
+	quest.6920C2D39DF1EF9C.title: "Acetylsalicylic Acid Dust"
+	quest.6966227FA370C1DB.quest_desc: ["&bLutetium Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fLutetium Ingot&r."]
+	quest.6966227FA370C1DB.quest_subtitle: "High-Density Element Blocks"
+	quest.6966227FA370C1DB.title: "Lutetium Block"
+	quest.699E5EA69F85DE83.quest_desc: ["&bLead&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.699E5EA69F85DE83.quest_subtitle: "Periodic Elements"
+	quest.699E5EA69F85DE83.title: "Lead"
+	quest.6B039C9E39403602.quest_desc: ["&bNiobium Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fNiobium Ingot&r."]
+	quest.6B039C9E39403602.quest_subtitle: "High-Density Element Blocks"
+	quest.6B039C9E39403602.title: "Niobium Block"
+	quest.6B04D16EBD053CE4.quest_desc: ["&bCesium Hydroxide Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6B04D16EBD053CE4.quest_subtitle: "Pure Metallic Elements"
+	quest.6B04D16EBD053CE4.title: "Cesium Hydroxide Dust"
+	quest.6B11E65081E4A78E.quest_desc: ["&bBarium Sulfide&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6B11E65081E4A78E.quest_subtitle: "Periodic Elements"
+	quest.6B11E65081E4A78E.title: "Barium Sulfide"
+	quest.6B21937327B1D629.quest_desc: ["&bLead Oxide&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6B21937327B1D629.quest_subtitle: "Periodic Elements"
+	quest.6B21937327B1D629.title: "Lead Oxide"
+	quest.6BC17593CCED7CFB.quest_desc: ["&bAluminum Hydroxide&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6BC17593CCED7CFB.quest_subtitle: "Periodic Elements"
+	quest.6BC17593CCED7CFB.title: "Aluminum Hydroxide"
+	quest.6CB363CADB06BA80.quest_desc: ["&bCaffeine&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6CB363CADB06BA80.quest_subtitle: "Periodic Elements"
+	quest.6CB363CADB06BA80.title: "Caffeine"
+	quest.6D74D518FEB0B762.quest_desc: ["&bBeta Carotene&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6D74D518FEB0B762.quest_subtitle: "Periodic Elements"
+	quest.6D74D518FEB0B762.title: "Beta Carotene"
+	quest.6DA514BB22A5EA0B.quest_desc: ["&bRadium Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fRadium Ingot&r."]
+	quest.6DA514BB22A5EA0B.quest_subtitle: "High-Density Element Blocks"
+	quest.6DA514BB22A5EA0B.title: "Radium Nugget"
+	quest.6DE0A1E6945F8232.quest_desc: ["&bAluminum Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6DE0A1E6945F8232.quest_subtitle: "Pure Metallic Elements"
+	quest.6DE0A1E6945F8232.title: "Aluminum Dust"
+	quest.6E2E9FB95BAC1061.quest_desc: ["&bCopper Ii Hydroxide Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6E2E9FB95BAC1061.quest_subtitle: "Pure Metallic Elements"
+	quest.6E2E9FB95BAC1061.title: "Copper Ii Hydroxide Dust"
+	quest.6E58BD58CA306FA2.quest_desc: ["&bAcetylene&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6E58BD58CA306FA2.quest_subtitle: "Periodic Elements"
+	quest.6E58BD58CA306FA2.title: "Acetylene"
+	quest.6E929AFC115F66E4.quest_desc: ["&bBismuth Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fBismuth Ingot&r."]
+	quest.6E929AFC115F66E4.quest_subtitle: "High-Density Element Blocks"
+	quest.6E929AFC115F66E4.title: "Bismuth Nugget"
+	quest.6FF933C717FBDA3D.quest_desc: ["&bPotassium Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fPotassium Ingot&r."]
+	quest.6FF933C717FBDA3D.quest_subtitle: "High-Density Element Blocks"
+	quest.6FF933C717FBDA3D.title: "Potassium Block"
+	quest.7059401A31147364.quest_desc: ["&bAluminum Hydroxide Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7059401A31147364.quest_subtitle: "Pure Metallic Elements"
+	quest.7059401A31147364.title: "Aluminum Hydroxide Dust"
+	quest.714829CC1787F069.quest_desc: ["&bRuthenium Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fRuthenium Ingot&r."]
+	quest.714829CC1787F069.quest_subtitle: "High-Density Element Blocks"
+	quest.714829CC1787F069.title: "Ruthenium Nugget"
+	quest.71C3ABDD34E3D38E.quest_desc: ["Hydrogen through Argon and organic/reactive chemical compounds."]
+	quest.71C3ABDD34E3D38E.quest_subtitle: "Periodic Elements"
+	quest.71C3ABDD34E3D38E.title: "&bI. Light \\& Non-Metal Elements"
+	quest.71FB8CFF98685802.quest_desc: ["&bEuropium Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fEuropium Ingot&r."]
+	quest.71FB8CFF98685802.quest_subtitle: "High-Density Element Blocks"
+	quest.71FB8CFF98685802.title: "Europium Block"
+	quest.72D0BC5551CBBA7A.quest_desc: ["&bCalcium Carbonate Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.72D0BC5551CBBA7A.quest_subtitle: "Pure Metallic Elements"
+	quest.72D0BC5551CBBA7A.title: "Calcium Carbonate Dust"
+	quest.72E4FD0C66908827.quest_desc: ["&bPalladium Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fPalladium Ingot&r."]
+	quest.72E4FD0C66908827.quest_subtitle: "High-Density Element Blocks"
+	quest.72E4FD0C66908827.title: "Palladium Block"
+	quest.72E95BC38FCB090D.quest_desc: ["&bCalcium Oxide&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.72E95BC38FCB090D.quest_subtitle: "Periodic Elements"
+	quest.72E95BC38FCB090D.title: "Calcium Oxide"
+	quest.7333B11AE5B9CBF8.quest_desc: ["&bCopper Nitrate Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7333B11AE5B9CBF8.quest_subtitle: "Pure Metallic Elements"
+	quest.7333B11AE5B9CBF8.title: "Copper Nitrate Dust"
+	quest.734D893568727DB5.quest_desc: ["&bBeryllium Nitrate&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.734D893568727DB5.quest_subtitle: "Periodic Elements"
+	quest.734D893568727DB5.title: "Beryllium Nitrate"
+	quest.7397AC2EE398C74A.quest_desc: ["&bCadmium Sulfide Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7397AC2EE398C74A.quest_subtitle: "Pure Metallic Elements"
+	quest.7397AC2EE398C74A.title: "Cadmium Sulfide Dust"
+	quest.75F0B00B4D87888C.quest_desc: ["&bGallium Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fGallium Ingot&r."]
+	quest.75F0B00B4D87888C.quest_subtitle: "High-Density Element Blocks"
+	quest.75F0B00B4D87888C.title: "Gallium Block"
+	quest.760E29A2602A147D.quest_desc: ["&bBismuth Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.760E29A2602A147D.quest_subtitle: "Pure Metallic Elements"
+	quest.760E29A2602A147D.title: "Bismuth Dust"
+	quest.76FE1135C61AE32D.quest_desc: ["&bBoron&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.76FE1135C61AE32D.quest_subtitle: "Periodic Elements"
+	quest.76FE1135C61AE32D.title: "Boron"
+	quest.770A6A1F0FB52B36.quest_desc: ["&bErbium Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fErbium Ingot&r."]
+	quest.770A6A1F0FB52B36.quest_subtitle: "High-Density Element Blocks"
+	quest.770A6A1F0FB52B36.title: "Erbium Nugget"
+	quest.773670D5E4746512.quest_desc: ["&bDysprosium Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fDysprosium Ingot&r."]
+	quest.773670D5E4746512.quest_subtitle: "High-Density Element Blocks"
+	quest.773670D5E4746512.title: "Dysprosium Nugget"
+	quest.7737AC44021F4D36.quest_desc: ["&bAmmonium Chloride Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7737AC44021F4D36.quest_subtitle: "Pure Metallic Elements"
+	quest.7737AC44021F4D36.title: "Ammonium Chloride Dust"
+	quest.774F58859EC41C9F.quest_desc: ["&bAmide Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.774F58859EC41C9F.quest_subtitle: "Pure Metallic Elements"
+	quest.774F58859EC41C9F.title: "Amide Dust"
+	quest.777FD14B0B84B819.quest_desc: ["&bActinium Ingot&r - part of the &ePure Metallic Elements&r progression track.\\n\\nRecipe ingredients include: &fActinium Dust&r, &fActinium Block&r, &fActinium Nugget&r."]
+	quest.777FD14B0B84B819.quest_subtitle: "Pure Metallic Elements"
+	quest.777FD14B0B84B819.title: "Actinium Ingot"
+	quest.78328CA18F43232F.quest_desc: ["&bCopper Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.78328CA18F43232F.quest_subtitle: "Pure Metallic Elements"
+	quest.78328CA18F43232F.title: "Copper Dust"
+	quest.784CA1E58886245C.quest_desc: ["&bCellulose Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.784CA1E58886245C.quest_subtitle: "Pure Metallic Elements"
+	quest.784CA1E58886245C.title: "Cellulose Dust"
+	quest.78E71E3B8FE47FEB.quest_desc: ["&bCobalt Sulfate Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.78E71E3B8FE47FEB.quest_subtitle: "Pure Metallic Elements"
+	quest.78E71E3B8FE47FEB.title: "Cobalt Sulfate Dust"
+	quest.7902D7B6FB548427.quest_desc: ["&bChromium Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7902D7B6FB548427.quest_subtitle: "Pure Metallic Elements"
+	quest.7902D7B6FB548427.title: "Chromium Dust"
+	quest.795AA5D04C76A55A.quest_desc: ["&bAntimony Trioxide&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.795AA5D04C76A55A.quest_subtitle: "Periodic Elements"
+	quest.795AA5D04C76A55A.title: "Antimony Trioxide"
+	quest.797AF3CF3B70EFCC.quest_desc: ["&bCopper I Sulfide Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.797AF3CF3B70EFCC.quest_subtitle: "Pure Metallic Elements"
+	quest.797AF3CF3B70EFCC.title: "Copper I Sulfide Dust"
+	quest.797FC918F1589CC6.quest_desc: ["&bBarium Nitrate Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.797FC918F1589CC6.quest_subtitle: "Pure Metallic Elements"
+	quest.797FC918F1589CC6.title: "Barium Nitrate Dust"
+	quest.7AC8DB85947947A8.quest_desc: ["&bHolmium Block&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fHolmium Ingot&r."]
+	quest.7AC8DB85947947A8.quest_subtitle: "High-Density Element Blocks"
+	quest.7AC8DB85947947A8.title: "Holmium Block"
+	quest.7B2F0B0E43E3CA56.quest_desc: ["&bBarium Oxide Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7B2F0B0E43E3CA56.quest_subtitle: "Pure Metallic Elements"
+	quest.7B2F0B0E43E3CA56.title: "Barium Oxide Dust"
+	quest.7B40C255243BED30.quest_desc: ["&bCopper&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7B40C255243BED30.quest_subtitle: "Periodic Elements"
+	quest.7B40C255243BED30.title: "Copper"
+	quest.7D2265A068B0D927.quest_desc: ["&bCopper Ii Hydroxide&r - part of the &ePeriodic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7D2265A068B0D927.quest_subtitle: "Periodic Elements"
+	quest.7D2265A068B0D927.title: "Copper Ii Hydroxide"
+	quest.7D356060E445BA9D.quest_desc: ["&bTin Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fTin Ingot&r."]
+	quest.7D356060E445BA9D.quest_subtitle: "High-Density Element Blocks"
+	quest.7D356060E445BA9D.title: "Tin Nugget"
+	quest.7D916251F3F19ACB.quest_desc: ["&bBarium Hydroxide Dust&r - part of the &ePure Metallic Elements&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7D916251F3F19ACB.quest_subtitle: "Pure Metallic Elements"
+	quest.7D916251F3F19ACB.title: "Barium Hydroxide Dust"
+	quest.7DABF26B24CFD31B.quest_desc: ["&bPalladium Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fPalladium Ingot&r."]
+	quest.7DABF26B24CFD31B.quest_subtitle: "High-Density Element Blocks"
+	quest.7DABF26B24CFD31B.title: "Palladium Nugget"
+	quest.7F2F3175BE506D13.quest_desc: ["&bMolybdenum Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fMolybdenum Ingot&r."]
+	quest.7F2F3175BE506D13.quest_subtitle: "High-Density Element Blocks"
+	quest.7F2F3175BE506D13.title: "Molybdenum Nugget"
+	quest.7F741DD050B0B06A.quest_desc: ["&bStrontium Nugget&r - part of the &eHigh-Density Element Blocks&r progression track.\\n\\nRecipe ingredients include: &fStrontium Ingot&r."]
+	quest.7F741DD050B0B06A.quest_subtitle: "High-Density Element Blocks"
+	quest.7F741DD050B0B06A.title: "Strontium Nugget"
+}

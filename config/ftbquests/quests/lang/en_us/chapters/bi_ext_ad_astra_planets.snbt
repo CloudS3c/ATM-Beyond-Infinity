@@ -1,0 +1,647 @@
+{
+	quest.0045F4666A39DDCA.quest_desc: ["&bUmbrite Nugget&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0045F4666A39DDCA.quest_subtitle: "Deep Space Exploration"
+	quest.0045F4666A39DDCA.title: "Umbrite Nugget"
+	quest.01A5EFBDD558B2BB.quest_desc: ["&bBlock of Tempestine&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.01A5EFBDD558B2BB.quest_subtitle: "Deep Space Exploration"
+	quest.01A5EFBDD558B2BB.title: "Block of Tempestine"
+	quest.01D307AC7B1FB0FC.quest_desc: ["&bMolten Cassinium&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.01D307AC7B1FB0FC.quest_subtitle: "Deep Space Exploration"
+	quest.01D307AC7B1FB0FC.title: "Molten Cassinium"
+	quest.0233E04C300A0769.quest_desc: ["&bBlock of Nitralis&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0233E04C300A0769.quest_subtitle: "Deep Space Exploration"
+	quest.0233E04C300A0769.title: "Block of Nitralis"
+	quest.02FB6E0F76842075.quest_desc: ["&bBlock of Aurorium&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.02FB6E0F76842075.quest_subtitle: "Deep Space Exploration"
+	quest.02FB6E0F76842075.title: "Block of Aurorium"
+	quest.030741CEE1D34F88.quest_desc: ["&bObscurex Rocket Fin&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nRecipe ingredients include: &fVesperine Rocket Fin&r."]
+	quest.030741CEE1D34F88.quest_subtitle: "Deep Space Propulsion"
+	quest.030741CEE1D34F88.title: "Obscurex Rocket Fin"
+	quest.034C9A973261C89D.quest_desc: ["&bMordrine Nugget&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.034C9A973261C89D.quest_subtitle: "Deep Space Exploration"
+	quest.034C9A973261C89D.title: "Mordrine Nugget"
+	quest.03C2A20AC3356C1E.quest_desc: ["&bChasmal Ingot&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.03C2A20AC3356C1E.quest_subtitle: "Exotic Space Alloys"
+	quest.03C2A20AC3356C1E.title: "Chasmal Ingot"
+	quest.03DE9E37CB9F823D.quest_desc: ["&bLiner Boots IV&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nRecipe ingredients include: &fLiner Boots III&r."]
+	quest.03DE9E37CB9F823D.quest_subtitle: "Deep Space Propulsion"
+	quest.03DE9E37CB9F823D.title: "Liner Boots IV"
+	quest.042C4EC26D43D342.quest_desc: ["&bBlock of Raw Pallorite&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.042C4EC26D43D342.quest_subtitle: "Exotic Space Alloys"
+	quest.042C4EC26D43D342.title: "Block of Raw Pallorite"
+	quest.046B30A8C2D85589.quest_desc: ["&bLiner Vest I&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.046B30A8C2D85589.quest_subtitle: "Deep Space Exploration"
+	quest.046B30A8C2D85589.title: "Liner Vest I"
+	quest.053C87C8A80979EE.quest_desc: ["&bBlock of Raw Eonyx&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.053C87C8A80979EE.quest_subtitle: "Exotic Space Alloys"
+	quest.053C87C8A80979EE.title: "Block of Raw Eonyx"
+	quest.060B1ABC355CF039.quest_desc: ["&bBlock of Raw Chasmal&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.060B1ABC355CF039.quest_subtitle: "Exotic Space Alloys"
+	quest.060B1ABC355CF039.title: "Block of Raw Chasmal"
+	quest.06E7DDD70F955D80.quest_desc: ["&bBlock of Amber Crystal&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.06E7DDD70F955D80.quest_subtitle: "Exotic Space Alloys"
+	quest.06E7DDD70F955D80.title: "Block of Amber Crystal"
+	quest.08206237C2FF81D4.quest_desc: ["&bBlock of Tholinar&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.08206237C2FF81D4.quest_subtitle: "Deep Space Exploration"
+	quest.08206237C2FF81D4.title: "Block of Tholinar"
+	quest.082F4382A9422914.quest_desc: ["&bAbyssium Nugget&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.082F4382A9422914.quest_subtitle: "Exotic Space Alloys"
+	quest.082F4382A9422914.title: "Abyssium Nugget"
+	quest.08A5020487B7F948.quest_desc: ["&bObscurex Nugget&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.08A5020487B7F948.quest_subtitle: "Deep Space Exploration"
+	quest.08A5020487B7F948.title: "Obscurex Nugget"
+	quest.08DF5DF2D7837D02.quest_desc: ["&bEmber Crystal Shard&r - part of the &eExotic Space Alloys&r progression track.\\n\\nRecipe ingredients include: &fBlock of Ember Crystal&r."]
+	quest.08DF5DF2D7837D02.quest_subtitle: "Exotic Space Alloys"
+	quest.08DF5DF2D7837D02.title: "Ember Crystal Shard"
+	quest.0A0E477E74EC1A28.quest_desc: ["&bStormium Engine&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nRecipe ingredients include: &fHelionite Engine&r."]
+	quest.0A0E477E74EC1A28.quest_subtitle: "Deep Space Propulsion"
+	quest.0A0E477E74EC1A28.title: "Stormium Engine"
+	quest.0BEB05D28622068E.quest_desc: ["&bAurorium Ingot&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0BEB05D28622068E.quest_subtitle: "Exotic Space Alloys"
+	quest.0BEB05D28622068E.title: "Aurorium Ingot"
+	quest.0C548C980C2AF706.quest_desc: ["&bMolten Aurorium&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0C548C980C2AF706.quest_subtitle: "Deep Space Exploration"
+	quest.0C548C980C2AF706.title: "Molten Aurorium"
+	quest.0C5A2AA234B49059.quest_desc: ["&bTier 8 Rocket&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nRecipe ingredients include: &fAzurane Engine&r, &fChasmal Tank&r, &fMosaicon Nose Cone&r, &fObscurex Rocket Fin&r."]
+	quest.0C5A2AA234B49059.quest_subtitle: "Deep Space Propulsion"
+	quest.0C5A2AA234B49059.title: "Tier 8 Rocket"
+	quest.0C799A4AF2E9291E.quest_desc: ["&bBlock of Tide Crystal&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0C799A4AF2E9291E.quest_subtitle: "Exotic Space Alloys"
+	quest.0C799A4AF2E9291E.title: "Block of Tide Crystal"
+	quest.0CA907F305CD8081.quest_desc: ["&bRaw Shardex&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0CA907F305CD8081.quest_subtitle: "Exotic Space Alloys"
+	quest.0CA907F305CD8081.title: "Raw Shardex"
+	quest.0D2D6321166F0373.quest_desc: ["&bMolten Obscurex&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0D2D6321166F0373.quest_subtitle: "Deep Space Exploration"
+	quest.0D2D6321166F0373.title: "Molten Obscurex"
+	quest.0D694F4C076A0F03.quest_desc: ["&bBlock of Raw Igneum&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0D694F4C076A0F03.quest_subtitle: "Exotic Space Alloys"
+	quest.0D694F4C076A0F03.title: "Block of Raw Igneum"
+	quest.0DD2F5823BB988E2.quest_desc: ["&bTier 9 Rocket&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nRecipe ingredients include: &fNitralis Rocket Fin&r, &fNitralis Nose Cone&r, &fTempestine Engine&r, &fTempestine Tank&r."]
+	quest.0DD2F5823BB988E2.quest_subtitle: "Deep Space Propulsion"
+	quest.0DD2F5823BB988E2.title: "Tier 9 Rocket"
+	quest.0EEBB75BEAE99B9B.quest_desc: ["&bRaw Pallorite&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0EEBB75BEAE99B9B.quest_subtitle: "Exotic Space Alloys"
+	quest.0EEBB75BEAE99B9B.title: "Raw Pallorite"
+	quest.0F4D5E329E1F2E68.quest_desc: ["&bRose Crystal Shard&r - part of the &eExotic Space Alloys&r progression track.\\n\\nRecipe ingredients include: &fBlock of Rose Crystal&r."]
+	quest.0F4D5E329E1F2E68.quest_subtitle: "Exotic Space Alloys"
+	quest.0F4D5E329E1F2E68.title: "Rose Crystal Shard"
+	quest.10C291EA6391F8D1.quest_desc: ["&bBlock of Halo Crystal&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.10C291EA6391F8D1.quest_subtitle: "Exotic Space Alloys"
+	quest.10C291EA6391F8D1.title: "Block of Halo Crystal"
+	quest.1250E7BCF0FE68FC.quest_desc: ["&bBlock of Shardex&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1250E7BCF0FE68FC.quest_subtitle: "Exotic Space Alloys"
+	quest.1250E7BCF0FE68FC.title: "Block of Shardex"
+	quest.12FDC3E806B40FB3.quest_desc: ["&bCloud Rock&r - part of the &eDeep Space Exploration&r progression track.\\n\\nRecipe ingredients include: &fCloud Cobblestone&r."]
+	quest.12FDC3E806B40FB3.quest_subtitle: "Deep Space Exploration"
+	quest.12FDC3E806B40FB3.title: "Cloud Rock"
+	quest.1370CABB93F0FD7F.quest_desc: ["&bBlock of Raw Vesperine&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1370CABB93F0FD7F.quest_subtitle: "Exotic Space Alloys"
+	quest.1370CABB93F0FD7F.title: "Block of Raw Vesperine"
+	quest.13BA5E4D78DBE298.quest_desc: ["&bNivalum Tank&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nRecipe ingredients include: &fSteel Rod&r, &fAbyssium Tank&r."]
+	quest.13BA5E4D78DBE298.quest_subtitle: "Deep Space Propulsion"
+	quest.13BA5E4D78DBE298.title: "Nivalum Tank"
+	quest.140EE68F7E52DD48.quest_desc: ["&bRaw Obscurex&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.140EE68F7E52DD48.quest_subtitle: "Exotic Space Alloys"
+	quest.140EE68F7E52DD48.title: "Raw Obscurex"
+	quest.144A39A7A64CD2DD.quest_desc: ["&bBlock of Raw Shardex&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.144A39A7A64CD2DD.quest_subtitle: "Exotic Space Alloys"
+	quest.144A39A7A64CD2DD.title: "Block of Raw Shardex"
+	quest.146F940C9B4BB152.quest_desc: ["&bBlock of Raw Mosaicon&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.146F940C9B4BB152.quest_subtitle: "Exotic Space Alloys"
+	quest.146F940C9B4BB152.title: "Block of Raw Mosaicon"
+	quest.149F8B3F6DDBCF19.quest_desc: ["&bShardex Ingot&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.149F8B3F6DDBCF19.quest_subtitle: "Exotic Space Alloys"
+	quest.149F8B3F6DDBCF19.title: "Shardex Ingot"
+	quest.152461FFCDFB37DD.quest_desc: ["&bLiner Hood I&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.152461FFCDFB37DD.quest_subtitle: "Deep Space Exploration"
+	quest.152461FFCDFB37DD.title: "Liner Hood I"
+	quest.152E4BA92FF8F733.quest_desc: ["&bBlock of Raw Nitralis&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.152E4BA92FF8F733.quest_subtitle: "Exotic Space Alloys"
+	quest.152E4BA92FF8F733.title: "Block of Raw Nitralis"
+	quest.153BFFB7FDE56868.quest_desc: ["&bIgneum Nugget&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.153BFFB7FDE56868.quest_subtitle: "Deep Space Exploration"
+	quest.153BFFB7FDE56868.title: "Igneum Nugget"
+	quest.1551A52F682BC6A0.quest_desc: ["&bMolten Umbrite&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1551A52F682BC6A0.quest_subtitle: "Deep Space Exploration"
+	quest.1551A52F682BC6A0.title: "Molten Umbrite"
+	quest.1569731E32D9F488.quest_desc: ["Refine Cordium (for Astral Neutronium!) and exotic exoplanet metals \\& crystals."]
+	quest.1569731E32D9F488.quest_subtitle: "Exotic Space Alloys"
+	quest.1569731E32D9F488.title: "&eII. Cordium, Abyssium \\& Exoplanetary Ores"
+	quest.15EABF61FB944A62.quest_desc: ["&bVesperine Rocket Fin&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nRecipe ingredients include: &fIgneum Rocket Fin&r."]
+	quest.15EABF61FB944A62.quest_subtitle: "Deep Space Propulsion"
+	quest.15EABF61FB944A62.title: "Vesperine Rocket Fin"
+	quest.16055BF7FE35CFB7.quest_desc: ["&bRaw Azurane&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.16055BF7FE35CFB7.quest_subtitle: "Exotic Space Alloys"
+	quest.16055BF7FE35CFB7.title: "Raw Azurane"
+	quest.162943B71996AF53.quest_desc: ["&bMolten Azurane&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.162943B71996AF53.quest_subtitle: "Deep Space Exploration"
+	quest.162943B71996AF53.title: "Molten Azurane"
+	quest.16784C62176DA453.quest_desc: ["&bBlock of Vesperine&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.16784C62176DA453.quest_subtitle: "Deep Space Exploration"
+	quest.16784C62176DA453.title: "Block of Vesperine"
+	quest.16CC855713E274A8.quest_desc: ["&bMolten Eonyx&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.16CC855713E274A8.quest_subtitle: "Deep Space Exploration"
+	quest.16CC855713E274A8.title: "Molten Eonyx"
+	quest.18AE548DD7996A9D.quest_desc: ["&bMolten Chasmal&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.18AE548DD7996A9D.quest_subtitle: "Deep Space Exploration"
+	quest.18AE548DD7996A9D.title: "Molten Chasmal"
+	quest.1922FB2442E2105A.quest_desc: ["&bLiner Boots II&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nRecipe ingredients include: &fLiner Boots I&r."]
+	quest.1922FB2442E2105A.quest_subtitle: "Deep Space Propulsion"
+	quest.1922FB2442E2105A.title: "Liner Boots II"
+	quest.1A4079988D6735FE.quest_desc: ["&bBlock of Raw Cordium&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1A4079988D6735FE.quest_subtitle: "Exotic Space Alloys"
+	quest.1A4079988D6735FE.title: "Block of Raw Cordium"
+	quest.1C036B3387B9E673.quest_desc: ["&bBlock of Stormium&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1C036B3387B9E673.quest_subtitle: "Deep Space Exploration"
+	quest.1C036B3387B9E673.title: "Block of Stormium"
+	quest.1C6FE2A2365D81B2.quest_desc: ["&bNitralis Nugget&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1C6FE2A2365D81B2.quest_subtitle: "Deep Space Exploration"
+	quest.1C6FE2A2365D81B2.title: "Nitralis Nugget"
+	quest.1CE5EDDD696AEBA9.quest_desc: ["&bMolten Stormium&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1CE5EDDD696AEBA9.quest_subtitle: "Deep Space Exploration"
+	quest.1CE5EDDD696AEBA9.title: "Molten Stormium"
+	quest.1D7EBBB4DE850CD6.quest_desc: ["&bBlock of Pallorite&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1D7EBBB4DE850CD6.quest_subtitle: "Deep Space Exploration"
+	quest.1D7EBBB4DE850CD6.title: "Block of Pallorite"
+	quest.1E51FEDEBB2D3665.quest_desc: ["&bFerrolith Nugget&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1E51FEDEBB2D3665.quest_subtitle: "Deep Space Exploration"
+	quest.1E51FEDEBB2D3665.title: "Ferrolith Nugget"
+	quest.1E9DEB5165A11949.quest_desc: ["&bBlock of Raw Helionite&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1E9DEB5165A11949.quest_subtitle: "Exotic Space Alloys"
+	quest.1E9DEB5165A11949.title: "Block of Raw Helionite"
+	quest.1EA09C13DDC86194.quest_desc: ["&bMolten Ferrolith&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1EA09C13DDC86194.quest_subtitle: "Deep Space Exploration"
+	quest.1EA09C13DDC86194.title: "Molten Ferrolith"
+	quest.1EB4D5011FB57E57.quest_desc: ["&bTempestine Ingot&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1EB4D5011FB57E57.quest_subtitle: "Exotic Space Alloys"
+	quest.1EB4D5011FB57E57.title: "Tempestine Ingot"
+	quest.1FAF808100953841.quest_desc: ["&bBlock of Igneum&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1FAF808100953841.quest_subtitle: "Deep Space Exploration"
+	quest.1FAF808100953841.title: "Block of Igneum"
+	quest.1FB0E67BFB30EA55.quest_desc: ["&bRaw Tholinar&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1FB0E67BFB30EA55.quest_subtitle: "Exotic Space Alloys"
+	quest.1FB0E67BFB30EA55.title: "Raw Tholinar"
+	quest.1FDF22662295B560.quest_desc: ["&bLiner Leggings III&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nRecipe ingredients include: &fLiner Leggings II&r."]
+	quest.1FDF22662295B560.quest_subtitle: "Deep Space Propulsion"
+	quest.1FDF22662295B560.title: "Liner Leggings III"
+	quest.212B94C96B1A5B1B.quest_desc: ["&bMolten Shardex&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.212B94C96B1A5B1B.quest_subtitle: "Exotic Space Alloys"
+	quest.212B94C96B1A5B1B.title: "Molten Shardex"
+	quest.22A794E5E8223873.quest_desc: ["&bTholinar Ingot&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.22A794E5E8223873.quest_subtitle: "Exotic Space Alloys"
+	quest.22A794E5E8223873.title: "Tholinar Ingot"
+	quest.2349805399F5017A.quest_desc: ["&bShardex Plate&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2349805399F5017A.quest_subtitle: "Exotic Space Alloys"
+	quest.2349805399F5017A.title: "Shardex Plate"
+	quest.234A5A91BF31C509.quest_desc: ["&bRaw Albedon&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.234A5A91BF31C509.quest_subtitle: "Exotic Space Alloys"
+	quest.234A5A91BF31C509.title: "Raw Albedon"
+	quest.23AFD7708E6B4406.quest_desc: ["&bTempestine Engine&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nRecipe ingredients include: &fAzurane Engine&r."]
+	quest.23AFD7708E6B4406.quest_subtitle: "Deep Space Propulsion"
+	quest.23AFD7708E6B4406.title: "Tempestine Engine"
+	quest.240C91617B4014D1.quest_desc: ["&bAmber Crystal Shard&r - part of the &eExotic Space Alloys&r progression track.\\n\\nRecipe ingredients include: &fBlock of Amber Crystal&r."]
+	quest.240C91617B4014D1.quest_subtitle: "Exotic Space Alloys"
+	quest.240C91617B4014D1.title: "Amber Crystal Shard"
+	quest.24657C9973DEF670.quest_desc: ["&bMolten Mordrine&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.24657C9973DEF670.quest_subtitle: "Deep Space Exploration"
+	quest.24657C9973DEF670.title: "Molten Mordrine"
+	quest.2554CE4939C005C9.quest_desc: ["&bBlock of Raw Aurorium&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2554CE4939C005C9.quest_subtitle: "Exotic Space Alloys"
+	quest.2554CE4939C005C9.title: "Block of Raw Aurorium"
+	quest.26FCC4FC4725D933.quest_desc: ["&bAzurane Engine&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nRecipe ingredients include: &fPressure Diamond&r, &fTholinar Engine&r."]
+	quest.26FCC4FC4725D933.quest_subtitle: "Deep Space Propulsion"
+	quest.26FCC4FC4725D933.title: "Azurane Engine"
+	quest.27204D2FBEDD5BFA.quest_desc: ["&bBlock of Mordrine&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.27204D2FBEDD5BFA.quest_subtitle: "Deep Space Exploration"
+	quest.27204D2FBEDD5BFA.title: "Block of Mordrine"
+	quest.27BC27965788F5D6.quest_desc: ["&bBlock of Raw Stormium&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.27BC27965788F5D6.quest_subtitle: "Exotic Space Alloys"
+	quest.27BC27965788F5D6.title: "Block of Raw Stormium"
+	quest.283E65D067AE9B9F.quest_desc: ["&bBlock of Raw Abyssium&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.283E65D067AE9B9F.quest_subtitle: "Exotic Space Alloys"
+	quest.283E65D067AE9B9F.title: "Block of Raw Abyssium"
+	quest.2901D000BE50A97F.quest_desc: ["&bAncient Pillar&r - part of the &eDeep Space Exploration&r progression track.\\n\\nRecipe ingredients include: &fAncient Stone&r."]
+	quest.2901D000BE50A97F.quest_subtitle: "Deep Space Exploration"
+	quest.2901D000BE50A97F.title: "Ancient Pillar"
+	quest.293764D77C39FA2A.quest_desc: ["&bRaw Chasmal&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.293764D77C39FA2A.quest_subtitle: "Exotic Space Alloys"
+	quest.293764D77C39FA2A.title: "Raw Chasmal"
+	quest.29529FC4FF966938.quest_desc: ["&bRaw Eonyx&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.29529FC4FF966938.quest_subtitle: "Exotic Space Alloys"
+	quest.29529FC4FF966938.title: "Raw Eonyx"
+	quest.29AAA543938FB3B7.quest_desc: ["&bTholinar Nugget&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.29AAA543938FB3B7.quest_subtitle: "Deep Space Exploration"
+	quest.29AAA543938FB3B7.title: "Tholinar Nugget"
+	quest.2A9CEB3B7AAB538B.quest_desc: ["&bAzurane Nugget&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2A9CEB3B7AAB538B.quest_subtitle: "Exotic Space Alloys"
+	quest.2A9CEB3B7AAB538B.title: "Azurane Nugget"
+	quest.2BB2D43D2D506A6A.quest_desc: ["&bBlock of Mosaicon&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2BB2D43D2D506A6A.quest_subtitle: "Deep Space Exploration"
+	quest.2BB2D43D2D506A6A.title: "Block of Mosaicon"
+	quest.2C24F779D6193592.quest_desc: ["&bGloom Rock&r - part of the &eDeep Space Exploration&r progression track.\\n\\nRecipe ingredients include: &fGloom Cobblestone&r."]
+	quest.2C24F779D6193592.quest_subtitle: "Deep Space Exploration"
+	quest.2C24F779D6193592.title: "Gloom Rock"
+	quest.2CCE3E96041DDC1E.quest_desc: ["&bFracture Rock&r - part of the &eDeep Space Exploration&r progression track.\\n\\nRecipe ingredients include: &fFracture Cobblestone&r."]
+	quest.2CCE3E96041DDC1E.quest_subtitle: "Deep Space Exploration"
+	quest.2CCE3E96041DDC1E.title: "Fracture Rock"
+	quest.2D6040BD3E6B423C.quest_desc: ["&bLiner Boots III&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nRecipe ingredients include: &fLiner Boots II&r."]
+	quest.2D6040BD3E6B423C.quest_subtitle: "Deep Space Propulsion"
+	quest.2D6040BD3E6B423C.title: "Liner Boots III"
+	quest.2FB0C7E41174D737.quest_desc: ["&bTier 6 Rocket&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nRecipe ingredients include: &fAbyssium Tank&r, &fEonyx Nose Cone&r, &fIgneum Rocket Fin&r, &fStormium Engine&r."]
+	quest.2FB0C7E41174D737.quest_subtitle: "Deep Space Propulsion"
+	quest.2FB0C7E41174D737.title: "Tier 6 Rocket"
+	quest.30107AA94E8683A3.quest_desc: ["&bCobalt Crystal Shard&r - part of the &eExotic Space Alloys&r progression track.\\n\\nRecipe ingredients include: &fBlock of Cobalt Crystal&r."]
+	quest.30107AA94E8683A3.quest_subtitle: "Exotic Space Alloys"
+	quest.30107AA94E8683A3.title: "Cobalt Crystal Shard"
+	quest.3072ECB284F7DDD9.quest_desc: ["&bBlock of Raw Obscurex&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3072ECB284F7DDD9.quest_subtitle: "Exotic Space Alloys"
+	quest.3072ECB284F7DDD9.title: "Block of Raw Obscurex"
+	quest.31EF54EDA2ACA24A.quest_desc: ["&bHalo Crystal Shard&r - part of the &eExotic Space Alloys&r progression track.\\n\\nRecipe ingredients include: &fBlock of Halo Crystal&r."]
+	quest.31EF54EDA2ACA24A.quest_subtitle: "Exotic Space Alloys"
+	quest.31EF54EDA2ACA24A.title: "Halo Crystal Shard"
+	quest.329AF3E9D7B5D37A.quest_desc: ["&bBlock of Nivalum&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.329AF3E9D7B5D37A.quest_subtitle: "Deep Space Exploration"
+	quest.329AF3E9D7B5D37A.title: "Block of Nivalum"
+	quest.32A21B1622486647.quest_desc: ["&bLiner Boots V&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nRecipe ingredients include: &fLiner Boots IV&r."]
+	quest.32A21B1622486647.quest_subtitle: "Deep Space Propulsion"
+	quest.32A21B1622486647.title: "Liner Boots V"
+	quest.3357FCF528242381.quest_desc: ["&bRaw Cassinium&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3357FCF528242381.quest_subtitle: "Exotic Space Alloys"
+	quest.3357FCF528242381.title: "Raw Cassinium"
+	quest.33973D758C988EDE.quest_desc: ["&bAlbedon Ingot&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.33973D758C988EDE.quest_subtitle: "Exotic Space Alloys"
+	quest.33973D758C988EDE.title: "Albedon Ingot"
+	quest.33E3154326A218F8.quest_desc: ["&bBlock of Raw Albedon&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.33E3154326A218F8.quest_subtitle: "Exotic Space Alloys"
+	quest.33E3154326A218F8.title: "Block of Raw Albedon"
+	quest.35298D7EDFB2B39F.quest_desc: ["&bRaw Mosaicon&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.35298D7EDFB2B39F.quest_subtitle: "Exotic Space Alloys"
+	quest.35298D7EDFB2B39F.title: "Raw Mosaicon"
+	quest.35421BDD9E2BDEA3.quest_desc: ["&bAbyssal Rock&r - part of the &eDeep Space Exploration&r progression track.\\n\\nRecipe ingredients include: &fAbyssal Cobblestone&r."]
+	quest.35421BDD9E2BDEA3.quest_subtitle: "Deep Space Exploration"
+	quest.35421BDD9E2BDEA3.title: "Abyssal Rock"
+	quest.357ECF5385E03569.quest_desc: ["&bRaw Vesperine&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.357ECF5385E03569.quest_subtitle: "Exotic Space Alloys"
+	quest.357ECF5385E03569.title: "Raw Vesperine"
+	quest.3651E968DD758048.quest_desc: ["&bLiner Leggings II&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nRecipe ingredients include: &fLiner Leggings I&r."]
+	quest.3651E968DD758048.quest_subtitle: "Deep Space Propulsion"
+	quest.3651E968DD758048.title: "Liner Leggings II"
+	quest.36BF0B2FC17AA8DD.quest_desc: ["Materials from outer planets, alien relics, access cards, and orbital tech."]
+	quest.36BF0B2FC17AA8DD.quest_subtitle: "Deep Space Exploration"
+	quest.36BF0B2FC17AA8DD.title: "&bIII. Outer Worlds, Ships \\& Space Tech"
+	quest.3733F8F0B0E7C8BA.quest_desc: ["&bMolten Cordium&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3733F8F0B0E7C8BA.quest_subtitle: "Deep Space Exploration"
+	quest.3733F8F0B0E7C8BA.title: "Molten Cordium"
+	quest.375EDCC770DA7CA5.quest_desc: ["&bBlock of Obscurex&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.375EDCC770DA7CA5.quest_subtitle: "Deep Space Exploration"
+	quest.375EDCC770DA7CA5.title: "Block of Obscurex"
+	quest.37F3C3E18B626EFF.quest_desc: ["&bTempestine Tank&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nRecipe ingredients include: &fSteel Rod&r, &fChasmal Tank&r."]
+	quest.37F3C3E18B626EFF.quest_subtitle: "Deep Space Propulsion"
+	quest.37F3C3E18B626EFF.title: "Tempestine Tank"
+	quest.3802681F47FDA6CB.quest_desc: ["&bMolten Tempestine&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3802681F47FDA6CB.quest_subtitle: "Deep Space Exploration"
+	quest.3802681F47FDA6CB.title: "Molten Tempestine"
+	quest.38140B73AC6D8EBA.quest_desc: ["&bRaw Ferrolith&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.38140B73AC6D8EBA.quest_subtitle: "Exotic Space Alloys"
+	quest.38140B73AC6D8EBA.title: "Raw Ferrolith"
+	quest.38C9CE479079EEB0.quest_desc: ["&bBlock of Frost Crystal&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.38C9CE479079EEB0.quest_subtitle: "Exotic Space Alloys"
+	quest.38C9CE479079EEB0.title: "Block of Frost Crystal"
+	quest.3911D4BB890B96D4.quest_desc: ["&bTholinar Engine&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nRecipe ingredients include: &fStormium Engine&r."]
+	quest.3911D4BB890B96D4.quest_subtitle: "Deep Space Propulsion"
+	quest.3911D4BB890B96D4.title: "Tholinar Engine"
+	quest.3959D1684145F8C0.quest_desc: ["&bMolten Tholinar&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3959D1684145F8C0.quest_subtitle: "Deep Space Exploration"
+	quest.3959D1684145F8C0.title: "Molten Tholinar"
+	quest.398CA02C4115B7E8.quest_desc: ["&bObscurex Ingot&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.398CA02C4115B7E8.quest_subtitle: "Exotic Space Alloys"
+	quest.398CA02C4115B7E8.title: "Obscurex Ingot"
+	quest.39FDE5EEC5747FCC.quest_desc: ["&bFerrolith Nose Cone&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nRecipe ingredients include: &fEonyx Nose Cone&r."]
+	quest.39FDE5EEC5747FCC.quest_subtitle: "Deep Space Propulsion"
+	quest.39FDE5EEC5747FCC.title: "Ferrolith Nose Cone"
+	quest.3A1C7D8FA070CBB7.quest_desc: ["&bBlock of Cobalt Crystal&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3A1C7D8FA070CBB7.quest_subtitle: "Exotic Space Alloys"
+	quest.3A1C7D8FA070CBB7.title: "Block of Cobalt Crystal"
+	quest.3A50473402297868.quest_desc: ["&bCarbon Rock&r - part of the &eDeep Space Exploration&r progression track.\\n\\nRecipe ingredients include: &fCarbon Cobblestone&r."]
+	quest.3A50473402297868.quest_subtitle: "Deep Space Exploration"
+	quest.3A50473402297868.title: "Carbon Rock"
+	quest.3AB23F143ECA2929.quest_desc: ["&bBlock of Eonyx&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3AB23F143ECA2929.quest_subtitle: "Deep Space Exploration"
+	quest.3AB23F143ECA2929.title: "Block of Eonyx"
+	quest.3AC8367C03B859A5.quest_desc: ["&bEonyx Nugget&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3AC8367C03B859A5.quest_subtitle: "Deep Space Exploration"
+	quest.3AC8367C03B859A5.title: "Eonyx Nugget"
+	quest.3ADD670603E7FE85.quest_desc: ["&bUmbrite Rocket Fin&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nRecipe ingredients include: &fRocket Fin&r."]
+	quest.3ADD670603E7FE85.quest_subtitle: "Deep Space Propulsion"
+	quest.3ADD670603E7FE85.title: "Umbrite Rocket Fin"
+	quest.3B775AF9058A3520.quest_desc: ["&bIcebound Rock&r - part of the &eDeep Space Exploration&r progression track.\\n\\nRecipe ingredients include: &fIcebound Cobblestone&r."]
+	quest.3B775AF9058A3520.quest_subtitle: "Deep Space Exploration"
+	quest.3B775AF9058A3520.title: "Icebound Rock"
+	quest.3BEC42BBAE7001B5.quest_desc: ["&bTempestine Plate&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3BEC42BBAE7001B5.quest_subtitle: "Exotic Space Alloys"
+	quest.3BEC42BBAE7001B5.title: "Tempestine Plate"
+	quest.3C9381681C199214.quest_desc: ["&bBlock of Cordium&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3C9381681C199214.quest_subtitle: "Exotic Space Alloys"
+	quest.3C9381681C199214.title: "Block of Cordium"
+	quest.3CB962AF44BCABEB.quest_desc: ["&bLiner Boots I&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3CB962AF44BCABEB.quest_subtitle: "Deep Space Propulsion"
+	quest.3CB962AF44BCABEB.title: "Liner Boots I"
+	quest.3E0D13F2D597ECE7.quest_desc: ["&bCordium Nugget&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3E0D13F2D597ECE7.quest_subtitle: "Exotic Space Alloys"
+	quest.3E0D13F2D597ECE7.title: "Cordium Nugget"
+	quest.3E644D9C11B71BC5.quest_desc: ["&bLiner Leggings V&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nRecipe ingredients include: &fLiner Leggings IV&r."]
+	quest.3E644D9C11B71BC5.quest_subtitle: "Deep Space Propulsion"
+	quest.3E644D9C11B71BC5.title: "Liner Leggings V"
+	quest.3ECE3D9F08570ACB.quest_desc: ["&bFrost Crystal Shard&r - part of the &eExotic Space Alloys&r progression track.\\n\\nRecipe ingredients include: &fBlock of Frost Crystal&r."]
+	quest.3ECE3D9F08570ACB.quest_subtitle: "Exotic Space Alloys"
+	quest.3ECE3D9F08570ACB.title: "Frost Crystal Shard"
+	quest.3FE806B51F881F1F.quest_desc: ["&bBlock of Raw Ferrolith&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3FE806B51F881F1F.quest_subtitle: "Exotic Space Alloys"
+	quest.3FE806B51F881F1F.title: "Block of Raw Ferrolith"
+	quest.409F5CBB8B39922F.quest_desc: ["&bChasmal Nugget&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.409F5CBB8B39922F.quest_subtitle: "Exotic Space Alloys"
+	quest.409F5CBB8B39922F.title: "Chasmal Nugget"
+	quest.410850CF7CB41F45.quest_desc: ["&bRaw Mordrine&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.410850CF7CB41F45.quest_subtitle: "Exotic Space Alloys"
+	quest.410850CF7CB41F45.title: "Raw Mordrine"
+	quest.414A64652193FA5E.quest_desc: ["&bTempestine Nugget&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.414A64652193FA5E.quest_subtitle: "Exotic Space Alloys"
+	quest.414A64652193FA5E.title: "Tempestine Nugget"
+	quest.415633B1DF90E56A.quest_desc: ["&bShardex Nugget&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.415633B1DF90E56A.quest_subtitle: "Exotic Space Alloys"
+	quest.415633B1DF90E56A.title: "Shardex Nugget"
+	quest.41904380B355648F.quest_desc: ["&bHelionite Ingot&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.41904380B355648F.quest_subtitle: "Exotic Space Alloys"
+	quest.41904380B355648F.title: "Helionite Ingot"
+	quest.4193B2D875190879.quest_desc: ["&bUmbrite Ingot&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4193B2D875190879.quest_subtitle: "Exotic Space Alloys"
+	quest.4193B2D875190879.title: "Umbrite Ingot"
+	quest.42C313134FD551D6.quest_desc: ["&bRaw Cordium&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.42C313134FD551D6.quest_subtitle: "Exotic Space Alloys"
+	quest.42C313134FD551D6.title: "Raw Cordium"
+	quest.43A58C72AE8BE4EB.quest_desc: ["&bVesperine Ingot&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.43A58C72AE8BE4EB.quest_subtitle: "Exotic Space Alloys"
+	quest.43A58C72AE8BE4EB.title: "Vesperine Ingot"
+	quest.44E239B4DA3D2EB3.quest_desc: ["&bCordium Engine&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nRecipe ingredients include: &fTempestine Engine&r."]
+	quest.44E239B4DA3D2EB3.quest_subtitle: "Deep Space Propulsion"
+	quest.44E239B4DA3D2EB3.title: "Cordium Engine"
+	quest.4707CF6703497230.quest_desc: ["&bRaw Nivalum&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4707CF6703497230.quest_subtitle: "Exotic Space Alloys"
+	quest.4707CF6703497230.title: "Raw Nivalum"
+	quest.47188B6EBA581128.quest_desc: ["&bAzurane Ingot&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.47188B6EBA581128.quest_subtitle: "Exotic Space Alloys"
+	quest.47188B6EBA581128.title: "Azurane Ingot"
+	quest.475BBBACC6788CA8.quest_desc: ["&bHelionite Engine&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nRecipe ingredients include: &fCalorite Engine&r, &fFan&r."]
+	quest.475BBBACC6788CA8.quest_subtitle: "Deep Space Propulsion"
+	quest.475BBBACC6788CA8.title: "Helionite Engine"
+	quest.48900C4A760F5AB0.quest_desc: ["&bNitralis Nose Cone&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nRecipe ingredients include: &fMosaicon Nose Cone&r."]
+	quest.48900C4A760F5AB0.quest_subtitle: "Deep Space Propulsion"
+	quest.48900C4A760F5AB0.title: "Nitralis Nose Cone"
+	quest.492B2A26BD8376FB.quest_desc: ["&bCryo Rock&r - part of the &eDeep Space Exploration&r progression track.\\n\\nRecipe ingredients include: &fCryo Cobblestone&r."]
+	quest.492B2A26BD8376FB.quest_subtitle: "Deep Space Exploration"
+	quest.492B2A26BD8376FB.title: "Cryo Rock"
+	quest.4997831A57B03E7C.quest_desc: ["&bFerrolith Ingot&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4997831A57B03E7C.quest_subtitle: "Exotic Space Alloys"
+	quest.4997831A57B03E7C.title: "Ferrolith Ingot"
+	quest.49E1138A9801C729.quest_desc: ["&bBlock of Abyssium&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.49E1138A9801C729.quest_subtitle: "Exotic Space Alloys"
+	quest.49E1138A9801C729.title: "Block of Abyssium"
+	quest.4A338DA424B01DBC.quest_desc: ["&bRaw Abyssium&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4A338DA424B01DBC.quest_subtitle: "Exotic Space Alloys"
+	quest.4A338DA424B01DBC.title: "Raw Abyssium"
+	quest.4B822B591E253A32.quest_desc: ["&bAncients' Helm&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4B822B591E253A32.quest_subtitle: "Deep Space Propulsion"
+	quest.4B822B591E253A32.title: "Ancients' Helm"
+	quest.4BC4D8B27A4869BF.quest_desc: ["&bAurorium Nugget&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4BC4D8B27A4869BF.quest_subtitle: "Exotic Space Alloys"
+	quest.4BC4D8B27A4869BF.title: "Aurorium Nugget"
+	quest.4CCF8D6C4A979EAD.quest_desc: ["&bMolten Pallorite&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4CCF8D6C4A979EAD.quest_subtitle: "Deep Space Exploration"
+	quest.4CCF8D6C4A979EAD.title: "Molten Pallorite"
+	quest.4D3C5732D14C7D57.quest_desc: ["&bBlock of Raw Cassinium&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4D3C5732D14C7D57.quest_subtitle: "Exotic Space Alloys"
+	quest.4D3C5732D14C7D57.title: "Block of Raw Cassinium"
+	quest.4D63EC5D4A58B065.quest_desc: ["&bCassinium Nugget&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4D63EC5D4A58B065.quest_subtitle: "Exotic Space Alloys"
+	quest.4D63EC5D4A58B065.title: "Cassinium Nugget"
+	quest.4DE869FA39C12225.quest_desc: ["&bHelionite Nugget&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4DE869FA39C12225.quest_subtitle: "Deep Space Exploration"
+	quest.4DE869FA39C12225.title: "Helionite Nugget"
+	quest.4E1D3F5CECADE488.quest_desc: ["&bBlock of Raw Tholinar&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4E1D3F5CECADE488.quest_subtitle: "Exotic Space Alloys"
+	quest.4E1D3F5CECADE488.title: "Block of Raw Tholinar"
+	quest.4F183E4B8D3CF76F.quest_desc: ["&bMosaicon Nugget&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4F183E4B8D3CF76F.quest_subtitle: "Deep Space Exploration"
+	quest.4F183E4B8D3CF76F.title: "Mosaicon Nugget"
+	quest.4F747D7D1DF4AF48.quest_desc: ["&bHazed Rock&r - part of the &eDeep Space Exploration&r progression track.\\n\\nRecipe ingredients include: &fHazed Cobblestone&r."]
+	quest.4F747D7D1DF4AF48.quest_subtitle: "Deep Space Exploration"
+	quest.4F747D7D1DF4AF48.title: "Hazed Rock"
+	quest.50336E15EE324E77.quest_desc: ["&bLarge Launch Pad&r - part of the &eDeep Space Exploration&r progression track.\\n\\nRecipe ingredients include: &fLaunch Pad&r."]
+	quest.50336E15EE324E77.quest_subtitle: "Deep Space Exploration"
+	quest.50336E15EE324E77.title: "Large Launch Pad"
+	quest.521BD17285028244.quest_desc: ["&bRaw Tempestine&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.521BD17285028244.quest_subtitle: "Exotic Space Alloys"
+	quest.521BD17285028244.title: "Raw Tempestine"
+	quest.529F1FA8DC86D8F4.quest_desc: ["Explore distant gas giants, icy moons, and deep exoplanets in Ad Astra Planets to harvest Cordium, Abyssium, and materials required for the Galactic Star."]
+	quest.529F1FA8DC86D8F4.quest_subtitle: "Rockets Tier 5-10, Cordium \\& Abyssium"
+	quest.529F1FA8DC86D8F4.title: "&dAd Astra Planets: Outer Solar System \\& Exoplanets"
+	quest.52A50201421965C0.quest_desc: ["&bGlacier Rock&r - part of the &eDeep Space Exploration&r progression track.\\n\\nRecipe ingredients include: &fGlacier Cobblestone&r."]
+	quest.52A50201421965C0.quest_subtitle: "Deep Space Exploration"
+	quest.52A50201421965C0.title: "Glacier Rock"
+	quest.53640C1FDF8FEA40.quest_desc: ["&bMosaicon Ingot&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.53640C1FDF8FEA40.quest_subtitle: "Exotic Space Alloys"
+	quest.53640C1FDF8FEA40.title: "Mosaicon Ingot"
+	quest.544123AF0AA6EE39.quest_desc: ["&bAbyssium Tank&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nRecipe ingredients include: &fSteel Rod&r, &fUmbrite Tank&r."]
+	quest.544123AF0AA6EE39.quest_subtitle: "Deep Space Propulsion"
+	quest.544123AF0AA6EE39.title: "Abyssium Tank"
+	quest.5456955249890929.quest_desc: ["&bGlacial Rock&r - part of the &eDeep Space Exploration&r progression track.\\n\\nRecipe ingredients include: &fGlacial Cobblestone&r."]
+	quest.5456955249890929.quest_subtitle: "Deep Space Exploration"
+	quest.5456955249890929.title: "Glacial Rock"
+	quest.5468DDACA7A25FA1.quest_desc: ["&bMordrine Rocket Fin&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nRecipe ingredients include: &fNitralis Rocket Fin&r."]
+	quest.5468DDACA7A25FA1.quest_subtitle: "Deep Space Propulsion"
+	quest.5468DDACA7A25FA1.title: "Mordrine Rocket Fin"
+	quest.546E5375104CA261.quest_desc: ["&bStormium Nugget&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.546E5375104CA261.quest_subtitle: "Deep Space Exploration"
+	quest.546E5375104CA261.title: "Stormium Nugget"
+	quest.5517C8F23EEDE309.quest_desc: ["&bPallorite Nugget&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5517C8F23EEDE309.quest_subtitle: "Deep Space Exploration"
+	quest.5517C8F23EEDE309.title: "Pallorite Nugget"
+	quest.569FD62ABF51F94D.quest_desc: ["&bCracked Ancient Bricks&r - part of the &eDeep Space Exploration&r progression track.\\n\\nRecipe ingredients include: &fAncient Bricks&r."]
+	quest.569FD62ABF51F94D.quest_subtitle: "Deep Space Exploration"
+	quest.569FD62ABF51F94D.title: "Cracked Ancient Bricks"
+	quest.570009E1E8696850.quest_desc: ["&bNitralis Ingot&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.570009E1E8696850.quest_subtitle: "Exotic Space Alloys"
+	quest.570009E1E8696850.title: "Nitralis Ingot"
+	quest.5773EE315121751C.quest_desc: ["Upgrade engines, plating, and fuel tanks up to Tier 10 interstellar rocketry."]
+	quest.5773EE315121751C.quest_subtitle: "Deep Space Propulsion"
+	quest.5773EE315121751C.title: "&dI. Tier 5-10 Rockets, Thrusters \\& Tanks"
+	quest.57FFF05596F8335E.quest_desc: ["&bIgneum Rocket Fin&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nRecipe ingredients include: &fUmbrite Rocket Fin&r."]
+	quest.57FFF05596F8335E.quest_subtitle: "Deep Space Propulsion"
+	quest.57FFF05596F8335E.title: "Igneum Rocket Fin"
+	quest.582575748AF99BF2.quest_desc: ["&bRaw Nitralis&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.582575748AF99BF2.quest_subtitle: "Exotic Space Alloys"
+	quest.582575748AF99BF2.title: "Raw Nitralis"
+	quest.58FD763B36FAD031.quest_desc: ["&bMolten Nivalum&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.58FD763B36FAD031.quest_subtitle: "Deep Space Exploration"
+	quest.58FD763B36FAD031.title: "Molten Nivalum"
+	quest.59724EE6442E10C7.quest_desc: ["&bBlock of Raw Tempestine&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.59724EE6442E10C7.quest_subtitle: "Exotic Space Alloys"
+	quest.59724EE6442E10C7.title: "Block of Raw Tempestine"
+	quest.597AF6452AA85EEB.quest_desc: ["&bAncients' Boots&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.597AF6452AA85EEB.quest_subtitle: "Deep Space Propulsion"
+	quest.597AF6452AA85EEB.title: "Ancients' Boots"
+	quest.5AF63A43F5E6CFA5.quest_desc: ["&bBlock of Cassinium&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5AF63A43F5E6CFA5.quest_subtitle: "Deep Space Exploration"
+	quest.5AF63A43F5E6CFA5.title: "Block of Cassinium"
+	quest.5B38C5D536ED725B.quest_desc: ["&bPallorite Ingot&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5B38C5D536ED725B.quest_subtitle: "Exotic Space Alloys"
+	quest.5B38C5D536ED725B.title: "Pallorite Ingot"
+	quest.5BEDFDBBDFCC11D8.quest_desc: ["&bMosaicon Nose Cone&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nRecipe ingredients include: &fFerrolith Nose Cone&r."]
+	quest.5BEDFDBBDFCC11D8.quest_subtitle: "Deep Space Propulsion"
+	quest.5BEDFDBBDFCC11D8.title: "Mosaicon Nose Cone"
+	quest.5C85E636D9C73953.quest_desc: ["&bUmbrite Tank&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nRecipe ingredients include: &fCalorite Tank&r, &fSteel Rod&r."]
+	quest.5C85E636D9C73953.quest_subtitle: "Deep Space Propulsion"
+	quest.5C85E636D9C73953.title: "Umbrite Tank"
+	quest.5FAD1CCBC47B50E5.quest_desc: ["&bMolten Igneum&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5FAD1CCBC47B50E5.quest_subtitle: "Deep Space Exploration"
+	quest.5FAD1CCBC47B50E5.title: "Molten Igneum"
+	quest.5FFFD7957FBF045C.quest_desc: ["&bColumn Rock&r - part of the &eDeep Space Exploration&r progression track.\\n\\nRecipe ingredients include: &fColumn Cobblestone&r."]
+	quest.5FFFD7957FBF045C.quest_subtitle: "Deep Space Exploration"
+	quest.5FFFD7957FBF045C.title: "Column Rock"
+	quest.6051CE5BFCA9DF0C.quest_desc: ["&bAncients' Greaves&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6051CE5BFCA9DF0C.quest_subtitle: "Deep Space Propulsion"
+	quest.6051CE5BFCA9DF0C.title: "Ancients' Greaves"
+	quest.61DAEC5632DA3C2A.quest_desc: ["&bMolten Mosaicon&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.61DAEC5632DA3C2A.quest_subtitle: "Deep Space Exploration"
+	quest.61DAEC5632DA3C2A.title: "Molten Mosaicon"
+	quest.62206435C6F7A907.quest_desc: ["&bMolten Abyssium&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.62206435C6F7A907.quest_subtitle: "Deep Space Exploration"
+	quest.62206435C6F7A907.title: "Molten Abyssium"
+	quest.62F5F501EBAA73C0.quest_desc: ["&bCassinium Ingot&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.62F5F501EBAA73C0.quest_subtitle: "Exotic Space Alloys"
+	quest.62F5F501EBAA73C0.title: "Cassinium Ingot"
+	quest.64B8ADD872549D51.quest_desc: ["&bBlock of Umbrite&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.64B8ADD872549D51.quest_subtitle: "Deep Space Exploration"
+	quest.64B8ADD872549D51.title: "Block of Umbrite"
+	quest.6556423E4CD74DD8.quest_desc: ["&bMolten Vesperine&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6556423E4CD74DD8.quest_subtitle: "Deep Space Exploration"
+	quest.6556423E4CD74DD8.title: "Molten Vesperine"
+	quest.6613E2195C3AB1CA.quest_desc: ["&bBlock of Raw Mordrine&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6613E2195C3AB1CA.quest_subtitle: "Exotic Space Alloys"
+	quest.6613E2195C3AB1CA.title: "Block of Raw Mordrine"
+	quest.66598AF6DD2CBCC2.quest_desc: ["&bRaw Helionite&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.66598AF6DD2CBCC2.quest_subtitle: "Exotic Space Alloys"
+	quest.66598AF6DD2CBCC2.title: "Raw Helionite"
+	quest.66DD8D7BC347EFD2.quest_desc: ["&bChasmal Tank&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nRecipe ingredients include: &fSteel Rod&r, &fNivalum Tank&r."]
+	quest.66DD8D7BC347EFD2.quest_subtitle: "Deep Space Propulsion"
+	quest.66DD8D7BC347EFD2.title: "Chasmal Tank"
+	quest.67EBCECF4F75BFB0.quest_desc: ["&bEonyx Ingot&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.67EBCECF4F75BFB0.quest_subtitle: "Exotic Space Alloys"
+	quest.67EBCECF4F75BFB0.title: "Eonyx Ingot"
+	quest.67ED34F234EBFFC0.quest_desc: ["&bAncient Bricks&r - part of the &eDeep Space Exploration&r progression track.\\n\\nRecipe ingredients include: &fAncient Stone&r."]
+	quest.67ED34F234EBFFC0.quest_subtitle: "Deep Space Exploration"
+	quest.67ED34F234EBFFC0.title: "Ancient Bricks"
+	quest.6804D97C6F07FB21.quest_desc: ["&bBlock of Albedon&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6804D97C6F07FB21.quest_subtitle: "Deep Space Exploration"
+	quest.6804D97C6F07FB21.title: "Block of Albedon"
+	quest.6997D4CFB6E9A6FA.quest_desc: ["&bAncients' Cuirass&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6997D4CFB6E9A6FA.quest_subtitle: "Deep Space Propulsion"
+	quest.6997D4CFB6E9A6FA.title: "Ancients' Cuirass"
+	quest.69EFABBF8294C975.quest_desc: ["&bCordium Tank&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nRecipe ingredients include: &fSteel Rod&r, &fTempestine Tank&r."]
+	quest.69EFABBF8294C975.quest_subtitle: "Deep Space Propulsion"
+	quest.69EFABBF8294C975.title: "Cordium Tank"
+	quest.6A8C5E71F7C18269.quest_desc: ["&bBlock of Ferrolith&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6A8C5E71F7C18269.quest_subtitle: "Deep Space Exploration"
+	quest.6A8C5E71F7C18269.title: "Block of Ferrolith"
+	quest.6BA64CB9FE81822F.quest_desc: ["&bRaw Stormium&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6BA64CB9FE81822F.quest_subtitle: "Exotic Space Alloys"
+	quest.6BA64CB9FE81822F.title: "Raw Stormium"
+	quest.6E062F471388B892.quest_desc: ["&bRaw Aurorium&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6E062F471388B892.quest_subtitle: "Exotic Space Alloys"
+	quest.6E062F471388B892.title: "Raw Aurorium"
+	quest.6E54A34DBF830250.quest_desc: ["&bLiner Leggings I&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6E54A34DBF830250.quest_subtitle: "Deep Space Propulsion"
+	quest.6E54A34DBF830250.title: "Liner Leggings I"
+	quest.6EC9B3471D9EA9EA.quest_desc: ["&bHuge Launch Pad&r - part of the &eDeep Space Exploration&r progression track.\\n\\nRecipe ingredients include: &fLarge Launch Pad&r."]
+	quest.6EC9B3471D9EA9EA.quest_subtitle: "Deep Space Exploration"
+	quest.6EC9B3471D9EA9EA.title: "Huge Launch Pad"
+	quest.7140059E9B392D0D.quest_desc: ["&bTide Crystal Shard&r - part of the &eExotic Space Alloys&r progression track.\\n\\nRecipe ingredients include: &fBlock of Tide Crystal&r."]
+	quest.7140059E9B392D0D.quest_subtitle: "Exotic Space Alloys"
+	quest.7140059E9B392D0D.title: "Tide Crystal Shard"
+	quest.7166F4599F75AC9F.quest_desc: ["&bEonyx Nose Cone&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nRecipe ingredients include: &fPallorite Nose Cone&r."]
+	quest.7166F4599F75AC9F.quest_subtitle: "Deep Space Propulsion"
+	quest.7166F4599F75AC9F.title: "Eonyx Nose Cone"
+	quest.717B0F2951774BDB.quest_desc: ["&bBlock of Chasmal&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.717B0F2951774BDB.quest_subtitle: "Deep Space Exploration"
+	quest.717B0F2951774BDB.title: "Block of Chasmal"
+	quest.71C34E458E8C2A1A.quest_desc: ["&bVesperine Nugget&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.71C34E458E8C2A1A.quest_subtitle: "Deep Space Exploration"
+	quest.71C34E458E8C2A1A.title: "Vesperine Nugget"
+	quest.73168E62D581C22B.quest_desc: ["&bStormium Ingot&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.73168E62D581C22B.quest_subtitle: "Exotic Space Alloys"
+	quest.73168E62D581C22B.title: "Stormium Ingot"
+	quest.7330DED1F7672C2E.quest_desc: ["&bBlock of Raw Umbrite&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7330DED1F7672C2E.quest_subtitle: "Exotic Space Alloys"
+	quest.7330DED1F7672C2E.title: "Block of Raw Umbrite"
+	quest.73680E4BC60C156B.quest_desc: ["&bBlock of Helionite&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.73680E4BC60C156B.quest_subtitle: "Deep Space Exploration"
+	quest.73680E4BC60C156B.title: "Block of Helionite"
+	quest.74AE5175A86AA39E.quest_desc: ["&bNivalum Ingot&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.74AE5175A86AA39E.quest_subtitle: "Exotic Space Alloys"
+	quest.74AE5175A86AA39E.title: "Nivalum Ingot"
+	quest.754A88F463233F53.quest_desc: ["&bMordrine Nose Cone&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nRecipe ingredients include: &fNitralis Nose Cone&r."]
+	quest.754A88F463233F53.quest_subtitle: "Deep Space Propulsion"
+	quest.754A88F463233F53.title: "Mordrine Nose Cone"
+	quest.756B4010A8C2C13B.quest_desc: ["&bAlbedon Nugget&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.756B4010A8C2C13B.quest_subtitle: "Exotic Space Alloys"
+	quest.756B4010A8C2C13B.title: "Albedon Nugget"
+	quest.75FF56AC41EB727D.quest_desc: ["&bRaw Igneum&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.75FF56AC41EB727D.quest_subtitle: "Exotic Space Alloys"
+	quest.75FF56AC41EB727D.title: "Raw Igneum"
+	quest.76413F57AA198559.quest_desc: ["&bNivalum Nugget&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.76413F57AA198559.quest_subtitle: "Deep Space Exploration"
+	quest.76413F57AA198559.title: "Nivalum Nugget"
+	quest.764D691CFA674045.quest_desc: ["&bLiner Leggings IV&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nRecipe ingredients include: &fLiner Leggings III&r."]
+	quest.764D691CFA674045.quest_subtitle: "Deep Space Propulsion"
+	quest.764D691CFA674045.title: "Liner Leggings IV"
+	quest.769FC94CF8497A89.quest_desc: ["&bRaw Umbrite&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.769FC94CF8497A89.quest_subtitle: "Exotic Space Alloys"
+	quest.769FC94CF8497A89.title: "Raw Umbrite"
+	quest.7822B88283472CAE.quest_desc: ["&bIgneum Ingot&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7822B88283472CAE.quest_subtitle: "Exotic Space Alloys"
+	quest.7822B88283472CAE.title: "Igneum Ingot"
+	quest.783AB09AC4E6D179.quest_desc: ["&bBlock of Azurane&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.783AB09AC4E6D179.quest_subtitle: "Deep Space Exploration"
+	quest.783AB09AC4E6D179.title: "Block of Azurane"
+	quest.79DA703B82706AD1.quest_desc: ["&bPallorite Nose Cone&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nRecipe ingredients include: &fRocket Nose Cone&r."]
+	quest.79DA703B82706AD1.quest_subtitle: "Deep Space Propulsion"
+	quest.79DA703B82706AD1.title: "Pallorite Nose Cone"
+	quest.7A7F14DE5DFD643C.quest_desc: ["&bBlock of Raw Azurane&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7A7F14DE5DFD643C.quest_subtitle: "Exotic Space Alloys"
+	quest.7A7F14DE5DFD643C.title: "Block of Raw Azurane"
+	quest.7CCE81192C197F55.quest_desc: ["&bAged Rock&r - part of the &eDeep Space Exploration&r progression track.\\n\\nRecipe ingredients include: &fAged Cobblestone&r."]
+	quest.7CCE81192C197F55.quest_subtitle: "Deep Space Exploration"
+	quest.7CCE81192C197F55.title: "Aged Rock"
+	quest.7CE2B21A4B87C2AA.quest_desc: ["&bBlock of Ember Crystal&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7CE2B21A4B87C2AA.quest_subtitle: "Exotic Space Alloys"
+	quest.7CE2B21A4B87C2AA.title: "Block of Ember Crystal"
+	quest.7D2F2F575917EDE9.quest_desc: ["&bMolten Nitralis&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7D2F2F575917EDE9.quest_subtitle: "Deep Space Exploration"
+	quest.7D2F2F575917EDE9.title: "Molten Nitralis"
+	quest.7DCD8CDC099E8B91.quest_desc: ["&bMolten Albedon&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7DCD8CDC099E8B91.quest_subtitle: "Deep Space Exploration"
+	quest.7DCD8CDC099E8B91.title: "Molten Albedon"
+	quest.7E7FCDA332367F53.quest_desc: ["&bNitralis Rocket Fin&r - part of the &eDeep Space Propulsion&r progression track.\\n\\nRecipe ingredients include: &fObscurex Rocket Fin&r."]
+	quest.7E7FCDA332367F53.quest_subtitle: "Deep Space Propulsion"
+	quest.7E7FCDA332367F53.title: "Nitralis Rocket Fin"
+	quest.7F2853FCE85AEBF9.quest_desc: ["&bMolten Helionite&r - part of the &eDeep Space Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7F2853FCE85AEBF9.quest_subtitle: "Deep Space Exploration"
+	quest.7F2853FCE85AEBF9.title: "Molten Helionite"
+	quest.7F36073E790DA1BB.quest_desc: ["&bMordrine Ingot&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7F36073E790DA1BB.quest_subtitle: "Exotic Space Alloys"
+	quest.7F36073E790DA1BB.title: "Mordrine Ingot"
+	quest.7F48DD8CDCD2259E.quest_desc: ["&bBlock of Raw Nivalum&r - part of the &eExotic Space Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7F48DD8CDCD2259E.quest_subtitle: "Exotic Space Alloys"
+	quest.7F48DD8CDCD2259E.title: "Block of Raw Nivalum"
+}

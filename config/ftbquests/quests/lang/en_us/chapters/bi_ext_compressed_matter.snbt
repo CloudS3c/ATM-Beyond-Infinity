@@ -1,0 +1,773 @@
+{
+	quest.00AF69C04BF940F3.quest_desc: ["&bPlatinum Block 3x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fPlatinum Block 2x&r, &fPlatinum Block 4x&r."]
+	quest.00AF69C04BF940F3.quest_subtitle: "Compressed Endgame Metals"
+	quest.00AF69C04BF940F3.title: "Platinum Block 3x"
+	quest.011BE44DE4F687E7.quest_desc: ["&bSand 4x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fSand 3x&r, &fSand 5x&r."]
+	quest.011BE44DE4F687E7.quest_subtitle: "Compressed Bulk Matter"
+	quest.011BE44DE4F687E7.title: "Sand 4x"
+	quest.011F02995B817AB3.quest_desc: ["&bDirt 1x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fDirt 2x&r."]
+	quest.011F02995B817AB3.quest_subtitle: "Compressed Bulk Matter"
+	quest.011F02995B817AB3.title: "Dirt 1x"
+	quest.0136B7351B7482B4.quest_desc: ["&bGranite 7x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fGranite 6x&r, &fGranite 8x&r."]
+	quest.0136B7351B7482B4.quest_subtitle: "Compressed Bulk Matter"
+	quest.0136B7351B7482B4.title: "Granite 7x"
+	quest.025B5C094BBEF60F.quest_desc: ["&bDeepslate 5x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fDeepslate 4x&r, &fDeepslate 6x&r."]
+	quest.025B5C094BBEF60F.quest_subtitle: "Compressed Bulk Matter"
+	quest.025B5C094BBEF60F.title: "Deepslate 5x"
+	quest.026AB79EDF81780B.quest_desc: ["&bBlock of Amethyst 9x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Amethyst 8x&r."]
+	quest.026AB79EDF81780B.quest_subtitle: "Compressed Endgame Metals"
+	quest.026AB79EDF81780B.title: "Block of Amethyst 9x"
+	quest.02B0651688A05CA3.quest_desc: ["&bBlock of Amethyst 5x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Amethyst 4x&r, &fBlock of Amethyst 6x&r."]
+	quest.02B0651688A05CA3.quest_subtitle: "Compressed Endgame Metals"
+	quest.02B0651688A05CA3.title: "Block of Amethyst 5x"
+	quest.0326340A3DE5CEFC.quest_desc: ["&bOsmium Block 4x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fOsmium Block 3x&r, &fOsmium Block 5x&r."]
+	quest.0326340A3DE5CEFC.quest_subtitle: "Compressed Industrial Metals"
+	quest.0326340A3DE5CEFC.title: "Osmium Block 4x"
+	quest.036DA5DB4B903E23.quest_desc: ["&bClay 7x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fClay 6x&r, &fClay 8x&r."]
+	quest.036DA5DB4B903E23.quest_subtitle: "Compressed Bulk Matter"
+	quest.036DA5DB4B903E23.title: "Clay 7x"
+	quest.036E248D96AE5E31.quest_desc: ["&bLead Block 9x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fLead Block 8x&r."]
+	quest.036E248D96AE5E31.quest_subtitle: "Compressed Industrial Metals"
+	quest.036E248D96AE5E31.title: "Lead Block 9x"
+	quest.045F0E0DB9BDFF09.quest_desc: ["&bBlock of Netherite 4x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Netherite 3x&r, &fBlock of Netherite 5x&r."]
+	quest.045F0E0DB9BDFF09.quest_subtitle: "Compressed Endgame Metals"
+	quest.045F0E0DB9BDFF09.title: "Block of Netherite 4x"
+	quest.058B5E4A39878D4B.quest_desc: ["&bCobblestone 2x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fCobblestone 1x&r, &fCobblestone 3x&r."]
+	quest.058B5E4A39878D4B.quest_subtitle: "Compressed Bulk Matter"
+	quest.058B5E4A39878D4B.title: "Cobblestone 2x"
+	quest.05E39354031C2A54.quest_desc: ["&bBlock of Redstone 1x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Redstone 2x&r."]
+	quest.05E39354031C2A54.quest_subtitle: "Compressed Industrial Metals"
+	quest.05E39354031C2A54.title: "Block of Redstone 1x"
+	quest.06363BE44BDC816A.quest_desc: ["&bOsmium Block 1x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fOsmium Block 2x&r, &fOsmium Block&r."]
+	quest.06363BE44BDC816A.quest_subtitle: "Compressed Industrial Metals"
+	quest.06363BE44BDC816A.title: "Osmium Block 1x"
+	quest.07349AA2F3406AD4.quest_desc: ["&bGravel 9x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fGravel 8x&r."]
+	quest.07349AA2F3406AD4.quest_subtitle: "Compressed Bulk Matter"
+	quest.07349AA2F3406AD4.title: "Gravel 9x"
+	quest.0778C5699F8F82FA.quest_desc: ["&bDiorite 6x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fDiorite 5x&r, &fDiorite 7x&r."]
+	quest.0778C5699F8F82FA.quest_subtitle: "Compressed Bulk Matter"
+	quest.0778C5699F8F82FA.title: "Diorite 6x"
+	quest.0946A2CD175E2D9E.quest_desc: ["&bVibranium Block 2x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fVibranium Block 1x&r, &fVibranium Block 3x&r."]
+	quest.0946A2CD175E2D9E.quest_subtitle: "Compressed Endgame Metals"
+	quest.0946A2CD175E2D9E.title: "Vibranium Block 2x"
+	quest.095B373B9D30CE9D.quest_desc: ["&bBlock of Diamond 1x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Diamond 2x&r."]
+	quest.095B373B9D30CE9D.quest_subtitle: "Compressed Endgame Metals"
+	quest.095B373B9D30CE9D.title: "Block of Diamond 1x"
+	quest.09ADD7D381CE0C36.quest_desc: ["&bBlock of Iron 2x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Iron 1x&r, &fBlock of Iron 3x&r."]
+	quest.09ADD7D381CE0C36.quest_subtitle: "Compressed Industrial Metals"
+	quest.09ADD7D381CE0C36.title: "Block of Iron 2x"
+	quest.09BC53FF16BF7465.quest_desc: ["&bDiorite 7x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fDiorite 6x&r, &fDiorite 8x&r."]
+	quest.09BC53FF16BF7465.quest_subtitle: "Compressed Bulk Matter"
+	quest.09BC53FF16BF7465.title: "Diorite 7x"
+	quest.09EF2339BEA88118.quest_desc: ["&bBlock of Gold 8x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Gold 7x&r, &fBlock of Gold 9x&r."]
+	quest.09EF2339BEA88118.quest_subtitle: "Compressed Industrial Metals"
+	quest.09EF2339BEA88118.title: "Block of Gold 8x"
+	quest.0A5719EE897816D1.quest_desc: ["&bNether Star Block 4x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fNether Star Block 3x&r, &fNether Star Block 5x&r."]
+	quest.0A5719EE897816D1.quest_subtitle: "Compressed Endgame Metals"
+	quest.0A5719EE897816D1.title: "Nether Star Block 4x"
+	quest.0A88C4C2465FD1FB.quest_desc: ["&bVibranium Block 5x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fVibranium Block 4x&r, &fVibranium Block 6x&r."]
+	quest.0A88C4C2465FD1FB.quest_subtitle: "Compressed Endgame Metals"
+	quest.0A88C4C2465FD1FB.title: "Vibranium Block 5x"
+	quest.0BAC07F119DF1D18.quest_desc: ["&bSand 9x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fSand 8x&r."]
+	quest.0BAC07F119DF1D18.quest_subtitle: "Compressed Bulk Matter"
+	quest.0BAC07F119DF1D18.title: "Sand 9x"
+	quest.0BCF804AF750309B.quest_desc: ["&bNether Star Block 7x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fNether Star Block 6x&r, &fNether Star Block 8x&r."]
+	quest.0BCF804AF750309B.quest_subtitle: "Compressed Endgame Metals"
+	quest.0BCF804AF750309B.title: "Nether Star Block 7x"
+	quest.0C04450F5F4973F1.quest_desc: ["&bLead Block 5x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fLead Block 4x&r, &fLead Block 6x&r."]
+	quest.0C04450F5F4973F1.quest_subtitle: "Compressed Industrial Metals"
+	quest.0C04450F5F4973F1.title: "Lead Block 5x"
+	quest.0C39947B509AC307.quest_desc: ["&bStone 6x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fStone 5x&r, &fStone 7x&r."]
+	quest.0C39947B509AC307.quest_subtitle: "Compressed Bulk Matter"
+	quest.0C39947B509AC307.title: "Stone 6x"
+	quest.0D168FCB484ECE5C.quest_desc: ["&bClay 4x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fClay 3x&r, &fClay 5x&r."]
+	quest.0D168FCB484ECE5C.quest_subtitle: "Compressed Bulk Matter"
+	quest.0D168FCB484ECE5C.title: "Clay 4x"
+	quest.0D4E122128F14909.quest_desc: ["&bBlock of Copper 9x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Copper 8x&r."]
+	quest.0D4E122128F14909.quest_subtitle: "Compressed Industrial Metals"
+	quest.0D4E122128F14909.title: "Block of Copper 9x"
+	quest.0E0E2368205F61CA.quest_desc: ["&bDeepslate 9x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fDeepslate 8x&r."]
+	quest.0E0E2368205F61CA.quest_subtitle: "Compressed Bulk Matter"
+	quest.0E0E2368205F61CA.title: "Deepslate 9x"
+	quest.0E559F6782E2EE87.quest_desc: ["&bDiorite 5x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fDiorite 4x&r, &fDiorite 6x&r."]
+	quest.0E559F6782E2EE87.quest_subtitle: "Compressed Bulk Matter"
+	quest.0E559F6782E2EE87.title: "Diorite 5x"
+	quest.0E72846E98975387.quest_desc: ["&bDeepslate 1x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fDeepslate 2x&r."]
+	quest.0E72846E98975387.quest_subtitle: "Compressed Bulk Matter"
+	quest.0E72846E98975387.title: "Deepslate 1x"
+	quest.0ED2AD4A839DFC9F.quest_desc: ["&bVibranium Block 6x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fVibranium Block 5x&r, &fVibranium Block 7x&r."]
+	quest.0ED2AD4A839DFC9F.quest_subtitle: "Compressed Endgame Metals"
+	quest.0ED2AD4A839DFC9F.title: "Vibranium Block 6x"
+	quest.0EDB7E1F43F07284.quest_desc: ["&bBlock of Quartz 8x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Quartz 7x&r, &fBlock of Quartz 9x&r."]
+	quest.0EDB7E1F43F07284.quest_subtitle: "Compressed Industrial Metals"
+	quest.0EDB7E1F43F07284.title: "Block of Quartz 8x"
+	quest.0F209EEB1AC1B218.quest_desc: ["&bNether Star Block 1x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fNether Star Block 2x&r, &fNether Star Block&r."]
+	quest.0F209EEB1AC1B218.quest_subtitle: "Compressed Endgame Metals"
+	quest.0F209EEB1AC1B218.title: "Nether Star Block 1x"
+	quest.0F942DA0A89D0918.quest_desc: ["&bBlock of Quartz 6x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Quartz 5x&r, &fBlock of Quartz 7x&r."]
+	quest.0F942DA0A89D0918.quest_subtitle: "Compressed Industrial Metals"
+	quest.0F942DA0A89D0918.title: "Block of Quartz 6x"
+	quest.0FCC2E84CFDFA97D.quest_desc: ["&bClay 5x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fClay 4x&r, &fClay 6x&r."]
+	quest.0FCC2E84CFDFA97D.quest_subtitle: "Compressed Bulk Matter"
+	quest.0FCC2E84CFDFA97D.title: "Clay 5x"
+	quest.1051542D5DD77715.quest_desc: ["&bBlock of Iron 6x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Iron 5x&r, &fBlock of Iron 7x&r."]
+	quest.1051542D5DD77715.quest_subtitle: "Compressed Industrial Metals"
+	quest.1051542D5DD77715.title: "Block of Iron 6x"
+	quest.10AD83D6C042258C.quest_desc: ["&bBlock of Diamond 2x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Diamond 1x&r, &fBlock of Diamond 3x&r."]
+	quest.10AD83D6C042258C.quest_subtitle: "Compressed Endgame Metals"
+	quest.10AD83D6C042258C.title: "Block of Diamond 2x"
+	quest.117E3DA8C7900022.quest_desc: ["&bBlock of Emerald 5x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Emerald 4x&r, &fBlock of Emerald 6x&r."]
+	quest.117E3DA8C7900022.quest_subtitle: "Compressed Endgame Metals"
+	quest.117E3DA8C7900022.title: "Block of Emerald 5x"
+	quest.1244FA478FE5D5FD.quest_desc: ["&bBlock of Iron 5x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Iron 4x&r, &fBlock of Iron 6x&r."]
+	quest.1244FA478FE5D5FD.quest_subtitle: "Compressed Industrial Metals"
+	quest.1244FA478FE5D5FD.title: "Block of Iron 5x"
+	quest.1298CDE1B9C7D704.quest_desc: ["&bAndesite 1x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fAndesite 2x&r."]
+	quest.1298CDE1B9C7D704.quest_subtitle: "Compressed Bulk Matter"
+	quest.1298CDE1B9C7D704.title: "Andesite 1x"
+	quest.1369C5D0A09EDEEF.quest_desc: ["&bStone 3x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fStone 2x&r, &fStone 4x&r."]
+	quest.1369C5D0A09EDEEF.quest_subtitle: "Compressed Bulk Matter"
+	quest.1369C5D0A09EDEEF.title: "Stone 3x"
+	quest.1380104BD6DA206D.quest_desc: ["&bAllthemodium Block 9x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fAllthemodium Block 8x&r."]
+	quest.1380104BD6DA206D.quest_subtitle: "Compressed Endgame Metals"
+	quest.1380104BD6DA206D.title: "Allthemodium Block 9x"
+	quest.139397C2D0B031D6.quest_desc: ["&bBlock of Diamond 7x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Diamond 6x&r, &fBlock of Diamond 8x&r."]
+	quest.139397C2D0B031D6.quest_subtitle: "Compressed Endgame Metals"
+	quest.139397C2D0B031D6.title: "Block of Diamond 7x"
+	quest.13AA9CB8DE4B0E6F.quest_desc: ["&bDeepslate 6x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fDeepslate 5x&r, &fDeepslate 7x&r."]
+	quest.13AA9CB8DE4B0E6F.quest_subtitle: "Compressed Bulk Matter"
+	quest.13AA9CB8DE4B0E6F.title: "Deepslate 6x"
+	quest.13F62C0A713F050D.quest_desc: ["&bAllthemodium Block 5x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fAllthemodium Block 4x&r, &fAllthemodium Block 6x&r."]
+	quest.13F62C0A713F050D.quest_subtitle: "Compressed Endgame Metals"
+	quest.13F62C0A713F050D.title: "Allthemodium Block 5x"
+	quest.145D7B935403F3A0.quest_desc: ["&bBlock of Netherite 5x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Netherite 4x&r, &fBlock of Netherite 6x&r."]
+	quest.145D7B935403F3A0.quest_subtitle: "Compressed Endgame Metals"
+	quest.145D7B935403F3A0.title: "Block of Netherite 5x"
+	quest.1479B934578295FA.quest_desc: ["&bBlock of Redstone 4x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Redstone 3x&r, &fBlock of Redstone 5x&r."]
+	quest.1479B934578295FA.quest_subtitle: "Compressed Industrial Metals"
+	quest.1479B934578295FA.title: "Block of Redstone 4x"
+	quest.1509254489AEDFA3.quest_desc: ["&bGranite 5x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fGranite 4x&r, &fGranite 6x&r."]
+	quest.1509254489AEDFA3.quest_subtitle: "Compressed Bulk Matter"
+	quest.1509254489AEDFA3.title: "Granite 5x"
+	quest.1604A58B43518F1D.quest_desc: ["&bBlock of Emerald 9x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Emerald 8x&r."]
+	quest.1604A58B43518F1D.quest_subtitle: "Compressed Endgame Metals"
+	quest.1604A58B43518F1D.title: "Block of Emerald 9x"
+	quest.1624678D7CC22682.quest_desc: ["&bTin Block 2x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fTin Block 1x&r, &fTin Block 3x&r."]
+	quest.1624678D7CC22682.quest_subtitle: "Compressed Industrial Metals"
+	quest.1624678D7CC22682.title: "Tin Block 2x"
+	quest.1625882B26CD0AB3.quest_desc: ["&bDirt 8x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fDirt 7x&r, &fDirt 9x&r."]
+	quest.1625882B26CD0AB3.quest_subtitle: "Compressed Bulk Matter"
+	quest.1625882B26CD0AB3.title: "Dirt 8x"
+	quest.164409E3E452B6D3.quest_desc: ["&bPlatinum Block 5x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fPlatinum Block 4x&r, &fPlatinum Block 6x&r."]
+	quest.164409E3E452B6D3.quest_subtitle: "Compressed Endgame Metals"
+	quest.164409E3E452B6D3.title: "Platinum Block 5x"
+	quest.16A8ECF926E087EC.quest_desc: ["&bLead Block 3x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fLead Block 2x&r, &fLead Block 4x&r."]
+	quest.16A8ECF926E087EC.quest_subtitle: "Compressed Industrial Metals"
+	quest.16A8ECF926E087EC.title: "Lead Block 3x"
+	quest.16DF7976177C2902.quest_desc: ["&bBlock of Coal 3x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Coal 2x&r, &fBlock of Coal 4x&r."]
+	quest.16DF7976177C2902.quest_subtitle: "Compressed Industrial Metals"
+	quest.16DF7976177C2902.title: "Block of Coal 3x"
+	quest.18871086F2C2CA8D.quest_desc: ["&bGravel 7x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fGravel 6x&r, &fGravel 8x&r."]
+	quest.18871086F2C2CA8D.quest_subtitle: "Compressed Bulk Matter"
+	quest.18871086F2C2CA8D.title: "Gravel 7x"
+	quest.18E15A2D167F5BCB.quest_desc: ["&bBlock of Netherite 7x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Netherite 6x&r, &fBlock of Netherite 8x&r."]
+	quest.18E15A2D167F5BCB.quest_subtitle: "Compressed Endgame Metals"
+	quest.18E15A2D167F5BCB.title: "Block of Netherite 7x"
+	quest.19B4F98AA81990CE.quest_desc: ["&bGranite 9x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fGranite 8x&r."]
+	quest.19B4F98AA81990CE.quest_subtitle: "Compressed Bulk Matter"
+	quest.19B4F98AA81990CE.title: "Granite 9x"
+	quest.19C6FE48B082D827.quest_desc: ["&bBlock of Quartz 4x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Quartz 3x&r, &fBlock of Quartz 5x&r."]
+	quest.19C6FE48B082D827.quest_subtitle: "Compressed Industrial Metals"
+	quest.19C6FE48B082D827.title: "Block of Quartz 4x"
+	quest.1A01BA5F7D113DAB.quest_desc: ["&bTin Block 7x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fTin Block 6x&r, &fTin Block 8x&r."]
+	quest.1A01BA5F7D113DAB.quest_subtitle: "Compressed Industrial Metals"
+	quest.1A01BA5F7D113DAB.title: "Tin Block 7x"
+	quest.1A4241C34AA2B34A.quest_desc: ["&bGranite 2x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fGranite 1x&r, &fGranite 3x&r."]
+	quest.1A4241C34AA2B34A.quest_subtitle: "Compressed Bulk Matter"
+	quest.1A4241C34AA2B34A.title: "Granite 2x"
+	quest.1AA01BA130DFB7E8.quest_desc: ["&bBlock of Lapis Lazuli 2x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Lapis Lazuli 1x&r, &fBlock of Lapis Lazuli 3x&r."]
+	quest.1AA01BA130DFB7E8.quest_subtitle: "Compressed Industrial Metals"
+	quest.1AA01BA130DFB7E8.title: "Block of Lapis Lazuli 2x"
+	quest.1B8E4B8012F11642.quest_desc: ["&bSand 7x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fSand 6x&r, &fSand 8x&r."]
+	quest.1B8E4B8012F11642.quest_subtitle: "Compressed Bulk Matter"
+	quest.1B8E4B8012F11642.title: "Sand 7x"
+	quest.1BA80C6180ADFAF3.quest_desc: ["&bBlock of Emerald 2x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Emerald 1x&r, &fBlock of Emerald 3x&r."]
+	quest.1BA80C6180ADFAF3.quest_subtitle: "Compressed Endgame Metals"
+	quest.1BA80C6180ADFAF3.title: "Block of Emerald 2x"
+	quest.1C855700D5F9A748.quest_desc: ["&bBlock of Coal 6x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Coal 5x&r, &fBlock of Coal 7x&r."]
+	quest.1C855700D5F9A748.quest_subtitle: "Compressed Industrial Metals"
+	quest.1C855700D5F9A748.title: "Block of Coal 6x"
+	quest.1D17D337F97C5ABD.quest_desc: ["&bBlock of Iron 8x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Iron 7x&r, &fBlock of Iron 9x&r."]
+	quest.1D17D337F97C5ABD.quest_subtitle: "Compressed Industrial Metals"
+	quest.1D17D337F97C5ABD.title: "Block of Iron 8x"
+	quest.1D3050F420B06B17.quest_desc: ["&bBlock of Gold 5x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Gold 4x&r, &fBlock of Gold 6x&r."]
+	quest.1D3050F420B06B17.quest_subtitle: "Compressed Industrial Metals"
+	quest.1D3050F420B06B17.title: "Block of Gold 5x"
+	quest.1DF65A9CD4D0E3D8.quest_desc: ["&bLead Block 8x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fLead Block 7x&r, &fLead Block 9x&r."]
+	quest.1DF65A9CD4D0E3D8.quest_subtitle: "Compressed Industrial Metals"
+	quest.1DF65A9CD4D0E3D8.title: "Lead Block 8x"
+	quest.1EF3EAA1D90284D1.quest_desc: ["&bClay 6x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fClay 5x&r, &fClay 7x&r."]
+	quest.1EF3EAA1D90284D1.quest_subtitle: "Compressed Bulk Matter"
+	quest.1EF3EAA1D90284D1.title: "Clay 6x"
+	quest.203E096A882BE3E9.quest_desc: ["Massive terrain blocks compressed to 9x scale."]
+	quest.203E096A882BE3E9.quest_subtitle: "Compressed Bulk Matter"
+	quest.203E096A882BE3E9.title: "&7I. Earth, Stone \\& Volcanic Compression (1x-9x)"
+	quest.211B10387F3CFBF6.quest_desc: ["&bDiorite 9x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fDiorite 8x&r."]
+	quest.211B10387F3CFBF6.quest_subtitle: "Compressed Bulk Matter"
+	quest.211B10387F3CFBF6.title: "Diorite 9x"
+	quest.22254ACF8F048E02.quest_desc: ["&bBlock of Netherite 2x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Netherite 1x&r, &fBlock of Netherite 3x&r."]
+	quest.22254ACF8F048E02.quest_subtitle: "Compressed Endgame Metals"
+	quest.22254ACF8F048E02.title: "Block of Netherite 2x"
+	quest.2234A040C0146A32.quest_desc: ["&bBlock of Coal 4x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Coal 3x&r, &fBlock of Coal 5x&r."]
+	quest.2234A040C0146A32.quest_subtitle: "Compressed Industrial Metals"
+	quest.2234A040C0146A32.title: "Block of Coal 4x"
+	quest.22A8914A74BB6739.quest_desc: ["&bGranite 4x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fGranite 3x&r, &fGranite 5x&r."]
+	quest.22A8914A74BB6739.quest_subtitle: "Compressed Bulk Matter"
+	quest.22A8914A74BB6739.title: "Granite 4x"
+	quest.233102D57A879899.quest_desc: ["&bGranite 3x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fGranite 2x&r, &fGranite 4x&r."]
+	quest.233102D57A879899.quest_subtitle: "Compressed Bulk Matter"
+	quest.233102D57A879899.title: "Granite 3x"
+	quest.233435982B4FB72E.quest_desc: ["&bBlock of Redstone 9x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Redstone 8x&r."]
+	quest.233435982B4FB72E.quest_subtitle: "Compressed Industrial Metals"
+	quest.233435982B4FB72E.title: "Block of Redstone 9x"
+	quest.23CCCC131993BFD6.quest_desc: ["&bVibranium Block 7x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fVibranium Block 6x&r, &fVibranium Block 8x&r."]
+	quest.23CCCC131993BFD6.quest_subtitle: "Compressed Endgame Metals"
+	quest.23CCCC131993BFD6.title: "Vibranium Block 7x"
+	quest.23F52E691CF062DB.quest_desc: ["&bCobblestone 4x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fCobblestone 3x&r, &fCobblestone 5x&r."]
+	quest.23F52E691CF062DB.quest_subtitle: "Compressed Bulk Matter"
+	quest.23F52E691CF062DB.title: "Cobblestone 4x"
+	quest.2431223F9A9DFA52.quest_desc: ["&bGravel 5x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fGravel 4x&r, &fGravel 6x&r."]
+	quest.2431223F9A9DFA52.quest_subtitle: "Compressed Bulk Matter"
+	quest.2431223F9A9DFA52.title: "Gravel 5x"
+	quest.25374BC2A647F40D.quest_desc: ["&bBlock of Copper 8x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Copper 7x&r, &fBlock of Copper 9x&r."]
+	quest.25374BC2A647F40D.quest_subtitle: "Compressed Industrial Metals"
+	quest.25374BC2A647F40D.title: "Block of Copper 8x"
+	quest.253AB812AF33D0A8.quest_desc: ["&bGravel 6x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fGravel 5x&r, &fGravel 7x&r."]
+	quest.253AB812AF33D0A8.quest_subtitle: "Compressed Bulk Matter"
+	quest.253AB812AF33D0A8.title: "Gravel 6x"
+	quest.26346982C2A55213.quest_desc: ["&bBlock of Lapis Lazuli 4x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Lapis Lazuli 3x&r, &fBlock of Lapis Lazuli 5x&r."]
+	quest.26346982C2A55213.quest_subtitle: "Compressed Industrial Metals"
+	quest.26346982C2A55213.title: "Block of Lapis Lazuli 4x"
+	quest.268AAC024BCE5424.quest_desc: ["&bGravel 4x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fGravel 3x&r, &fGravel 5x&r."]
+	quest.268AAC024BCE5424.quest_subtitle: "Compressed Bulk Matter"
+	quest.268AAC024BCE5424.title: "Gravel 4x"
+	quest.26FA04599C2E07FB.quest_desc: ["&bCobblestone 6x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fCobblestone 5x&r, &fCobblestone 7x&r."]
+	quest.26FA04599C2E07FB.quest_subtitle: "Compressed Bulk Matter"
+	quest.26FA04599C2E07FB.title: "Cobblestone 6x"
+	quest.271ACFB48EF2632C.quest_desc: ["&bPlatinum Block 6x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fPlatinum Block 5x&r, &fPlatinum Block 7x&r."]
+	quest.271ACFB48EF2632C.quest_subtitle: "Compressed Endgame Metals"
+	quest.271ACFB48EF2632C.title: "Platinum Block 6x"
+	quest.274C23B6A961E2A6.quest_desc: ["&bVibranium Block 3x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fVibranium Block 2x&r, &fVibranium Block 4x&r."]
+	quest.274C23B6A961E2A6.quest_subtitle: "Compressed Endgame Metals"
+	quest.274C23B6A961E2A6.title: "Vibranium Block 3x"
+	quest.2776F89432D88602.quest_desc: ["&bBlock of Coal 7x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Coal 6x&r, &fBlock of Coal 8x&r."]
+	quest.2776F89432D88602.quest_subtitle: "Compressed Industrial Metals"
+	quest.2776F89432D88602.title: "Block of Coal 7x"
+	quest.27814A3F5B81DC11.quest_desc: ["&bBlock of Copper 1x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Copper 2x&r."]
+	quest.27814A3F5B81DC11.quest_subtitle: "Compressed Industrial Metals"
+	quest.27814A3F5B81DC11.title: "Block of Copper 1x"
+	quest.27C7B83A39A12912.quest_desc: ["&bGravel 2x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fGravel 1x&r, &fGravel 3x&r."]
+	quest.27C7B83A39A12912.quest_subtitle: "Compressed Bulk Matter"
+	quest.27C7B83A39A12912.title: "Gravel 2x"
+	quest.280C504D44CBB5E9.quest_desc: ["&bStone 5x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fStone 4x&r, &fStone 6x&r."]
+	quest.280C504D44CBB5E9.quest_subtitle: "Compressed Bulk Matter"
+	quest.280C504D44CBB5E9.title: "Stone 5x"
+	quest.2851C0286F6AD8DB.quest_desc: ["&bDirt 2x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fDirt 1x&r, &fDirt 3x&r."]
+	quest.2851C0286F6AD8DB.quest_subtitle: "Compressed Bulk Matter"
+	quest.2851C0286F6AD8DB.title: "Dirt 2x"
+	quest.28ADE6AD933E7470.quest_desc: ["&bBlock of Amethyst 4x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Amethyst 3x&r, &fBlock of Amethyst 5x&r."]
+	quest.28ADE6AD933E7470.quest_subtitle: "Compressed Endgame Metals"
+	quest.28ADE6AD933E7470.title: "Block of Amethyst 4x"
+	quest.28CC992684CD713C.quest_desc: ["&bSand 3x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fSand 2x&r, &fSand 4x&r."]
+	quest.28CC992684CD713C.quest_subtitle: "Compressed Bulk Matter"
+	quest.28CC992684CD713C.title: "Sand 3x"
+	quest.29166FEBBE462FFB.quest_desc: ["&bTin Block 5x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fTin Block 4x&r, &fTin Block 6x&r."]
+	quest.29166FEBBE462FFB.quest_subtitle: "Compressed Industrial Metals"
+	quest.29166FEBBE462FFB.title: "Tin Block 5x"
+	quest.2AD687D3C903F48F.quest_desc: ["&bGravel 8x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fGravel 7x&r, &fGravel 9x&r."]
+	quest.2AD687D3C903F48F.quest_subtitle: "Compressed Bulk Matter"
+	quest.2AD687D3C903F48F.title: "Gravel 8x"
+	quest.2B77E5B40AD22698.quest_desc: ["&bBlock of Iron 1x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Iron 2x&r."]
+	quest.2B77E5B40AD22698.quest_subtitle: "Compressed Industrial Metals"
+	quest.2B77E5B40AD22698.title: "Block of Iron 1x"
+	quest.2BAA5BC7F2384A62.quest_desc: ["&bDiorite 8x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fDiorite 7x&r, &fDiorite 9x&r."]
+	quest.2BAA5BC7F2384A62.quest_subtitle: "Compressed Bulk Matter"
+	quest.2BAA5BC7F2384A62.title: "Diorite 8x"
+	quest.2BE4D50CE91A5C5A.quest_desc: ["&bBlock of Gold 2x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Gold 1x&r, &fBlock of Gold 3x&r."]
+	quest.2BE4D50CE91A5C5A.quest_subtitle: "Compressed Industrial Metals"
+	quest.2BE4D50CE91A5C5A.title: "Block of Gold 2x"
+	quest.2C5C2A94024A6874.quest_desc: ["&bBlock of Copper 5x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Copper 4x&r, &fBlock of Copper 6x&r."]
+	quest.2C5C2A94024A6874.quest_subtitle: "Compressed Industrial Metals"
+	quest.2C5C2A94024A6874.title: "Block of Copper 5x"
+	quest.2D3107611342438C.quest_desc: ["&bCobblestone 3x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fCobblestone 2x&r, &fCobblestone 4x&r."]
+	quest.2D3107611342438C.quest_subtitle: "Compressed Bulk Matter"
+	quest.2D3107611342438C.title: "Cobblestone 3x"
+	quest.2D717A1822CF7AF8.quest_desc: ["&bPlatinum Block 1x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fPlatinum Block 2x&r, &fPlatinum Block&r."]
+	quest.2D717A1822CF7AF8.quest_subtitle: "Compressed Endgame Metals"
+	quest.2D717A1822CF7AF8.title: "Platinum Block 1x"
+	quest.2D8230369DDFEB75.quest_desc: ["&bClay 2x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fClay 1x&r, &fClay 3x&r."]
+	quest.2D8230369DDFEB75.quest_subtitle: "Compressed Bulk Matter"
+	quest.2D8230369DDFEB75.title: "Clay 2x"
+	quest.2D8C29060CB8492A.quest_desc: ["&bDeepslate 3x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fDeepslate 2x&r, &fDeepslate 4x&r."]
+	quest.2D8C29060CB8492A.quest_subtitle: "Compressed Bulk Matter"
+	quest.2D8C29060CB8492A.title: "Deepslate 3x"
+	quest.2E36550AEE59736E.quest_desc: ["&bBlock of Copper 2x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Copper 1x&r, &fBlock of Copper 3x&r."]
+	quest.2E36550AEE59736E.quest_subtitle: "Compressed Industrial Metals"
+	quest.2E36550AEE59736E.title: "Block of Copper 2x"
+	quest.2EB8BF6226DB5814.quest_desc: ["Coal, Copper, Iron, Gold, Redstone, Lapis, Quartz, Steel, and Bronze up to 9x."]
+	quest.2EB8BF6226DB5814.quest_subtitle: "Compressed Industrial Metals"
+	quest.2EB8BF6226DB5814.title: "&eII. Base Metals Compression (1x-9x)"
+	quest.2ECA2DBC12EBFAED.quest_desc: ["&bVibranium Block 9x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fVibranium Block 8x&r."]
+	quest.2ECA2DBC12EBFAED.quest_subtitle: "Compressed Endgame Metals"
+	quest.2ECA2DBC12EBFAED.title: "Vibranium Block 9x"
+	quest.2EEBFF2317A637D8.quest_desc: ["&bOsmium Block 5x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fOsmium Block 4x&r, &fOsmium Block 6x&r."]
+	quest.2EEBFF2317A637D8.quest_subtitle: "Compressed Industrial Metals"
+	quest.2EEBFF2317A637D8.title: "Osmium Block 5x"
+	quest.2EFC5CFDF4AB1130.quest_desc: ["&bBlock of Netherite 1x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Netherite 2x&r."]
+	quest.2EFC5CFDF4AB1130.quest_subtitle: "Compressed Endgame Metals"
+	quest.2EFC5CFDF4AB1130.title: "Block of Netherite 1x"
+	quest.2FE976E910B54D45.quest_desc: ["&bBlock of Quartz 5x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Quartz 4x&r, &fBlock of Quartz 6x&r."]
+	quest.2FE976E910B54D45.quest_subtitle: "Compressed Industrial Metals"
+	quest.2FE976E910B54D45.title: "Block of Quartz 5x"
+	quest.30406B2A64948C67.quest_desc: ["&bNether Star Block 6x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fNether Star Block 5x&r, &fNether Star Block 7x&r."]
+	quest.30406B2A64948C67.quest_subtitle: "Compressed Endgame Metals"
+	quest.30406B2A64948C67.title: "Nether Star Block 6x"
+	quest.31CFE534787A11A3.quest_desc: ["&bClay 8x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fClay 7x&r, &fClay 9x&r."]
+	quest.31CFE534787A11A3.quest_subtitle: "Compressed Bulk Matter"
+	quest.31CFE534787A11A3.title: "Clay 8x"
+	quest.32B742F48E951EDB.quest_desc: ["&bBlock of Emerald 7x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Emerald 6x&r, &fBlock of Emerald 8x&r."]
+	quest.32B742F48E951EDB.quest_subtitle: "Compressed Endgame Metals"
+	quest.32B742F48E951EDB.title: "Block of Emerald 7x"
+	quest.3348DC8AF29F7699.quest_desc: ["&bBlock of Diamond 6x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Diamond 5x&r, &fBlock of Diamond 7x&r."]
+	quest.3348DC8AF29F7699.quest_subtitle: "Compressed Endgame Metals"
+	quest.3348DC8AF29F7699.title: "Block of Diamond 6x"
+	quest.350072AC6093054D.quest_desc: ["&bBlock of Emerald 6x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Emerald 5x&r, &fBlock of Emerald 7x&r."]
+	quest.350072AC6093054D.quest_subtitle: "Compressed Endgame Metals"
+	quest.350072AC6093054D.title: "Block of Emerald 6x"
+	quest.351D445BCE02F26C.quest_desc: ["&bUnobtainium Block 6x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fUnobtainium Block 5x&r, &fUnobtainium Block 7x&r."]
+	quest.351D445BCE02F26C.quest_subtitle: "Compressed Endgame Metals"
+	quest.351D445BCE02F26C.title: "Unobtainium Block 6x"
+	quest.352A20E094B6F8D0.quest_desc: ["&bSand 1x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fSand 2x&r."]
+	quest.352A20E094B6F8D0.quest_subtitle: "Compressed Bulk Matter"
+	quest.352A20E094B6F8D0.title: "Sand 1x"
+	quest.35C1E4BFD5B1E7A3.quest_desc: ["&bBlock of Diamond 8x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Diamond 7x&r, &fBlock of Diamond 9x&r."]
+	quest.35C1E4BFD5B1E7A3.quest_subtitle: "Compressed Endgame Metals"
+	quest.35C1E4BFD5B1E7A3.title: "Block of Diamond 8x"
+	quest.360F97A394B6C02C.quest_desc: ["&bPlatinum Block 7x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fPlatinum Block 6x&r, &fPlatinum Block 8x&r."]
+	quest.360F97A394B6C02C.quest_subtitle: "Compressed Endgame Metals"
+	quest.360F97A394B6C02C.title: "Platinum Block 7x"
+	quest.36BC284A036AC354.quest_desc: ["&bBlock of Lapis Lazuli 7x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Lapis Lazuli 6x&r, &fBlock of Lapis Lazuli 8x&r."]
+	quest.36BC284A036AC354.quest_subtitle: "Compressed Industrial Metals"
+	quest.36BC284A036AC354.title: "Block of Lapis Lazuli 7x"
+	quest.37A0527F03492FAE.quest_desc: ["&bDirt 5x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fDirt 4x&r, &fDirt 6x&r."]
+	quest.37A0527F03492FAE.quest_subtitle: "Compressed Bulk Matter"
+	quest.37A0527F03492FAE.title: "Dirt 5x"
+	quest.38084D2EFB8DC830.quest_desc: ["&bCobblestone 5x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fCobblestone 4x&r, &fCobblestone 6x&r."]
+	quest.38084D2EFB8DC830.quest_subtitle: "Compressed Bulk Matter"
+	quest.38084D2EFB8DC830.title: "Cobblestone 5x"
+	quest.3859DFD87B59D992.quest_desc: ["&bAndesite 7x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fAndesite 6x&r, &fAndesite 8x&r."]
+	quest.3859DFD87B59D992.quest_subtitle: "Compressed Bulk Matter"
+	quest.3859DFD87B59D992.title: "Andesite 7x"
+	quest.3871D333B257DE0B.quest_desc: ["&bBlock of Iron 3x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Iron 2x&r, &fBlock of Iron 4x&r."]
+	quest.3871D333B257DE0B.quest_subtitle: "Compressed Industrial Metals"
+	quest.3871D333B257DE0B.title: "Block of Iron 3x"
+	quest.38A7EE2C59F259F0.quest_desc: ["&bBlock of Lapis Lazuli 9x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Lapis Lazuli 8x&r."]
+	quest.38A7EE2C59F259F0.quest_subtitle: "Compressed Industrial Metals"
+	quest.38A7EE2C59F259F0.title: "Block of Lapis Lazuli 9x"
+	quest.38B587BD96A67ACE.quest_desc: ["&bOsmium Block 6x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fOsmium Block 5x&r, &fOsmium Block 7x&r."]
+	quest.38B587BD96A67ACE.quest_subtitle: "Compressed Industrial Metals"
+	quest.38B587BD96A67ACE.title: "Osmium Block 6x"
+	quest.38FE44732A266CEE.quest_desc: ["&bDeepslate 7x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fDeepslate 6x&r, &fDeepslate 8x&r."]
+	quest.38FE44732A266CEE.quest_subtitle: "Compressed Bulk Matter"
+	quest.38FE44732A266CEE.title: "Deepslate 7x"
+	quest.3ABF95A28D71D7A7.quest_desc: ["&bGranite 6x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fGranite 5x&r, &fGranite 7x&r."]
+	quest.3ABF95A28D71D7A7.quest_subtitle: "Compressed Bulk Matter"
+	quest.3ABF95A28D71D7A7.title: "Granite 6x"
+	quest.3ADBF5DC4C094C4F.quest_desc: ["&bSand 6x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fSand 5x&r, &fSand 7x&r."]
+	quest.3ADBF5DC4C094C4F.quest_subtitle: "Compressed Bulk Matter"
+	quest.3ADBF5DC4C094C4F.title: "Sand 6x"
+	quest.3C2FAD406793D0EE.quest_desc: ["&bBlock of Coal 9x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Coal 8x&r."]
+	quest.3C2FAD406793D0EE.quest_subtitle: "Compressed Industrial Metals"
+	quest.3C2FAD406793D0EE.title: "Block of Coal 9x"
+	quest.3C53C72568D301CE.quest_desc: ["&bBlock of Iron 9x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Iron 8x&r."]
+	quest.3C53C72568D301CE.quest_subtitle: "Compressed Industrial Metals"
+	quest.3C53C72568D301CE.title: "Block of Iron 9x"
+	quest.3D04AA41349C60FC.quest_desc: ["&bStone 7x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fStone 6x&r, &fStone 8x&r."]
+	quest.3D04AA41349C60FC.quest_subtitle: "Compressed Bulk Matter"
+	quest.3D04AA41349C60FC.title: "Stone 7x"
+	quest.3D426CB61D8CDCE2.quest_desc: ["&bAllthemodium Block 6x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fAllthemodium Block 5x&r, &fAllthemodium Block 7x&r."]
+	quest.3D426CB61D8CDCE2.quest_subtitle: "Compressed Endgame Metals"
+	quest.3D426CB61D8CDCE2.title: "Allthemodium Block 6x"
+	quest.3D54B787ECC6E928.quest_desc: ["&bCobblestone 1x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fCobblestone 2x&r."]
+	quest.3D54B787ECC6E928.quest_subtitle: "Compressed Bulk Matter"
+	quest.3D54B787ECC6E928.title: "Cobblestone 1x"
+	quest.3EE307B8881321EA.quest_desc: ["&bDirt 4x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fDirt 3x&r, &fDirt 5x&r."]
+	quest.3EE307B8881321EA.quest_subtitle: "Compressed Bulk Matter"
+	quest.3EE307B8881321EA.title: "Dirt 4x"
+	quest.3F94E9A55DC1A28A.quest_desc: ["&bBlock of Quartz 3x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Quartz 2x&r, &fBlock of Quartz 4x&r."]
+	quest.3F94E9A55DC1A28A.quest_subtitle: "Compressed Industrial Metals"
+	quest.3F94E9A55DC1A28A.title: "Block of Quartz 3x"
+	quest.3FA63E27040616FC.quest_desc: ["&bStone 1x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fStone 2x&r."]
+	quest.3FA63E27040616FC.quest_subtitle: "Compressed Bulk Matter"
+	quest.3FA63E27040616FC.title: "Stone 1x"
+	quest.3FB3CA25FEF5E650.quest_desc: ["&bUnobtainium Block 7x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fUnobtainium Block 6x&r, &fUnobtainium Block 8x&r."]
+	quest.3FB3CA25FEF5E650.quest_subtitle: "Compressed Endgame Metals"
+	quest.3FB3CA25FEF5E650.title: "Unobtainium Block 7x"
+	quest.3FCA5BD1DCB19FE7.quest_desc: ["&bAndesite 8x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fAndesite 7x&r, &fAndesite 9x&r."]
+	quest.3FCA5BD1DCB19FE7.quest_subtitle: "Compressed Bulk Matter"
+	quest.3FCA5BD1DCB19FE7.title: "Andesite 8x"
+	quest.3FEFC31FF2E37528.quest_desc: ["&bPlatinum Block 9x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fPlatinum Block 8x&r."]
+	quest.3FEFC31FF2E37528.quest_subtitle: "Compressed Endgame Metals"
+	quest.3FEFC31FF2E37528.title: "Platinum Block 9x"
+	quest.4016EEEC92647112.quest_desc: ["&bNether Star Block 9x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fNether Star Block 8x&r."]
+	quest.4016EEEC92647112.quest_subtitle: "Compressed Endgame Metals"
+	quest.4016EEEC92647112.title: "Nether Star Block 9x"
+	quest.411327150F139392.quest_desc: ["&bSand 8x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fSand 7x&r, &fSand 9x&r."]
+	quest.411327150F139392.quest_subtitle: "Compressed Bulk Matter"
+	quest.411327150F139392.title: "Sand 8x"
+	quest.4239C293C78B8E3B.quest_desc: ["&bBlock of Iron 7x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Iron 6x&r, &fBlock of Iron 8x&r."]
+	quest.4239C293C78B8E3B.quest_subtitle: "Compressed Industrial Metals"
+	quest.4239C293C78B8E3B.title: "Block of Iron 7x"
+	quest.42501DFD9ACE5E80.quest_desc: ["&bBlock of Amethyst 1x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Amethyst 2x&r."]
+	quest.42501DFD9ACE5E80.quest_subtitle: "Compressed Endgame Metals"
+	quest.42501DFD9ACE5E80.title: "Block of Amethyst 1x"
+	quest.42A915BC1D5DF080.quest_desc: ["&bBlock of Diamond 9x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Diamond 8x&r."]
+	quest.42A915BC1D5DF080.quest_subtitle: "Compressed Endgame Metals"
+	quest.42A915BC1D5DF080.title: "Block of Diamond 9x"
+	quest.4315C86099BDC609.quest_desc: ["&bStone 4x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fStone 3x&r, &fStone 5x&r."]
+	quest.4315C86099BDC609.quest_subtitle: "Compressed Bulk Matter"
+	quest.4315C86099BDC609.title: "Stone 4x"
+	quest.43832244E864D88D.quest_desc: ["&bOsmium Block 8x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fOsmium Block 7x&r, &fOsmium Block 9x&r."]
+	quest.43832244E864D88D.quest_subtitle: "Compressed Industrial Metals"
+	quest.43832244E864D88D.title: "Osmium Block 8x"
+	quest.43BF9343F3D1B30B.quest_desc: ["&bClay 9x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fClay 8x&r."]
+	quest.43BF9343F3D1B30B.quest_subtitle: "Compressed Bulk Matter"
+	quest.43BF9343F3D1B30B.title: "Clay 9x"
+	quest.448BB5275D7C9532.quest_desc: ["&bBlock of Copper 7x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Copper 6x&r, &fBlock of Copper 8x&r."]
+	quest.448BB5275D7C9532.quest_subtitle: "Compressed Industrial Metals"
+	quest.448BB5275D7C9532.title: "Block of Copper 7x"
+	quest.45063A8FB3858D24.quest_desc: ["&bBlock of Lapis Lazuli 8x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Lapis Lazuli 7x&r, &fBlock of Lapis Lazuli 9x&r."]
+	quest.45063A8FB3858D24.quest_subtitle: "Compressed Industrial Metals"
+	quest.45063A8FB3858D24.title: "Block of Lapis Lazuli 8x"
+	quest.455BD28F5F55F291.quest_desc: ["&bAllthemodium Block 8x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fAllthemodium Block 7x&r, &fAllthemodium Block 9x&r."]
+	quest.455BD28F5F55F291.quest_subtitle: "Compressed Endgame Metals"
+	quest.455BD28F5F55F291.title: "Allthemodium Block 8x"
+	quest.4638ECD3F3159B07.quest_desc: ["&bLead Block 2x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fLead Block 1x&r, &fLead Block 3x&r."]
+	quest.4638ECD3F3159B07.quest_subtitle: "Compressed Industrial Metals"
+	quest.4638ECD3F3159B07.title: "Lead Block 2x"
+	quest.465ABC7158B5406A.quest_desc: ["&bDeepslate 2x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fDeepslate 1x&r, &fDeepslate 3x&r."]
+	quest.465ABC7158B5406A.quest_subtitle: "Compressed Bulk Matter"
+	quest.465ABC7158B5406A.title: "Deepslate 2x"
+	quest.46D6C9EC4FCEB9EA.quest_desc: ["&bBlock of Redstone 5x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Redstone 4x&r, &fBlock of Redstone 6x&r."]
+	quest.46D6C9EC4FCEB9EA.quest_subtitle: "Compressed Industrial Metals"
+	quest.46D6C9EC4FCEB9EA.title: "Block of Redstone 5x"
+	quest.4854EC017F6A9F2E.quest_desc: ["&bNether Star Block 8x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fNether Star Block 7x&r, &fNether Star Block 9x&r."]
+	quest.4854EC017F6A9F2E.quest_subtitle: "Compressed Endgame Metals"
+	quest.4854EC017F6A9F2E.title: "Nether Star Block 8x"
+	quest.487124AE24783352.quest_desc: ["&bCobblestone 7x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fCobblestone 6x&r, &fCobblestone 8x&r."]
+	quest.487124AE24783352.quest_subtitle: "Compressed Bulk Matter"
+	quest.487124AE24783352.title: "Cobblestone 7x"
+	quest.4A498A438944E537.quest_desc: ["&bBlock of Copper 6x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Copper 5x&r, &fBlock of Copper 7x&r."]
+	quest.4A498A438944E537.quest_subtitle: "Compressed Industrial Metals"
+	quest.4A498A438944E537.title: "Block of Copper 6x"
+	quest.4ABE95B2A9DBD3E7.quest_desc: ["&bUnobtainium Block 5x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fUnobtainium Block 4x&r, &fUnobtainium Block 6x&r."]
+	quest.4ABE95B2A9DBD3E7.quest_subtitle: "Compressed Endgame Metals"
+	quest.4ABE95B2A9DBD3E7.title: "Unobtainium Block 5x"
+	quest.4B059E459B8573E3.quest_desc: ["&bPlatinum Block 2x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fPlatinum Block 1x&r, &fPlatinum Block 3x&r."]
+	quest.4B059E459B8573E3.quest_subtitle: "Compressed Endgame Metals"
+	quest.4B059E459B8573E3.title: "Platinum Block 2x"
+	quest.4E2BA1F0D3961423.quest_desc: ["&bBlock of Amethyst 6x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Amethyst 5x&r, &fBlock of Amethyst 7x&r."]
+	quest.4E2BA1F0D3961423.quest_subtitle: "Compressed Endgame Metals"
+	quest.4E2BA1F0D3961423.title: "Block of Amethyst 6x"
+	quest.4E80285F7623134A.quest_desc: ["&bBlock of Lapis Lazuli 5x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Lapis Lazuli 4x&r, &fBlock of Lapis Lazuli 6x&r."]
+	quest.4E80285F7623134A.quest_subtitle: "Compressed Industrial Metals"
+	quest.4E80285F7623134A.title: "Block of Lapis Lazuli 5x"
+	quest.4E9C06604FBAB86E.quest_desc: ["&bOsmium Block 2x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fOsmium Block 1x&r, &fOsmium Block 3x&r."]
+	quest.4E9C06604FBAB86E.quest_subtitle: "Compressed Industrial Metals"
+	quest.4E9C06604FBAB86E.title: "Osmium Block 2x"
+	quest.4F45E2109AC19F40.quest_desc: ["&bGravel 1x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fGravel 2x&r."]
+	quest.4F45E2109AC19F40.quest_subtitle: "Compressed Bulk Matter"
+	quest.4F45E2109AC19F40.title: "Gravel 1x"
+	quest.4FE7EE39BF954DA0.quest_desc: ["&bAndesite 2x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fAndesite 1x&r, &fAndesite 3x&r."]
+	quest.4FE7EE39BF954DA0.quest_subtitle: "Compressed Bulk Matter"
+	quest.4FE7EE39BF954DA0.title: "Andesite 2x"
+	quest.4FF89674A737F38E.quest_desc: ["&bLead Block 1x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fLead Block 2x&r, &fLead Block&r."]
+	quest.4FF89674A737F38E.quest_subtitle: "Compressed Industrial Metals"
+	quest.4FF89674A737F38E.title: "Lead Block 1x"
+	quest.50646926CB47E6FA.quest_desc: ["&bBlock of Amethyst 2x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Amethyst 1x&r, &fBlock of Amethyst 3x&r."]
+	quest.50646926CB47E6FA.quest_subtitle: "Compressed Endgame Metals"
+	quest.50646926CB47E6FA.title: "Block of Amethyst 2x"
+	quest.5154561D277C8952.quest_desc: ["&bBlock of Netherite 3x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Netherite 2x&r, &fBlock of Netherite 4x&r."]
+	quest.5154561D277C8952.quest_subtitle: "Compressed Endgame Metals"
+	quest.5154561D277C8952.title: "Block of Netherite 3x"
+	quest.51D7869673437FE6.quest_desc: ["&bBlock of Coal 2x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Coal 1x&r, &fBlock of Coal 3x&r."]
+	quest.51D7869673437FE6.quest_subtitle: "Compressed Industrial Metals"
+	quest.51D7869673437FE6.title: "Block of Coal 2x"
+	quest.526DD1FACAABB2F1.quest_desc: ["&bClay 3x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fClay 2x&r, &fClay 4x&r."]
+	quest.526DD1FACAABB2F1.quest_subtitle: "Compressed Bulk Matter"
+	quest.526DD1FACAABB2F1.title: "Clay 3x"
+	quest.52F5F5D7C347AFB3.quest_desc: ["&bBlock of Lapis Lazuli 1x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Lapis Lazuli 2x&r."]
+	quest.52F5F5D7C347AFB3.quest_subtitle: "Compressed Industrial Metals"
+	quest.52F5F5D7C347AFB3.title: "Block of Lapis Lazuli 1x"
+	quest.5434A52E182CB982.quest_desc: ["&bDiorite 4x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fDiorite 3x&r, &fDiorite 5x&r."]
+	quest.5434A52E182CB982.quest_subtitle: "Compressed Bulk Matter"
+	quest.5434A52E182CB982.title: "Diorite 4x"
+	quest.54F5E3C53418817F.quest_desc: ["&bAllthemodium Block 3x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fAllthemodium Block 2x&r, &fAllthemodium Block 4x&r."]
+	quest.54F5E3C53418817F.quest_subtitle: "Compressed Endgame Metals"
+	quest.54F5E3C53418817F.title: "Allthemodium Block 3x"
+	quest.553FB532AD238B6A.quest_desc: ["&bDiorite 1x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fDiorite 2x&r."]
+	quest.553FB532AD238B6A.quest_subtitle: "Compressed Bulk Matter"
+	quest.553FB532AD238B6A.title: "Diorite 1x"
+	quest.5640DC57250E17F4.quest_desc: ["&bBlock of Lapis Lazuli 6x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Lapis Lazuli 5x&r, &fBlock of Lapis Lazuli 7x&r."]
+	quest.5640DC57250E17F4.quest_subtitle: "Compressed Industrial Metals"
+	quest.5640DC57250E17F4.title: "Block of Lapis Lazuli 6x"
+	quest.56DEB7559D67107C.quest_desc: ["&bBlock of Amethyst 8x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Amethyst 7x&r, &fBlock of Amethyst 9x&r."]
+	quest.56DEB7559D67107C.quest_subtitle: "Compressed Endgame Metals"
+	quest.56DEB7559D67107C.title: "Block of Amethyst 8x"
+	quest.5709DEC0326EE9C1.quest_desc: ["&bBlock of Netherite 6x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Netherite 5x&r, &fBlock of Netherite 7x&r."]
+	quest.5709DEC0326EE9C1.quest_subtitle: "Compressed Endgame Metals"
+	quest.5709DEC0326EE9C1.title: "Block of Netherite 6x"
+	quest.57D6159ED534B61E.quest_desc: ["&bGravel 3x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fGravel 2x&r, &fGravel 4x&r."]
+	quest.57D6159ED534B61E.quest_subtitle: "Compressed Bulk Matter"
+	quest.57D6159ED534B61E.title: "Gravel 3x"
+	quest.57D62B2216E94624.quest_desc: ["&bDirt 6x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fDirt 5x&r, &fDirt 7x&r."]
+	quest.57D62B2216E94624.quest_subtitle: "Compressed Bulk Matter"
+	quest.57D62B2216E94624.title: "Dirt 6x"
+	quest.58FD520F8D8D9B55.quest_desc: ["&bStone 9x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fStone 8x&r."]
+	quest.58FD520F8D8D9B55.quest_subtitle: "Compressed Bulk Matter"
+	quest.58FD520F8D8D9B55.title: "Stone 9x"
+	quest.59971C3CBDFC477C.quest_desc: ["&bBlock of Iron 4x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Iron 3x&r, &fBlock of Iron 5x&r."]
+	quest.59971C3CBDFC477C.quest_subtitle: "Compressed Industrial Metals"
+	quest.59971C3CBDFC477C.title: "Block of Iron 4x"
+	quest.5A876A587CAC963D.quest_desc: ["&bBlock of Diamond 5x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Diamond 4x&r, &fBlock of Diamond 6x&r."]
+	quest.5A876A587CAC963D.quest_subtitle: "Compressed Endgame Metals"
+	quest.5A876A587CAC963D.title: "Block of Diamond 5x"
+	quest.5AA15DC87B7216AA.quest_desc: ["&bBlock of Gold 7x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Gold 6x&r, &fBlock of Gold 8x&r."]
+	quest.5AA15DC87B7216AA.quest_subtitle: "Compressed Industrial Metals"
+	quest.5AA15DC87B7216AA.title: "Block of Gold 7x"
+	quest.5B241BA8F0B4BA2A.quest_desc: ["&bDiorite 2x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fDiorite 1x&r, &fDiorite 3x&r."]
+	quest.5B241BA8F0B4BA2A.quest_subtitle: "Compressed Bulk Matter"
+	quest.5B241BA8F0B4BA2A.title: "Diorite 2x"
+	quest.5B80FEDFA39D62E8.quest_desc: ["&bDeepslate 8x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fDeepslate 7x&r, &fDeepslate 9x&r."]
+	quest.5B80FEDFA39D62E8.quest_subtitle: "Compressed Bulk Matter"
+	quest.5B80FEDFA39D62E8.title: "Deepslate 8x"
+	quest.5C933CF77A30D227.quest_desc: ["&bBlock of Lapis Lazuli 3x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Lapis Lazuli 2x&r, &fBlock of Lapis Lazuli 4x&r."]
+	quest.5C933CF77A30D227.quest_subtitle: "Compressed Industrial Metals"
+	quest.5C933CF77A30D227.title: "Block of Lapis Lazuli 3x"
+	quest.5E132503386C523F.quest_desc: ["&bBlock of Quartz 7x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Quartz 6x&r, &fBlock of Quartz 8x&r."]
+	quest.5E132503386C523F.quest_subtitle: "Compressed Industrial Metals"
+	quest.5E132503386C523F.title: "Block of Quartz 7x"
+	quest.5E40EE14F237BB42.quest_desc: ["&bUnobtainium Block 2x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fUnobtainium Block 1x&r, &fUnobtainium Block 3x&r."]
+	quest.5E40EE14F237BB42.quest_subtitle: "Compressed Endgame Metals"
+	quest.5E40EE14F237BB42.title: "Unobtainium Block 2x"
+	quest.5E43D9BCBBBB809D.quest_desc: ["&bDeepslate 4x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fDeepslate 3x&r, &fDeepslate 5x&r."]
+	quest.5E43D9BCBBBB809D.quest_subtitle: "Compressed Bulk Matter"
+	quest.5E43D9BCBBBB809D.title: "Deepslate 4x"
+	quest.5ECE2F72C44D0ED1.quest_desc: ["&bGranite 8x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fGranite 7x&r, &fGranite 9x&r."]
+	quest.5ECE2F72C44D0ED1.quest_subtitle: "Compressed Bulk Matter"
+	quest.5ECE2F72C44D0ED1.title: "Granite 8x"
+	quest.5F57FC4CB097B832.quest_desc: ["&bBlock of Quartz 2x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Quartz 1x&r, &fBlock of Quartz 3x&r."]
+	quest.5F57FC4CB097B832.quest_subtitle: "Compressed Industrial Metals"
+	quest.5F57FC4CB097B832.title: "Block of Quartz 2x"
+	quest.5F8D04EAE0906528.quest_desc: ["&bLead Block 6x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fLead Block 5x&r, &fLead Block 7x&r."]
+	quest.5F8D04EAE0906528.quest_subtitle: "Compressed Industrial Metals"
+	quest.5F8D04EAE0906528.title: "Lead Block 6x"
+	quest.605BA260DD23558C.quest_desc: ["&bBlock of Copper 3x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Copper 2x&r, &fBlock of Copper 4x&r."]
+	quest.605BA260DD23558C.quest_subtitle: "Compressed Industrial Metals"
+	quest.605BA260DD23558C.title: "Block of Copper 3x"
+	quest.608221AFFF2B2575.quest_desc: ["&bVibranium Block 8x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fVibranium Block 7x&r, &fVibranium Block 9x&r."]
+	quest.608221AFFF2B2575.quest_subtitle: "Compressed Endgame Metals"
+	quest.608221AFFF2B2575.title: "Vibranium Block 8x"
+	quest.609381795F26A4F0.quest_desc: ["&bTin Block 6x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fTin Block 5x&r, &fTin Block 7x&r."]
+	quest.609381795F26A4F0.quest_subtitle: "Compressed Industrial Metals"
+	quest.609381795F26A4F0.title: "Tin Block 6x"
+	quest.60E856A65C37759D.quest_desc: ["&bBlock of Coal 5x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Coal 4x&r, &fBlock of Coal 6x&r."]
+	quest.60E856A65C37759D.quest_subtitle: "Compressed Industrial Metals"
+	quest.60E856A65C37759D.title: "Block of Coal 5x"
+	quest.60FDC5DBBAD948FD.quest_desc: ["&bAllthemodium Block 7x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fAllthemodium Block 6x&r, &fAllthemodium Block 8x&r."]
+	quest.60FDC5DBBAD948FD.quest_subtitle: "Compressed Endgame Metals"
+	quest.60FDC5DBBAD948FD.title: "Allthemodium Block 7x"
+	quest.61031CC89CC961CA.quest_desc: ["&bBlock of Redstone 6x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Redstone 5x&r, &fBlock of Redstone 7x&r."]
+	quest.61031CC89CC961CA.quest_subtitle: "Compressed Industrial Metals"
+	quest.61031CC89CC961CA.title: "Block of Redstone 6x"
+	quest.6171B23A0D41C147.quest_desc: ["&bOsmium Block 7x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fOsmium Block 6x&r, &fOsmium Block 8x&r."]
+	quest.6171B23A0D41C147.quest_subtitle: "Compressed Industrial Metals"
+	quest.6171B23A0D41C147.title: "Osmium Block 7x"
+	quest.618EE6977559BE64.quest_desc: ["&bTin Block 3x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fTin Block 2x&r, &fTin Block 4x&r."]
+	quest.618EE6977559BE64.quest_subtitle: "Compressed Industrial Metals"
+	quest.618EE6977559BE64.title: "Tin Block 3x"
+	quest.61940DB3D78134FF.quest_desc: ["&bDirt 7x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fDirt 6x&r, &fDirt 8x&r."]
+	quest.61940DB3D78134FF.quest_subtitle: "Compressed Bulk Matter"
+	quest.61940DB3D78134FF.title: "Dirt 7x"
+	quest.619DEF90F945ABF5.quest_desc: ["&bBlock of Coal 8x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Coal 7x&r, &fBlock of Coal 9x&r."]
+	quest.619DEF90F945ABF5.quest_subtitle: "Compressed Industrial Metals"
+	quest.619DEF90F945ABF5.title: "Block of Coal 8x"
+	quest.62C2255E4C8BCCC4.quest_desc: ["&bBlock of Netherite 8x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Netherite 7x&r, &fBlock of Netherite 9x&r."]
+	quest.62C2255E4C8BCCC4.quest_subtitle: "Compressed Endgame Metals"
+	quest.62C2255E4C8BCCC4.title: "Block of Netherite 8x"
+	quest.6319329038F34265.quest_desc: ["&bBlock of Quartz 1x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Quartz 2x&r."]
+	quest.6319329038F34265.quest_subtitle: "Compressed Industrial Metals"
+	quest.6319329038F34265.title: "Block of Quartz 1x"
+	quest.635C962231D4B783.quest_desc: ["&bUnobtainium Block 4x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fUnobtainium Block 3x&r, &fUnobtainium Block 5x&r."]
+	quest.635C962231D4B783.quest_subtitle: "Compressed Endgame Metals"
+	quest.635C962231D4B783.title: "Unobtainium Block 4x"
+	quest.6365E964694E1B3A.quest_desc: ["&bNether Star Block 2x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fNether Star Block 1x&r, &fNether Star Block 3x&r."]
+	quest.6365E964694E1B3A.quest_subtitle: "Compressed Endgame Metals"
+	quest.6365E964694E1B3A.title: "Nether Star Block 2x"
+	quest.63922E1BD15935CD.quest_desc: ["&bUnobtainium Block 8x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fUnobtainium Block 7x&r, &fUnobtainium Block 9x&r."]
+	quest.63922E1BD15935CD.quest_subtitle: "Compressed Endgame Metals"
+	quest.63922E1BD15935CD.title: "Unobtainium Block 8x"
+	quest.6392392BB6F46A99.quest_desc: ["&bAndesite 9x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fAndesite 8x&r."]
+	quest.6392392BB6F46A99.quest_subtitle: "Compressed Bulk Matter"
+	quest.6392392BB6F46A99.title: "Andesite 9x"
+	quest.64409DBD0D778E67.quest_desc: ["&bDirt 9x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fDirt 8x&r."]
+	quest.64409DBD0D778E67.quest_subtitle: "Compressed Bulk Matter"
+	quest.64409DBD0D778E67.title: "Dirt 9x"
+	quest.6552C1B4C4EC10DB.quest_desc: ["&bBlock of Quartz 9x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Quartz 8x&r."]
+	quest.6552C1B4C4EC10DB.quest_subtitle: "Compressed Industrial Metals"
+	quest.6552C1B4C4EC10DB.title: "Block of Quartz 9x"
+	quest.6619B205F8C7615F.quest_desc: ["&bNether Star Block 5x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fNether Star Block 4x&r, &fNether Star Block 6x&r."]
+	quest.6619B205F8C7615F.quest_subtitle: "Compressed Endgame Metals"
+	quest.6619B205F8C7615F.title: "Nether Star Block 5x"
+	quest.6628F90C79E16F63.quest_desc: ["Diamond, Emerald, Netherite, Amethyst, Platinum, Allthemodium, Vibranium, Unobtainium, and Nether Star blocks."]
+	quest.6628F90C79E16F63.quest_subtitle: "Compressed Endgame Metals"
+	quest.6628F90C79E16F63.title: "&bIII. Precious Gems, Platinum \\& ATM Alloys (1x-9x)"
+	quest.663F5E58DE4E089E.quest_desc: ["&bCobblestone 8x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fCobblestone 7x&r, &fCobblestone 9x&r."]
+	quest.663F5E58DE4E089E.quest_subtitle: "Compressed Bulk Matter"
+	quest.663F5E58DE4E089E.title: "Cobblestone 8x"
+	quest.67FC80E0EB860D1F.quest_desc: ["&bTin Block 8x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fTin Block 7x&r, &fTin Block 9x&r."]
+	quest.67FC80E0EB860D1F.quest_subtitle: "Compressed Industrial Metals"
+	quest.67FC80E0EB860D1F.title: "Tin Block 8x"
+	quest.685A907AB44166B5.quest_desc: ["&bSand 2x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fSand 1x&r, &fSand 3x&r."]
+	quest.685A907AB44166B5.quest_subtitle: "Compressed Bulk Matter"
+	quest.685A907AB44166B5.title: "Sand 2x"
+	quest.686FEA3F89795AB7.quest_desc: ["&bOsmium Block 3x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fOsmium Block 2x&r, &fOsmium Block 4x&r."]
+	quest.686FEA3F89795AB7.quest_subtitle: "Compressed Industrial Metals"
+	quest.686FEA3F89795AB7.title: "Osmium Block 3x"
+	quest.68ACDE35C4A826A8.quest_desc: ["&bStone 2x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fStone 1x&r, &fStone 3x&r."]
+	quest.68ACDE35C4A826A8.quest_subtitle: "Compressed Bulk Matter"
+	quest.68ACDE35C4A826A8.title: "Stone 2x"
+	quest.68FBED3CE6D17B11.quest_desc: ["&bClay 1x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fClay 2x&r."]
+	quest.68FBED3CE6D17B11.quest_subtitle: "Compressed Bulk Matter"
+	quest.68FBED3CE6D17B11.title: "Clay 1x"
+	quest.6A85901A3F99269F.quest_desc: ["&bTin Block 1x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fTin Block 2x&r, &fTin Block&r."]
+	quest.6A85901A3F99269F.quest_subtitle: "Compressed Industrial Metals"
+	quest.6A85901A3F99269F.title: "Tin Block 1x"
+	quest.6A964E6CACDC2559.quest_desc: ["&bPlatinum Block 4x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fPlatinum Block 3x&r, &fPlatinum Block 5x&r."]
+	quest.6A964E6CACDC2559.quest_subtitle: "Compressed Endgame Metals"
+	quest.6A964E6CACDC2559.title: "Platinum Block 4x"
+	quest.6B3FBDB88A49EEFC.quest_desc: ["&bTin Block 9x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fTin Block 8x&r."]
+	quest.6B3FBDB88A49EEFC.quest_subtitle: "Compressed Industrial Metals"
+	quest.6B3FBDB88A49EEFC.title: "Tin Block 9x"
+	quest.6BF365B46561378C.quest_desc: ["&bBlock of Gold 3x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Gold 2x&r, &fBlock of Gold 4x&r."]
+	quest.6BF365B46561378C.quest_subtitle: "Compressed Industrial Metals"
+	quest.6BF365B46561378C.title: "Block of Gold 3x"
+	quest.6C4E8A89301B1A77.quest_desc: ["&bAllthemodium Block 2x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fAllthemodium Block 1x&r, &fAllthemodium Block 3x&r."]
+	quest.6C4E8A89301B1A77.quest_subtitle: "Compressed Endgame Metals"
+	quest.6C4E8A89301B1A77.title: "Allthemodium Block 2x"
+	quest.6D79864EE8A93EBD.quest_desc: ["&bAllthemodium Block 4x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fAllthemodium Block 3x&r, &fAllthemodium Block 5x&r."]
+	quest.6D79864EE8A93EBD.quest_subtitle: "Compressed Endgame Metals"
+	quest.6D79864EE8A93EBD.title: "Allthemodium Block 4x"
+	quest.6DBF203CB0BE8DC6.quest_desc: ["&bBlock of Redstone 7x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Redstone 6x&r, &fBlock of Redstone 8x&r."]
+	quest.6DBF203CB0BE8DC6.quest_subtitle: "Compressed Industrial Metals"
+	quest.6DBF203CB0BE8DC6.title: "Block of Redstone 7x"
+	quest.6DD73572900A0222.quest_desc: ["&bLead Block 4x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fLead Block 3x&r, &fLead Block 5x&r."]
+	quest.6DD73572900A0222.quest_subtitle: "Compressed Industrial Metals"
+	quest.6DD73572900A0222.title: "Lead Block 4x"
+	quest.6E25610BFB29F34D.quest_desc: ["&bBlock of Redstone 2x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Redstone 1x&r, &fBlock of Redstone 3x&r."]
+	quest.6E25610BFB29F34D.quest_subtitle: "Compressed Industrial Metals"
+	quest.6E25610BFB29F34D.title: "Block of Redstone 2x"
+	quest.6F4ED7E7BB69AEF2.quest_desc: ["&bAndesite 5x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fAndesite 4x&r, &fAndesite 6x&r."]
+	quest.6F4ED7E7BB69AEF2.quest_subtitle: "Compressed Bulk Matter"
+	quest.6F4ED7E7BB69AEF2.title: "Andesite 5x"
+	quest.7161B65AC43AB0D0.quest_desc: ["&bBlock of Coal 1x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Coal 2x&r."]
+	quest.7161B65AC43AB0D0.quest_subtitle: "Compressed Industrial Metals"
+	quest.7161B65AC43AB0D0.title: "Block of Coal 1x"
+	quest.71A0227A3D661699.quest_desc: ["&bUnobtainium Block 9x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fUnobtainium Block 8x&r."]
+	quest.71A0227A3D661699.quest_subtitle: "Compressed Endgame Metals"
+	quest.71A0227A3D661699.title: "Unobtainium Block 9x"
+	quest.729A7C32EE174D07.quest_desc: ["&bVibranium Block 4x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fVibranium Block 3x&r, &fVibranium Block 5x&r."]
+	quest.729A7C32EE174D07.quest_subtitle: "Compressed Endgame Metals"
+	quest.729A7C32EE174D07.title: "Vibranium Block 4x"
+	quest.73031CC284CC32B8.quest_desc: ["&bPlatinum Block 8x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fPlatinum Block 7x&r, &fPlatinum Block 9x&r."]
+	quest.73031CC284CC32B8.quest_subtitle: "Compressed Endgame Metals"
+	quest.73031CC284CC32B8.title: "Platinum Block 8x"
+	quest.7428D3CA3B90069D.quest_desc: ["&bUnobtainium Block 3x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fUnobtainium Block 2x&r, &fUnobtainium Block 4x&r."]
+	quest.7428D3CA3B90069D.quest_subtitle: "Compressed Endgame Metals"
+	quest.7428D3CA3B90069D.title: "Unobtainium Block 3x"
+	quest.7477A590484365A6.quest_desc: ["&bBlock of Gold 6x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Gold 5x&r, &fBlock of Gold 7x&r."]
+	quest.7477A590484365A6.quest_subtitle: "Compressed Industrial Metals"
+	quest.7477A590484365A6.title: "Block of Gold 6x"
+	quest.752DB684C1022DC9.quest_desc: ["&bBlock of Gold 9x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Gold 8x&r."]
+	quest.752DB684C1022DC9.quest_subtitle: "Compressed Industrial Metals"
+	quest.752DB684C1022DC9.title: "Block of Gold 9x"
+	quest.75C5149E30EA23D7.quest_desc: ["&bBlock of Redstone 8x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Redstone 7x&r, &fBlock of Redstone 9x&r."]
+	quest.75C5149E30EA23D7.quest_subtitle: "Compressed Industrial Metals"
+	quest.75C5149E30EA23D7.title: "Block of Redstone 8x"
+	quest.761AD4759D006ED5.quest_desc: ["&bTin Block 4x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fTin Block 3x&r, &fTin Block 5x&r."]
+	quest.761AD4759D006ED5.quest_subtitle: "Compressed Industrial Metals"
+	quest.761AD4759D006ED5.title: "Tin Block 4x"
+	quest.770F66E32337A144.quest_desc: ["&bDiorite 3x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fDiorite 2x&r, &fDiorite 4x&r."]
+	quest.770F66E32337A144.quest_subtitle: "Compressed Bulk Matter"
+	quest.770F66E32337A144.title: "Diorite 3x"
+	quest.777231DC405D6484.quest_desc: ["&bBlock of Gold 1x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Gold 2x&r."]
+	quest.777231DC405D6484.quest_subtitle: "Compressed Industrial Metals"
+	quest.777231DC405D6484.title: "Block of Gold 1x"
+	quest.78207F8B3D5EFCC6.quest_desc: ["&bBlock of Copper 4x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Copper 3x&r, &fBlock of Copper 5x&r."]
+	quest.78207F8B3D5EFCC6.quest_subtitle: "Compressed Industrial Metals"
+	quest.78207F8B3D5EFCC6.title: "Block of Copper 4x"
+	quest.78432C21965A9E85.quest_desc: ["Compress stone, gems, precious metals, nether/end materials, and ATM superalloys up through 9x compression (387,420,489 blocks!) for Re-Avaritia \\& Beyond Infinity."]
+	quest.78432C21965A9E85.quest_subtitle: "1x -> 9x Compression for Singularities"
+	quest.78432C21965A9E85.title: "&dAllTheCompressed \\& 9x Matter Chains"
+	quest.79674E1701540F23.quest_desc: ["&bOsmium Block 9x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fOsmium Block 8x&r."]
+	quest.79674E1701540F23.quest_subtitle: "Compressed Industrial Metals"
+	quest.79674E1701540F23.title: "Osmium Block 9x"
+	quest.797E7CE795190A72.quest_desc: ["&bAndesite 6x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fAndesite 5x&r, &fAndesite 7x&r."]
+	quest.797E7CE795190A72.quest_subtitle: "Compressed Bulk Matter"
+	quest.797E7CE795190A72.title: "Andesite 6x"
+	quest.7985F5895D5E434F.quest_desc: ["&bBlock of Redstone 3x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Redstone 2x&r, &fBlock of Redstone 4x&r."]
+	quest.7985F5895D5E434F.quest_subtitle: "Compressed Industrial Metals"
+	quest.7985F5895D5E434F.title: "Block of Redstone 3x"
+	quest.799907541B08BFEA.quest_desc: ["&bSand 5x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fSand 4x&r, &fSand 6x&r."]
+	quest.799907541B08BFEA.quest_subtitle: "Compressed Bulk Matter"
+	quest.799907541B08BFEA.title: "Sand 5x"
+	quest.79E0960E300C3A46.quest_desc: ["&bBlock of Amethyst 7x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Amethyst 6x&r, &fBlock of Amethyst 8x&r."]
+	quest.79E0960E300C3A46.quest_subtitle: "Compressed Endgame Metals"
+	quest.79E0960E300C3A46.title: "Block of Amethyst 7x"
+	quest.7A00BD3EEAC69682.quest_desc: ["&bBlock of Emerald 1x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Emerald 2x&r."]
+	quest.7A00BD3EEAC69682.quest_subtitle: "Compressed Endgame Metals"
+	quest.7A00BD3EEAC69682.title: "Block of Emerald 1x"
+	quest.7A384A4388AF5328.quest_desc: ["&bBlock of Amethyst 3x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Amethyst 2x&r, &fBlock of Amethyst 4x&r."]
+	quest.7A384A4388AF5328.quest_subtitle: "Compressed Endgame Metals"
+	quest.7A384A4388AF5328.title: "Block of Amethyst 3x"
+	quest.7A919D096E45A002.quest_desc: ["&bLead Block 7x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fLead Block 6x&r, &fLead Block 8x&r."]
+	quest.7A919D096E45A002.quest_subtitle: "Compressed Industrial Metals"
+	quest.7A919D096E45A002.title: "Lead Block 7x"
+	quest.7ADC5A0919D79FD7.quest_desc: ["&bAndesite 4x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fAndesite 3x&r, &fAndesite 5x&r."]
+	quest.7ADC5A0919D79FD7.quest_subtitle: "Compressed Bulk Matter"
+	quest.7ADC5A0919D79FD7.title: "Andesite 4x"
+	quest.7AFF7F5DD7F71549.quest_desc: ["&bAndesite 3x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fAndesite 2x&r, &fAndesite 4x&r."]
+	quest.7AFF7F5DD7F71549.quest_subtitle: "Compressed Bulk Matter"
+	quest.7AFF7F5DD7F71549.title: "Andesite 3x"
+	quest.7B4C204A4760E65B.quest_desc: ["&bDirt 3x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fDirt 2x&r, &fDirt 4x&r."]
+	quest.7B4C204A4760E65B.quest_subtitle: "Compressed Bulk Matter"
+	quest.7B4C204A4760E65B.title: "Dirt 3x"
+	quest.7C3B75B31E5BE7A5.quest_desc: ["&bCobblestone 9x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fCobblestone 8x&r."]
+	quest.7C3B75B31E5BE7A5.quest_subtitle: "Compressed Bulk Matter"
+	quest.7C3B75B31E5BE7A5.title: "Cobblestone 9x"
+	quest.7D581CA2F48B201A.quest_desc: ["&bBlock of Netherite 9x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Netherite 8x&r."]
+	quest.7D581CA2F48B201A.quest_subtitle: "Compressed Endgame Metals"
+	quest.7D581CA2F48B201A.title: "Block of Netherite 9x"
+	quest.7DE9357BD6886667.quest_desc: ["&bBlock of Emerald 8x&r - part of the &eCompressed Endgame Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Emerald 7x&r, &fBlock of Emerald 9x&r."]
+	quest.7DE9357BD6886667.quest_subtitle: "Compressed Endgame Metals"
+	quest.7DE9357BD6886667.title: "Block of Emerald 8x"
+	quest.7EDEBE0BCE4533E3.quest_desc: ["&bStone 8x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fStone 7x&r, &fStone 9x&r."]
+	quest.7EDEBE0BCE4533E3.quest_subtitle: "Compressed Bulk Matter"
+	quest.7EDEBE0BCE4533E3.title: "Stone 8x"
+	quest.7EEE064544ED3941.quest_desc: ["&bGranite 1x&r - part of the &eCompressed Bulk Matter&r progression track.\\n\\nRecipe ingredients include: &fGranite 2x&r."]
+	quest.7EEE064544ED3941.quest_subtitle: "Compressed Bulk Matter"
+	quest.7EEE064544ED3941.title: "Granite 1x"
+	quest.7F9F376C3212D2FE.quest_desc: ["&bBlock of Gold 4x&r - part of the &eCompressed Industrial Metals&r progression track.\\n\\nRecipe ingredients include: &fBlock of Gold 3x&r, &fBlock of Gold 5x&r."]
+	quest.7F9F376C3212D2FE.quest_subtitle: "Compressed Industrial Metals"
+	quest.7F9F376C3212D2FE.title: "Block of Gold 4x"
+}

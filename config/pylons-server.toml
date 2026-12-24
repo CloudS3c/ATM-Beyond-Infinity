@@ -50,7 +50,7 @@
 	#This value is 0-indexed, so a Resistance V potion would be potency 4.
 	# Default: 3
 	# Range: 0 ~ 255
-	infusionMaximumPotency = 3
+	infusionMaximumPotency = 1
 
 [harvester_pylon]
 	#Delay between harvest attempts (in ticks).

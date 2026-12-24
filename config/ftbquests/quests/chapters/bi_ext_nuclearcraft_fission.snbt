@@ -1,0 +1,5752 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "bi_ext_nuclearcraft_fission"
+	group: "7A01B10000000001"
+	icon: {
+		id: "nuclearcraft:fission_reactor_controller"
+	}
+	id: "317D11C3E41FD320"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: { id: "nuclearcraft:fission_reactor_controller" }
+			id: "47D5440413275C63"
+			min_width: 280
+			rewards: [
+				{
+					id: "41F79D9089D0F710"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "octagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "4BDC99576C4D1557"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["47D5440413275C63"]
+			icon: { id: "nuclearcraft:basic_lithium_ion_battery" }
+			id: "71AC61C591A644DE"
+			min_width: 250
+			rewards: [
+				{
+					id: "5023B63EE007E09E"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "pentagon"
+			size: 1.35d
+			tasks: [
+				{
+					id: "5D24C86A8D8CA265"
+					type: "checkmark"
+				}
+			]
+			x: 2.5d
+			y: -12.5d
+		}
+		{
+			dependencies: ["71AC61C591A644DE"]
+			id: "7B5E75FE00A603D1"
+			rewards: [
+				{
+					id: "2D8946DC2ECDCE52"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1AB97EA03BCCB5ED"
+					item: { count: 1, id: "nuclearcraft:basic_lithium_ion_battery" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -15.5d
+		}
+		{
+			dependencies: ["7B5E75FE00A603D1"]
+			id: "4A72D37EC69CBA48"
+			rewards: [
+				{
+					id: "5FBC20403EA67304"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "09240B3ED268F293"
+					item: { count: 1, id: "nuclearcraft:boron_ingot" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -15.5d
+		}
+		{
+			dependencies: ["4A72D37EC69CBA48"]
+			id: "6E17B09745761C43"
+			rewards: [
+				{
+					id: "6A202D99C6599455"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "196516BBA12EBC6D"
+					item: { count: 1, id: "nuclearcraft:ferroboron_ingot" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -15.5d
+		}
+		{
+			dependencies: ["6E17B09745761C43"]
+			id: "1DE1AA9052D18A67"
+			rewards: [
+				{
+					id: "04F5E944B69EB8CB"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3FC76FB4F9465C12"
+					item: { count: 1, id: "nuclearcraft:lithium_ingot" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -15.5d
+		}
+		{
+			dependencies: ["1DE1AA9052D18A67"]
+			id: "1B3F123276FADE66"
+			rewards: [
+				{
+					id: "659653F4B084BDC9"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "038539653E24B2A3"
+					item: { count: 1, id: "nuclearcraft:lithium_manganese_dioxide_ingot" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -15.5d
+		}
+		{
+			dependencies: ["1B3F123276FADE66"]
+			id: "5C5899458170D1F8"
+			rewards: [
+				{
+					id: "7CA689CC5BFC696D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "43EBDA56E13B8645"
+					item: { count: 1, id: "nuclearcraft:lithium_manganese_oxide_ingot" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -15.5d
+		}
+		{
+			dependencies: ["5C5899458170D1F8"]
+			id: "0C34CB881C7EACCB"
+			rewards: [
+				{
+					id: "45FD80B8161FB478"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6468267358042E69"
+					item: { count: 1, id: "nuclearcraft:thorium_ingot" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -15.5d
+		}
+		{
+			dependencies: ["0C34CB881C7EACCB"]
+			id: "7F3B48A185817415"
+			rewards: [
+				{
+					id: "0268631C51E756C6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "152C016711B2426D"
+					item: { count: 1, id: "nuclearcraft:uranium_ingot" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -15.5d
+		}
+		{
+			dependencies: ["7B5E75FE00A603D1"]
+			id: "5DEEC9AA2D576DEC"
+			rewards: [
+				{
+					id: "59ACE3B595608CAD"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "43451F77C6E3CFD1"
+					item: { count: 1, id: "nuclearcraft:advanced_lithium_ion_battery" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -15.5d
+		}
+		{
+			dependencies: ["5DEEC9AA2D576DEC"]
+			id: "25A403289298EE54"
+			rewards: [
+				{
+					id: "22B43782515FE2A6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "24CB9054F63EF0AA"
+					item: { count: 1, id: "nuclearcraft:boron_block" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -15.5d
+		}
+		{
+			dependencies: ["25A403289298EE54"]
+			id: "3C4BE37EF073AA41"
+			rewards: [
+				{
+					id: "5FB6DE1CF02026FB"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "342B1F3DE2856FC1"
+					item: { count: 1, id: "nuclearcraft:boron_nugget" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -15.5d
+		}
+		{
+			dependencies: ["3C4BE37EF073AA41"]
+			id: "212D58526E09D993"
+			rewards: [
+				{
+					id: "682922714709E900"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "67F0D10B94BBBA63"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_neptunium_hen_236_ni" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -15.5d
+		}
+		{
+			dependencies: ["212D58526E09D993"]
+			id: "56F4A703E9D914C2"
+			rewards: [
+				{
+					id: "606F6BBF8B96C260"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4664811D43A7640E"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_neptunium_hen_236_ox" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -15.5d
+		}
+		{
+			dependencies: ["56F4A703E9D914C2"]
+			id: "0BA9ED55E6DF0B50"
+			rewards: [
+				{
+					id: "74AEB3CF0AA2D941"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3413F2E42040B73E"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_neptunium_hen_236_za" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -15.5d
+		}
+		{
+			dependencies: ["0BA9ED55E6DF0B50"]
+			id: "0848ABF8639747DB"
+			rewards: [
+				{
+					id: "5D502559122272CE"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "493D1C3D89D5E835"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_neptunium_len_236_ni" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -15.5d
+		}
+		{
+			dependencies: ["0848ABF8639747DB"]
+			id: "1E969A461893FCFB"
+			rewards: [
+				{
+					id: "0DC34ED8DBCCE261"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "461D2C8716ADB51F"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_neptunium_len_236_ox" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -14.0d
+		}
+		{
+			dependencies: ["1E969A461893FCFB"]
+			id: "229C49894D245E0A"
+			rewards: [
+				{
+					id: "166E936CB7550B2D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "76E6ACD56AF09593"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_neptunium_len_236_za" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -14.0d
+		}
+		{
+			dependencies: ["229C49894D245E0A"]
+			id: "229CA107BDF0D0C8"
+			rewards: [
+				{
+					id: "41D0A80865F1D1D1"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "191CEA094B0043B9"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_thorium_tbu_ni" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -14.0d
+		}
+		{
+			dependencies: ["229CA107BDF0D0C8"]
+			id: "52619F588B62518E"
+			rewards: [
+				{
+					id: "60FC8431D0159BAE"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4FE76ED945EDB627"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_thorium_tbu_ox" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -14.0d
+		}
+		{
+			dependencies: ["52619F588B62518E"]
+			id: "313E184C4D59547F"
+			rewards: [
+				{
+					id: "2346DC34AC6CDF95"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4D3E167822802B6E"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_thorium_tbu_za" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -14.0d
+		}
+		{
+			dependencies: ["313E184C4D59547F"]
+			id: "62E01F309EA8D3F8"
+			rewards: [
+				{
+					id: "598458B908E6ECE9"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "40EA4C8BA9B4AC06"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_uranium_heu_233_ni" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -14.0d
+		}
+		{
+			dependencies: ["62E01F309EA8D3F8"]
+			id: "3960D952A2A7CBF4"
+			rewards: [
+				{
+					id: "2831210928DB0934"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4A6B64A465930E69"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_uranium_heu_233_ox" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -14.0d
+		}
+		{
+			dependencies: ["3960D952A2A7CBF4"]
+			id: "759A500A7FDACD60"
+			rewards: [
+				{
+					id: "63196EC19C72D826"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "44A5D98EA8B6C0DF"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_uranium_heu_233_za" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -14.0d
+		}
+		{
+			dependencies: ["759A500A7FDACD60"]
+			id: "0EEA74FE118508C0"
+			rewards: [
+				{
+					id: "1A993272BC16EC46"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "156A85BC8DF581DD"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_uranium_heu_235_ni" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -14.0d
+		}
+		{
+			dependencies: ["0EEA74FE118508C0"]
+			id: "71CFEBF782FE5B2F"
+			rewards: [
+				{
+					id: "29160914B011D89E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "70960BE44958C97C"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_uranium_heu_235_ox" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -14.0d
+		}
+		{
+			dependencies: ["71CFEBF782FE5B2F"]
+			id: "05C3B1E7577B9B2F"
+			rewards: [
+				{
+					id: "02AE7D184ADF8093"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "12521CED252EF685"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_uranium_heu_235_za" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -14.0d
+		}
+		{
+			dependencies: ["05C3B1E7577B9B2F"]
+			id: "1579FB5ACDEF10F8"
+			rewards: [
+				{
+					id: "11979A522BD599DA"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "08CBE9FCBC32C8AE"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_uranium_leu_233_ni" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -14.0d
+		}
+		{
+			dependencies: ["1579FB5ACDEF10F8"]
+			id: "3B0EC5027EAD64F3"
+			rewards: [
+				{
+					id: "7F60693BA4CCB989"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4A43B412C96A9D7B"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_uranium_leu_233_ox" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -14.0d
+		}
+		{
+			dependencies: ["3B0EC5027EAD64F3"]
+			id: "0D38C776B3C20443"
+			rewards: [
+				{
+					id: "42BC69516CC4A870"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0582B98540206636"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_uranium_leu_233_za" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -14.0d
+		}
+		{
+			dependencies: ["0D38C776B3C20443"]
+			id: "4B7A40F99F69567D"
+			rewards: [
+				{
+					id: "521DCAD678518522"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "590B62BB896BE620"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_uranium_leu_235_ni" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -14.0d
+		}
+		{
+			dependencies: ["4B7A40F99F69567D"]
+			id: "72E17D9D15102032"
+			rewards: [
+				{
+					id: "020D0E77A73B4717"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "56006064AB3CA3F6"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_uranium_leu_235_ox" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -12.5d
+		}
+		{
+			dependencies: ["72E17D9D15102032"]
+			id: "4615128D51C0137F"
+			rewards: [
+				{
+					id: "071427D2E78F011E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "34EBDD101D294C6E"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_uranium_leu_235_za" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["4615128D51C0137F"]
+			id: "452D86F1186765C2"
+			rewards: [
+				{
+					id: "079694A08BFA497B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3F5E23CEE16265BB"
+					item: { count: 1, id: "nuclearcraft:lithium_block" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -12.5d
+		}
+		{
+			dependencies: ["452D86F1186765C2"]
+			id: "39078CB8B9AB4423"
+			rewards: [
+				{
+					id: "491251C23B5D9C12"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "756C84714171EB58"
+					item: { count: 1, id: "nuclearcraft:lithium_ion_cell" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["39078CB8B9AB4423"]
+			id: "5AE0AF96BA0B41C7"
+			rewards: [
+				{
+					id: "6568342B48F00452"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "352E7F951D195F2B"
+					item: { count: 1, id: "nuclearcraft:lithium_nugget" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -12.5d
+		}
+		{
+			dependencies: ["5AE0AF96BA0B41C7"]
+			id: "7DCF6D0D30D74976"
+			rewards: [
+				{
+					id: "6ACC7FF05C05A8FD"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "376B9FA77CED5938"
+					item: { count: 1, id: "nuclearcraft:thorium_block" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["7DCF6D0D30D74976"]
+			id: "152FBCF4E193D317"
+			rewards: [
+				{
+					id: "0D910B7570BB2A2D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "536E4294E5D678CA"
+					item: { count: 1, id: "nuclearcraft:thorium_nugget" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -12.5d
+		}
+		{
+			dependencies: ["152FBCF4E193D317"]
+			id: "6DC38849444810F1"
+			rewards: [
+				{
+					id: "295F1E92009D1180"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "450E7B48403E9EE7"
+					item: { count: 1, id: "nuclearcraft:thorium_spallation_waste" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["6DC38849444810F1"]
+			id: "6A8A0C58D2E1E06D"
+			rewards: [
+				{
+					id: "7162C63272EAF581"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3E67683F88188B54"
+					item: { count: 1, id: "nuclearcraft:uranium_block" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -12.5d
+		}
+		{
+			dependencies: ["6A8A0C58D2E1E06D"]
+			id: "4466DB40CFB733AC"
+			rewards: [
+				{
+					id: "5A3F485E4A1EF786"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "474100AEDFC834A4"
+					item: { count: 1, id: "nuclearcraft:uranium_nugget" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["4466DB40CFB733AC"]
+			id: "7F96A732456AA06F"
+			rewards: [
+				{
+					id: "20B28C2B55289218"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "03CA820934C2E76A"
+					item: { count: 1, id: "nuclearcraft:boron_10_ni" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -12.5d
+		}
+		{
+			dependencies: ["7F96A732456AA06F"]
+			id: "37C24878E1F583C4"
+			rewards: [
+				{
+					id: "06430611E5D59D95"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "799105A0D11191C1"
+					item: { count: 1, id: "nuclearcraft:boron_10_ox" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["37C24878E1F583C4"]
+			id: "2488605A7196A35B"
+			rewards: [
+				{
+					id: "60AF27193DAF45C1"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "19A1FDC39701EE3A"
+					item: { count: 1, id: "nuclearcraft:boron_10_za" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -12.5d
+		}
+		{
+			dependencies: ["2488605A7196A35B"]
+			id: "48AA8F9BA79B8B16"
+			rewards: [
+				{
+					id: "171AB0BF8663687E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4DD8F79CBAED0840"
+					item: { count: 1, id: "nuclearcraft:boron_11_ni" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["48AA8F9BA79B8B16"]
+			id: "5127BF99AD86EDEE"
+			rewards: [
+				{
+					id: "2C703108C7704CD4"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "5E7CBD33C86055F0"
+					item: { count: 1, id: "nuclearcraft:boron_11_ox" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -12.5d
+		}
+		{
+			dependencies: ["5127BF99AD86EDEE"]
+			id: "4D9DFD9D652DACB3"
+			rewards: [
+				{
+					id: "51660EF43C40662B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "66432984BF00463F"
+					item: { count: 1, id: "nuclearcraft:boron_11_za" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -11.0d
+		}
+		{
+			dependencies: ["4D9DFD9D652DACB3"]
+			id: "5BD8248479E4E832"
+			rewards: [
+				{
+					id: "34ECEE21CD96D5B4"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "70749FB748CA6D77"
+					item: { count: 1, id: "nuclearcraft:boron_cooler" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["5BD8248479E4E832"]
+			id: "76C68AE505E58A21"
+			rewards: [
+				{
+					id: "4310F7167B2B8C72"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "10B3D9CBA0A4D0DE"
+					item: { count: 1, id: "nuclearcraft:boron_heat_sink" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -11.0d
+		}
+		{
+			dependencies: ["76C68AE505E58A21"]
+			id: "2C430A54D2BA8E73"
+			rewards: [
+				{
+					id: "1BF33EFBA9684E58"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "046610F27ED022FB"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_neptunium_hen_236_tr" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["2C430A54D2BA8E73"]
+			id: "1FD31198CFE7A5C3"
+			rewards: [
+				{
+					id: "287D9F49C6A8E6AD"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "574AA82A554235E3"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_neptunium_len_236_tr" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -11.0d
+		}
+		{
+			dependencies: ["1FD31198CFE7A5C3"]
+			id: "49D6325415C0F744"
+			rewards: [
+				{
+					id: "61C254EC2E145FBC"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "17EA6453A8A1A0DD"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_thorium_tbu_tr" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["49D6325415C0F744"]
+			id: "4F5BD35C7E6113FC"
+			rewards: [
+				{
+					id: "7CAABB72BD5D2661"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "433308FB360211F1"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_uranium_heu_233_tr" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -11.0d
+		}
+		{
+			dependencies: ["4F5BD35C7E6113FC"]
+			id: "058CCEDB10820381"
+			rewards: [
+				{
+					id: "7CBB27DE20FB36F0"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1F84C6B43FB97C2B"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_uranium_heu_235_tr" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["058CCEDB10820381"]
+			id: "54095248A43D0F93"
+			rewards: [
+				{
+					id: "0919B31EDCE15242"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "56E9F88E5E0D8A72"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_uranium_leu_233_tr" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -11.0d
+		}
+		{
+			dependencies: ["54095248A43D0F93"]
+			id: "7D0653859656169D"
+			rewards: [
+				{
+					id: "55C311D914E27085"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0288D02BD49439EB"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_uranium_leu_235_tr" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["7D0653859656169D"]
+			id: "36E5D1DE9191C823"
+			rewards: [
+				{
+					id: "67C85FD887BE0F88"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0D428423DB0F460F"
+					item: { count: 1, id: "nuclearcraft:fuel_neptunium_hen_236_tr" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -11.0d
+		}
+		{
+			dependencies: ["36E5D1DE9191C823"]
+			id: "18C8F6A36E31089F"
+			rewards: [
+				{
+					id: "6223F1B8952C630C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0E7266CDA714C1B9"
+					item: { count: 1, id: "nuclearcraft:fuel_neptunium_len_236_tr" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["18C8F6A36E31089F"]
+			id: "7A901FAA13A4B583"
+			rewards: [
+				{
+					id: "615E906939B945A3"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0A516074525053FB"
+					item: { count: 1, id: "nuclearcraft:fuel_thorium_tbu_tr" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -11.0d
+		}
+		{
+			dependencies: ["7A901FAA13A4B583"]
+			id: "3637BE5A4EB74149"
+			rewards: [
+				{
+					id: "1CEEFF1E4D07E561"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "38884816F531D584"
+					item: { count: 1, id: "nuclearcraft:fuel_uranium_heu_233_tr" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["3637BE5A4EB74149"]
+			id: "2A98CF010C677F14"
+			rewards: [
+				{
+					id: "2620B1D4303E2D20"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "0B74E40B1E4F63F7"
+					item: { count: 1, id: "nuclearcraft:fuel_uranium_heu_235_tr" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -11.0d
+		}
+		{
+			dependencies: ["2A98CF010C677F14"]
+			id: "1B5105FAA25B9AFD"
+			rewards: [
+				{
+					id: "2A9EAD85A30FD71B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "69E9D186ABF8BC19"
+					item: { count: 1, id: "nuclearcraft:fuel_uranium_leu_233_tr" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["1B5105FAA25B9AFD"]
+			id: "2EBE0D78FCE5532B"
+			rewards: [
+				{
+					id: "045610D876ED56B6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "389BC14512BA6EB2"
+					item: { count: 1, id: "nuclearcraft:fuel_uranium_leu_235_tr" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["2EBE0D78FCE5532B"]
+			id: "13A7DBB049E656FA"
+			rewards: [
+				{
+					id: "637AFAF47B499A76"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "75CF33AF9AC2FAC7"
+					item: { count: 1, id: "nuclearcraft:lithium_6_ni" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["13A7DBB049E656FA"]
+			id: "4253D4784E9F5C55"
+			rewards: [
+				{
+					id: "2613F48C89DFEDF1"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "012F2F4B90806FF1"
+					item: { count: 1, id: "nuclearcraft:lithium_6_ox" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["4253D4784E9F5C55"]
+			id: "28511A371076E431"
+			rewards: [
+				{
+					id: "2A60B2280865BBC6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5CB0B0A09FE0D59D"
+					item: { count: 1, id: "nuclearcraft:lithium_6_za" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["28511A371076E431"]
+			id: "593F3CA65A4F03F9"
+			rewards: [
+				{
+					id: "30140A3B7C601DCE"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0ACDCD5AEB3621CF"
+					item: { count: 1, id: "nuclearcraft:lithium_7_ni" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["593F3CA65A4F03F9"]
+			id: "20B17711502C53B9"
+			rewards: [
+				{
+					id: "40A4F4BAB8853332"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "224196D9C77F1222"
+					item: { count: 1, id: "nuclearcraft:lithium_7_ox" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["20B17711502C53B9"]
+			id: "096CC231E4C20235"
+			rewards: [
+				{
+					id: "5F4B5F98F04BEBD3"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6AE9AFB823CCF77C"
+					item: { count: 1, id: "nuclearcraft:lithium_7_za" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["096CC231E4C20235"]
+			id: "7598B4DB0783FBE3"
+			rewards: [
+				{
+					id: "26463602B7881B2F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "057DBFDF58C8A3F9"
+					item: { count: 1, id: "nuclearcraft:lithium_cooler" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["7598B4DB0783FBE3"]
+			id: "5963B70CC76B6EC0"
+			rewards: [
+				{
+					id: "54A3844E9BEA618B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "29543B31BEFB6163"
+					item: { count: 1, id: "nuclearcraft:lithium_heat_sink" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["5963B70CC76B6EC0"]
+			id: "167FA90C0B3E9A57"
+			rewards: [
+				{
+					id: "5AE4A54E7B30FFE3"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "32CF62C04A2E4F75"
+					item: { count: 1, id: "nuclearcraft:neptunium_236_ni" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["167FA90C0B3E9A57"]
+			id: "46C2C48F6FE6CC57"
+			rewards: [
+				{
+					id: "15BC6942A4C9D2F3"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "16A4D72C8E17B9B1"
+					item: { count: 1, id: "nuclearcraft:neptunium_236_ox" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["46C2C48F6FE6CC57"]
+			id: "5FF76D5E1D5FB1CF"
+			rewards: [
+				{
+					id: "4CB93E3BE1E370DF"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "559595979B2BE473"
+					item: { count: 1, id: "nuclearcraft:neptunium_236_za" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["5FF76D5E1D5FB1CF"]
+			id: "50CF34B36BF9FD94"
+			rewards: [
+				{
+					id: "1B02DB8F3E6EEC9A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0792C1A3E3BF236D"
+					item: { count: 1, id: "nuclearcraft:neptunium_237_ni" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["50CF34B36BF9FD94"]
+			id: "0915FA036B444E4E"
+			rewards: [
+				{
+					id: "473ED3E780A12F2F"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "rsquare"
+			size: 1.15d
+			tasks: [
+				{
+					id: "31BC65A4C21EC1CE"
+					item: { count: 1, id: "nuclearcraft:neptunium_237_ox" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["47D5440413275C63"]
+			icon: { id: "nuclearcraft:depleted_fuel_americium_hea_242_ni" }
+			id: "3B86039AB34841A3"
+			min_width: 250
+			rewards: [
+				{
+					id: "36E7F488D3A42310"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "pentagon"
+			size: 1.35d
+			tasks: [
+				{
+					id: "3CE181AABD8F3B48"
+					type: "checkmark"
+				}
+			]
+			x: 2.5d
+			y: -3.25d
+		}
+		{
+			dependencies: ["3B86039AB34841A3"]
+			id: "083FAAB61A960916"
+			rewards: [
+				{
+					id: "21F9C79B448909B1"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "461AC55C9CB8E41E"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_americium_hea_242_ni" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["083FAAB61A960916"]
+			id: "16168A0296E9C9BA"
+			rewards: [
+				{
+					id: "24999E8010A96844"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4CA486048B2D10F7"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_americium_hea_242_ox" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["16168A0296E9C9BA"]
+			id: "233AD77FA0919E39"
+			rewards: [
+				{
+					id: "18EBAE3CF40D5400"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "717C48801588586A"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_americium_hea_242_za" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["233AD77FA0919E39"]
+			id: "4AD0AED5969C9E2E"
+			rewards: [
+				{
+					id: "0066C749810A9F8D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "74DDDA59F2ABB071"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_americium_lea_242_ni" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["4AD0AED5969C9E2E"]
+			id: "74EFF1986E086389"
+			rewards: [
+				{
+					id: "174ED45C91A6F8F6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "24EAE519FD35B016"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_americium_lea_242_ox" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["74EFF1986E086389"]
+			id: "095685A705200DF6"
+			rewards: [
+				{
+					id: "1DD30B673AF8C96A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "25325FC26D041A81"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_americium_lea_242_za" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["095685A705200DF6"]
+			id: "18112FB2DE788E3A"
+			rewards: [
+				{
+					id: "31556684E4BEAB62"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7D9220B3B6844357"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_berkelium_heb_248_ni" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["18112FB2DE788E3A"]
+			id: "50C2D1A048B5CDEB"
+			rewards: [
+				{
+					id: "4C814D3DF805BCEB"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4E09FA772B9084D6"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_berkelium_heb_248_ox" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["50C2D1A048B5CDEB"]
+			id: "3015EA0FA1BAE889"
+			rewards: [
+				{
+					id: "25DC62E7E7757CD8"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "69225F7138FB2C75"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_berkelium_heb_248_za" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["3015EA0FA1BAE889"]
+			id: "168455D78A48C4FE"
+			rewards: [
+				{
+					id: "738BB4C77574548B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2F12CA770706D6E2"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_berkelium_leb_248_ni" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["168455D78A48C4FE"]
+			id: "09BF226EF32FD08B"
+			rewards: [
+				{
+					id: "1AB1D907AFB18B45"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6920B74BC44D875A"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_berkelium_leb_248_ox" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["09BF226EF32FD08B"]
+			id: "2FDA77E0314549D1"
+			rewards: [
+				{
+					id: "78DA722DAB60505A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2809E03B51D83A18"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_berkelium_leb_248_za" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["2FDA77E0314549D1"]
+			id: "3D6BDD9258AA10EA"
+			rewards: [
+				{
+					id: "363EE6C28D318F8E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4C65679DAF145A84"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_californium_hecf_249_ni" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["3D6BDD9258AA10EA"]
+			id: "1C0229C7A46C8A90"
+			rewards: [
+				{
+					id: "249315715C6472AA"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0B138FB9A6D8BB84"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_californium_hecf_249_ox" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["1C0229C7A46C8A90"]
+			id: "355006191D9DB209"
+			rewards: [
+				{
+					id: "4AAE44D2D2AEBFC2"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "2683EC9D4B69F5EE"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_californium_hecf_249_za" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["355006191D9DB209"]
+			id: "3D00F2090DFB7B71"
+			rewards: [
+				{
+					id: "17FA51984218747C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6E516D498175751C"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_californium_hecf_251_ni" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["3D00F2090DFB7B71"]
+			id: "2A5BD7DEC87674E0"
+			rewards: [
+				{
+					id: "036D70CD55717355"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "22291004D0BE6F8F"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_californium_hecf_251_ox" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["2A5BD7DEC87674E0"]
+			id: "20A9E61900A2F833"
+			rewards: [
+				{
+					id: "11902270C3A29ADA"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "213668C7AA5B4876"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_californium_hecf_251_za" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["20A9E61900A2F833"]
+			id: "7E550CBBD82C2E8C"
+			rewards: [
+				{
+					id: "42AE4798F38150C7"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "430D5678D2A7F7BB"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_californium_lecf_249_ni" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["7E550CBBD82C2E8C"]
+			id: "367DB10EADBCD433"
+			rewards: [
+				{
+					id: "41ADC2B795C2AFC3"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "122FB4E459F7CEBF"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_californium_lecf_249_ox" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["367DB10EADBCD433"]
+			id: "68792569D8499248"
+			rewards: [
+				{
+					id: "11D71890F7FD471C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5C69BA51E97C1779"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_californium_lecf_249_za" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["68792569D8499248"]
+			id: "3FE770BC0AEC2843"
+			rewards: [
+				{
+					id: "01A7989865A77862"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3C753F74A49B0519"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_californium_lecf_251_ni" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["3FE770BC0AEC2843"]
+			id: "314FBA39A3FFEAB8"
+			rewards: [
+				{
+					id: "4FBAF13257FBE2F2"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "49D96501D48EB561"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_californium_lecf_251_ox" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["314FBA39A3FFEAB8"]
+			id: "7A4ECF21280D0665"
+			rewards: [
+				{
+					id: "3728E7EAE8D70FDB"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "03461D649450F9BA"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_californium_lecf_251_za" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["7A4ECF21280D0665"]
+			id: "0509BA9B565BC7E0"
+			rewards: [
+				{
+					id: "6E0F41F841D21EFA"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2EBE9D52A2D5E35A"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_curium_hecm_243_ni" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["0509BA9B565BC7E0"]
+			id: "6B50F19793436661"
+			rewards: [
+				{
+					id: "2D6A4FB02DC5186E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5D902A3A262DAA5A"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_curium_hecm_243_ox" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["6B50F19793436661"]
+			id: "61F9BCEE065906D6"
+			rewards: [
+				{
+					id: "5C35539EC8F93BE4"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5A8B947120D1E581"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_curium_hecm_243_za" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["61F9BCEE065906D6"]
+			id: "76E3B92427D1CC59"
+			rewards: [
+				{
+					id: "583C6D300CC80151"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7C9C32C80EE53BDC"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_curium_hecm_245_ni" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["76E3B92427D1CC59"]
+			id: "201B11F826C6EAD1"
+			rewards: [
+				{
+					id: "46B2500E999A6C14"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2F91E3D412DD794C"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_curium_hecm_245_ox" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["201B11F826C6EAD1"]
+			id: "767546DC62792A50"
+			rewards: [
+				{
+					id: "60A8D48EAB671EBB"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "41BFFDFC5E3085A6"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_curium_hecm_245_za" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["767546DC62792A50"]
+			id: "3C8BC31373666974"
+			rewards: [
+				{
+					id: "372CC71EECDA8878"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "12126B4EFE45D500"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_curium_hecm_247_ni" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3C8BC31373666974"]
+			id: "62F7549D834AC029"
+			rewards: [
+				{
+					id: "619F79D72D40A6B5"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "09A5FC554BE8ED84"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_curium_hecm_247_ox" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["62F7549D834AC029"]
+			id: "21647353834DFAAE"
+			rewards: [
+				{
+					id: "30FC25FE390E8716"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2D07EC53E3A00B25"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_curium_hecm_247_za" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["21647353834DFAAE"]
+			id: "3D4C581CC03B963E"
+			rewards: [
+				{
+					id: "6900535E8231A8B0"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0A961BADBD0AE44F"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_curium_lecm_243_ni" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3D4C581CC03B963E"]
+			id: "11D7520935188A61"
+			rewards: [
+				{
+					id: "0B9750E691302E10"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "19C0AD8A3148AFEC"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_curium_lecm_243_ox" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["11D7520935188A61"]
+			id: "7D868CF877501DFC"
+			rewards: [
+				{
+					id: "546828DA85B9CF68"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7161E29154184580"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_curium_lecm_243_za" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["7D868CF877501DFC"]
+			id: "39D89DCB26465FC1"
+			rewards: [
+				{
+					id: "162B667D810D5E72"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1F3A0084AB8844F4"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_curium_lecm_245_ni" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["39D89DCB26465FC1"]
+			id: "65BC46936DF1F7B0"
+			rewards: [
+				{
+					id: "3FFE60DDBD31173F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "07B3B7766131C0BE"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_curium_lecm_245_ox" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["65BC46936DF1F7B0"]
+			id: "40CC80C7996FDDC1"
+			rewards: [
+				{
+					id: "519C2607717032F3"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6AC2D498E29EC5E8"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_curium_lecm_245_za" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["40CC80C7996FDDC1"]
+			id: "640599EB1AE8782D"
+			rewards: [
+				{
+					id: "43109070F9618934"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5AAE97FCD24617D4"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_curium_lecm_247_ni" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["640599EB1AE8782D"]
+			id: "27B715604465F1E9"
+			rewards: [
+				{
+					id: "7D6517D5E2B91F95"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5B93F92CE615FBDC"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_curium_lecm_247_ox" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["27B715604465F1E9"]
+			id: "50C39FDDC50B6D56"
+			rewards: [
+				{
+					id: "6A9773DA27D51C09"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "333D04D1D0DED448"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_curium_lecm_247_za" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["50C39FDDC50B6D56"]
+			id: "46A74ADC773DBDD1"
+			rewards: [
+				{
+					id: "4F8764B32EA3C048"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6367C6C6E0E57316"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_mixed_mix_239_ni" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["46A74ADC773DBDD1"]
+			id: "4612F0E4F41BFF6F"
+			rewards: [
+				{
+					id: "4D5CF95F084B050D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4B5AFDA65630AA92"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_mixed_mix_239_ox" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4612F0E4F41BFF6F"]
+			id: "6BDA080D21526662"
+			rewards: [
+				{
+					id: "259CCFF6A4844AA0"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "0F80217648BCA0B9"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_mixed_mix_239_za" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6BDA080D21526662"]
+			id: "78E1E3884BF4BD68"
+			rewards: [
+				{
+					id: "7A24AD0A18086738"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4FEBC3B69559A56D"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_mixed_mix_241_ni" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["78E1E3884BF4BD68"]
+			id: "2A791ABBFDD8DD70"
+			rewards: [
+				{
+					id: "4F373F6F1C383FFA"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7A778C095B8122AE"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_mixed_mix_241_ox" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2A791ABBFDD8DD70"]
+			id: "360C15B30F9A8593"
+			rewards: [
+				{
+					id: "05EAA7C4FD9D66CD"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "709BE4313B4D25E8"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_mixed_mix_241_za" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["360C15B30F9A8593"]
+			id: "6F3962E224094D56"
+			rewards: [
+				{
+					id: "1CE18BC9D1FB7650"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1B0BDCF28B97A01E"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_plutonium_hep_239_ni" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6F3962E224094D56"]
+			id: "2DEB25E08753F356"
+			rewards: [
+				{
+					id: "1D475C9F6199A5E4"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5D44A46F1AC0D570"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_plutonium_hep_239_ox" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2DEB25E08753F356"]
+			id: "17E947585D10985A"
+			rewards: [
+				{
+					id: "562682BBFF2509D4"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7E258E4EC40B2E31"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_plutonium_hep_239_za" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["17E947585D10985A"]
+			id: "4ED88766FBF2C0F9"
+			rewards: [
+				{
+					id: "714810FE76EA86F6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3EAE30D75096986C"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_plutonium_hep_241_ni" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["4ED88766FBF2C0F9"]
+			id: "56611756A7279595"
+			rewards: [
+				{
+					id: "19FC2CD5AB05F5B0"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2D6173D62BCDBB38"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_plutonium_hep_241_ox" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["56611756A7279595"]
+			id: "7133EC96855799E5"
+			rewards: [
+				{
+					id: "60EDC670A69FAA2C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2525A4AA3E28D221"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_plutonium_hep_241_za" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7133EC96855799E5"]
+			id: "6F26CC03488F994E"
+			rewards: [
+				{
+					id: "14E4AE33C14610D7"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "34038FEDE88F1C0C"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_plutonium_lep_239_ni" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6F26CC03488F994E"]
+			id: "0E5774CD94EEB21C"
+			rewards: [
+				{
+					id: "7A3DBD6615FAEAFA"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0D4DCED7B300924C"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_plutonium_lep_239_ox" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["0E5774CD94EEB21C"]
+			id: "6640BC901E779844"
+			rewards: [
+				{
+					id: "3A050C3E5E2B28D2"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "731E9083F822B95A"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_plutonium_lep_239_za" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6640BC901E779844"]
+			id: "5D151F4F84F7D525"
+			rewards: [
+				{
+					id: "3CE766B82A273368"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "18FC4F20A9C1FFCD"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_plutonium_lep_241_ni" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["5D151F4F84F7D525"]
+			id: "31A106BFEE454474"
+			rewards: [
+				{
+					id: "1DD5ADAAEC64B1CD"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0EFB5CFEF88A2F39"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_plutonium_lep_241_ox" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["31A106BFEE454474"]
+			id: "00197207D4A7C2CF"
+			rewards: [
+				{
+					id: "0D7A7B88D2F54D78"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "5B3900DA36EC3BFD"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_plutonium_lep_241_za" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["00197207D4A7C2CF"]
+			id: "45A1ADF319D95B90"
+			rewards: [
+				{
+					id: "3036EF6C6655A22D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "508A7FB78B68B6EC"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_xenorium_xen_298" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["45A1ADF319D95B90"]
+			id: "27C220F185CBE2C8"
+			rewards: [
+				{
+					id: "59211E3771F31638"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7BDE6FB75C82E644"
+					item: { count: 1, id: "nuclearcraft:americium_241_ni" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["27C220F185CBE2C8"]
+			id: "5FD41FC967CC33C5"
+			rewards: [
+				{
+					id: "7EF625A78D179613"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "50F7502A5727BB2F"
+					item: { count: 1, id: "nuclearcraft:americium_241_ox" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5FD41FC967CC33C5"]
+			id: "2B3C33D126520DD8"
+			rewards: [
+				{
+					id: "2F77584F63968C95"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "58491A11EA73BBA2"
+					item: { count: 1, id: "nuclearcraft:americium_241_za" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2B3C33D126520DD8"]
+			id: "2FA9017A48B5EE4F"
+			rewards: [
+				{
+					id: "38747B0E21CDACEE"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "622A2A9E11D26417"
+					item: { count: 1, id: "nuclearcraft:americium_242_ni" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2FA9017A48B5EE4F"]
+			id: "1C7F96BBCC6B1D61"
+			rewards: [
+				{
+					id: "613A1FAA74509C47"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0A105B0EE2D777EE"
+					item: { count: 1, id: "nuclearcraft:americium_242_ox" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1C7F96BBCC6B1D61"]
+			id: "0F667F3ADE02A869"
+			rewards: [
+				{
+					id: "4351D6135C716A26"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3D49E1F35EAC0BF5"
+					item: { count: 1, id: "nuclearcraft:americium_242_za" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["0F667F3ADE02A869"]
+			id: "034BABA95533EB70"
+			rewards: [
+				{
+					id: "765623ED6797CF60"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "02D172C32BBFD18F"
+					item: { count: 1, id: "nuclearcraft:americium_243_ni" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["034BABA95533EB70"]
+			id: "3B814EDD949ECCA0"
+			rewards: [
+				{
+					id: "45DC0CD05D8D7F32"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "38A1D7F7E9791BC3"
+					item: { count: 1, id: "nuclearcraft:americium_243_ox" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3B814EDD949ECCA0"]
+			id: "385892E44CB2DCE4"
+			rewards: [
+				{
+					id: "0AC5A310C1EDBD90"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "04C9E273A0398FEB"
+					item: { count: 1, id: "nuclearcraft:americium_243_za" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["385892E44CB2DCE4"]
+			id: "2F20B8B27B572D71"
+			rewards: [
+				{
+					id: "6C1C71A8B4616C3B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "381DE09C39361155"
+					item: { count: 1, id: "nuclearcraft:americium_rtg" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2F20B8B27B572D71"]
+			id: "1633F6EAB96E59AF"
+			rewards: [
+				{
+					id: "007EC4155512EBC4"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1EE7E8A956536041"
+					item: { count: 1, id: "nuclearcraft:berkelium_247_ni" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1633F6EAB96E59AF"]
+			id: "7108DEC5A7AFC4B2"
+			rewards: [
+				{
+					id: "0AEB593A87C1E820"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5F3822F363C542D4"
+					item: { count: 1, id: "nuclearcraft:berkelium_247_ox" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7108DEC5A7AFC4B2"]
+			id: "2A97F26B2B1CA331"
+			rewards: [
+				{
+					id: "152714928078FE28"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "75FB8E51C354266E"
+					item: { count: 1, id: "nuclearcraft:berkelium_247_za" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2A97F26B2B1CA331"]
+			id: "68BCB2C57798494B"
+			rewards: [
+				{
+					id: "525DD830DCCA725D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "18B75AA25FCD9DA9"
+					item: { count: 1, id: "nuclearcraft:berkelium_248_ni" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["68BCB2C57798494B"]
+			id: "5B93603FAF4F5043"
+			rewards: [
+				{
+					id: "662B469BD22724B4"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4B631FBBE429CB24"
+					item: { count: 1, id: "nuclearcraft:berkelium_248_ox" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["5B93603FAF4F5043"]
+			id: "5546D5A7FE2FD6C6"
+			rewards: [
+				{
+					id: "578ADB78B859A20F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "58241978B3F528B4"
+					item: { count: 1, id: "nuclearcraft:berkelium_248_za" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["5546D5A7FE2FD6C6"]
+			id: "19F870CC4C63282A"
+			rewards: [
+				{
+					id: "31EA4EEB1DE69E8E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7A604B2248549112"
+					item: { count: 1, id: "nuclearcraft:californium_249_ni" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["19F870CC4C63282A"]
+			id: "2DF9EF6EDA5F8385"
+			rewards: [
+				{
+					id: "3EE9A1D93800802D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "76AB7F64DAAE8110"
+					item: { count: 1, id: "nuclearcraft:californium_249_ox" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2DF9EF6EDA5F8385"]
+			id: "4EFA18BE18F19756"
+			rewards: [
+				{
+					id: "18C81E85B7F6E06E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "018C7298AF9FB5BC"
+					item: { count: 1, id: "nuclearcraft:californium_249_za" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["4EFA18BE18F19756"]
+			id: "2613DA434F32C176"
+			rewards: [
+				{
+					id: "32E4E62574AF9890"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0BA799A05DE91FDD"
+					item: { count: 1, id: "nuclearcraft:californium_250_ni" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2613DA434F32C176"]
+			id: "12E8D4A0B4E2BADD"
+			rewards: [
+				{
+					id: "4A2237226CC441D6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2BF785999DDB3651"
+					item: { count: 1, id: "nuclearcraft:californium_250_ox" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["12E8D4A0B4E2BADD"]
+			id: "36190E83ECCA3D77"
+			rewards: [
+				{
+					id: "6B362E66DD928D1A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "24E0CEC34336F427"
+					item: { count: 1, id: "nuclearcraft:californium_250_za" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["36190E83ECCA3D77"]
+			id: "6533AEE72C2B1D7C"
+			rewards: [
+				{
+					id: "288E64FC85ADF367"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3E26E6F0C0F70A4E"
+					item: { count: 1, id: "nuclearcraft:californium_251_ni" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["6533AEE72C2B1D7C"]
+			id: "094E0805580FF446"
+			rewards: [
+				{
+					id: "4893770455D5092E"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "rsquare"
+			size: 1.15d
+			tasks: [
+				{
+					id: "6E59BBDC7D6B2EFB"
+					item: { count: 1, id: "nuclearcraft:californium_251_ox" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["47D5440413275C63"]
+			icon: { id: "nuclearcraft:msr_fuel_cell" }
+			id: "4C2B5FE69363AA17"
+			min_width: 250
+			rewards: [
+				{
+					id: "68EFE13B0518232E"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "pentagon"
+			size: 1.35d
+			tasks: [
+				{
+					id: "2A9198C265093CF2"
+					type: "checkmark"
+				}
+			]
+			x: 2.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["4C2B5FE69363AA17"]
+			id: "5C187CC470B31FE3"
+			rewards: [
+				{
+					id: "34D6E53369FDE164"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2D1A3612E8B641AB"
+					item: { count: 1, id: "nuclearcraft:msr_fuel_cell" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5C187CC470B31FE3"]
+			id: "190E74CC980260D4"
+			rewards: [
+				{
+					id: "074B132718B237C9"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4E1555802E6E70C9"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_americium_hea_242_tr" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["190E74CC980260D4"]
+			id: "0D14516E9E120144"
+			rewards: [
+				{
+					id: "2308F0F4B04730AC"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "13F4D2E5FEEE6DF6"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_americium_lea_242_tr" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0D14516E9E120144"]
+			id: "5CDF1EF88BF1C484"
+			rewards: [
+				{
+					id: "3D1094C0F57C0763"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5BCCCD77E62B53C2"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_berkelium_heb_248_tr" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5CDF1EF88BF1C484"]
+			id: "63E21BA36628B83E"
+			rewards: [
+				{
+					id: "614010845E349BE2"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "46AE95D991BDB907"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_berkelium_leb_248_tr" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["63E21BA36628B83E"]
+			id: "58F01CFBB5DF5524"
+			rewards: [
+				{
+					id: "28B7B622E35CCABE"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "55B0CB76A341F59E"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_californium_hecf_249_tr" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["58F01CFBB5DF5524"]
+			id: "138AD9906B024997"
+			rewards: [
+				{
+					id: "290BAFBE9F5D7F4A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "034F88F19032AAEF"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_californium_hecf_251_tr" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["138AD9906B024997"]
+			id: "08846EAD04616564"
+			rewards: [
+				{
+					id: "7B134C03E850C2C7"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5F05BF313C88FAB3"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_californium_lecf_249_tr" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["08846EAD04616564"]
+			id: "7F641E3C639B9A8E"
+			rewards: [
+				{
+					id: "3987C8088E5BA66B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "54B0A439B724AE99"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_californium_lecf_251_tr" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7F641E3C639B9A8E"]
+			id: "6FEE73A606E54FD9"
+			rewards: [
+				{
+					id: "12FBD449D67DF4BA"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4D311AEF4C24CB73"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_curium_hecm_243_tr" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6FEE73A606E54FD9"]
+			id: "1FC50F1C40766423"
+			rewards: [
+				{
+					id: "66E9C7014817FACD"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1601D586A32A403A"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_curium_hecm_245_tr" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1FC50F1C40766423"]
+			id: "08E98414D860BCD0"
+			rewards: [
+				{
+					id: "3BEC5C8B350279E2"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0109F80FD89D5A12"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_curium_hecm_247_tr" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["08E98414D860BCD0"]
+			id: "1708C171526540F1"
+			rewards: [
+				{
+					id: "747F83D40DEA2C1A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "28C71B8C9C465A78"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_curium_lecm_243_tr" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1708C171526540F1"]
+			id: "1580F75196F97A73"
+			rewards: [
+				{
+					id: "05D49374894CAB0C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "23A1B87006FC854A"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_curium_lecm_245_tr" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1580F75196F97A73"]
+			id: "170D6748D9A897E1"
+			rewards: [
+				{
+					id: "26681ACE1A0CBAEA"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "44530ACAA05745E7"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_curium_lecm_247_tr" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["170D6748D9A897E1"]
+			id: "381CF51DBBDE839A"
+			rewards: [
+				{
+					id: "2F5AB51371733FC2"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6B165F00ED8527E5"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_mixed_mix_239_tr" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["381CF51DBBDE839A"]
+			id: "0C249380B970AE7E"
+			rewards: [
+				{
+					id: "613BB45CCC07E72C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "032BBE8D343420C3"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_mixed_mix_241_tr" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["0C249380B970AE7E"]
+			id: "06491F2FB18FBA58"
+			rewards: [
+				{
+					id: "6208812BC1A6095A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1ACA96F0573879F9"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_plutonium_hep_239_tr" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["06491F2FB18FBA58"]
+			id: "0A4E941081DF3F74"
+			rewards: [
+				{
+					id: "24AA4AC78C02D514"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6AE7162C24ABEEED"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_plutonium_hep_241_tr" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["0A4E941081DF3F74"]
+			id: "1B9E63DA9E057DF4"
+			rewards: [
+				{
+					id: "0A2E1B3F093283A9"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4800FC2D309C5E84"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_plutonium_lep_239_tr" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["1B9E63DA9E057DF4"]
+			id: "03D53B955211CCD6"
+			rewards: [
+				{
+					id: "5A83C4927FB1AC0A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "53A4B241ACE91CE2"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_plutonium_lep_241_tr" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["03D53B955211CCD6"]
+			id: "65EE9C74A71C56B5"
+			rewards: [
+				{
+					id: "504B4FDBC6D372A7"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3F3F72D633222E75"
+					item: { count: 1, id: "nuclearcraft:fuel_americium_hea_242_tr" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["65EE9C74A71C56B5"]
+			id: "40C30068851F19DB"
+			rewards: [
+				{
+					id: "252C9684436074C3"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1D35FFCA5CD5B182"
+					item: { count: 1, id: "nuclearcraft:fuel_americium_lea_242_tr" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["40C30068851F19DB"]
+			id: "46B6EF40DA74D058"
+			rewards: [
+				{
+					id: "0D7A11AC368BD1A9"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7F5AEDE8137C93F3"
+					item: { count: 1, id: "nuclearcraft:fuel_berkelium_heb_248_tr" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["46B6EF40DA74D058"]
+			id: "5A46366640340AD8"
+			rewards: [
+				{
+					id: "708D6D488095A970"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "170D6386DC800940"
+					item: { count: 1, id: "nuclearcraft:fuel_berkelium_leb_248_tr" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5A46366640340AD8"]
+			id: "0D166E81E770E3E1"
+			rewards: [
+				{
+					id: "6B6E269519F649B6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0FD410C4E2175700"
+					item: { count: 1, id: "nuclearcraft:fuel_californium_hecf_249_tr" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["0D166E81E770E3E1"]
+			id: "760CA1B4AA1C0988"
+			rewards: [
+				{
+					id: "3E048D18F08E87DF"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6D8249E5088BC0C6"
+					item: { count: 1, id: "nuclearcraft:fuel_californium_hecf_251_tr" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["760CA1B4AA1C0988"]
+			id: "2D5AFEDAD78180AB"
+			rewards: [
+				{
+					id: "3BF7CF0215ABC247"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "17271122E8A5F027"
+					item: { count: 1, id: "nuclearcraft:fuel_californium_lecf_249_tr" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["2D5AFEDAD78180AB"]
+			id: "4BAA2B9AC25AD58C"
+			rewards: [
+				{
+					id: "4ED876066048173A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "143B2E28F9F79ACA"
+					item: { count: 1, id: "nuclearcraft:fuel_californium_lecf_251_tr" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["4BAA2B9AC25AD58C"]
+			id: "55C7ACD9C9533FFE"
+			rewards: [
+				{
+					id: "0816CECB1C36DD64"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "612194EDA24903B5"
+					item: { count: 1, id: "nuclearcraft:fuel_curium_hecm_243_tr" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["55C7ACD9C9533FFE"]
+			id: "4BCA415E082CA080"
+			rewards: [
+				{
+					id: "10D9AE983AD37816"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "70F4A1D544F1B62D"
+					item: { count: 1, id: "nuclearcraft:fuel_curium_hecm_245_tr" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["4BCA415E082CA080"]
+			id: "30EFFCEE90351AAF"
+			rewards: [
+				{
+					id: "7DF3A8CA9F64A027"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7463AAF2E3AB4658"
+					item: { count: 1, id: "nuclearcraft:fuel_curium_hecm_247_tr" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["30EFFCEE90351AAF"]
+			id: "7A3E34FF6E043B4C"
+			rewards: [
+				{
+					id: "3EAFA5FABA1499A1"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "275907E8D58344F6"
+					item: { count: 1, id: "nuclearcraft:fuel_curium_lecm_243_tr" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7A3E34FF6E043B4C"]
+			id: "42331B79ADBB316F"
+			rewards: [
+				{
+					id: "03B2F39EA19B56B5"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "18F4707F670DFF61"
+					item: { count: 1, id: "nuclearcraft:fuel_curium_lecm_245_tr" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["42331B79ADBB316F"]
+			id: "106F77B1706EB906"
+			rewards: [
+				{
+					id: "0757BFCCC205B871"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "69E66F1CBA83D7EB"
+					item: { count: 1, id: "nuclearcraft:fuel_curium_lecm_247_tr" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["106F77B1706EB906"]
+			id: "2B5905A56429F8F6"
+			rewards: [
+				{
+					id: "4445A094153ABFC4"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5ACC30DC6BBF49E2"
+					item: { count: 1, id: "nuclearcraft:fuel_mixed_mix_239_tr" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["2B5905A56429F8F6"]
+			id: "7A61459263BB569C"
+			rewards: [
+				{
+					id: "26837FDE58572429"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2BCC537CFAD16CCE"
+					item: { count: 1, id: "nuclearcraft:fuel_mixed_mix_241_tr" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7A61459263BB569C"]
+			id: "4FA3E9E1331AB01F"
+			rewards: [
+				{
+					id: "749FD07DA6436A44"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0788807196F630F6"
+					item: { count: 1, id: "nuclearcraft:fuel_plutonium_hep_239_tr" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["4FA3E9E1331AB01F"]
+			id: "5DADC376F48155A1"
+			rewards: [
+				{
+					id: "588AFCA69DFB2C66"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0B6FCC08678FB1A9"
+					item: { count: 1, id: "nuclearcraft:fuel_plutonium_hep_241_tr" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5DADC376F48155A1"]
+			id: "64620AF7191A4658"
+			rewards: [
+				{
+					id: "7D25B2ECE707FD8B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6F725B0638AC4D6A"
+					item: { count: 1, id: "nuclearcraft:fuel_plutonium_lep_239_tr" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["64620AF7191A4658"]
+			id: "0B954F497166B6C3"
+			rewards: [
+				{
+					id: "469D4C2C55006E42"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "29FD28F125E7F079"
+					item: { count: 1, id: "nuclearcraft:fuel_plutonium_lep_241_tr" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0B954F497166B6C3"]
+			id: "3C44C2849F0043C6"
+			rewards: [
+				{
+					id: "2B429696DC999588"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3C816D8DD0C35B94"
+					item: { count: 1, id: "nuclearcraft:fuel_reprocessor" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["3C44C2849F0043C6"]
+			id: "4451CA77E2486C3B"
+			rewards: [
+				{
+					id: "683D4E0863160AC1"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2FA2F1DA4F59D9EC"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_americium_hea_242" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["4451CA77E2486C3B"]
+			id: "07B501E157AB052A"
+			rewards: [
+				{
+					id: "776550D49EB3FA2D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "15276B45DC944C82"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_americium_lea_242" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["07B501E157AB052A"]
+			id: "65C81D0ADC7D4451"
+			rewards: [
+				{
+					id: "233EA3C96483905E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "2AA634FF807844B6"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_berkelium_heb_248" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["65C81D0ADC7D4451"]
+			id: "24AD6DD49B75AD2E"
+			rewards: [
+				{
+					id: "30C82E8EDB2613E3"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2067189FB30CAD52"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_berkelium_leb_248" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["24AD6DD49B75AD2E"]
+			id: "7E94217F2B5340A5"
+			rewards: [
+				{
+					id: "077E76174387ECDA"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "214938E65A715EF8"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_californium_hecf_249" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["7E94217F2B5340A5"]
+			id: "0AC932EA74CFF0DD"
+			rewards: [
+				{
+					id: "49732D8B1F9E28CA"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7790A21B62C63A20"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_californium_hecf_251" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["0AC932EA74CFF0DD"]
+			id: "5F8DAD665367AC83"
+			rewards: [
+				{
+					id: "46A0AD1FAFBE1423"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3751DBFFBA1BFC47"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_californium_lecf_249" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["5F8DAD665367AC83"]
+			id: "59FA7FB34462B1B6"
+			rewards: [
+				{
+					id: "52F107192FA2EBCC"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7BD8F41DF5695068"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_californium_lecf_251" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["59FA7FB34462B1B6"]
+			id: "1A514AED7CFABBA7"
+			rewards: [
+				{
+					id: "5EC72782D24AEA9C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3203E36E91BA9680"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_curium_hecm_243" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["1A514AED7CFABBA7"]
+			id: "18B0E5554F0EA713"
+			rewards: [
+				{
+					id: "3696A89FEBC03861"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2A94EF0F687E2795"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_curium_hecm_245" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["18B0E5554F0EA713"]
+			id: "4553AD039C7B2978"
+			rewards: [
+				{
+					id: "24CB8BF1E864783C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1DF92408D683A95F"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_curium_hecm_247" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["4553AD039C7B2978"]
+			id: "0CD393E473342373"
+			rewards: [
+				{
+					id: "5F137594269D64AC"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "23354140D51C0FEA"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_curium_lecm_243" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["0CD393E473342373"]
+			id: "1DA3562B72611913"
+			rewards: [
+				{
+					id: "1E97EBFA20C7EA5A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6EF870F0626EEA51"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_curium_lecm_245" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["1DA3562B72611913"]
+			id: "6061A32263D6BA84"
+			rewards: [
+				{
+					id: "72935A8A20D41AFE"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5CB06BA2760E33F0"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_curium_lecm_247" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["6061A32263D6BA84"]
+			id: "5FFCCB9062A17D34"
+			rewards: [
+				{
+					id: "53C2BAF9F830CFE5"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1DFBBF9842EA6ABD"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_mixed_mix_239" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["5FFCCB9062A17D34"]
+			id: "220215615324E477"
+			rewards: [
+				{
+					id: "563F555630D2A144"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "748701E39D59F457"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_mixed_mix_241" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["220215615324E477"]
+			id: "4344002C8C462981"
+			rewards: [
+				{
+					id: "1DCCF80C0AB8112E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "50BD4B9BCD13E0C8"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_neptunium_hen_236" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["4344002C8C462981"]
+			id: "0E2F2381EA76543F"
+			rewards: [
+				{
+					id: "3C4F94D8C112C8AB"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3CFA6EE862C72047"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_neptunium_len_236" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["0E2F2381EA76543F"]
+			id: "09D7D8CD7A023FFE"
+			rewards: [
+				{
+					id: "5492F5B7FAD80C44"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "57E6A00CCD573B5E"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_plutonium_hep_239" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["09D7D8CD7A023FFE"]
+			id: "78CD8E8567E1C168"
+			rewards: [
+				{
+					id: "3B4EA8C7E9A08B79"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1DB261134CE353C4"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_plutonium_hep_241" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["78CD8E8567E1C168"]
+			id: "599A4A5BC6107856"
+			rewards: [
+				{
+					id: "039ADAE88A5FFD18"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "18B4772A0095CEE6"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_plutonium_lep_239" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["599A4A5BC6107856"]
+			id: "44720E2EC32D2F43"
+			rewards: [
+				{
+					id: "03E13ACB384A6808"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "32AF4255B073600B"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_plutonium_lep_241" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["44720E2EC32D2F43"]
+			id: "362C9531464F696D"
+			rewards: [
+				{
+					id: "37D357C772605194"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0C1A0A2AF96DDDA6"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_thorium_tbu" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["362C9531464F696D"]
+			id: "524BBD83A6E7B879"
+			rewards: [
+				{
+					id: "487C277A83EB3C46"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5D8743465D6CFA19"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_uranium_heu_233" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["524BBD83A6E7B879"]
+			id: "369CDEC96E0FB74A"
+			rewards: [
+				{
+					id: "4F7F33E0B77DDD1A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "536883A01DC0DBD6"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_uranium_heu_235" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["369CDEC96E0FB74A"]
+			id: "5625D18C84A8A7E2"
+			rewards: [
+				{
+					id: "3974BCC82DC1C072"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2D5B325C5BEA6FAC"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_uranium_leu_233" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["5625D18C84A8A7E2"]
+			id: "47E17E5EDB4D08AC"
+			rewards: [
+				{
+					id: "37DBE837B2877699"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6CD865336FAA5FEE"
+					item: { count: 1, id: "nuclearcraft:depleted_fuel_uranium_leu_235" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["47E17E5EDB4D08AC"]
+			id: "771F595B1C01AC25"
+			rewards: [
+				{
+					id: "70AFC70E71FF177D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5D1134819731A21C"
+					item: { count: 1, id: "nuclearcraft:fuel_americium_hea_242_ni" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["771F595B1C01AC25"]
+			id: "7C5369C57B57F52C"
+			rewards: [
+				{
+					id: "5B6B1553F8277928"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "04C7ED37960E35B1"
+					item: { count: 1, id: "nuclearcraft:fuel_americium_hea_242_ox" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["7C5369C57B57F52C"]
+			id: "0E5C1B0D04FE7A6F"
+			rewards: [
+				{
+					id: "63916DE8EB1265A0"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "288AE0E59DB9A344"
+					item: { count: 1, id: "nuclearcraft:fuel_americium_hea_242_za" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["0E5C1B0D04FE7A6F"]
+			id: "7944D3C30E97A90B"
+			rewards: [
+				{
+					id: "31E5F8E505389342"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "49BDB6B8C266AECC"
+					item: { count: 1, id: "nuclearcraft:fuel_americium_lea_242_ni" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["7944D3C30E97A90B"]
+			id: "024E1A1BB78EE72C"
+			rewards: [
+				{
+					id: "5019E1B5BCB780B9"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0D59C67395A818CA"
+					item: { count: 1, id: "nuclearcraft:fuel_americium_lea_242_ox" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["024E1A1BB78EE72C"]
+			id: "7C155A48EA5404C8"
+			rewards: [
+				{
+					id: "74B2B690DD603C0B"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "rsquare"
+			size: 1.15d
+			tasks: [
+				{
+					id: "5CFC72C5C49117DE"
+					item: { count: 1, id: "nuclearcraft:fuel_americium_lea_242_za" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["47D5440413275C63"]
+			icon: { id: "nuclearcraft:end_stone_cooler" }
+			id: "5174542E3ABD63D5"
+			min_width: 250
+			rewards: [
+				{
+					id: "24115D98F55E261F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "pentagon"
+			size: 1.35d
+			tasks: [
+				{
+					id: "01115041F9547FC4"
+					type: "checkmark"
+				}
+			]
+			x: 2.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["5174542E3ABD63D5"]
+			id: "7D0F40A360F9674A"
+			rewards: [
+				{
+					id: "3D6DD919F084939D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "62E6966434F8F66B"
+					item: { count: 1, id: "nuclearcraft:end_stone_cooler" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 11.5d
+		}
+		{
+			dependencies: ["7D0F40A360F9674A"]
+			id: "0E3CDAAC50FB5076"
+			rewards: [
+				{
+					id: "105736C95891A8CA"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "69E1946A511FE00E"
+					item: { count: 1, id: "nuclearcraft:end_stone_heat_sink" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["0E3CDAAC50FB5076"]
+			id: "273D98BC70992D71"
+			rewards: [
+				{
+					id: "3761D0F7647FD2A4"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "17A806E0500F2918"
+					item: { count: 1, id: "nuclearcraft:glowstone_cooler" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 11.5d
+		}
+		{
+			dependencies: ["273D98BC70992D71"]
+			id: "352910836C5D1824"
+			rewards: [
+				{
+					id: "4BFA935A4BB90B4F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6694F8FA45A3AB2B"
+					item: { count: 1, id: "nuclearcraft:glowstone_heat_sink" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["352910836C5D1824"]
+			id: "0F0D0CB11891C1C2"
+			rewards: [
+				{
+					id: "6859350106C80EFF"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4E3A18B53BA65218"
+					item: { count: 1, id: "nuclearcraft:redstone_cooler" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 11.5d
+		}
+		{
+			dependencies: ["0F0D0CB11891C1C2"]
+			id: "0418996943A3DC62"
+			rewards: [
+				{
+					id: "65573D36149EA35B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7975812406F14C0B"
+					item: { count: 1, id: "nuclearcraft:redstone_heat_sink" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["0418996943A3DC62"]
+			id: "504E7E36A599565A"
+			rewards: [
+				{
+					id: "68C07E25F6CAF4E9"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "11563BA8F0EE360F"
+					item: { count: 1, id: "nuclearcraft:active_redstone_heat_sink" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 11.5d
+		}
+		{
+			dependencies: ["504E7E36A599565A"]
+			id: "02B056AF7B316E29"
+			rewards: [
+				{
+					id: "2AE6CBD5EA3555F6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2EF0369E585DEBF9"
+					item: { count: 1, id: "nuclearcraft:copper_cooler" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["02B056AF7B316E29"]
+			id: "7118751F8F238954"
+			rewards: [
+				{
+					id: "509D7B692EC91ED7"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "351F16EA5E7FF4DC"
+					item: { count: 1, id: "nuclearcraft:copper_heat_sink" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 11.5d
+		}
+		{
+			dependencies: ["7118751F8F238954"]
+			id: "27184B5595702AA8"
+			rewards: [
+				{
+					id: "2330A8D5AC162919"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1608E92E1E2EF13F"
+					item: { count: 1, id: "nuclearcraft:platinum_heat_sink" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["27184B5595702AA8"]
+			id: "1485F94E1D568E50"
+			rewards: [
+				{
+					id: "3EA66CA4A8BEED91"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "136472544F4E930C"
+					item: { count: 1, id: "nuclearcraft:tin_cooler" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 11.5d
+		}
+		{
+			dependencies: ["1485F94E1D568E50"]
+			id: "5E27C2B784EFE096"
+			rewards: [
+				{
+					id: "6E9EC567ADFC1EF0"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "29200CC8E9222A18"
+					item: { count: 1, id: "nuclearcraft:tin_heat_sink" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["5E27C2B784EFE096"]
+			id: "7D71A7F0626F753F"
+			rewards: [
+				{
+					id: "2E52222D3EDAFB42"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "28E002324A11571F"
+					item: { count: 1, id: "nuclearcraft:iron_cooler" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 11.5d
+		}
+		{
+			dependencies: ["7D71A7F0626F753F"]
+			id: "306DF9952BD8CBA0"
+			rewards: [
+				{
+					id: "25E1DE2E28E0B8EC"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0F46A020D5F8706B"
+					item: { count: 1, id: "nuclearcraft:iron_heat_sink" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["306DF9952BD8CBA0"]
+			id: "1DE26ECFDD5E4E53"
+			rewards: [
+				{
+					id: "350AF4BD0219680F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "35059DCFF7243551"
+					item: { count: 1, id: "nuclearcraft:lead_cooler" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 11.5d
+		}
+		{
+			dependencies: ["1DE26ECFDD5E4E53"]
+			id: "1025874BE31BEC7D"
+			rewards: [
+				{
+					id: "58BEE64CF5D53933"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "459C6AB47BB4F3E4"
+					item: { count: 1, id: "nuclearcraft:lead_heat_sink" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["1025874BE31BEC7D"]
+			id: "253104B16FE74F07"
+			rewards: [
+				{
+					id: "7980EBAD10D1A27F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2BDD4D704CA4230D"
+					item: { count: 1, id: "nuclearcraft:silver_cooler" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["253104B16FE74F07"]
+			id: "7978FEA4458A9D67"
+			rewards: [
+				{
+					id: "6DA7500C9CE9578E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1619109F62A0E8D7"
+					item: { count: 1, id: "nuclearcraft:silver_heat_sink" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["7978FEA4458A9D67"]
+			id: "2AE2D9B64AA5CDAB"
+			rewards: [
+				{
+					id: "645AA437343ABDC1"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "18100A5539D0F609"
+					item: { count: 1, id: "nuclearcraft:gold_cooler" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["2AE2D9B64AA5CDAB"]
+			id: "2D768BAC79AC99EF"
+			rewards: [
+				{
+					id: "3D713B45D14099CA"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "20E9691DDD1ED5FE"
+					item: { count: 1, id: "nuclearcraft:gold_heat_sink" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["2D768BAC79AC99EF"]
+			id: "0ED394B6CAFB387B"
+			rewards: [
+				{
+					id: "13A53CF3193629CE"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2368F6B728D4C6B4"
+					item: { count: 1, id: "nuclearcraft:aluminum_cooler" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["0ED394B6CAFB387B"]
+			id: "0E16416BBA4E6FF6"
+			rewards: [
+				{
+					id: "54AD2D4C515331DC"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "51905B8C75945BDB"
+					item: { count: 1, id: "nuclearcraft:aluminum_heat_sink" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["0E16416BBA4E6FF6"]
+			id: "3825E0CCB43AF76D"
+			rewards: [
+				{
+					id: "403AD812DC4B355D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2663D64DF3527867"
+					item: { count: 1, id: "nuclearcraft:empty_cooler" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["3825E0CCB43AF76D"]
+			id: "5BCB62C7498DF397"
+			rewards: [
+				{
+					id: "6B02653B6C7C6EA6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "20E16C83C937F25B"
+					item: { count: 1, id: "nuclearcraft:empty_heat_sink" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["5BCB62C7498DF397"]
+			id: "773BE1F9871F7281"
+			rewards: [
+				{
+					id: "2DE3DACB49DC139A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5C1DB064B99D480B"
+					item: { count: 1, id: "nuclearcraft:heat_exchanger_cold_coolant_port" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["773BE1F9871F7281"]
+			id: "2DBE49C903FF504D"
+			rewards: [
+				{
+					id: "3C2DF7ADD7451EAF"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "38A4417BEC70942D"
+					item: { count: 1, id: "nuclearcraft:heat_exchanger_hot_coolant_port" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["2DBE49C903FF504D"]
+			id: "02686A85EDD3838A"
+			rewards: [
+				{
+					id: "11428CE41A3EBA8E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "08D7356EBF3B6465"
+					item: { count: 1, id: "nuclearcraft:active_cryotheum_heat_sink" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["02686A85EDD3838A"]
+			id: "61A02F10B27D6DC3"
+			rewards: [
+				{
+					id: "79BCE36D34694D7E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "05834BF714C8D771"
+					item: { count: 1, id: "nuclearcraft:active_liquid_helium_heat_sink" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["61A02F10B27D6DC3"]
+			id: "5B03E1BB5F3E92F0"
+			rewards: [
+				{
+					id: "28055C8082435180"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "05300D44D81CD031"
+					item: { count: 1, id: "nuclearcraft:active_liquid_nitrogen_heat_sink" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["5B03E1BB5F3E92F0"]
+			id: "5242DC0D3B8B7E78"
+			rewards: [
+				{
+					id: "5C45DB4CF2177F81"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3D956D1E7D4CA39C"
+					item: { count: 1, id: "nuclearcraft:active_water_heat_sink" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["3825E0CCB43AF76D"]
+			id: "5F884641F5269B32"
+			rewards: [
+				{
+					id: "061F313C62193958"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "49A0D138EBCB809C"
+					item: { count: 1, id: "nuclearcraft:arsenic_cooler" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["5BCB62C7498DF397"]
+			id: "7E2AFAFB4680D6A2"
+			rewards: [
+				{
+					id: "695CCCD269765751"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7ECDE42B5E8A6F02"
+					item: { count: 1, id: "nuclearcraft:arsenic_heat_sink" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["3825E0CCB43AF76D"]
+			id: "781278B4C752EFBC"
+			rewards: [
+				{
+					id: "3CD48C5BEC4F6E23"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3153957162225A95"
+					item: { count: 1, id: "nuclearcraft:carobbiite_cooler" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["5BCB62C7498DF397"]
+			id: "3B7F2810A0F02129"
+			rewards: [
+				{
+					id: "415182D78147F713"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2F33E90AA9C07E19"
+					item: { count: 1, id: "nuclearcraft:carobbiite_heat_sink" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["5BCB62C7498DF397"]
+			id: "08370AFDEC231AC7"
+			rewards: [
+				{
+					id: "7B442706BF5CE11A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "102B9B04B6D2E51F"
+					item: { count: 1, id: "nuclearcraft:cobalt_heat_sink" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["3825E0CCB43AF76D"]
+			id: "3A05FA62F5A63903"
+			rewards: [
+				{
+					id: "5276DD55DF795979"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3D7C4495F89D30B4"
+					item: { count: 1, id: "nuclearcraft:cryotheum_cooler" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["5BCB62C7498DF397"]
+			id: "1B36B62F420C3F77"
+			rewards: [
+				{
+					id: "1A1476E2E2D48C05"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4FA0AF772123E4FC"
+					item: { count: 1, id: "nuclearcraft:cryotheum_heat_sink" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["3825E0CCB43AF76D"]
+			id: "3044549C25C989A6"
+			rewards: [
+				{
+					id: "5FECCF67E56C7512"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "001512B2A88F56AE"
+					item: { count: 1, id: "nuclearcraft:enderium_cooler" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["5BCB62C7498DF397"]
+			id: "692E34014AAF2D08"
+			rewards: [
+				{
+					id: "617D1CE64B5400A5"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7FAAC3F48557B5D0"
+					item: { count: 1, id: "nuclearcraft:enderium_heat_sink" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["3825E0CCB43AF76D"]
+			id: "7823F14243BFBBE0"
+			rewards: [
+				{
+					id: "1178C00FA918F049"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5213D57C9889AE87"
+					item: { count: 1, id: "nuclearcraft:fluorite_cooler" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["5BCB62C7498DF397"]
+			id: "5DEA52C703FC0E58"
+			rewards: [
+				{
+					id: "5700F793EEDECB63"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7209AA305D98F8A3"
+					item: { count: 1, id: "nuclearcraft:fluorite_heat_sink" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["5DEA52C703FC0E58"]
+			id: "1E49320B991BCE35"
+			rewards: [
+				{
+					id: "6FAB371EE0E2B9CB"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "04F5CA4B103BA2DC"
+					item: { count: 1, id: "nuclearcraft:lapis_cooler" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["1E49320B991BCE35"]
+			id: "236DA7A0F8C4621F"
+			rewards: [
+				{
+					id: "794613EE7061ED22"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "199430FDAD9E0300"
+					item: { count: 1, id: "nuclearcraft:lapis_heat_sink" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["236DA7A0F8C4621F"]
+			id: "2B0C9C451B3EE1D9"
+			rewards: [
+				{
+					id: "272DE5EC29792D4D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7F41475BFC4C2B71"
+					item: { count: 1, id: "nuclearcraft:liquid_helium_cooler" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["2B0C9C451B3EE1D9"]
+			id: "1DA00A1DD6F74F8E"
+			rewards: [
+				{
+					id: "383AA0E7BED061F7"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "rsquare"
+			size: 1.15d
+			tasks: [
+				{
+					id: "46DE36375AF50F17"
+					item: { count: 1, id: "nuclearcraft:liquid_helium_heat_sink" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 14.5d
+		}
+	]
+}

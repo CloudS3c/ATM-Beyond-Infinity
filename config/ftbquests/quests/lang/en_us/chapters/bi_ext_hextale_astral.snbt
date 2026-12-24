@@ -1,0 +1,764 @@
+{
+	quest.005654D59607AD47.quest_desc: ["&bRing of Vision&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fNether Ring&r."]
+	quest.005654D59607AD47.quest_subtitle: "Gobber Progression"
+	quest.005654D59607AD47.title: "Ring of Vision"
+	quest.01CDCFF81FD6400C.quest_desc: ["&bEnd Gobber Foo&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fNether Gobber Foo&r, &fEnd Gobber Glob&r."]
+	quest.01CDCFF81FD6400C.quest_subtitle: "Gobber Progression"
+	quest.01CDCFF81FD6400C.title: "End Gobber Foo"
+	quest.02B37CAC1E3D989A.quest_desc: ["&bCrucible&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.02B37CAC1E3D989A.quest_subtitle: "HexTale Magitech"
+	quest.02B37CAC1E3D989A.title: "Crucible"
+	quest.0359234AE4E6D082.quest_desc: ["&bCyan Wisp&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0359234AE4E6D082.quest_subtitle: "HexTale Magitech"
+	quest.0359234AE4E6D082.title: "Cyan Wisp"
+	quest.035C7E3F18DFE785.quest_desc: ["&bDragon Elytra&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fEnd Gobber Ingot&r."]
+	quest.035C7E3F18DFE785.quest_subtitle: "Gobber Progression"
+	quest.035C7E3F18DFE785.title: "Dragon Elytra"
+	quest.03B8A47A734E2EA7.quest_desc: ["&bMedallion of Experience&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fNether Medallion&r."]
+	quest.03B8A47A734E2EA7.quest_subtitle: "Gobber Progression"
+	quest.03B8A47A734E2EA7.title: "Medallion of Experience"
+	quest.03EF0E17C58776B3.quest_desc: ["&bBinding Chalk&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.03EF0E17C58776B3.quest_subtitle: "HexTale Magitech"
+	quest.03EF0E17C58776B3.title: "Binding Chalk"
+	quest.069CCCFE8330DE1D.quest_desc: ["&bGarden Trellis&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.069CCCFE8330DE1D.quest_subtitle: "HexTale Magitech"
+	quest.069CCCFE8330DE1D.title: "Garden Trellis"
+	quest.07EB56AC0E49ED53.quest_desc: ["&bSooty Marble Pillar&r - part of the &eCelestial Sorcery&r progression track.\\n\\nRecipe ingredients include: &fSooty Marble&r."]
+	quest.07EB56AC0E49ED53.quest_subtitle: "Celestial Sorcery"
+	quest.07EB56AC0E49ED53.title: "Sooty Marble Pillar"
+	quest.09089DF9E6638688.quest_desc: ["&bCrystal Shovel&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.09089DF9E6638688.quest_subtitle: "Celestial Sorcery"
+	quest.09089DF9E6638688.title: "Crystal Shovel"
+	quest.095E272E718C76A0.quest_desc: ["&bRing of Ascent&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fRing&r."]
+	quest.095E272E718C76A0.quest_subtitle: "Gobber Progression"
+	quest.095E272E718C76A0.title: "Ring of Ascent"
+	quest.09C1DB85AE6EE88C.quest_desc: ["&bIridescent Crystal Axe&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.09C1DB85AE6EE88C.quest_subtitle: "Celestial Sorcery"
+	quest.09C1DB85AE6EE88C.title: "Iridescent Crystal Axe"
+	quest.09CCC0F179DDEC9A.quest_desc: ["&bHexsteel Shovel&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.09CCC0F179DDEC9A.quest_subtitle: "HexTale Magitech"
+	quest.09CCC0F179DDEC9A.title: "Hexsteel Shovel"
+	quest.0A853C2032C1A81C.quest_desc: ["&bSynthetic Crystal&r - part of the &eHexTale Magitech&r progression track.\\n\\nRecipe ingredients include: &fHextech Dust&r."]
+	quest.0A853C2032C1A81C.quest_subtitle: "HexTale Magitech"
+	quest.0A853C2032C1A81C.title: "Synthetic Crystal"
+	quest.0BAA73D547069B4F.quest_desc: ["&bRiftforged Shovel&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0BAA73D547069B4F.quest_subtitle: "HexTale Magitech"
+	quest.0BAA73D547069B4F.title: "Riftforged Shovel"
+	quest.0C234164372D2A7B.quest_desc: ["&bRing of Swiftness&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fRing&r."]
+	quest.0C234164372D2A7B.quest_subtitle: "Gobber Progression"
+	quest.0C234164372D2A7B.title: "Ring of Swiftness"
+	quest.0C4BC19C86F5D458.quest_desc: ["&bEnd Gobber Glob&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fEnd Gobber Globette&r."]
+	quest.0C4BC19C86F5D458.quest_subtitle: "Gobber Progression"
+	quest.0C4BC19C86F5D458.title: "End Gobber Glob"
+	quest.0C530F01D297DA56.quest_desc: ["&bSorting Matrix&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0C530F01D297DA56.quest_subtitle: "HexTale Magitech"
+	quest.0C530F01D297DA56.title: "Sorting Matrix"
+	quest.0D9B7726504A7016.quest_desc: ["&bDust Charge&r - part of the &eHexTale Magitech&r progression track.\\n\\nRecipe ingredients include: &fHextech Dust&r."]
+	quest.0D9B7726504A7016.quest_subtitle: "HexTale Magitech"
+	quest.0D9B7726504A7016.title: "Dust Charge"
+	quest.0DF1C44646898CF4.quest_desc: ["&bIridescent Crystal Pickaxe&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0DF1C44646898CF4.quest_subtitle: "Celestial Sorcery"
+	quest.0DF1C44646898CF4.title: "Iridescent Crystal Pickaxe"
+	quest.0E17F93503D8BD86.quest_desc: ["&bGoo&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fGobber Glob&r."]
+	quest.0E17F93503D8BD86.quest_subtitle: "Gobber Progression"
+	quest.0E17F93503D8BD86.title: "Goo"
+	quest.0E1C0CDB05D034D9.quest_desc: ["&bCrystal Axe&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0E1C0CDB05D034D9.quest_subtitle: "Celestial Sorcery"
+	quest.0E1C0CDB05D034D9.title: "Crystal Axe"
+	quest.0E2F647410B64ADE.quest_desc: ["&bEnriched Infused Wood&r - part of the &eCelestial Sorcery&r progression track.\\n\\nRecipe ingredients include: &fInfused Wood Planks&r."]
+	quest.0E2F647410B64ADE.quest_subtitle: "Celestial Sorcery"
+	quest.0E2F647410B64ADE.title: "Enriched Infused Wood"
+	quest.0EB58B0F74F4C6D5.quest_desc: ["&bHexsteel Ingot&r - part of the &eHexTale Magitech&r progression track.\\n\\nRecipe ingredients include: &fHextech Dust&r."]
+	quest.0EB58B0F74F4C6D5.quest_subtitle: "HexTale Magitech"
+	quest.0EB58B0F74F4C6D5.title: "Hexsteel Ingot"
+	quest.0EBEDEB15D37CB04.quest_desc: ["&bNether Gobber Glob&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fNether Gobber Globette&r."]
+	quest.0EBEDEB15D37CB04.quest_subtitle: "Gobber Progression"
+	quest.0EBEDEB15D37CB04.title: "Nether Gobber Glob"
+	quest.0ED49D54F4814F57.quest_desc: ["&bIlium Dynamism Gem&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0ED49D54F4814F57.quest_subtitle: "Celestial Sorcery"
+	quest.0ED49D54F4814F57.title: "Ilium Dynamism Gem"
+	quest.0F0A6D4D2B75B327.quest_desc: ["&bAstrolabe&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0F0A6D4D2B75B327.quest_subtitle: "Celestial Sorcery"
+	quest.0F0A6D4D2B75B327.title: "Astrolabe"
+	quest.0FAD2854F5D68CB3.quest_desc: ["&bPolished Dampstone&r - part of the &eHexTale Magitech&r progression track.\\n\\nRecipe ingredients include: &fDampstone&r."]
+	quest.0FAD2854F5D68CB3.quest_subtitle: "HexTale Magitech"
+	quest.0FAD2854F5D68CB3.title: "Polished Dampstone"
+	quest.1096FFC249120902.quest_desc: ["&bEssence Jar&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1096FFC249120902.quest_subtitle: "HexTale Magitech"
+	quest.1096FFC249120902.title: "Essence Jar"
+	quest.11DE9FE4E50F555F.quest_desc: ["&bSealed Void Crystal&r - part of the &eHexTale Magitech&r progression track.\\n\\nRecipe ingredients include: &fDampstone&r, &fVoid Crystal&r, &fVoid Membrane&r."]
+	quest.11DE9FE4E50F555F.quest_subtitle: "HexTale Magitech"
+	quest.11DE9FE4E50F555F.title: "Sealed Void Crystal"
+	quest.12A83B7FD8D52554.quest_desc: ["&bRadiant Shovel&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.12A83B7FD8D52554.quest_subtitle: "HexTale Magitech"
+	quest.12A83B7FD8D52554.title: "Radiant Shovel"
+	quest.12AFA3EDC3629E1D.quest_desc: ["&bNether Gobber Foo&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fGobber Foo&r, &fNether Gobber Glob&r."]
+	quest.12AFA3EDC3629E1D.quest_subtitle: "Gobber Progression"
+	quest.12AFA3EDC3629E1D.title: "Nether Gobber Foo"
+	quest.13019263918484DB.quest_desc: ["&bRing of Strength&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fNether Ring&r."]
+	quest.13019263918484DB.quest_subtitle: "Gobber Progression"
+	quest.13019263918484DB.title: "Ring of Strength"
+	quest.13298FECCA40C0A8.quest_desc: ["&bMedallion of the Sea&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fEnd Medallion&r."]
+	quest.13298FECCA40C0A8.quest_subtitle: "Gobber Progression"
+	quest.13298FECCA40C0A8.title: "Medallion of the Sea"
+	quest.1385010AFF9AF8C8.quest_desc: ["&bSooty Marble Arch&r - part of the &eCelestial Sorcery&r progression track.\\n\\nRecipe ingredients include: &fSooty Marble&r."]
+	quest.1385010AFF9AF8C8.quest_subtitle: "Celestial Sorcery"
+	quest.1385010AFF9AF8C8.title: "Sooty Marble Arch"
+	quest.148C4A0FB90F5507.quest_desc: ["&bSkypack&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.148C4A0FB90F5507.quest_subtitle: "HexTale Magitech"
+	quest.148C4A0FB90F5507.title: "Skypack"
+	quest.15C591D72BF3210E.quest_desc: ["&bBrass Grate&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.15C591D72BF3210E.quest_subtitle: "HexTale Magitech"
+	quest.15C591D72BF3210E.title: "Brass Grate"
+	quest.1606E72262F994BB.quest_desc: ["&bGooey Beefstew&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fGoo&r, &fGooey Beef&r."]
+	quest.1606E72262F994BB.quest_subtitle: "Gobber Progression"
+	quest.1606E72262F994BB.title: "Gooey Beefstew"
+	quest.16AC5188A42359B1.quest_desc: ["&bGobber Block&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fGobber Ingot&r."]
+	quest.16AC5188A42359B1.quest_subtitle: "Gobber Progression"
+	quest.16AC5188A42359B1.title: "Gobber Block"
+	quest.16D6CE8AE7C74E4F.quest_desc: ["&bLight Gray Wisp&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.16D6CE8AE7C74E4F.quest_subtitle: "HexTale Magitech"
+	quest.16D6CE8AE7C74E4F.title: "Light Gray Wisp"
+	quest.171CAFA70AB9ABE8.quest_desc: ["&bRing of Sunshine&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fRing&r."]
+	quest.171CAFA70AB9ABE8.quest_subtitle: "Gobber Progression"
+	quest.171CAFA70AB9ABE8.title: "Ring of Sunshine"
+	quest.17374B0AE2552E9C.quest_desc: ["&bStarmetal Ore&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.17374B0AE2552E9C.quest_subtitle: "Celestial Sorcery"
+	quest.17374B0AE2552E9C.title: "Starmetal Ore"
+	quest.17E7CBD7D5089814.quest_desc: ["&bZinc Ingot&r - part of the &eHexTale Magitech&r progression track.\\n\\nRecipe ingredients include: &fDeepslate Sphalerite Ore&r, &fSphalerite Ore&r."]
+	quest.17E7CBD7D5089814.quest_subtitle: "HexTale Magitech"
+	quest.17E7CBD7D5089814.title: "Zinc Ingot"
+	quest.1834A1072E306854.quest_desc: ["&bEnd Excavator&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fEnd Gobber Ingot&r, &fEnd Gobber Rod&r."]
+	quest.1834A1072E306854.quest_subtitle: "Gobber Progression"
+	quest.1834A1072E306854.title: "End Excavator"
+	quest.18A2139E595F9573.quest_desc: ["&bEnd Gobber Globette&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fPure End Gobber Globette&r."]
+	quest.18A2139E595F9573.quest_subtitle: "Gobber Progression"
+	quest.18A2139E595F9573.title: "End Gobber Globette"
+	quest.1933661420F74444.quest_desc: ["&bGooey Bread&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fGoo&r."]
+	quest.1933661420F74444.quest_subtitle: "Gobber Progression"
+	quest.1933661420F74444.title: "Gooey Bread"
+	quest.19C86427554AA873.quest_desc: ["&bRing of Attraction&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fRing&r."]
+	quest.19C86427554AA873.quest_subtitle: "Gobber Progression"
+	quest.19C86427554AA873.title: "Ring of Attraction"
+	quest.1A10EC01C82BE22A.quest_desc: ["&bRock Crystal Ore&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1A10EC01C82BE22A.quest_subtitle: "Celestial Sorcery"
+	quest.1A10EC01C82BE22A.title: "Rock Crystal Ore"
+	quest.1A14FFDA23113875.quest_desc: ["&bArtifact&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1A14FFDA23113875.quest_subtitle: "Celestial Sorcery"
+	quest.1A14FFDA23113875.title: "Artifact"
+	quest.1B34B35D20F4371E.quest_desc: ["&bMedallion of Water Breathing&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fGobber Medallion&r."]
+	quest.1B34B35D20F4371E.quest_subtitle: "Gobber Progression"
+	quest.1B34B35D20F4371E.title: "Medallion of Water Breathing"
+	quest.1B93127F1E349DAC.quest_desc: ["&bStardust&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1B93127F1E349DAC.quest_subtitle: "Celestial Sorcery"
+	quest.1B93127F1E349DAC.title: "Stardust"
+	quest.1BEEB75557E79995.quest_desc: ["&bMarble Arch&r - part of the &eCelestial Sorcery&r progression track.\\n\\nRecipe ingredients include: &fMarble&r."]
+	quest.1BEEB75557E79995.quest_subtitle: "Celestial Sorcery"
+	quest.1BEEB75557E79995.title: "Marble Arch"
+	quest.1C8AB4BF3FABBE68.quest_desc: ["&bShimmer-Banded Gas Cylinder&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1C8AB4BF3FABBE68.quest_subtitle: "HexTale Magitech"
+	quest.1C8AB4BF3FABBE68.title: "Shimmer-Banded Gas Cylinder"
+	quest.1CC0A00DF4704B01.quest_desc: ["&bPolished Magic Stone&r - part of the &eHexTale Magitech&r progression track.\\n\\nRecipe ingredients include: &fMagic Stone&r."]
+	quest.1CC0A00DF4704B01.quest_subtitle: "HexTale Magitech"
+	quest.1CC0A00DF4704B01.title: "Polished Magic Stone"
+	quest.1DBD40B37DCEAAC4.quest_desc: ["&bCelestial Gateway&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1DBD40B37DCEAAC4.quest_subtitle: "Celestial Sorcery"
+	quest.1DBD40B37DCEAAC4.title: "Celestial Gateway"
+	quest.1E6D045596DE794A.quest_desc: ["&bHexsteel Hoe&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1E6D045596DE794A.quest_subtitle: "HexTale Magitech"
+	quest.1E6D045596DE794A.title: "Hexsteel Hoe"
+	quest.1E6DC9CEBE5D7C30.quest_desc: ["&bChem-Steel Chestplate&r - part of the &eHexTale Magitech&r progression track.\\n\\nRecipe ingredients include: &fChem Glass&r."]
+	quest.1E6DC9CEBE5D7C30.quest_subtitle: "HexTale Magitech"
+	quest.1E6DC9CEBE5D7C30.title: "Chem-Steel Chestplate"
+	quest.1E78DF452CC5A817.quest_desc: ["&bNether Gooey Beef&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fNether Goo&r."]
+	quest.1E78DF452CC5A817.quest_subtitle: "Gobber Progression"
+	quest.1E78DF452CC5A817.title: "Nether Gooey Beef"
+	quest.1EA10570964F56BF.quest_desc: ["&bRing of Curing&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fNether Ring&r."]
+	quest.1EA10570964F56BF.quest_subtitle: "Gobber Progression"
+	quest.1EA10570964F56BF.title: "Ring of Curing"
+	quest.1EB8EA8EDCCF9EC1.quest_desc: ["&bRing&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fGobber Ingot&r."]
+	quest.1EB8EA8EDCCF9EC1.quest_subtitle: "Gobber Progression"
+	quest.1EB8EA8EDCCF9EC1.title: "Ring"
+	quest.20B91ADFB1DCB738.quest_desc: ["&bTome&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.20B91ADFB1DCB738.quest_subtitle: "Celestial Sorcery"
+	quest.20B91ADFB1DCB738.title: "Tome"
+	quest.21901C57605C097B.quest_desc: ["&bChem-Steel Ingot&r - part of the &eHexTale Magitech&r progression track.\\n\\nRecipe ingredients include: &fBlock of Chem-Steel&r."]
+	quest.21901C57605C097B.quest_subtitle: "HexTale Magitech"
+	quest.21901C57605C097B.title: "Chem-Steel Ingot"
+	quest.23DCBCD056C6BD32.quest_desc: ["&bSooty Marble Bricks&r - part of the &eCelestial Sorcery&r progression track.\\n\\nRecipe ingredients include: &fSooty Marble&r."]
+	quest.23DCBCD056C6BD32.quest_subtitle: "Celestial Sorcery"
+	quest.23DCBCD056C6BD32.title: "Sooty Marble Bricks"
+	quest.246614765F5F0D6F.quest_desc: ["&bRiftforged Tendril Dagger&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.246614765F5F0D6F.quest_subtitle: "HexTale Magitech"
+	quest.246614765F5F0D6F.title: "Riftforged Tendril Dagger"
+	quest.2535D7BCDD2EC8D9.quest_desc: ["&bLumen Crystallizer&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2535D7BCDD2EC8D9.quest_subtitle: "Celestial Sorcery"
+	quest.2535D7BCDD2EC8D9.title: "Lumen Crystallizer"
+	quest.2598FD4DB5B897BF.quest_desc: ["&bGobber Excavator&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fGobber Ingot&r, &fGobber Rod&r."]
+	quest.2598FD4DB5B897BF.quest_subtitle: "Gobber Progression"
+	quest.2598FD4DB5B897BF.title: "Gobber Excavator"
+	quest.25A3FF0759C11B71.quest_desc: ["&bDampstone&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.25A3FF0759C11B71.quest_subtitle: "HexTale Magitech"
+	quest.25A3FF0759C11B71.title: "Dampstone"
+	quest.25DF985510063DC8.quest_desc: ["&bAlembic&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.25DF985510063DC8.quest_subtitle: "HexTale Magitech"
+	quest.25DF985510063DC8.title: "Alembic"
+	quest.25F874A9E8EFC730.quest_desc: ["&bStarlight Focus Crystal&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.25F874A9E8EFC730.quest_subtitle: "Celestial Sorcery"
+	quest.25F874A9E8EFC730.title: "Starlight Focus Crystal"
+	quest.26045EC57F0AB488.quest_desc: ["&bRing of the Phoenix&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fNether Ring&r."]
+	quest.26045EC57F0AB488.quest_subtitle: "Gobber Progression"
+	quest.26045EC57F0AB488.title: "Ring of the Phoenix"
+	quest.2615BBBCB2D88694.quest_desc: ["&bNether Ring&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fNether Gobber Ingot&r."]
+	quest.2615BBBCB2D88694.quest_subtitle: "Gobber Progression"
+	quest.2615BBBCB2D88694.title: "Nether Ring"
+	quest.2633CC7ABCF0460D.quest_desc: ["&bRing of Teleport&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fEnd Ring&r."]
+	quest.2633CC7ABCF0460D.quest_subtitle: "Gobber Progression"
+	quest.2633CC7ABCF0460D.title: "Ring of Teleport"
+	quest.26DF4D0CA1C1810D.quest_desc: ["&bWhite Gold Tiles&r - part of the &eHexTale Magitech&r progression track.\\n\\nRecipe ingredients include: &fGemstone Dust&r."]
+	quest.26DF4D0CA1C1810D.quest_subtitle: "HexTale Magitech"
+	quest.26DF4D0CA1C1810D.title: "White Gold Tiles"
+	quest.2714EC7E76281FBB.quest_desc: ["&bGathering Pylon&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2714EC7E76281FBB.quest_subtitle: "HexTale Magitech"
+	quest.2714EC7E76281FBB.title: "Gathering Pylon"
+	quest.2743D103B02F531C.quest_desc: ["&bMaster Cutting Disc&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2743D103B02F531C.quest_subtitle: "HexTale Magitech"
+	quest.2743D103B02F531C.title: "Master Cutting Disc"
+	quest.28FD22CEB450D426.quest_desc: ["&bSoul Flask&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.28FD22CEB450D426.quest_subtitle: "HexTale Magitech"
+	quest.28FD22CEB450D426.title: "Soul Flask"
+	quest.29EF6E07ADC13848.quest_desc: ["&bOrange Wisp&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.29EF6E07ADC13848.quest_subtitle: "HexTale Magitech"
+	quest.29EF6E07ADC13848.title: "Orange Wisp"
+	quest.2B57AB56D5A92728.quest_desc: ["&bMarble&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2B57AB56D5A92728.quest_subtitle: "Celestial Sorcery"
+	quest.2B57AB56D5A92728.title: "Marble"
+	quest.2BBBAB2D5F429395.quest_desc: ["&bResplendent Prism&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2BBBAB2D5F429395.quest_subtitle: "Celestial Sorcery"
+	quest.2BBBAB2D5F429395.title: "Resplendent Prism"
+	quest.2BC574D5A08E10CD.quest_desc: ["&bGobber Medallion&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fGobber Ingot&r."]
+	quest.2BC574D5A08E10CD.quest_subtitle: "Gobber Progression"
+	quest.2BC574D5A08E10CD.title: "Gobber Medallion"
+	quest.2D32D38F1F2C14EB.quest_desc: ["&bBlank Scroll&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2D32D38F1F2C14EB.quest_subtitle: "HexTale Magitech"
+	quest.2D32D38F1F2C14EB.title: "Blank Scroll"
+	quest.2D3676F9645BE755.quest_desc: ["&bStrike Gauntlet&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2D3676F9645BE755.quest_subtitle: "HexTale Magitech"
+	quest.2D3676F9645BE755.title: "Strike Gauntlet"
+	quest.2F1325F6E26024D6.quest_desc: ["&bStarlight Focus Crystal&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2F1325F6E26024D6.quest_subtitle: "Celestial Sorcery"
+	quest.2F1325F6E26024D6.title: "Starlight Focus Crystal"
+	quest.2F6A8FCA3F76BFDE.quest_desc: ["&bFengarum Dynamism Gem&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2F6A8FCA3F76BFDE.quest_subtitle: "Celestial Sorcery"
+	quest.2F6A8FCA3F76BFDE.title: "Fengarum Dynamism Gem"
+	quest.2F8965CBE42F535C.quest_desc: ["&bRaw Starmetal&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2F8965CBE42F535C.quest_subtitle: "Celestial Sorcery"
+	quest.2F8965CBE42F535C.title: "Raw Starmetal"
+	quest.2FF795CAF48DE9DF.quest_desc: ["&bShimmer Injector&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2FF795CAF48DE9DF.quest_subtitle: "HexTale Magitech"
+	quest.2FF795CAF48DE9DF.title: "Shimmer Injector"
+	quest.301A37E79E4D0C58.quest_desc: ["&bOurium Dynamism Gem&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.301A37E79E4D0C58.quest_subtitle: "Celestial Sorcery"
+	quest.301A37E79E4D0C58.title: "Ourium Dynamism Gem"
+	quest.30664C461F4C305D.quest_desc: ["&bArtifact Shard&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.30664C461F4C305D.quest_subtitle: "Celestial Sorcery"
+	quest.30664C461F4C305D.title: "Artifact Shard"
+	quest.30F4304254CAF2B6.quest_desc: ["&bCrystal Purifier&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.30F4304254CAF2B6.quest_subtitle: "HexTale Magitech"
+	quest.30F4304254CAF2B6.title: "Crystal Purifier"
+	quest.31779F5DCC877645.quest_desc: ["&bHusk Chitin Tiles&r - part of the &eHexTale Magitech&r progression track.\\n\\nRecipe ingredients include: &fHusk Chitin&r, &fPolished Husk Chitin&r."]
+	quest.31779F5DCC877645.quest_subtitle: "HexTale Magitech"
+	quest.31779F5DCC877645.title: "Husk Chitin Tiles"
+	quest.31FD256EBFACAB28.quest_desc: ["&bRock Crystal&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.31FD256EBFACAB28.quest_subtitle: "Celestial Sorcery"
+	quest.31FD256EBFACAB28.title: "Rock Crystal"
+	quest.3257CC3B4F27771C.quest_desc: ["&bChem-Steel Shovel&r - part of the &eHexTale Magitech&r progression track.\\n\\nRecipe ingredients include: &fChem Glass&r."]
+	quest.3257CC3B4F27771C.quest_subtitle: "HexTale Magitech"
+	quest.3257CC3B4F27771C.title: "Chem-Steel Shovel"
+	quest.3275F5A998267292.quest_desc: ["&bFireclay&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3275F5A998267292.quest_subtitle: "HexTale Magitech"
+	quest.3275F5A998267292.title: "Fireclay"
+	quest.327678FBBB45FCCA.quest_desc: ["&bEnd Glass&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fEnd Gobber Glob&r."]
+	quest.327678FBBB45FCCA.quest_subtitle: "Gobber Progression"
+	quest.327678FBBB45FCCA.title: "End Glass"
+	quest.32C583380E9479A0.quest_desc: ["&bEnd Hammer&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fEnd Gobber Ingot&r, &fEnd Gobber Rod&r."]
+	quest.32C583380E9479A0.quest_subtitle: "Gobber Progression"
+	quest.32C583380E9479A0.title: "End Hammer"
+	quest.3334E1AD3B65E76F.quest_desc: ["&bBlock of Chem-Steel&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3334E1AD3B65E76F.quest_subtitle: "HexTale Magitech"
+	quest.3334E1AD3B65E76F.title: "Block of Chem-Steel"
+	quest.3524B2DC169C4F2C.quest_desc: ["&bGem Crystal Cluster&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3524B2DC169C4F2C.quest_subtitle: "Celestial Sorcery"
+	quest.3524B2DC169C4F2C.title: "Gem Crystal Cluster"
+	quest.357C1F5ED8C54DA9.quest_desc: ["&bRadiant Tendril Dagger&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.357C1F5ED8C54DA9.quest_subtitle: "HexTale Magitech"
+	quest.357C1F5ED8C54DA9.title: "Radiant Tendril Dagger"
+	quest.35E32E6CC76D8A30.quest_desc: ["&bBlock of Raw Zinc&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.35E32E6CC76D8A30.quest_subtitle: "HexTale Magitech"
+	quest.35E32E6CC76D8A30.title: "Block of Raw Zinc"
+	quest.3657ABCC7B2E6AF2.quest_desc: ["&bEssence Sticker&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3657ABCC7B2E6AF2.quest_subtitle: "HexTale Magitech"
+	quest.3657ABCC7B2E6AF2.title: "Essence Sticker"
+	quest.37016993455F1C00.quest_desc: ["&bRiftmetal Ingot&r - part of the &eHexTale Magitech&r progression track.\\n\\nRecipe ingredients include: &fRadiant Alloy Ingot&r, &fRaw Riftmetal&r."]
+	quest.37016993455F1C00.quest_subtitle: "HexTale Magitech"
+	quest.37016993455F1C00.title: "Riftmetal Ingot"
+	quest.37D734E858998EFF.quest_desc: ["&bRaw Zinc&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.37D734E858998EFF.quest_subtitle: "HexTale Magitech"
+	quest.37D734E858998EFF.title: "Raw Zinc"
+	quest.385B4E4168562979.quest_desc: ["&bVoid Anchor&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.385B4E4168562979.quest_subtitle: "HexTale Magitech"
+	quest.385B4E4168562979.title: "Void Anchor"
+	quest.38CE4BA6979DB51F.quest_desc: ["&bRing of Blink&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fEnd Ring&r."]
+	quest.38CE4BA6979DB51F.quest_subtitle: "Gobber Progression"
+	quest.38CE4BA6979DB51F.title: "Ring of Blink"
+	quest.390EC133A0C944AD.quest_desc: ["&bRing of Dismissal&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fEnd Ring&r."]
+	quest.390EC133A0C944AD.quest_subtitle: "Gobber Progression"
+	quest.390EC133A0C944AD.title: "Ring of Dismissal"
+	quest.3935579FE3C17019.quest_desc: ["&bLime Wisp&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3935579FE3C17019.quest_subtitle: "HexTale Magitech"
+	quest.3935579FE3C17019.title: "Lime Wisp"
+	quest.3965CA43EC80D7BF.quest_desc: ["&bRust-Banded Gas Cylinder&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3965CA43EC80D7BF.quest_subtitle: "HexTale Magitech"
+	quest.3965CA43EC80D7BF.title: "Rust-Banded Gas Cylinder"
+	quest.3968191C709E575C.quest_desc: ["&bPink Wisp&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3968191C709E575C.quest_subtitle: "HexTale Magitech"
+	quest.3968191C709E575C.title: "Pink Wisp"
+	quest.399B2AAD74725514.quest_desc: ["&bGobber Hammer&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fGobber Ingot&r, &fGobber Rod&r."]
+	quest.399B2AAD74725514.quest_subtitle: "Gobber Progression"
+	quest.399B2AAD74725514.title: "Gobber Hammer"
+	quest.39E583863224499C.quest_desc: ["&bLit Chitin Ridge&r - part of the &eHexTale Magitech&r progression track.\\n\\nRecipe ingredients include: &fHusk Chitin&r."]
+	quest.39E583863224499C.quest_subtitle: "HexTale Magitech"
+	quest.39E583863224499C.title: "Lit Chitin Ridge"
+	quest.3A11A824540E025C.quest_desc: ["&bRing of Stealth&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fEnd Ring&r."]
+	quest.3A11A824540E025C.quest_subtitle: "Gobber Progression"
+	quest.3A11A824540E025C.title: "Ring of Stealth"
+	quest.3A9B18E3F7E08BF0.quest_desc: ["Rings, medallions, staves, tools, and End Gobber armor up to Dragon Star."]
+	quest.3A9B18E3F7E08BF0.quest_subtitle: "Gobber Progression"
+	quest.3A9B18E3F7E08BF0.title: "&eIII. Gobber -> Nether -> End -> Dragon Gear"
+	quest.3C0B12073D9536AF.quest_desc: ["&bNether Goo&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fNether Gobber Glob&r."]
+	quest.3C0B12073D9536AF.quest_subtitle: "Gobber Progression"
+	quest.3C0B12073D9536AF.title: "Nether Goo"
+	quest.3C10C9E51C008C1E.quest_desc: ["&bEnd Armor Links&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fEnd Ring&r."]
+	quest.3C10C9E51C008C1E.quest_subtitle: "Gobber Progression"
+	quest.3C10C9E51C008C1E.title: "End Armor Links"
+	quest.3C80D36BD0912D95.quest_desc: ["&bHusk Chitin Pillar&r - part of the &eHexTale Magitech&r progression track.\\n\\nRecipe ingredients include: &fHusk Chitin&r, &fPolished Husk Chitin&r."]
+	quest.3C80D36BD0912D95.quest_subtitle: "HexTale Magitech"
+	quest.3C80D36BD0912D95.title: "Husk Chitin Pillar"
+	quest.3CDAFAE6129AC8C8.quest_desc: ["&bSap Gourd Seeds&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3CDAFAE6129AC8C8.quest_subtitle: "HexTale Magitech"
+	quest.3CDAFAE6129AC8C8.title: "Sap Gourd Seeds"
+	quest.3CE3A0E6DE517097.quest_desc: ["&bCharged Hexsteel Ingot&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3CE3A0E6DE517097.quest_subtitle: "HexTale Magitech"
+	quest.3CE3A0E6DE517097.title: "Charged Hexsteel Ingot"
+	quest.3DCB70EBB883BF3C.quest_desc: ["&bRing of Air Walking&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fEnd Ring&r."]
+	quest.3DCB70EBB883BF3C.quest_subtitle: "Gobber Progression"
+	quest.3DCB70EBB883BF3C.title: "Ring of Air Walking"
+	quest.3DDBA293116A8834.quest_desc: ["&bEnd Medallion&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fEnd Gobber Ingot&r."]
+	quest.3DDBA293116A8834.quest_subtitle: "Gobber Progression"
+	quest.3DDBA293116A8834.title: "End Medallion"
+	quest.3DFE31B9C32B8A8B.quest_desc: ["&bWhorled Magic Stone&r - part of the &eHexTale Magitech&r progression track.\\n\\nRecipe ingredients include: &fMagic Stone&r, &fPolished Magic Stone&r."]
+	quest.3DFE31B9C32B8A8B.quest_subtitle: "HexTale Magitech"
+	quest.3DFE31B9C32B8A8B.title: "Whorled Magic Stone"
+	quest.3E0347614A6DD34A.quest_desc: ["&bGobber Foo&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fGobber Glob&r."]
+	quest.3E0347614A6DD34A.quest_subtitle: "Gobber Progression"
+	quest.3E0347614A6DD34A.title: "Gobber Foo"
+	quest.3EBBC9B2C9A849E5.quest_desc: ["&bRaw Starmetal Block&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3EBBC9B2C9A849E5.quest_subtitle: "Celestial Sorcery"
+	quest.3EBBC9B2C9A849E5.title: "Raw Starmetal Block"
+	quest.3EF5781581E8C977.quest_desc: ["&bVoid Carapace&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3EF5781581E8C977.quest_subtitle: "HexTale Magitech"
+	quest.3EF5781581E8C977.title: "Void Carapace"
+	quest.3F4A66948DCF9794.quest_desc: ["&bRadiant Trim&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3F4A66948DCF9794.quest_subtitle: "HexTale Magitech"
+	quest.3F4A66948DCF9794.title: "Radiant Trim"
+	quest.3F867F3161AAF9E9.quest_desc: ["&bEssence Sprinkler&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3F867F3161AAF9E9.quest_subtitle: "HexTale Magitech"
+	quest.3F867F3161AAF9E9.title: "Essence Sprinkler"
+	quest.3FAA046358E1EEE5.quest_desc: ["&bCelestial Crystal Cluster&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3FAA046358E1EEE5.quest_subtitle: "Celestial Sorcery"
+	quest.3FAA046358E1EEE5.title: "Celestial Crystal Cluster"
+	quest.3FFDA689598397A6.quest_desc: ["&bBrass Ingot&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3FFDA689598397A6.quest_subtitle: "HexTale Magitech"
+	quest.3FFDA689598397A6.title: "Brass Ingot"
+	quest.403C555B8EC517AD.quest_desc: ["&bHollowbloom&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.403C555B8EC517AD.quest_subtitle: "HexTale Magitech"
+	quest.403C555B8EC517AD.title: "Hollowbloom"
+	quest.41360E3DB99D0BEA.quest_desc: ["&bRiveted Rusted Plating&r - part of the &eHexTale Magitech&r progression track.\\n\\nRecipe ingredients include: &fRusted Plating&r."]
+	quest.41360E3DB99D0BEA.quest_subtitle: "HexTale Magitech"
+	quest.41360E3DB99D0BEA.title: "Riveted Rusted Plating"
+	quest.41F2F8D983FA11B0.quest_desc: ["&bFloating Stone&r - part of the &eHexTale Magitech&r progression track.\\n\\nRecipe ingredients include: &fHextech Dust&r."]
+	quest.41F2F8D983FA11B0.quest_subtitle: "HexTale Magitech"
+	quest.41F2F8D983FA11B0.title: "Floating Stone"
+	quest.426A4D7EDD242763.quest_desc: ["&bCrystal Sword&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.426A4D7EDD242763.quest_subtitle: "Celestial Sorcery"
+	quest.426A4D7EDD242763.title: "Crystal Sword"
+	quest.429F4A15F9691927.quest_desc: ["&bIridescent Crystal Sword&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.429F4A15F9691927.quest_subtitle: "Celestial Sorcery"
+	quest.429F4A15F9691927.title: "Iridescent Crystal Sword"
+	quest.42F39BF57BDDCC28.quest_desc: ["&bBlock of Hexsteel&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.42F39BF57BDDCC28.quest_subtitle: "HexTale Magitech"
+	quest.42F39BF57BDDCC28.title: "Block of Hexsteel"
+	quest.43E8DEC4AFEFAEEE.quest_desc: ["&bAttuned Rock Crystal&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.43E8DEC4AFEFAEEE.quest_subtitle: "Celestial Sorcery"
+	quest.43E8DEC4AFEFAEEE.title: "Attuned Rock Crystal"
+	quest.445AA91B8B36800B.quest_desc: ["&bRing of the Enderchest&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fEnd Ring&r."]
+	quest.445AA91B8B36800B.quest_subtitle: "Gobber Progression"
+	quest.445AA91B8B36800B.title: "Ring of the Enderchest"
+	quest.4460B977C40C0791.quest_desc: ["&bInfused Wood&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4460B977C40C0791.quest_subtitle: "Celestial Sorcery"
+	quest.4460B977C40C0791.title: "Infused Wood"
+	quest.44ACF93FAF3DABF4.quest_desc: ["&bHazard Plating&r - part of the &eHexTale Magitech&r progression track.\\n\\nRecipe ingredients include: &fRusted Plating&r."]
+	quest.44ACF93FAF3DABF4.quest_subtitle: "HexTale Magitech"
+	quest.44ACF93FAF3DABF4.title: "Hazard Plating"
+	quest.452858FEB8A6A15C.quest_desc: ["&bIris&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.452858FEB8A6A15C.quest_subtitle: "Celestial Sorcery"
+	quest.452858FEB8A6A15C.title: "Iris"
+	quest.45F08D6563A26FAC.quest_desc: ["&bStarlight Infuser&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.45F08D6563A26FAC.quest_subtitle: "Celestial Sorcery"
+	quest.45F08D6563A26FAC.title: "Starlight Infuser"
+	quest.464A37CBF403F066.quest_desc: ["&bAquamarine&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.464A37CBF403F066.quest_subtitle: "Celestial Sorcery"
+	quest.464A37CBF403F066.title: "Aquamarine"
+	quest.484BCB3FFBD11029.quest_desc: ["&bArcane Cloth&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.484BCB3FFBD11029.quest_subtitle: "HexTale Magitech"
+	quest.484BCB3FFBD11029.title: "Arcane Cloth"
+	quest.4A45E2BDF3629EC0.quest_desc: ["&bWhite Gold Inlay&r - part of the &eHexTale Magitech&r progression track.\\n\\nRecipe ingredients include: &fWhite Gold Tiles&r."]
+	quest.4A45E2BDF3629EC0.quest_subtitle: "HexTale Magitech"
+	quest.4A45E2BDF3629EC0.title: "White Gold Inlay"
+	quest.4AE6A1770CAC2A0E.quest_desc: ["&bAttuned Celestial Crystal&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4AE6A1770CAC2A0E.quest_subtitle: "Celestial Sorcery"
+	quest.4AE6A1770CAC2A0E.title: "Attuned Celestial Crystal"
+	quest.4BB00B0FAD5C0B9E.quest_desc: ["&bLumen Crystal Cluster&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4BB00B0FAD5C0B9E.quest_subtitle: "Celestial Sorcery"
+	quest.4BB00B0FAD5C0B9E.title: "Lumen Crystal Cluster"
+	quest.4C0023A71A1D4A2A.quest_desc: ["Research HexTale chemistry \\& radiant alloys, attune Astral Sorcery starlight constellations, and forge Gobber -> Nether -> End -> Dragon Star gear."]
+	quest.4C0023A71A1D4A2A.quest_subtitle: "Hextech Research, Constellation Altars \\& Dragon Rings"
+	quest.4C0023A71A1D4A2A.title: "&bHexTale, Astral Sorcery \\& Gobber"
+	quest.4C105B96C01B2F88.quest_desc: ["&bEngraved Infused Wood&r - part of the &eCelestial Sorcery&r progression track.\\n\\nRecipe ingredients include: &fInfused Wood Planks&r."]
+	quest.4C105B96C01B2F88.quest_subtitle: "Celestial Sorcery"
+	quest.4C105B96C01B2F88.title: "Engraved Infused Wood"
+	quest.4C1B5E8E8860323E.quest_desc: ["&bRed Wisp&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4C1B5E8E8860323E.quest_subtitle: "HexTale Magitech"
+	quest.4C1B5E8E8860323E.title: "Red Wisp"
+	quest.4C9314910C88D880.quest_desc: ["&bIllumination Powder&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4C9314910C88D880.quest_subtitle: "Celestial Sorcery"
+	quest.4C9314910C88D880.title: "Illumination Powder"
+	quest.4CAA30C508C64A20.quest_desc: ["&bGlimmer Amaranth&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4CAA30C508C64A20.quest_subtitle: "Celestial Sorcery"
+	quest.4CAA30C508C64A20.title: "Glimmer Amaranth"
+	quest.4CAD276B5B71BB5D.quest_desc: ["&bInfused Wood Column&r - part of the &eCelestial Sorcery&r progression track.\\n\\nRecipe ingredients include: &fInfused Wood Planks&r."]
+	quest.4CAD276B5B71BB5D.quest_subtitle: "Celestial Sorcery"
+	quest.4CAD276B5B71BB5D.title: "Infused Wood Column"
+	quest.4DA38B18B2BDFB01.quest_desc: ["&bRefined Tendril Dagger&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4DA38B18B2BDFB01.quest_subtitle: "HexTale Magitech"
+	quest.4DA38B18B2BDFB01.title: "Refined Tendril Dagger"
+	quest.4E3056C93EF92687.quest_desc: ["&bEnd Gobber Block&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fEnd Gobber Ingot&r."]
+	quest.4E3056C93EF92687.quest_subtitle: "Gobber Progression"
+	quest.4E3056C93EF92687.title: "End Gobber Block"
+	quest.4EB95DFE732336AF.quest_desc: ["&bSooty Engraved Marble&r - part of the &eCelestial Sorcery&r progression track.\\n\\nRecipe ingredients include: &fSooty Marble&r."]
+	quest.4EB95DFE732336AF.quest_subtitle: "Celestial Sorcery"
+	quest.4EB95DFE732336AF.title: "Sooty Engraved Marble"
+	quest.5039926E57340290.quest_desc: ["&bRing of Repair&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fNether Ring&r."]
+	quest.5039926E57340290.quest_subtitle: "Gobber Progression"
+	quest.5039926E57340290.title: "Ring of Repair"
+	quest.504B2CF2FDA6A1CA.quest_desc: ["&bCrystal Cane&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.504B2CF2FDA6A1CA.quest_subtitle: "HexTale Magitech"
+	quest.504B2CF2FDA6A1CA.title: "Crystal Cane"
+	quest.51F41CBD18A089ED.quest_desc: ["&bGobber Glob&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fGobber Globette&r."]
+	quest.51F41CBD18A089ED.quest_subtitle: "Gobber Progression"
+	quest.51F41CBD18A089ED.title: "Gobber Glob"
+	quest.52C22CFF35DE518D.quest_desc: ["&bSending Pylon&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.52C22CFF35DE518D.quest_subtitle: "HexTale Magitech"
+	quest.52C22CFF35DE518D.title: "Sending Pylon"
+	quest.52C7D77F313A1ACF.quest_desc: ["&bLight Blue Wisp&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.52C7D77F313A1ACF.quest_subtitle: "HexTale Magitech"
+	quest.52C7D77F313A1ACF.title: "Light Blue Wisp"
+	quest.5362A00978F41E8E.quest_desc: ["&bCrystal Pickaxe&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5362A00978F41E8E.quest_subtitle: "Celestial Sorcery"
+	quest.5362A00978F41E8E.title: "Crystal Pickaxe"
+	quest.53B3CD086590C948.quest_desc: ["&bSap Tap&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.53B3CD086590C948.quest_subtitle: "HexTale Magitech"
+	quest.53B3CD086590C948.title: "Sap Tap"
+	quest.547C771BBE9CFA49.quest_desc: ["&bResonating Gem&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.547C771BBE9CFA49.quest_subtitle: "Celestial Sorcery"
+	quest.547C771BBE9CFA49.title: "Resonating Gem"
+	quest.558130EFCF03A268.quest_desc: ["&bSiphon Pylon&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.558130EFCF03A268.quest_subtitle: "HexTale Magitech"
+	quest.558130EFCF03A268.title: "Siphon Pylon"
+	quest.55E1789DC4B5BA8C.quest_desc: ["&bWhirl Sawmill&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.55E1789DC4B5BA8C.quest_subtitle: "HexTale Magitech"
+	quest.55E1789DC4B5BA8C.title: "Whirl Sawmill"
+	quest.5609F19BEC4E61D4.quest_desc: ["&bParchment&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5609F19BEC4E61D4.quest_subtitle: "Celestial Sorcery"
+	quest.5609F19BEC4E61D4.title: "Parchment"
+	quest.56515E2E367A13B1.quest_desc: ["&bSooty Runed Marble&r - part of the &eCelestial Sorcery&r progression track.\\n\\nRecipe ingredients include: &fSooty Chiseled Marble&r, &fSooty Marble&r."]
+	quest.56515E2E367A13B1.quest_subtitle: "Celestial Sorcery"
+	quest.56515E2E367A13B1.title: "Sooty Runed Marble"
+	quest.56B720359CF308BF.quest_desc: ["&bChem-Steel Tank Chestplate&r - part of the &eHexTale Magitech&r progression track.\\n\\nRecipe ingredients include: &fChem-Steel Chestplate&r, &fChem Tank&r."]
+	quest.56B720359CF308BF.quest_subtitle: "HexTale Magitech"
+	quest.56B720359CF308BF.title: "Chem-Steel Tank Chestplate"
+	quest.5711C92B8535DFB2.quest_desc: ["&bArc Spire&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5711C92B8535DFB2.quest_subtitle: "HexTale Magitech"
+	quest.5711C92B8535DFB2.title: "Arc Spire"
+	quest.5878BF590A2028B8.quest_desc: ["&bGlass Lens&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5878BF590A2028B8.quest_subtitle: "Celestial Sorcery"
+	quest.5878BF590A2028B8.title: "Glass Lens"
+	quest.58D1A49F5ECB0AA3.quest_desc: ["&bLapidary&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.58D1A49F5ECB0AA3.quest_subtitle: "HexTale Magitech"
+	quest.58D1A49F5ECB0AA3.title: "Lapidary"
+	quest.59B93A06684AAC71.quest_desc: ["&bSooty Marble&r - part of the &eCelestial Sorcery&r progression track.\\n\\nRecipe ingredients include: &fMarble&r."]
+	quest.59B93A06684AAC71.quest_subtitle: "Celestial Sorcery"
+	quest.59B93A06684AAC71.title: "Sooty Marble"
+	quest.59CEC6D2FA42E26A.quest_desc: ["&bHexsteel Chestplate&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.59CEC6D2FA42E26A.quest_subtitle: "HexTale Magitech"
+	quest.59CEC6D2FA42E26A.title: "Hexsteel Chestplate"
+	quest.59E0556B2BBA0691.quest_desc: ["Luminous, Illumination, and Iridescent Crafting Altars, Aquamarine, Star Metal, and Mantles."]
+	quest.59E0556B2BBA0691.quest_subtitle: "Celestial Sorcery"
+	quest.59E0556B2BBA0691.title: "&bII. Astral Sorcery Starlight \\& Constellations"
+	quest.5A647AEE498B57FE.quest_desc: ["&bNether Gooey Beefstew&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fNether Goo&r, &fNether Gooey Beef&r."]
+	quest.5A647AEE498B57FE.quest_subtitle: "Gobber Progression"
+	quest.5A647AEE498B57FE.title: "Nether Gooey Beefstew"
+	quest.5BA87784C9BDA846.quest_desc: ["&bMagic Tree Sprout&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5BA87784C9BDA846.quest_subtitle: "HexTale Magitech"
+	quest.5BA87784C9BDA846.title: "Magic Tree Sprout"
+	quest.5BFB7E4229156042.quest_desc: ["&bNether Gobber Block&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fNether Gobber Ingot&r."]
+	quest.5BFB7E4229156042.quest_subtitle: "Gobber Progression"
+	quest.5BFB7E4229156042.title: "Nether Gobber Block"
+	quest.5C9BD9F55CC27AB1.quest_desc: ["&bBrown Wisp&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5C9BD9F55CC27AB1.quest_subtitle: "HexTale Magitech"
+	quest.5C9BD9F55CC27AB1.title: "Brown Wisp"
+	quest.5D3C034BB2BD28AF.quest_desc: ["&bMagic Stone&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5D3C034BB2BD28AF.quest_subtitle: "HexTale Magitech"
+	quest.5D3C034BB2BD28AF.title: "Magic Stone"
+	quest.5D400ECE499C39FA.quest_desc: ["&bRuned Marble&r - part of the &eCelestial Sorcery&r progression track.\\n\\nRecipe ingredients include: &fChiseled Marble&r, &fMarble&r."]
+	quest.5D400ECE499C39FA.quest_subtitle: "Celestial Sorcery"
+	quest.5D400ECE499C39FA.title: "Runed Marble"
+	quest.5D57B25F22034AD3.quest_desc: ["&bGobber Glass&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fGobber Glob&r."]
+	quest.5D57B25F22034AD3.quest_subtitle: "Gobber Progression"
+	quest.5D57B25F22034AD3.title: "Gobber Glass"
+	quest.5D6922D4123DAD85.quest_desc: ["&bStarmetal Ingot&r - part of the &eCelestial Sorcery&r progression track.\\n\\nRecipe ingredients include: &fRaw Starmetal&r, &fStarmetal Ore&r."]
+	quest.5D6922D4123DAD85.quest_subtitle: "Celestial Sorcery"
+	quest.5D6922D4123DAD85.title: "Starmetal Ingot"
+	quest.5DA723958B818A20.quest_desc: ["&bNether Gooey Apple&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fNether Goo&r."]
+	quest.5DA723958B818A20.quest_subtitle: "Gobber Progression"
+	quest.5DA723958B818A20.title: "Nether Gooey Apple"
+	quest.5DB4FB754D882DDA.quest_desc: ["&bMagic Stone Pillar&r - part of the &eHexTale Magitech&r progression track.\\n\\nRecipe ingredients include: &fMagic Stone&r, &fPolished Magic Stone&r."]
+	quest.5DB4FB754D882DDA.quest_subtitle: "HexTale Magitech"
+	quest.5DB4FB754D882DDA.title: "Magic Stone Pillar"
+	quest.5E1E5EB25E870C80.quest_desc: ["&bBlock of Brass&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5E1E5EB25E870C80.quest_subtitle: "HexTale Magitech"
+	quest.5E1E5EB25E870C80.title: "Block of Brass"
+	quest.5E2BE26350355CCB.quest_desc: ["&bGooey Apple&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fGoo&r."]
+	quest.5E2BE26350355CCB.quest_subtitle: "Gobber Progression"
+	quest.5E2BE26350355CCB.title: "Gooey Apple"
+	quest.5E38BC53225DD90E.quest_desc: ["&bCave Illuminator&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5E38BC53225DD90E.quest_subtitle: "Celestial Sorcery"
+	quest.5E38BC53225DD90E.title: "Cave Illuminator"
+	quest.5E6E316223CB1B4F.quest_desc: ["&bRelay Pylon&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5E6E316223CB1B4F.quest_subtitle: "HexTale Magitech"
+	quest.5E6E316223CB1B4F.title: "Relay Pylon"
+	quest.5EC4E78F5692ED36.quest_desc: ["&bHex Vault&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5EC4E78F5692ED36.quest_subtitle: "HexTale Magitech"
+	quest.5EC4E78F5692ED36.title: "Hex Vault"
+	quest.5F3ADB9EED20D931.quest_desc: ["&bChem Glass&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5F3ADB9EED20D931.quest_subtitle: "HexTale Magitech"
+	quest.5F3ADB9EED20D931.title: "Chem Glass"
+	quest.5F3E204BD64E65D0.quest_desc: ["&bRing of Luck&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fNether Ring&r."]
+	quest.5F3E204BD64E65D0.quest_subtitle: "Gobber Progression"
+	quest.5F3E204BD64E65D0.title: "Ring of Luck"
+	quest.5F76446E7E1A943B.quest_desc: ["&bContainment Chalice&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5F76446E7E1A943B.quest_subtitle: "Celestial Sorcery"
+	quest.5F76446E7E1A943B.title: "Containment Chalice"
+	quest.60529A95F5444E1A.quest_desc: ["&bRing of the Farmer&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fRing&r."]
+	quest.60529A95F5444E1A.quest_subtitle: "Gobber Progression"
+	quest.60529A95F5444E1A.title: "Ring of the Farmer"
+	quest.60B50F545F387910.quest_desc: ["&bGooey Beef&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fGoo&r."]
+	quest.60B50F545F387910.quest_subtitle: "Gobber Progression"
+	quest.60B50F545F387910.title: "Gooey Beef"
+	quest.610225D7DA491D22.quest_desc: ["&bEnd Ring&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fEnd Gobber Ingot&r."]
+	quest.610225D7DA491D22.quest_subtitle: "Gobber Progression"
+	quest.610225D7DA491D22.title: "End Ring"
+	quest.6132B96DA645389C.quest_desc: ["&bChem-Steel Plating&r - part of the &eHexTale Magitech&r progression track.\\n\\nRecipe ingredients include: &fRusted Plating&r."]
+	quest.6132B96DA645389C.quest_subtitle: "HexTale Magitech"
+	quest.6132B96DA645389C.title: "Chem-Steel Plating"
+	quest.6195EB8FCF1903CD.quest_desc: ["&bMarble Pillar&r - part of the &eCelestial Sorcery&r progression track.\\n\\nRecipe ingredients include: &fMarble&r."]
+	quest.6195EB8FCF1903CD.quest_subtitle: "Celestial Sorcery"
+	quest.6195EB8FCF1903CD.title: "Marble Pillar"
+	quest.622F055D5A22ED80.quest_desc: ["&bScroll of Written Expertise&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.622F055D5A22ED80.quest_subtitle: "Celestial Sorcery"
+	quest.622F055D5A22ED80.title: "Scroll of Written Expertise"
+	quest.628D76A71AF00F74.quest_desc: ["&bRing of Above (and Below)&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fRing of Ascent&r."]
+	quest.628D76A71AF00F74.quest_subtitle: "Gobber Progression"
+	quest.628D76A71AF00F74.title: "Ring of Above (and Below)"
+	quest.62A3D9BFA40714CB.quest_desc: ["&bRing of the Void&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fEnd Ring&r."]
+	quest.62A3D9BFA40714CB.quest_subtitle: "Gobber Progression"
+	quest.62A3D9BFA40714CB.title: "Ring of the Void"
+	quest.62F34940FE7C31E1.quest_desc: ["&bNether Medallion&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fNether Gobber Ingot&r."]
+	quest.62F34940FE7C31E1.quest_subtitle: "Gobber Progression"
+	quest.62F34940FE7C31E1.title: "Nether Medallion"
+	quest.63373B01533427DA.quest_desc: ["&bRing of Return&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fRing&r."]
+	quest.63373B01533427DA.quest_subtitle: "Gobber Progression"
+	quest.63373B01533427DA.title: "Ring of Return"
+	quest.63444761AADD4350.quest_desc: ["&bBrass Pipe&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.63444761AADD4350.quest_subtitle: "HexTale Magitech"
+	quest.63444761AADD4350.title: "Brass Pipe"
+	quest.63EF1FF0E53E106C.quest_desc: ["&bGobber Globette&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fDeepslate Gobber Ore&r, &fPure Gobber Globette&r."]
+	quest.63EF1FF0E53E106C.quest_subtitle: "Gobber Progression"
+	quest.63EF1FF0E53E106C.title: "Gobber Globette"
+	quest.63F8DA242AD3CBAE.quest_desc: ["&bMagenta Wisp&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.63F8DA242AD3CBAE.quest_subtitle: "HexTale Magitech"
+	quest.63F8DA242AD3CBAE.title: "Magenta Wisp"
+	quest.6561C6574BF05D3E.quest_desc: ["&bGreen Wisp&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6561C6574BF05D3E.quest_subtitle: "HexTale Magitech"
+	quest.6561C6574BF05D3E.title: "Green Wisp"
+	quest.6602EAF9B3904944.quest_desc: ["&bAquamarine Shale&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6602EAF9B3904944.quest_subtitle: "Celestial Sorcery"
+	quest.6602EAF9B3904944.title: "Aquamarine Shale"
+	quest.6641DD96E7A864A3.quest_desc: ["&bGreedy Funnel&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6641DD96E7A864A3.quest_subtitle: "HexTale Magitech"
+	quest.6641DD96E7A864A3.title: "Greedy Funnel"
+	quest.67FE193081855CE3.quest_desc: ["&bRecall Charm&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.67FE193081855CE3.quest_subtitle: "HexTale Magitech"
+	quest.67FE193081855CE3.title: "Recall Charm"
+	quest.680E148C77C326C2.quest_desc: ["&bBrass Nugget&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.680E148C77C326C2.quest_subtitle: "HexTale Magitech"
+	quest.680E148C77C326C2.title: "Brass Nugget"
+	quest.68B3268EFCEC7A38.quest_desc: ["&bMarble Bricks&r - part of the &eCelestial Sorcery&r progression track.\\n\\nRecipe ingredients include: &fMarble&r."]
+	quest.68B3268EFCEC7A38.quest_subtitle: "Celestial Sorcery"
+	quest.68B3268EFCEC7A38.title: "Marble Bricks"
+	quest.68E025D3228DBF8B.quest_desc: ["&bPolished Husk Chitin&r - part of the &eHexTale Magitech&r progression track.\\n\\nRecipe ingredients include: &fHusk Chitin&r."]
+	quest.68E025D3228DBF8B.quest_subtitle: "HexTale Magitech"
+	quest.68E025D3228DBF8B.title: "Polished Husk Chitin"
+	quest.691896FFE4FE80CE.quest_desc: ["&bRefined Shovel&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.691896FFE4FE80CE.quest_subtitle: "HexTale Magitech"
+	quest.691896FFE4FE80CE.title: "Refined Shovel"
+	quest.69A084BBEA9F2232.quest_desc: ["&bScorched Calcite&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.69A084BBEA9F2232.quest_subtitle: "HexTale Magitech"
+	quest.69A084BBEA9F2232.title: "Scorched Calcite"
+	quest.69ACC5134DCF19C8.quest_desc: ["&bEmber Wheat Seeds&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.69ACC5134DCF19C8.quest_subtitle: "HexTale Magitech"
+	quest.69ACC5134DCF19C8.title: "Ember Wheat Seeds"
+	quest.69F852AFFB45433C.quest_desc: ["&bInfused Wood Arch&r - part of the &eCelestial Sorcery&r progression track.\\n\\nRecipe ingredients include: &fInfused Wood Planks&r."]
+	quest.69F852AFFB45433C.quest_subtitle: "Celestial Sorcery"
+	quest.69F852AFFB45433C.title: "Infused Wood Arch"
+	quest.6A01EB44C45F36C6.quest_desc: ["&bBlock of Charged Hexsteel&r - part of the &eHexTale Magitech&r progression track.\\n\\nRecipe ingredients include: &fCharged Hexsteel Ingot&r."]
+	quest.6A01EB44C45F36C6.quest_subtitle: "HexTale Magitech"
+	quest.6A01EB44C45F36C6.title: "Block of Charged Hexsteel"
+	quest.6A61055AEFFB0AFB.quest_desc: ["&bMedallion of Village Hero&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fGobber Medallion&r."]
+	quest.6A61055AEFFB0AFB.quest_subtitle: "Gobber Progression"
+	quest.6A61055AEFFB0AFB.title: "Medallion of Village Hero"
+	quest.6C2088E5F6C05BA7.quest_desc: ["&bNether Gobber Globette&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fPure Nether Gobber Globette&r."]
+	quest.6C2088E5F6C05BA7.quest_subtitle: "Gobber Progression"
+	quest.6C2088E5F6C05BA7.title: "Nether Gobber Globette"
+	quest.6CA6AB1CFD3D65D0.quest_desc: ["&bCutting Disc&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6CA6AB1CFD3D65D0.quest_subtitle: "HexTale Magitech"
+	quest.6CA6AB1CFD3D65D0.title: "Cutting Disc"
+	quest.6D165D991C7EAFAE.quest_desc: ["&bLens&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6D165D991C7EAFAE.quest_subtitle: "Celestial Sorcery"
+	quest.6D165D991C7EAFAE.title: "Lens"
+	quest.6DC5EBB9E7F3B1BD.quest_desc: ["&bMagic Planks&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6DC5EBB9E7F3B1BD.quest_subtitle: "HexTale Magitech"
+	quest.6DC5EBB9E7F3B1BD.title: "Magic Planks"
+	quest.6E40387F8E227ABE.quest_desc: ["&bDampstone Bricks&r - part of the &eHexTale Magitech&r progression track.\\n\\nRecipe ingredients include: &fDampstone&r, &fPolished Dampstone&r."]
+	quest.6E40387F8E227ABE.quest_subtitle: "HexTale Magitech"
+	quest.6E40387F8E227ABE.title: "Dampstone Bricks"
+	quest.6E41D13F0DD882FF.quest_desc: ["&bBlue Wisp&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6E41D13F0DD882FF.quest_subtitle: "HexTale Magitech"
+	quest.6E41D13F0DD882FF.title: "Blue Wisp"
+	quest.6E858D9DD9F3CE37.quest_desc: ["&bCelestial Crystal&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6E858D9DD9F3CE37.quest_subtitle: "Celestial Sorcery"
+	quest.6E858D9DD9F3CE37.title: "Celestial Crystal"
+	quest.6EE0868F4471FE93.quest_desc: ["&bBlack Wisp&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6EE0868F4471FE93.quest_subtitle: "HexTale Magitech"
+	quest.6EE0868F4471FE93.title: "Black Wisp"
+	quest.6F5D3A626C6CA616.quest_desc: ["&bIridescent Crystal Shovel&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6F5D3A626C6CA616.quest_subtitle: "Celestial Sorcery"
+	quest.6F5D3A626C6CA616.title: "Iridescent Crystal Shovel"
+	quest.6FFE66BD3F7AD2A7.quest_desc: ["&bSeer's Eye&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6FFE66BD3F7AD2A7.quest_subtitle: "HexTale Magitech"
+	quest.6FFE66BD3F7AD2A7.title: "Seer's Eye"
+	quest.702B95CC4770E4F7.quest_desc: ["&bSeparator&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.702B95CC4770E4F7.quest_subtitle: "HexTale Magitech"
+	quest.702B95CC4770E4F7.title: "Separator"
+	quest.7036DE16809B92D4.quest_desc: ["&bNether Hammer&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fNether Gobber Ingot&r, &fNether Gobber Rod&r."]
+	quest.7036DE16809B92D4.quest_subtitle: "Gobber Progression"
+	quest.7036DE16809B92D4.title: "Nether Hammer"
+	quest.70AD600E467F4BCF.quest_desc: ["&bNether Gooey Bread&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fNether Goo&r."]
+	quest.70AD600E467F4BCF.quest_subtitle: "Gobber Progression"
+	quest.70AD600E467F4BCF.title: "Nether Gooey Bread"
+	quest.710784BA49F9209A.quest_desc: ["&bResearcher's Goggles&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.710784BA49F9209A.quest_subtitle: "HexTale Magitech"
+	quest.710784BA49F9209A.title: "Researcher's Goggles"
+	quest.71390CF6EB630EB9.quest_desc: ["&bConstellation Paper&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.71390CF6EB630EB9.quest_subtitle: "Celestial Sorcery"
+	quest.71390CF6EB630EB9.title: "Constellation Paper"
+	quest.726515C55464036D.quest_desc: ["&bRing of the Explorer&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fRing of Blink&r, &fEnd Ring&r, &fRing of the Traveler&r."]
+	quest.726515C55464036D.quest_subtitle: "Gobber Progression"
+	quest.726515C55464036D.title: "Ring of the Explorer"
+	quest.72EF48737FF780B3.quest_desc: ["&bFocus Relay&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.72EF48737FF780B3.quest_subtitle: "Celestial Sorcery"
+	quest.72EF48737FF780B3.title: "Focus Relay"
+	quest.72F1AC0B4C77C1B0.quest_desc: ["&bStarmetal Chisel&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.72F1AC0B4C77C1B0.quest_subtitle: "Celestial Sorcery"
+	quest.72F1AC0B4C77C1B0.title: "Starmetal Chisel"
+	quest.72FAAE6AF4A99E43.quest_desc: ["&bLumen Crystal&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.72FAAE6AF4A99E43.quest_subtitle: "Celestial Sorcery"
+	quest.72FAAE6AF4A99E43.title: "Lumen Crystal"
+	quest.7387F71410B847A6.quest_desc: ["&bResearcher's Diary&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7387F71410B847A6.quest_subtitle: "HexTale Magitech"
+	quest.7387F71410B847A6.title: "Researcher's Diary"
+	quest.73C59A59115A2028.quest_desc: ["&bShimmer Bulb&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.73C59A59115A2028.quest_subtitle: "HexTale Magitech"
+	quest.73C59A59115A2028.title: "Shimmer Bulb"
+	quest.744DD69983097F98.quest_desc: ["&bSpawner Cage&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.744DD69983097F98.quest_subtitle: "HexTale Magitech"
+	quest.744DD69983097F98.title: "Spawner Cage"
+	quest.745EFE439F1756CC.quest_desc: ["&bGray Wisp&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.745EFE439F1756CC.quest_subtitle: "HexTale Magitech"
+	quest.745EFE439F1756CC.title: "Gray Wisp"
+	quest.746F96AACA1809BE.quest_desc: ["&bFilter&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.746F96AACA1809BE.quest_subtitle: "HexTale Magitech"
+	quest.746F96AACA1809BE.title: "Filter"
+	quest.76792A18C64D2351.quest_desc: ["&bJet Nozzle&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.76792A18C64D2351.quest_subtitle: "HexTale Magitech"
+	quest.76792A18C64D2351.title: "Jet Nozzle"
+	quest.7768966F06476755.quest_desc: ["&bInfused Wood Planks&r - part of the &eCelestial Sorcery&r progression track.\\n\\nRecipe ingredients include: &fInfused Wood&r."]
+	quest.7768966F06476755.quest_subtitle: "Celestial Sorcery"
+	quest.7768966F06476755.title: "Infused Wood Planks"
+	quest.77AC14C9DA58BCB9.quest_desc: ["&bBlock of Radiant Alloy&r - part of the &eHexTale Magitech&r progression track.\\n\\nRecipe ingredients include: &fRadiant Alloy Ingot&r."]
+	quest.77AC14C9DA58BCB9.quest_subtitle: "HexTale Magitech"
+	quest.77AC14C9DA58BCB9.title: "Block of Radiant Alloy"
+	quest.7823ADDBB7E248D9.quest_desc: ["&bPurple Wisp&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7823ADDBB7E248D9.quest_subtitle: "HexTale Magitech"
+	quest.7823ADDBB7E248D9.title: "Purple Wisp"
+	quest.7868EA3D36CD171E.quest_desc: ["&bNether Glass&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fNether Gobber Glob&r."]
+	quest.7868EA3D36CD171E.quest_subtitle: "Gobber Progression"
+	quest.7868EA3D36CD171E.title: "Nether Glass"
+	quest.78E5C7CDEBA89A33.quest_desc: ["&bEngraved Marble&r - part of the &eCelestial Sorcery&r progression track.\\n\\nRecipe ingredients include: &fMarble&r."]
+	quest.78E5C7CDEBA89A33.quest_subtitle: "Celestial Sorcery"
+	quest.78E5C7CDEBA89A33.title: "Engraved Marble"
+	quest.79099DA4FD416964.quest_desc: ["&bHyacinth&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.79099DA4FD416964.quest_subtitle: "Celestial Sorcery"
+	quest.79099DA4FD416964.title: "Hyacinth"
+	quest.7B3E2E06DB8B01B3.quest_desc: ["&bNether Excavator&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fNether Gobber Ingot&r, &fNether Gobber Rod&r."]
+	quest.7B3E2E06DB8B01B3.quest_subtitle: "Gobber Progression"
+	quest.7B3E2E06DB8B01B3.title: "Nether Excavator"
+	quest.7B99E1DA26EA1FF0.quest_desc: ["&bVibrant Infused Wood&r - part of the &eCelestial Sorcery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7B99E1DA26EA1FF0.quest_subtitle: "Celestial Sorcery"
+	quest.7B99E1DA26EA1FF0.title: "Vibrant Infused Wood"
+	quest.7BEDDA8B71BBA30F.quest_desc: ["Hexsteel, Chem Steel, Hextech Altars, wisps, and Riftforged gear."]
+	quest.7BEDDA8B71BBA30F.quest_subtitle: "HexTale Magitech"
+	quest.7BEDDA8B71BBA30F.title: "&3I. HexTale Research, Crucibles \\& Radiant Alloys"
+	quest.7C2F217721D52760.quest_desc: ["&bHexsteel Plating&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7C2F217721D52760.quest_subtitle: "HexTale Magitech"
+	quest.7C2F217721D52760.title: "Hexsteel Plating"
+	quest.7C6FAC180FAE73DB.quest_desc: ["&bRing of the Miner&r - part of the &eGobber Progression&r progression track.\\n\\nRecipe ingredients include: &fRing&r."]
+	quest.7C6FAC180FAE73DB.quest_subtitle: "Gobber Progression"
+	quest.7C6FAC180FAE73DB.title: "Ring of the Miner"
+	quest.7D95A8B68388DFA8.quest_desc: ["&bSinew Willow Planks&r - part of the &eHexTale Magitech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7D95A8B68388DFA8.quest_subtitle: "HexTale Magitech"
+	quest.7D95A8B68388DFA8.title: "Sinew Willow Planks"
+	quest.7F7B7E2738791F44.quest_desc: ["&bWhite Gold Pillar&r - part of the &eHexTale Magitech&r progression track.\\n\\nRecipe ingredients include: &fWhite Gold Tiles&r."]
+	quest.7F7B7E2738791F44.quest_subtitle: "HexTale Magitech"
+	quest.7F7B7E2738791F44.title: "White Gold Pillar"
+}

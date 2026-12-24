@@ -1,0 +1,854 @@
+{
+	quest.006C1B69957E9E22.quest_desc: ["&bChemical Sprayer&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fFluid Pipe&r, &fPrecision Mechanism&r, &fKelp Handle&r."]
+	quest.006C1B69957E9E22.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.006C1B69957E9E22.title: "Chemical Sprayer"
+	quest.01613EE8498319B2.quest_desc: ["&bWeathered Iron Vertical Gearbox&r - part of the &eCreate \\& Casings&r progression track.\\n\\nRecipe ingredients include: &fWeathered Iron Gearbox&r."]
+	quest.01613EE8498319B2.quest_subtitle: "Create \\& Casings"
+	quest.01613EE8498319B2.title: "Weathered Iron Vertical Gearbox"
+	quest.019E832160365FE4.quest_desc: ["&bAbsorption Polarizing Filter&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fAndesite Casing&r, &fPolarizing Filter&r."]
+	quest.019E832160365FE4.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.019E832160365FE4.title: "Absorption Polarizing Filter"
+	quest.01BA95FA41329D77.quest_desc: ["&bWhite Electrical Panel&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fElectrical Panel&r."]
+	quest.01BA95FA41329D77.quest_subtitle: "Kinetic-Electric Power"
+	quest.01BA95FA41329D77.title: "White Electrical Panel"
+	quest.021DD2F0CCF8981B.quest_desc: ["&bCopper Spool&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fEmpty Spool&r."]
+	quest.021DD2F0CCF8981B.quest_subtitle: "Kinetic-Electric Power"
+	quest.021DD2F0CCF8981B.title: "Copper Spool"
+	quest.02D3EF1A3FABD879.quest_desc: ["&bRedstone Variac&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fVariac&r."]
+	quest.02D3EF1A3FABD879.quest_subtitle: "Kinetic-Electric Power"
+	quest.02D3EF1A3FABD879.title: "Redstone Variac"
+	quest.02F77A13C1552A4B.quest_desc: ["&bIndustrial Iron Deployer&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.02F77A13C1552A4B.quest_subtitle: "Create \\& Casings"
+	quest.02F77A13C1552A4B.title: "Industrial Iron Deployer"
+	quest.031841EA1E01F1CC.quest_desc: ["&bBasin Lid&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r."]
+	quest.031841EA1E01F1CC.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.031841EA1E01F1CC.title: "Basin Lid"
+	quest.04E40C68E38FC944.quest_desc: ["&bShadow Steel Chain Conveyor&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.04E40C68E38FC944.quest_subtitle: "Create \\& Casings"
+	quest.04E40C68E38FC944.title: "Shadow Steel Chain Conveyor"
+	quest.0578A5146328D183.quest_desc: ["&bIndustrial Iron Encased Fan&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0578A5146328D183.quest_subtitle: "Create \\& Casings"
+	quest.0578A5146328D183.title: "Industrial Iron Encased Fan"
+	quest.057A153ADE07AA68.quest_desc: ["&bElectrical Connector&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r."]
+	quest.057A153ADE07AA68.quest_subtitle: "Kinetic-Electric Power"
+	quest.057A153ADE07AA68.title: "Electrical Connector"
+	quest.05ACBF71CBADB334.quest_desc: ["&bMedium Fueling Tank&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fSmall Fueling Tank&r."]
+	quest.05ACBF71CBADB334.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.05ACBF71CBADB334.title: "Medium Fueling Tank"
+	quest.069AD1D3DA1C4220.quest_desc: ["&bLight Gray Electrical Panel&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fElectrical Panel&r."]
+	quest.069AD1D3DA1C4220.quest_subtitle: "Kinetic-Electric Power"
+	quest.069AD1D3DA1C4220.title: "Light Gray Electrical Panel"
+	quest.06B43EDFD4F5BA00.quest_desc: ["&bShadow Steel Gearshift&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.06B43EDFD4F5BA00.quest_subtitle: "Create \\& Casings"
+	quest.06B43EDFD4F5BA00.title: "Shadow Steel Gearshift"
+	quest.07B70F1AA632F418.quest_desc: ["Refine crude oil, build heavy diesel engines, thrusters, and focus optical light beams."]
+	quest.07B70F1AA632F418.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.07B70F1AA632F418.title: "&cIII. Diesel Generators, Propulsion \\& Optical"
+	quest.080EDDC1B2006CD5.quest_desc: ["&bBrass Drone&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r, &fPrecision Mechanism&r, &fPropeller&r, &fRedstone Link&r."]
+	quest.080EDDC1B2006CD5.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.080EDDC1B2006CD5.title: "Brass Drone"
+	quest.08D4A4CD0C0DE0BC.quest_desc: ["&bShadow Steel Depot&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.08D4A4CD0C0DE0BC.quest_subtitle: "Create \\& Casings"
+	quest.08D4A4CD0C0DE0BC.title: "Shadow Steel Depot"
+	quest.091E2347277FEDC0.quest_desc: ["&bZinc Hoe&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.091E2347277FEDC0.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.091E2347277FEDC0.title: "Zinc Hoe"
+	quest.0944210389CFEFFA.quest_desc: ["&bShadow Steel Configurable Gearbox&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0944210389CFEFFA.quest_subtitle: "Create \\& Casings"
+	quest.0944210389CFEFFA.title: "Shadow Steel Configurable Gearbox"
+	quest.0A300DED8880A231.quest_desc: ["&bPolarizing Beam Splitter Block&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fAndesite Casing&r, &fMirror&r."]
+	quest.0A300DED8880A231.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.0A300DED8880A231.title: "Polarizing Beam Splitter Block"
+	quest.0A56E2F24DBFA9A4.quest_desc: ["&bCopper Leggings&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0A56E2F24DBFA9A4.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.0A56E2F24DBFA9A4.title: "Copper Leggings"
+	quest.0AF153F19F7868B6.quest_desc: ["&bIndustrial Iron Mechanical Roller&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0AF153F19F7868B6.quest_subtitle: "Create \\& Casings"
+	quest.0AF153F19F7868B6.title: "Industrial Iron Mechanical Roller"
+	quest.0B23554E9D02D61A.quest_desc: ["&bWeathered Iron Automatic Clutch&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0B23554E9D02D61A.quest_subtitle: "Create \\& Casings"
+	quest.0B23554E9D02D61A.title: "Weathered Iron Automatic Clutch"
+	quest.0B360C71E32FF20E.quest_desc: ["&bCopper Helmet&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0B360C71E32FF20E.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.0B360C71E32FF20E.title: "Copper Helmet"
+	quest.0B78D2140504F210.quest_desc: ["&bTriple Connector&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fConnector&r."]
+	quest.0B78D2140504F210.quest_subtitle: "Kinetic-Electric Power"
+	quest.0B78D2140504F210.title: "Triple Connector"
+	quest.0BAA94944E34663E.quest_desc: ["&bIndustrial Iron Automatic Clutch&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0BAA94944E34663E.quest_subtitle: "Create \\& Casings"
+	quest.0BAA94944E34663E.title: "Industrial Iron Automatic Clutch"
+	quest.0C2538845F3E39DA.quest_desc: ["&bOptical Sensor&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fElectron Tube&r, &fIron Sheet&r."]
+	quest.0C2538845F3E39DA.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.0C2538845F3E39DA.title: "Optical Sensor"
+	quest.0C375D6A60958D1B.quest_desc: ["&bOil Scanner&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r."]
+	quest.0C375D6A60958D1B.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.0C375D6A60958D1B.title: "Oil Scanner"
+	quest.0DCA085CA2CE1CB3.quest_desc: ["&bChip Wood Block&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fWood Chip&r."]
+	quest.0DCA085CA2CE1CB3.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.0DCA085CA2CE1CB3.title: "Chip Wood Block"
+	quest.0E318E3E0745875B.quest_desc: ["Convert SU into high-voltage electrical grids and Tesla magnets."]
+	quest.0E318E3E0745875B.quest_subtitle: "Kinetic-Electric Power"
+	quest.0E318E3E0745875B.title: "&bII. Electro-Energetics, New Age \\& Alternators"
+	quest.0EAE32463F516653.quest_desc: ["&bPlatinum Fluid Vessel&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fFluid Tank&r, &fPlatinum Fluid Tank&r, &fPlatinum Sheet&r."]
+	quest.0EAE32463F516653.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.0EAE32463F516653.title: "Platinum Fluid Vessel"
+	quest.0F1D606897D26E37.quest_desc: ["&bWeathered Iron Deployer&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0F1D606897D26E37.quest_subtitle: "Create \\& Casings"
+	quest.0F1D606897D26E37.title: "Weathered Iron Deployer"
+	quest.0FE4FABC606C6FEC.quest_desc: ["&bWeathered Iron Depot&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0FE4FABC606C6FEC.quest_subtitle: "Create \\& Casings"
+	quest.0FE4FABC606C6FEC.title: "Weathered Iron Depot"
+	quest.1008B0840C58930D.quest_desc: ["&bTrack Layer's Bag&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r."]
+	quest.1008B0840C58930D.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.1008B0840C58930D.title: "Track Layer's Bag"
+	quest.10E4A3DEE8B659CD.quest_desc: ["&bCopper Chestplate&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.10E4A3DEE8B659CD.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.10E4A3DEE8B659CD.title: "Copper Chestplate"
+	quest.1171776C9F274183.quest_desc: ["&bGold Rod&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1171776C9F274183.quest_subtitle: "Kinetic-Electric Power"
+	quest.1171776C9F274183.title: "Gold Rod"
+	quest.118565578A9ABFCA.quest_desc: ["&bWeathered Iron Chain Conveyor&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.118565578A9ABFCA.quest_subtitle: "Create \\& Casings"
+	quest.118565578A9ABFCA.title: "Weathered Iron Chain Conveyor"
+	quest.11C48AB5C402C272.quest_desc: ["&bOrange Electrical Panel&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fElectrical Panel&r."]
+	quest.11C48AB5C402C272.quest_subtitle: "Kinetic-Electric Power"
+	quest.11C48AB5C402C272.title: "Orange Electrical Panel"
+	quest.11D9781429871DE8.quest_desc: ["&bWeathered Iron Encased Fan&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.11D9781429871DE8.quest_subtitle: "Create \\& Casings"
+	quest.11D9781429871DE8.title: "Weathered Iron Encased Fan"
+	quest.123A53E2673B0A36.quest_desc: ["&bCopper Rod&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.123A53E2673B0A36.quest_subtitle: "Kinetic-Electric Power"
+	quest.123A53E2673B0A36.title: "Copper Rod"
+	quest.12D398547FE50D52.quest_desc: ["&bShadow Steel Encased Fan&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.12D398547FE50D52.quest_subtitle: "Create \\& Casings"
+	quest.12D398547FE50D52.title: "Shadow Steel Encased Fan"
+	quest.12EE6F578EAF74C5.quest_desc: ["&bBrass Drill Head&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r, &fBrass Pickaxe&r."]
+	quest.12EE6F578EAF74C5.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.12EE6F578EAF74C5.title: "Brass Drill Head"
+	quest.131158A9248E00DF.quest_desc: ["Expand Create into industrial casings, diesel generators, magnets \\& coils, optical beams, high-voltage power grids, and rocket/propeller propulsion."]
+	quest.131158A9248E00DF.quest_subtitle: "Casings, Diesel, Electro-Energetics, New Age \\& Optics"
+	quest.131158A9248E00DF.title: "&6Create Kinetics, Power \\& Propulsion"
+	quest.14024891EC540E95.quest_desc: ["&bOil Barrel&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.14024891EC540E95.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.14024891EC540E95.title: "Oil Barrel"
+	quest.160F3334B1282712.quest_desc: ["&bLamp Post&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r."]
+	quest.160F3334B1282712.quest_subtitle: "Kinetic-Electric Power"
+	quest.160F3334B1282712.title: "Lamp Post"
+	quest.17A41CE460FA46A1.quest_desc: ["&bCopper Adjustable Chain Gearshift&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.17A41CE460FA46A1.quest_subtitle: "Create \\& Casings"
+	quest.17A41CE460FA46A1.title: "Copper Adjustable Chain Gearshift"
+	quest.19393969FCF28A40.quest_desc: ["&bDiode&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fConnector&r."]
+	quest.19393969FCF28A40.quest_subtitle: "Kinetic-Electric Power"
+	quest.19393969FCF28A40.title: "Diode"
+	quest.19686D0B667182EC.quest_desc: ["&bEmpty Spool&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.19686D0B667182EC.quest_subtitle: "Kinetic-Electric Power"
+	quest.19686D0B667182EC.title: "Empty Spool"
+	quest.197979D35C2C8377.quest_desc: ["&bAdvanced Energiser&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fBasic Energiser&r, &fOvercharged Gold&r."]
+	quest.197979D35C2C8377.quest_subtitle: "Kinetic-Electric Power"
+	quest.197979D35C2C8377.title: "Advanced Energiser"
+	quest.19AF5DC1D3562C40.quest_desc: ["&bEngine Piston&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r, &fShaft&r."]
+	quest.19AF5DC1D3562C40.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.19AF5DC1D3562C40.title: "Engine Piston"
+	quest.1A187A9BDCAAE68E.quest_desc: ["&bBrown Electrical Panel&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fElectrical Panel&r."]
+	quest.1A187A9BDCAAE68E.quest_subtitle: "Kinetic-Electric Power"
+	quest.1A187A9BDCAAE68E.title: "Brown Electrical Panel"
+	quest.1AF58E40FE4092AB.quest_desc: ["&bHush Kit&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fIron Sheet&r."]
+	quest.1AF58E40FE4092AB.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.1AF58E40FE4092AB.title: "Hush Kit"
+	quest.1B577C212901D0A8.quest_desc: ["&bBaked Cake Base&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fCake Base&r."]
+	quest.1B577C212901D0A8.quest_subtitle: "Kinetic-Electric Power"
+	quest.1B577C212901D0A8.title: "Baked Cake Base"
+	quest.1BAE9241199961C5.quest_desc: ["&bKelp Handle&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r."]
+	quest.1BAE9241199961C5.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.1BAE9241199961C5.title: "Kelp Handle"
+	quest.1C6A64451015C5A6.quest_desc: ["&bShadow Steel Automatic Clutch&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1C6A64451015C5A6.quest_subtitle: "Create \\& Casings"
+	quest.1C6A64451015C5A6.title: "Shadow Steel Automatic Clutch"
+	quest.1CE0EFD919594465.quest_desc: ["&bCopper Axe&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1CE0EFD919594465.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.1CE0EFD919594465.title: "Copper Axe"
+	quest.1D56097612563047.quest_desc: ["&bCable&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fPlatinum Nugget&r, &fPlatinum Sheet&r."]
+	quest.1D56097612563047.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.1D56097612563047.title: "Cable"
+	quest.1D78836E9B737D9C.quest_desc: ["&bCopper Deployer&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1D78836E9B737D9C.quest_subtitle: "Create \\& Casings"
+	quest.1D78836E9B737D9C.title: "Copper Deployer"
+	quest.1E10321FDB3DB733.quest_desc: ["&bBrass Leggings&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1E10321FDB3DB733.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.1E10321FDB3DB733.title: "Brass Leggings"
+	quest.1E5FC30A2B80ACD8.quest_desc: ["&bStirling Engine&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r, &fCopper Sheet&r, &fIron Sheet&r, &fPrecision Mechanism&r, &fShaft&r."]
+	quest.1E5FC30A2B80ACD8.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.1E5FC30A2B80ACD8.title: "Stirling Engine"
+	quest.1F09727B9253CF4B.quest_desc: ["&bBrass Cube&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1F09727B9253CF4B.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.1F09727B9253CF4B.title: "Brass Cube"
+	quest.1F0FC606B677E470.quest_desc: ["&bWeathered Iron Mechanical Drill&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1F0FC606B677E470.quest_subtitle: "Create \\& Casings"
+	quest.1F0FC606B677E470.title: "Weathered Iron Mechanical Drill"
+	quest.1F168F987FBC038A.quest_desc: ["&bWire Cutters&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r."]
+	quest.1F168F987FBC038A.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.1F168F987FBC038A.title: "Wire Cutters"
+	quest.1F20CC13C7E1E905.quest_desc: ["&bCopper Wire Spool&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fEmpty Spool&r."]
+	quest.1F20CC13C7E1E905.quest_subtitle: "Kinetic-Electric Power"
+	quest.1F20CC13C7E1E905.title: "Copper Wire Spool"
+	quest.1F88A177D51EEDF9.quest_desc: ["&bBlock of Platinum&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fPlatinum Ingot&r."]
+	quest.1F88A177D51EEDF9.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.1F88A177D51EEDF9.title: "Block of Platinum"
+	quest.1FF289CD3226E0AA.quest_desc: ["&bHeat Pipe&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1FF289CD3226E0AA.quest_subtitle: "Kinetic-Electric Power"
+	quest.1FF289CD3226E0AA.title: "Heat Pipe"
+	quest.20531D01F1CBE484.quest_desc: ["&bBiomass Pellet&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fBiomass Pallet&r."]
+	quest.20531D01F1CBE484.quest_subtitle: "Kinetic-Electric Power"
+	quest.20531D01F1CBE484.title: "Biomass Pellet"
+	quest.20562046526826BE.quest_desc: ["&bWeathered Iron Adjustable Chain Gearshift&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.20562046526826BE.quest_subtitle: "Create \\& Casings"
+	quest.20562046526826BE.title: "Weathered Iron Adjustable Chain Gearshift"
+	quest.20C294455C7EC96E.quest_desc: ["&bAsphalt Block&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fCrude Oil Bucket&r."]
+	quest.20C294455C7EC96E.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.20C294455C7EC96E.title: "Asphalt Block"
+	quest.217237D69E9E8BBF.quest_desc: ["&bRedstone Relay&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r, &fCut Off Switch&r."]
+	quest.217237D69E9E8BBF.quest_subtitle: "Kinetic-Electric Power"
+	quest.217237D69E9E8BBF.title: "Redstone Relay"
+	quest.238F9943FA88CC48.quest_desc: ["&bThruster&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fChute&r, &fCopper Sheet&r, &fFluid Tank&r, &fIron Sheet&r, &fPortable Fluid Interface&r."]
+	quest.238F9943FA88CC48.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.238F9943FA88CC48.title: "Thruster"
+	quest.241C2D619809429E.quest_desc: ["&bSolid Burner&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r, &fCopper Sheet&r, &fIron Sheet&r."]
+	quest.241C2D619809429E.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.241C2D619809429E.title: "Solid Burner"
+	quest.245E6267D11677C1.quest_desc: ["&bLime Electrical Panel&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fElectrical Panel&r."]
+	quest.245E6267D11677C1.quest_subtitle: "Kinetic-Electric Power"
+	quest.245E6267D11677C1.title: "Lime Electrical Panel"
+	quest.24BEA6F3D865A004.quest_desc: ["&bCopper Hoe&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.24BEA6F3D865A004.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.24BEA6F3D865A004.title: "Copper Hoe"
+	quest.2560BFD44BB0012E.quest_desc: ["&bAndesite Exoskeleton&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r, &fMechanical Belt&r, &fShaft&r, &fHeat Engine&r."]
+	quest.2560BFD44BB0012E.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.2560BFD44BB0012E.title: "Andesite Exoskeleton"
+	quest.2678F9D6E6C9991C.quest_desc: ["&b&eCopper Magnet&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2678F9D6E6C9991C.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.2678F9D6E6C9991C.title: "\\&eCopper Magnet"
+	quest.268161CD273CBE24.quest_desc: ["&bBlock of Raw Platinum&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fRaw Platinum&r."]
+	quest.268161CD273CBE24.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.268161CD273CBE24.title: "Block of Raw Platinum"
+	quest.26D73D4FA8F2F2C5.quest_desc: ["&bShadow Steel Portable Storage Interface&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.26D73D4FA8F2F2C5.quest_subtitle: "Create \\& Casings"
+	quest.26D73D4FA8F2F2C5.title: "Shadow Steel Portable Storage Interface"
+	quest.2827C01DDE5D0613.quest_desc: ["&bIndustrial Iron Mechanical Saw&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2827C01DDE5D0613.quest_subtitle: "Create \\& Casings"
+	quest.2827C01DDE5D0613.title: "Industrial Iron Mechanical Saw"
+	quest.283D0F36E3063441.quest_desc: ["&bCopper Mechanical Drill&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.283D0F36E3063441.quest_subtitle: "Create \\& Casings"
+	quest.283D0F36E3063441.title: "Copper Mechanical Drill"
+	quest.28CE33A874A6739B.quest_desc: ["&bIndustrial Iron Mixer&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.28CE33A874A6739B.quest_subtitle: "Create \\& Casings"
+	quest.28CE33A874A6739B.title: "Industrial Iron Mixer"
+	quest.28F9DCBA580E0992.quest_desc: ["&bLarge Connector&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r."]
+	quest.28F9DCBA580E0992.quest_subtitle: "Kinetic-Electric Power"
+	quest.28F9DCBA580E0992.title: "Large Connector"
+	quest.298843769DA03531.quest_desc: ["&bCopper Encased Chain Drive&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.298843769DA03531.quest_subtitle: "Create \\& Casings"
+	quest.298843769DA03531.title: "Copper Encased Chain Drive"
+	quest.2A178EB071AC4071.quest_desc: ["&bThermal Optical Source&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fFluid Tank&r, &fShaft&r, &fOptical Device&r, &fPolarizing Filter&r."]
+	quest.2A178EB071AC4071.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.2A178EB071AC4071.title: "Thermal Optical Source"
+	quest.2A3820BEECF4144E.quest_desc: ["&bZinc Chestplate&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2A3820BEECF4144E.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.2A3820BEECF4144E.title: "Zinc Chestplate"
+	quest.2A4E4AE5386DD137.quest_desc: ["&bSingle RCS Thruster&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fChute&r, &fCopper Sheet&r, &fIron Sheet&r, &fRedstone Link&r."]
+	quest.2A4E4AE5386DD137.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.2A4E4AE5386DD137.title: "Single RCS Thruster"
+	quest.2A5F70B7C250221C.quest_desc: ["&bReinforced Platinum Casing&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2A5F70B7C250221C.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.2A5F70B7C250221C.title: "Reinforced Platinum Casing"
+	quest.2C9B84BDE1F33E11.quest_desc: ["&bBeam Modulator&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fBrass Casing&r, &fTransmitter&r, &fOptical Device&r."]
+	quest.2C9B84BDE1F33E11.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.2C9B84BDE1F33E11.title: "Beam Modulator"
+	quest.2D7EEADDB06B75E2.quest_desc: ["&bIndustrial Iron Chain Conveyor&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2D7EEADDB06B75E2.quest_subtitle: "Create \\& Casings"
+	quest.2D7EEADDB06B75E2.title: "Industrial Iron Chain Conveyor"
+	quest.2DB99AA13F0E304E.quest_desc: ["&bBasic Motor Extension&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fBasic Motor&r, &fCopper Circuit&r, &fOvercharged Iron&r."]
+	quest.2DB99AA13F0E304E.quest_subtitle: "Kinetic-Electric Power"
+	quest.2DB99AA13F0E304E.title: "Basic Motor Extension"
+	quest.2E11C13494D3CABB.quest_desc: ["&bElectrum Spool&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fEmpty Spool&r."]
+	quest.2E11C13494D3CABB.quest_subtitle: "Kinetic-Electric Power"
+	quest.2E11C13494D3CABB.title: "Electrum Spool"
+	quest.2ED9CEC0D6D8C65F.quest_desc: ["&bMedium Filling Tank&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fSmall Filling Tank&r."]
+	quest.2ED9CEC0D6D8C65F.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.2ED9CEC0D6D8C65F.title: "Medium Filling Tank"
+	quest.2F1FEFEDBE601B50.quest_desc: ["&bPlatinum Fluid Tank&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fFluid Tank&r, &fPlatinum Fluid Vessel&r, &fPlatinum Sheet&r."]
+	quest.2F1FEFEDBE601B50.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.2F1FEFEDBE601B50.title: "Platinum Fluid Tank"
+	quest.2F7C72E8DA1D03BD.quest_desc: ["&bLarge Fueling Tank&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fMedium Fueling Tank&r."]
+	quest.2F7C72E8DA1D03BD.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.2F7C72E8DA1D03BD.title: "Large Fueling Tank"
+	quest.2FB558B48BE6327A.quest_desc: ["&bRedstone Transmission&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fElectron Tube&r."]
+	quest.2FB558B48BE6327A.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.2FB558B48BE6327A.title: "Redstone Transmission"
+	quest.2FD0290C1FDB6A94.quest_desc: ["&bIron Wire Spool&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fEmpty Spool&r, &fIron Wire Strand&r."]
+	quest.2FD0290C1FDB6A94.quest_subtitle: "Kinetic-Electric Power"
+	quest.2FD0290C1FDB6A94.title: "Iron Wire Spool"
+	quest.3031033B9FD7EC10.quest_desc: ["&bLighter&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r."]
+	quest.3031033B9FD7EC10.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.3031033B9FD7EC10.title: "Lighter"
+	quest.3210B459C0615FEC.quest_desc: ["&bMagenta Electrical Panel&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fElectrical Panel&r."]
+	quest.3210B459C0615FEC.quest_subtitle: "Kinetic-Electric Power"
+	quest.3210B459C0615FEC.title: "Magenta Electrical Panel"
+	quest.326A5520CD49103D.quest_desc: ["&bZinc Sword&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.326A5520CD49103D.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.326A5520CD49103D.title: "Zinc Sword"
+	quest.328F19BA685E0D89.quest_desc: ["&bVector Thruster&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fRedstone Link&r, &fSturdy Sheet&r, &fIon Thruster&r, &fPlatinum Sheet&r."]
+	quest.328F19BA685E0D89.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.328F19BA685E0D89.title: "Vector Thruster"
+	quest.32D431C7004EC386.quest_desc: ["&bIron Bus Spool&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fEmpty Spool&r."]
+	quest.32D431C7004EC386.quest_subtitle: "Kinetic-Electric Power"
+	quest.32D431C7004EC386.title: "Iron Bus Spool"
+	quest.3400B0B6941E021F.quest_desc: ["&bVault Component&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fItem Vault&r."]
+	quest.3400B0B6941E021F.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.3400B0B6941E021F.title: "Vault Component"
+	quest.34396191B8624D5D.quest_desc: ["&bShadow Steel Mechanical Saw&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.34396191B8624D5D.quest_subtitle: "Create \\& Casings"
+	quest.34396191B8624D5D.title: "Shadow Steel Mechanical Saw"
+	quest.348A1515978B8009.quest_desc: ["&bDrone Controller&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fLinked Controller&r."]
+	quest.348A1515978B8009.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.348A1515978B8009.title: "Drone Controller"
+	quest.348ED7AB027821B7.quest_desc: ["&bDigital Adapter&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.348ED7AB027821B7.quest_subtitle: "Kinetic-Electric Power"
+	quest.348ED7AB027821B7.title: "Digital Adapter"
+	quest.34CEE74E3E74FA8D.quest_desc: ["&bCable Relay&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fCable&r."]
+	quest.34CEE74E3E74FA8D.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.34CEE74E3E74FA8D.title: "Cable Relay"
+	quest.356AF096E3F402F0.quest_desc: ["&bCopper Portable Storage Interface&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.356AF096E3F402F0.quest_subtitle: "Create \\& Casings"
+	quest.356AF096E3F402F0.title: "Copper Portable Storage Interface"
+	quest.35D5DD3C26CED4BD.quest_desc: ["&bCoral Generator&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fSturdy Sheet&r, &fCable Relay&r, &fPlatinum Fluid Tank&r, &fPlatinum Sheet&r."]
+	quest.35D5DD3C26CED4BD.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.35D5DD3C26CED4BD.title: "Coral Generator"
+	quest.366634C119EB0338.quest_desc: ["&bHeavy Optical Receptor&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fAndesite Casing&r, &fShaft&r, &fGolden Coil&r, &fOptical Device&r."]
+	quest.366634C119EB0338.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.366634C119EB0338.title: "Heavy Optical Receptor"
+	quest.36C31D4D915FF9A1.quest_desc: ["&bCopper Automatic Clutch&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.36C31D4D915FF9A1.quest_subtitle: "Create \\& Casings"
+	quest.36C31D4D915FF9A1.title: "Copper Automatic Clutch"
+	quest.36ED9919C733DAD7.quest_desc: ["&bElectrum Nugget&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fElectrum Ingot&r."]
+	quest.36ED9919C733DAD7.quest_subtitle: "Kinetic-Electric Power"
+	quest.36ED9919C733DAD7.title: "Electrum Nugget"
+	quest.373FC0B69A9D5CD6.quest_desc: ["&bBrass Chestplate&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.373FC0B69A9D5CD6.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.373FC0B69A9D5CD6.title: "Brass Chestplate"
+	quest.379C37A476DD4951.quest_desc: ["&bWeathered Iron Mechanical Saw&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.379C37A476DD4951.quest_subtitle: "Create \\& Casings"
+	quest.379C37A476DD4951.title: "Weathered Iron Mechanical Saw"
+	quest.379FAF7A610DFCBB.quest_desc: ["&bCopper Configurable Gearbox&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.379FAF7A610DFCBB.quest_subtitle: "Create \\& Casings"
+	quest.379FAF7A610DFCBB.title: "Copper Configurable Gearbox"
+	quest.383668F525519CCA.quest_desc: ["&bZinc Helmet&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.383668F525519CCA.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.383668F525519CCA.title: "Zinc Helmet"
+	quest.3846AD8625221744.quest_desc: ["&bRed Electrical Panel&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fElectrical Panel&r."]
+	quest.3846AD8625221744.quest_subtitle: "Kinetic-Electric Power"
+	quest.3846AD8625221744.title: "Red Electrical Panel"
+	quest.38894A6A75323646.quest_desc: ["&bIron Wire&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.38894A6A75323646.quest_subtitle: "Kinetic-Electric Power"
+	quest.38894A6A75323646.title: "Iron Wire"
+	quest.38F6DEBD86B674CA.quest_desc: ["&bIndustrial Iron Mechanical Harvester&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.38F6DEBD86B674CA.quest_subtitle: "Create \\& Casings"
+	quest.38F6DEBD86B674CA.title: "Industrial Iron Mechanical Harvester"
+	quest.39CE19F3BB1022B3.quest_desc: ["&bEngine Silencer&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r, &fFluid Pipe&r."]
+	quest.39CE19F3BB1022B3.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.39CE19F3BB1022B3.title: "Engine Silencer"
+	quest.39CF225AC3209BD5.quest_desc: ["&bConcrete Pole&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fWire Spool&r."]
+	quest.39CF225AC3209BD5.quest_subtitle: "Kinetic-Electric Power"
+	quest.39CF225AC3209BD5.title: "Concrete Pole"
+	quest.3A395ED27CA6A036.quest_desc: ["&bIron Wire Strand&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fIron Wire&r."]
+	quest.3A395ED27CA6A036.quest_subtitle: "Kinetic-Electric Power"
+	quest.3A395ED27CA6A036.title: "Iron Wire Strand"
+	quest.3A49ACC79BBD0F80.quest_desc: ["&b&eGrapplin Whisk&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fCogwheel&r, &fMinecart Coupling&r, &fWhisk&r, &fHeat Engine&r."]
+	quest.3A49ACC79BBD0F80.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.3A49ACC79BBD0F80.title: "\\&eGrapplin Whisk"
+	quest.3B29278A972C9DBC.quest_desc: ["&bIndustrial Iron Configurable Gearbox&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3B29278A972C9DBC.quest_subtitle: "Create \\& Casings"
+	quest.3B29278A972C9DBC.title: "Industrial Iron Configurable Gearbox"
+	quest.3BAAB356E8B1F018.quest_desc: ["&bIndustrial Iron Adjustable Chain Gearshift&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3BAAB356E8B1F018.quest_subtitle: "Create \\& Casings"
+	quest.3BAAB356E8B1F018.title: "Industrial Iron Adjustable Chain Gearshift"
+	quest.3BAF2B3376B1B918.quest_desc: ["&bCopper Gearbox&r - part of the &eCreate \\& Casings&r progression track.\\n\\nRecipe ingredients include: &fCopper Vertical Gearbox&r."]
+	quest.3BAF2B3376B1B918.quest_subtitle: "Create \\& Casings"
+	quest.3BAF2B3376B1B918.title: "Copper Gearbox"
+	quest.3CFF023B273EF5F4.quest_desc: ["&bBarred Platinum Casing&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3CFF023B273EF5F4.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.3CFF023B273EF5F4.title: "Barred Platinum Casing"
+	quest.3D41200E8A6ADDB9.quest_desc: ["&bWeathered Iron Encased Chain Drive&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3D41200E8A6ADDB9.quest_subtitle: "Create \\& Casings"
+	quest.3D41200E8A6ADDB9.title: "Weathered Iron Encased Chain Drive"
+	quest.3EBB68E7F170FBF0.quest_desc: ["&bCopper Cogwheel&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3EBB68E7F170FBF0.quest_subtitle: "Create \\& Casings"
+	quest.3EBB68E7F170FBF0.title: "Copper Cogwheel"
+	quest.3F9527E6CE478990.quest_desc: ["&bStreet Light&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fElectrical Connector&r."]
+	quest.3F9527E6CE478990.quest_subtitle: "Kinetic-Electric Power"
+	quest.3F9527E6CE478990.title: "Street Light"
+	quest.3FA020DA5BB83D0E.quest_desc: ["&bWeathered Iron Portable Storage Interface&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3FA020DA5BB83D0E.quest_subtitle: "Create \\& Casings"
+	quest.3FA020DA5BB83D0E.title: "Weathered Iron Portable Storage Interface"
+	quest.3FA889A88CC212E1.quest_desc: ["&bCapacitor&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fConnector&r."]
+	quest.3FA889A88CC212E1.quest_subtitle: "Kinetic-Electric Power"
+	quest.3FA889A88CC212E1.title: "Capacitor"
+	quest.3FE23B64EC84C1A6.quest_desc: ["&bAdvanced Motor&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fBrass Casing&r, &fShaft&r, &fOvercharged Iron&r."]
+	quest.3FE23B64EC84C1A6.quest_subtitle: "Kinetic-Electric Power"
+	quest.3FE23B64EC84C1A6.title: "Advanced Motor"
+	quest.407043A2FF91AF67.quest_desc: ["&bWeathered Iron Mechanical Harvester&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.407043A2FF91AF67.quest_subtitle: "Create \\& Casings"
+	quest.407043A2FF91AF67.title: "Weathered Iron Mechanical Harvester"
+	quest.413586F87008937A.quest_desc: ["&bShadow Steel Mechanical Harvester&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.413586F87008937A.quest_subtitle: "Create \\& Casings"
+	quest.413586F87008937A.title: "Shadow Steel Mechanical Harvester"
+	quest.416C1BB16139BFC7.quest_desc: ["&bSymmetric Copycat Wing&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fCopycat Wing&r."]
+	quest.416C1BB16139BFC7.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.416C1BB16139BFC7.title: "Symmetric Copycat Wing"
+	quest.41D1F61AEBEEB5D7.quest_desc: ["&bPumpjack Hole&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fCopper Casing&r, &fFluid Pipe&r."]
+	quest.41D1F61AEBEEB5D7.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.41D1F61AEBEEB5D7.title: "Pumpjack Hole"
+	quest.445248D258615134.quest_desc: ["&bPole Mount&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r."]
+	quest.445248D258615134.quest_subtitle: "Kinetic-Electric Power"
+	quest.445248D258615134.title: "Pole Mount"
+	quest.44B896D56CAEE4F0.quest_desc: ["&bBrass Axe&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.44B896D56CAEE4F0.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.44B896D56CAEE4F0.title: "Brass Axe"
+	quest.44FC9032674A99D9.quest_desc: ["&bLiquid Vector Thruster&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fCopper Sheet&r, &fRedstone Link&r, &fSturdy Sheet&r, &fThruster&r."]
+	quest.44FC9032674A99D9.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.44FC9032674A99D9.title: "Liquid Vector Thruster"
+	quest.457DFEF8FABD325C.quest_desc: ["&bChemical Turret&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fCogwheel&r, &fCopper Casing&r, &fPrecision Mechanism&r, &fChemical Sprayer&r, &fChemical Sprayer With Lighter&r."]
+	quest.457DFEF8FABD325C.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.457DFEF8FABD325C.title: "Chemical Turret"
+	quest.468CFCB2DED8FED4.quest_desc: ["&bResistor&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fConnector&r."]
+	quest.468CFCB2DED8FED4.quest_subtitle: "Kinetic-Electric Power"
+	quest.468CFCB2DED8FED4.title: "Resistor"
+	quest.47A42EA43FB20B25.quest_desc: ["&bCopper Boots&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.47A42EA43FB20B25.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.47A42EA43FB20B25.title: "Copper Boots"
+	quest.47B28148D10C563E.quest_desc: ["&bCopper Mixer&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.47B28148D10C563E.quest_subtitle: "Create \\& Casings"
+	quest.47B28148D10C563E.title: "Copper Mixer"
+	quest.47B42A582AFA62FC.quest_desc: ["&bCopper Wire Block&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fCopper Wire&r."]
+	quest.47B42A582AFA62FC.quest_subtitle: "Kinetic-Electric Power"
+	quest.47B42A582AFA62FC.title: "Copper Wire Block"
+	quest.4815B0BBDE4127B6.quest_desc: ["&bIndustrial Iron Vertical Gearbox&r - part of the &eCreate \\& Casings&r progression track.\\n\\nRecipe ingredients include: &fIndustrial Iron Gearbox&r."]
+	quest.4815B0BBDE4127B6.quest_subtitle: "Create \\& Casings"
+	quest.4815B0BBDE4127B6.title: "Industrial Iron Vertical Gearbox"
+	quest.487BBD2CB228A0F0.quest_desc: ["&bTransformer Core Lamination&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.487BBD2CB228A0F0.quest_subtitle: "Kinetic-Electric Power"
+	quest.487BBD2CB228A0F0.title: "Transformer Core Lamination"
+	quest.48E2B8D47A3CA300.quest_desc: ["&bBlack Electrical Panel&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fElectrical Panel&r."]
+	quest.48E2B8D47A3CA300.quest_subtitle: "Kinetic-Electric Power"
+	quest.48E2B8D47A3CA300.title: "Black Electrical Panel"
+	quest.48EC227C716BC447.quest_desc: ["&bEntity Filter&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.48EC227C716BC447.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.48EC227C716BC447.title: "Entity Filter"
+	quest.48F9F6679A26C364.quest_desc: ["&bCopper Vertical Gearbox&r - part of the &eCreate \\& Casings&r progression track.\\n\\nRecipe ingredients include: &fCopper Gearbox&r."]
+	quest.48F9F6679A26C364.quest_subtitle: "Create \\& Casings"
+	quest.48F9F6679A26C364.title: "Copper Vertical Gearbox"
+	quest.4A8FE51844407CC3.quest_desc: ["&bCyan Electrical Panel&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fElectrical Panel&r."]
+	quest.4A8FE51844407CC3.quest_subtitle: "Kinetic-Electric Power"
+	quest.4A8FE51844407CC3.title: "Cyan Electrical Panel"
+	quest.4B20750C8DF6FB43.quest_desc: ["&bGlass Insulator Segment&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r."]
+	quest.4B20750C8DF6FB43.quest_subtitle: "Kinetic-Electric Power"
+	quest.4B20750C8DF6FB43.title: "Glass Insulator Segment"
+	quest.4B277477A543C45C.quest_desc: ["&bElectrum Block&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fElectrum Ingot&r."]
+	quest.4B277477A543C45C.quest_subtitle: "Kinetic-Electric Power"
+	quest.4B277477A543C45C.title: "Electrum Block"
+	quest.4B48DBA201C1A5EB.quest_desc: ["&bGilded Quartz Shovel&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fPolished Rose Quartz&r, &fQuality Tool Handle&r."]
+	quest.4B48DBA201C1A5EB.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.4B48DBA201C1A5EB.title: "Gilded Quartz Shovel"
+	quest.4B7337DFDB0B98E7.quest_desc: ["&bIndustrial Iron Depot&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4B7337DFDB0B98E7.quest_subtitle: "Create \\& Casings"
+	quest.4B7337DFDB0B98E7.title: "Industrial Iron Depot"
+	quest.4C0FEB5AF4E8F494.quest_desc: ["&bAndesite Girder&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r, &fShaft&r."]
+	quest.4C0FEB5AF4E8F494.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.4C0FEB5AF4E8F494.title: "Andesite Girder"
+	quest.4C1FAB0485D687F2.quest_desc: ["&bShadow Steel Mixer&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4C1FAB0485D687F2.quest_subtitle: "Create \\& Casings"
+	quest.4C1FAB0485D687F2.title: "Shadow Steel Mixer"
+	quest.4C981D6D964F6A49.quest_desc: ["&bPlatinum Nugget&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fPlatinum Ingot&r."]
+	quest.4C981D6D964F6A49.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.4C981D6D964F6A49.title: "Platinum Nugget"
+	quest.4CAD3F3FED0E6540.quest_desc: ["&bCopper Jetpack&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r, &fCogwheel&r, &fFluid Tank&r, &fHydraulic Engine&r."]
+	quest.4CAD3F3FED0E6540.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.4CAD3F3FED0E6540.title: "Copper Jetpack"
+	quest.4CAFDA8D223E338C.quest_desc: ["&bWeathered Iron Mixer&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4CAFDA8D223E338C.quest_subtitle: "Create \\& Casings"
+	quest.4CAFDA8D223E338C.title: "Weathered Iron Mixer"
+	quest.4D30B9BC2A115F1A.quest_desc: ["&bCopper Chain Conveyor&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4D30B9BC2A115F1A.quest_subtitle: "Create \\& Casings"
+	quest.4D30B9BC2A115F1A.title: "Copper Chain Conveyor"
+	quest.4E185EC58AD40B69.quest_desc: ["&b&eBlock Picker&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fCogwheel&r, &f&eCopper Magnet&r, &fHydraulic Engine&r."]
+	quest.4E185EC58AD40B69.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.4E185EC58AD40B69.title: "\\&eBlock Picker"
+	quest.4E594C8E8272A167.quest_desc: ["&bBrass Boots&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4E594C8E8272A167.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.4E594C8E8272A167.title: "Brass Boots"
+	quest.4E7A055C776AF76F.quest_desc: ["&bElectrum Ingot&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fElectrum Block&r, &fElectrum Nugget&r."]
+	quest.4E7A055C776AF76F.quest_subtitle: "Kinetic-Electric Power"
+	quest.4E7A055C776AF76F.title: "Electrum Ingot"
+	quest.4E9D3BE404363D1E.quest_desc: ["&bIndustrial Iron Encased Chain Drive&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4E9D3BE404363D1E.quest_subtitle: "Create \\& Casings"
+	quest.4E9D3BE404363D1E.title: "Industrial Iron Encased Chain Drive"
+	quest.4EBDCC3490F8D7F8.quest_desc: ["&bIndustrial Iron Gearbox&r - part of the &eCreate \\& Casings&r progression track.\\n\\nRecipe ingredients include: &fIndustrial Iron Vertical Gearbox&r."]
+	quest.4EBDCC3490F8D7F8.quest_subtitle: "Create \\& Casings"
+	quest.4EBDCC3490F8D7F8.title: "Industrial Iron Gearbox"
+	quest.4F55A411D0DBA5AC.quest_desc: ["&bModular Diesel Engine&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r, &fDiesel Engine&r."]
+	quest.4F55A411D0DBA5AC.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.4F55A411D0DBA5AC.title: "Modular Diesel Engine"
+	quest.5007E19BB6A75002.quest_desc: ["&bAndesite Girder Strut&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r, &fAndesite Girder&r."]
+	quest.5007E19BB6A75002.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.5007E19BB6A75002.title: "Andesite Girder Strut"
+	quest.5068CABEDCAAF90D.quest_desc: ["&bQuality Tool Handle&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5068CABEDCAAF90D.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.5068CABEDCAAF90D.title: "Quality Tool Handle"
+	quest.51513732C3A0E55C.quest_desc: ["&bCopper Mechanical Roller&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.51513732C3A0E55C.quest_subtitle: "Create \\& Casings"
+	quest.51513732C3A0E55C.title: "Copper Mechanical Roller"
+	quest.5238EC63DC541FB5.quest_desc: ["&bWeathered Iron Mechanical Roller&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5238EC63DC541FB5.quest_subtitle: "Create \\& Casings"
+	quest.5238EC63DC541FB5.title: "Weathered Iron Mechanical Roller"
+	quest.523A39B9744FC1CD.quest_desc: ["&bGold Spool&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fEmpty Spool&r."]
+	quest.523A39B9744FC1CD.quest_subtitle: "Kinetic-Electric Power"
+	quest.523A39B9744FC1CD.title: "Gold Spool"
+	quest.5335589778C9FA5F.quest_desc: ["&bOvercharged Iron Wire&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fOvercharged Iron Wire Block&r."]
+	quest.5335589778C9FA5F.quest_subtitle: "Kinetic-Electric Power"
+	quest.5335589778C9FA5F.title: "Overcharged Iron Wire"
+	quest.5344F032F37946A4.quest_desc: ["&bShadow Steel Deployer&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5344F032F37946A4.quest_subtitle: "Create \\& Casings"
+	quest.5344F032F37946A4.title: "Shadow Steel Deployer"
+	quest.534F272E61AA8AF1.quest_desc: ["&bCopper Press&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.534F272E61AA8AF1.quest_subtitle: "Create \\& Casings"
+	quest.534F272E61AA8AF1.title: "Copper Press"
+	quest.54AA88516170E0D4.quest_desc: ["&bAdvanced Motor Extension&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fCopper Circuit&r, &fOvercharged Diamond&r, &fOvercharged Iron Sheet&r, &fReinforced Motor&r."]
+	quest.54AA88516170E0D4.quest_subtitle: "Kinetic-Electric Power"
+	quest.54AA88516170E0D4.title: "Advanced Motor Extension"
+	quest.54BD090B4F86C915.quest_desc: ["&bCopper Wire&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fCopper Wire Block&r."]
+	quest.54BD090B4F86C915.quest_subtitle: "Kinetic-Electric Power"
+	quest.54BD090B4F86C915.title: "Copper Wire"
+	quest.54E3FA16B5EF8F49.quest_desc: ["&bCopycat Wing&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fZinc Ingot&r, &fSymmetric Copycat Wing&r."]
+	quest.54E3FA16B5EF8F49.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.54E3FA16B5EF8F49.title: "Copycat Wing"
+	quest.550D84309937B802.quest_desc: ["&bWeathered Iron Configurable Gearbox&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.550D84309937B802.quest_subtitle: "Create \\& Casings"
+	quest.550D84309937B802.title: "Weathered Iron Configurable Gearbox"
+	quest.55983592A76A6CBB.quest_desc: ["&bStriped Platinum Casing&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.55983592A76A6CBB.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.55983592A76A6CBB.title: "Striped Platinum Casing"
+	quest.567A22A19E6C91AE.quest_desc: ["&bBrass Helmet&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.567A22A19E6C91AE.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.567A22A19E6C91AE.title: "Brass Helmet"
+	quest.5706F4B99A771A9A.quest_desc: ["&bZinc Shovel&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5706F4B99A771A9A.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.5706F4B99A771A9A.title: "Zinc Shovel"
+	quest.574C3E1FAC264161.quest_desc: ["&bBrass Hoe&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.574C3E1FAC264161.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.574C3E1FAC264161.title: "Brass Hoe"
+	quest.578B4765D48DCC2A.quest_desc: ["&bRedstone Converter&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fPlatinum Sheet&r."]
+	quest.578B4765D48DCC2A.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.578B4765D48DCC2A.title: "Redstone Converter"
+	quest.57AEE2F0387C548C.quest_desc: ["&bCopper Wire&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.57AEE2F0387C548C.quest_subtitle: "Kinetic-Electric Power"
+	quest.57AEE2F0387C548C.title: "Copper Wire"
+	quest.57BCFD52AEEC8ED3.quest_desc: ["&bSolid Fuel Thruster&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r, &fChute&r, &fCopper Sheet&r, &fFluid Pipe&r, &fIron Sheet&r."]
+	quest.57BCFD52AEEC8ED3.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.57BCFD52AEEC8ED3.title: "Solid Fuel Thruster"
+	quest.57EECD1E00ACEEF6.quest_desc: ["&bLarge Filling Tank&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fMedium Filling Tank&r."]
+	quest.57EECD1E00ACEEF6.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.57EECD1E00ACEEF6.title: "Large Filling Tank"
+	quest.580B3FDF99166CDD.quest_desc: ["&bBulk Fermenter&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r."]
+	quest.580B3FDF99166CDD.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.580B3FDF99166CDD.title: "Bulk Fermenter"
+	quest.58C56FB1A7DD4413.quest_desc: ["&b&ePortable Drill&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fCogwheel&r, &fBrass Drill Head&r, &fSteam Engine&r."]
+	quest.58C56FB1A7DD4413.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.58C56FB1A7DD4413.title: "\\&ePortable Drill"
+	quest.593795528FB03A07.quest_desc: ["&bEncased Mirror&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fAndesite Casing&r, &fMirror&r."]
+	quest.593795528FB03A07.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.593795528FB03A07.title: "Encased Mirror"
+	quest.5AC2FF9A83314078.quest_desc: ["&bPotentiometer&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fShaft&r."]
+	quest.5AC2FF9A83314078.quest_subtitle: "Kinetic-Electric Power"
+	quest.5AC2FF9A83314078.title: "Potentiometer"
+	quest.5AF3AD1A8FE88825.quest_desc: ["&bOvercharged Golden Wire Block&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fOvercharged Golden Wire&r."]
+	quest.5AF3AD1A8FE88825.quest_subtitle: "Kinetic-Electric Power"
+	quest.5AF3AD1A8FE88825.title: "Overcharged Golden Wire Block"
+	quest.5B2B52EFA856125F.quest_desc: ["&bSmall Connector With Light&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fSmall Connector&r."]
+	quest.5B2B52EFA856125F.quest_subtitle: "Kinetic-Electric Power"
+	quest.5B2B52EFA856125F.title: "Small Connector With Light"
+	quest.5BE8440DC71FD2A0.quest_desc: ["&bYellow Electrical Panel&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fElectrical Panel&r."]
+	quest.5BE8440DC71FD2A0.quest_subtitle: "Kinetic-Electric Power"
+	quest.5BE8440DC71FD2A0.title: "Yellow Electrical Panel"
+	quest.5CC0903021DBB340.quest_desc: ["&bGray Electrical Panel&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fElectrical Panel&r."]
+	quest.5CC0903021DBB340.quest_subtitle: "Kinetic-Electric Power"
+	quest.5CC0903021DBB340.title: "Gray Electrical Panel"
+	quest.5D3521FDF7A7F417.quest_desc: ["&bShadow Steel Adjustable Chain Gearshift&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5D3521FDF7A7F417.quest_subtitle: "Create \\& Casings"
+	quest.5D3521FDF7A7F417.title: "Shadow Steel Adjustable Chain Gearshift"
+	quest.5D960BDB4DAD95DC.quest_desc: ["&bHanging Glass Insulator&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fGlass Insulator Segment&r."]
+	quest.5D960BDB4DAD95DC.quest_subtitle: "Kinetic-Electric Power"
+	quest.5D960BDB4DAD95DC.title: "Hanging Glass Insulator"
+	quest.5E051DCC378D0F71.quest_desc: ["&bDiesel Engine&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fFluid Tank&r, &fEngine Piston&r."]
+	quest.5E051DCC378D0F71.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.5E051DCC378D0F71.title: "Diesel Engine"
+	quest.60266BABE2E81DFE.quest_desc: ["&bBlue Electrical Panel&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fElectrical Panel&r."]
+	quest.60266BABE2E81DFE.quest_subtitle: "Kinetic-Electric Power"
+	quest.60266BABE2E81DFE.title: "Blue Electrical Panel"
+	quest.60AAA8BDB458F365.quest_desc: ["&bIndustrial Iron Clutch&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.60AAA8BDB458F365.quest_subtitle: "Create \\& Casings"
+	quest.60AAA8BDB458F365.title: "Industrial Iron Clutch"
+	quest.613313C95D88A7C2.quest_desc: ["&bSmall Fueling Tank&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fFluid Tank&r."]
+	quest.613313C95D88A7C2.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.613313C95D88A7C2.title: "Small Fueling Tank"
+	quest.61A20AF91A942B88.quest_desc: ["&bCopper Depot&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.61A20AF91A942B88.quest_subtitle: "Create \\& Casings"
+	quest.61A20AF91A942B88.title: "Copper Depot"
+	quest.61C5BD98B2DF0D93.quest_desc: ["&bEngine Turbocharger&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r, &fFluid Pipe&r, &fPropeller&r."]
+	quest.61C5BD98B2DF0D93.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.61C5BD98B2DF0D93.title: "Engine Turbocharger"
+	quest.61F91F673C01D4A9.quest_desc: ["&b&eHeap of Experience&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fNugget of Experience&r."]
+	quest.61F91F673C01D4A9.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.61F91F673C01D4A9.title: "\\&eHeap of Experience"
+	quest.6285C88181352339.quest_desc: ["&bEmpty Spool&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6285C88181352339.quest_subtitle: "Kinetic-Electric Power"
+	quest.6285C88181352339.title: "Empty Spool"
+	quest.636042C48083E2BC.quest_desc: ["&bCopper Mechanical Plough&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.636042C48083E2BC.quest_subtitle: "Create \\& Casings"
+	quest.636042C48083E2BC.title: "Copper Mechanical Plough"
+	quest.63BC9ECD6CC5FC74.quest_desc: ["&bShadow Steel Mechanical Drill&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.63BC9ECD6CC5FC74.quest_subtitle: "Create \\& Casings"
+	quest.63BC9ECD6CC5FC74.title: "Shadow Steel Mechanical Drill"
+	quest.63BEE60C20424BBA.quest_desc: ["&bShadow Steel Encased Chain Drive&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.63BEE60C20424BBA.quest_subtitle: "Create \\& Casings"
+	quest.63BEE60C20424BBA.title: "Shadow Steel Encased Chain Drive"
+	quest.640E4946468C6813.quest_desc: ["&bWeathered Iron Mechanical Plough&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.640E4946468C6813.quest_subtitle: "Create \\& Casings"
+	quest.640E4946468C6813.title: "Weathered Iron Mechanical Plough"
+	quest.650F6AD78D16D9EB.quest_desc: ["&bOvercharged Iron Wire Block&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fOvercharged Iron Wire&r."]
+	quest.650F6AD78D16D9EB.quest_subtitle: "Kinetic-Electric Power"
+	quest.650F6AD78D16D9EB.title: "Overcharged Iron Wire Block"
+	quest.664BAC3C46FDCA0B.quest_desc: ["&bWeathered Iron Gearbox&r - part of the &eCreate \\& Casings&r progression track.\\n\\nRecipe ingredients include: &fWeathered Iron Vertical Gearbox&r."]
+	quest.664BAC3C46FDCA0B.quest_subtitle: "Create \\& Casings"
+	quest.664BAC3C46FDCA0B.title: "Weathered Iron Gearbox"
+	quest.664F3F13E2CE26C2.quest_desc: ["&bIron Rail Spool&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fEmpty Spool&r."]
+	quest.664F3F13E2CE26C2.quest_subtitle: "Kinetic-Electric Power"
+	quest.664F3F13E2CE26C2.title: "Iron Rail Spool"
+	quest.667F31F3A8849F58.quest_desc: ["&bZinc Pickaxe&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.667F31F3A8849F58.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.667F31F3A8849F58.title: "Zinc Pickaxe"
+	quest.66B0DE815B325E12.quest_desc: ["&bCopper Exoskeleton&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r, &fCogwheel&r, &fFluid Tank&r, &fHydraulic Engine&r."]
+	quest.66B0DE815B325E12.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.66B0DE815B325E12.title: "Copper Exoskeleton"
+	quest.66ECE1520F04963C.quest_desc: ["&bLiquid Burner&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fBlaze Burner&r, &fChute&r, &fCopper Sheet&r, &fFluid Pipe&r, &fIron Sheet&r."]
+	quest.66ECE1520F04963C.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.66ECE1520F04963C.title: "Liquid Burner"
+	quest.66FDFEB39435A782.quest_desc: ["&bBrass Sword&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.66FDFEB39435A782.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.66FDFEB39435A782.title: "Brass Sword"
+	quest.685912F32AE9884E.quest_desc: ["&bZinc Leggings&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.685912F32AE9884E.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.685912F32AE9884E.title: "Zinc Leggings"
+	quest.688127E7DBA709F6.quest_desc: ["&bIndustrial Iron Gearshift&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.688127E7DBA709F6.quest_subtitle: "Create \\& Casings"
+	quest.688127E7DBA709F6.title: "Industrial Iron Gearshift"
+	quest.68FD696FA95F3471.quest_desc: ["&bIndustrial Iron Mechanical Drill&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.68FD696FA95F3471.quest_subtitle: "Create \\& Casings"
+	quest.68FD696FA95F3471.title: "Industrial Iron Mechanical Drill"
+	quest.691E3F7F05340BA3.quest_desc: ["&bShadow Steel Mechanical Roller&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.691E3F7F05340BA3.quest_subtitle: "Create \\& Casings"
+	quest.691E3F7F05340BA3.title: "Shadow Steel Mechanical Roller"
+	quest.6924CDF42F23FBD0.quest_desc: ["&bBeam Reader&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fBrass Casing&r, &fOptical Device&r."]
+	quest.6924CDF42F23FBD0.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.6924CDF42F23FBD0.title: "Beam Reader"
+	quest.695FF8AC7AEBBA66.quest_desc: ["&bBasic Solar Heating Plate&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fHeat Pipe&r."]
+	quest.695FF8AC7AEBBA66.quest_subtitle: "Kinetic-Electric Power"
+	quest.695FF8AC7AEBBA66.title: "Basic Solar Heating Plate"
+	quest.69BD5163C47577E6.quest_desc: ["&bCopper Clutch&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.69BD5163C47577E6.quest_subtitle: "Create \\& Casings"
+	quest.69BD5163C47577E6.title: "Copper Clutch"
+	quest.6A2ECE8B1B71F1AC.quest_desc: ["&bRedstone Potentiometer&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fPotentiometer&r."]
+	quest.6A2ECE8B1B71F1AC.quest_subtitle: "Kinetic-Electric Power"
+	quest.6A2ECE8B1B71F1AC.title: "Redstone Potentiometer"
+	quest.6AD3B3C361D1405D.quest_desc: ["&bCatenary Holder&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6AD3B3C361D1405D.quest_subtitle: "Kinetic-Electric Power"
+	quest.6AD3B3C361D1405D.title: "Catenary Holder"
+	quest.6ADDDD7BA7A3E679.quest_desc: ["&bPlatinum Pipe&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fPlatinum Ingot&r, &fPlatinum Sheet&r."]
+	quest.6ADDDD7BA7A3E679.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.6ADDDD7BA7A3E679.title: "Platinum Pipe"
+	quest.6B13DEE2A326ACCA.quest_desc: ["&bPurple Electrical Panel&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fElectrical Panel&r."]
+	quest.6B13DEE2A326ACCA.quest_subtitle: "Kinetic-Electric Power"
+	quest.6B13DEE2A326ACCA.title: "Purple Electrical Panel"
+	quest.6BB37F25533DF4C7.quest_desc: ["&bWeathered Iron Clutch&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6BB37F25533DF4C7.quest_subtitle: "Create \\& Casings"
+	quest.6BB37F25533DF4C7.title: "Weathered Iron Clutch"
+	quest.6BDECCF822DDAE0B.quest_desc: ["&bPlatinum Casing&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6BDECCF822DDAE0B.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.6BDECCF822DDAE0B.title: "Platinum Casing"
+	quest.6C741C98A8D61800.quest_desc: ["&bChip Wood Beam&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fChip Wood Block&r, &fWood Chip&r."]
+	quest.6C741C98A8D61800.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.6C741C98A8D61800.title: "Chip Wood Beam"
+	quest.6C916FCF25B611DE.quest_desc: ["&bFull RCS Thruster&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fChute&r, &fCopper Sheet&r, &fIron Sheet&r, &fRedstone Link&r."]
+	quest.6C916FCF25B611DE.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.6C916FCF25B611DE.title: "Full RCS Thruster"
+	quest.6CB42A86245E279F.quest_desc: ["&bAndesite Jetpack&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r, &fMechanical Belt&r, &fCogwheel&r, &fEncased Fan&r, &fHeat Engine&r."]
+	quest.6CB42A86245E279F.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.6CB42A86245E279F.title: "Andesite Jetpack"
+	quest.6E6AD974697BD64F.quest_desc: ["&bBiomass Pallet&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fBiomass Pellet&r."]
+	quest.6E6AD974697BD64F.quest_subtitle: "Kinetic-Electric Power"
+	quest.6E6AD974697BD64F.title: "Biomass Pallet"
+	quest.6FBB4E64B9A73AF2.quest_desc: ["&bWeathered Iron Gearshift&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6FBB4E64B9A73AF2.quest_subtitle: "Create \\& Casings"
+	quest.6FBB4E64B9A73AF2.title: "Weathered Iron Gearshift"
+	quest.6FE4CCF10C2C8C49.quest_desc: ["&bHydropump&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fBlock of Industrial Iron&r, &fPropeller&r, &fPlatinum Pipe&r, &fPlatinum Sheet&r."]
+	quest.6FE4CCF10C2C8C49.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.6FE4CCF10C2C8C49.title: "Hydropump"
+	quest.7051FC9F1265D1D5.quest_desc: ["&bLight Blue Electrical Panel&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fElectrical Panel&r."]
+	quest.7051FC9F1265D1D5.quest_subtitle: "Kinetic-Electric Power"
+	quest.7051FC9F1265D1D5.title: "Light Blue Electrical Panel"
+	quest.71B2D8FD3207AD6A.quest_desc: ["&bShadow Steel Press&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.71B2D8FD3207AD6A.quest_subtitle: "Create \\& Casings"
+	quest.71B2D8FD3207AD6A.title: "Shadow Steel Press"
+	quest.71DB0FD2FB449E2B.quest_desc: ["&bZinc Boots&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.71DB0FD2FB449E2B.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.71DB0FD2FB449E2B.title: "Zinc Boots"
+	quest.71FB808DAF890DDD.quest_desc: ["&bCopper Shovel&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.71FB808DAF890DDD.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.71FB808DAF890DDD.title: "Copper Shovel"
+	quest.720B800F83C5B4AE.quest_desc: ["&bCopper Sword&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.720B800F83C5B4AE.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.720B800F83C5B4AE.title: "Copper Sword"
+	quest.726F99D49289A8E3.quest_desc: ["&bElectrical Panel&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r."]
+	quest.726F99D49289A8E3.quest_subtitle: "Kinetic-Electric Power"
+	quest.726F99D49289A8E3.title: "Electrical Panel"
+	quest.7278DE8A21A6B4AB.quest_desc: ["&bIndustrial Iron Mechanical Plough&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7278DE8A21A6B4AB.quest_subtitle: "Create \\& Casings"
+	quest.7278DE8A21A6B4AB.title: "Industrial Iron Mechanical Plough"
+	quest.72F4984FE03B8CBB.quest_desc: ["&bFan Component&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r, &fPropeller&r."]
+	quest.72F4984FE03B8CBB.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.72F4984FE03B8CBB.title: "Fan Component"
+	quest.73096A31D5E11963.quest_desc: ["&bRedstone Magnet&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.73096A31D5E11963.quest_subtitle: "Kinetic-Electric Power"
+	quest.73096A31D5E11963.title: "Redstone Magnet"
+	quest.73182480BB8A6689.quest_desc: ["&bShadow Steel Mechanical Plough&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.73182480BB8A6689.quest_subtitle: "Create \\& Casings"
+	quest.73182480BB8A6689.title: "Shadow Steel Mechanical Plough"
+	quest.73461C2BC07B9AFA.quest_desc: ["&bCarbon Brushes&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r, &fShaft&r."]
+	quest.73461C2BC07B9AFA.quest_subtitle: "Kinetic-Electric Power"
+	quest.73461C2BC07B9AFA.title: "Carbon Brushes"
+	quest.73619B448B284B51.quest_desc: ["&bHologram Source&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fAndesite Casing&r, &fZinc Ingot&r, &fOptical Device&r, &fZinc Coil&r."]
+	quest.73619B448B284B51.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.73619B448B284B51.title: "Hologram Source"
+	quest.737C9D64C7B6357B.quest_desc: ["&bCopper Large Cogwheel&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.737C9D64C7B6357B.quest_subtitle: "Create \\& Casings"
+	quest.737C9D64C7B6357B.title: "Copper Large Cogwheel"
+	quest.744AB0D539A151B8.quest_desc: ["&bSmall Connector&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r."]
+	quest.744AB0D539A151B8.quest_subtitle: "Kinetic-Electric Power"
+	quest.744AB0D539A151B8.title: "Small Connector"
+	quest.7462267E5BBE76C3.quest_desc: ["&bCanister&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r."]
+	quest.7462267E5BBE76C3.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.7462267E5BBE76C3.title: "Canister"
+	quest.7467F5FEE5C7D1D4.quest_desc: ["&bGreen Electrical Panel&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fElectrical Panel&r."]
+	quest.7467F5FEE5C7D1D4.quest_subtitle: "Kinetic-Electric Power"
+	quest.7467F5FEE5C7D1D4.title: "Green Electrical Panel"
+	quest.74F8BD12B1E49776.quest_desc: ["&bPale Gold Amulet&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.74F8BD12B1E49776.quest_subtitle: "Kinetic-Electric Power"
+	quest.74F8BD12B1E49776.title: "Pale Gold Amulet"
+	quest.75336249339E7567.quest_desc: ["&bIndustrial Iron Portable Storage Interface&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.75336249339E7567.quest_subtitle: "Create \\& Casings"
+	quest.75336249339E7567.title: "Industrial Iron Portable Storage Interface"
+	quest.75E4918BCA4EB50E.quest_desc: ["&bWeathered Iron Press&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.75E4918BCA4EB50E.quest_subtitle: "Create \\& Casings"
+	quest.75E4918BCA4EB50E.title: "Weathered Iron Press"
+	quest.75FC0109A71F2257.quest_desc: ["&bRedstone Relay&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fElectron Tube&r, &fSmall Connector&r."]
+	quest.75FC0109A71F2257.quest_subtitle: "Kinetic-Electric Power"
+	quest.75FC0109A71F2257.title: "Redstone Relay"
+	quest.76220A3012F35655.quest_desc: ["&bRaw Platinum&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fBlock of Raw Platinum&r."]
+	quest.76220A3012F35655.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.76220A3012F35655.title: "Raw Platinum"
+	quest.762E8F7C1FD5A923.quest_desc: ["&bBrass Exoskeleton&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r, &fFlywheel&r, &fSteam Engine&r."]
+	quest.762E8F7C1FD5A923.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.762E8F7C1FD5A923.title: "Brass Exoskeleton"
+	quest.76798D261F2B22A8.quest_desc: ["&b&eExperience Shovel&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &f&eHeap of Experience&r, &fQuality Tool Handle&r."]
+	quest.76798D261F2B22A8.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.76798D261F2B22A8.title: "\\&eExperience Shovel"
+	quest.769C684AA772F5F3.quest_desc: ["&bHeat Pump&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fHeat Pipe&r, &fThorium&r."]
+	quest.769C684AA772F5F3.quest_subtitle: "Kinetic-Electric Power"
+	quest.769C684AA772F5F3.title: "Heat Pump"
+	quest.773C4C0FE7FF56EC.quest_desc: ["&bBurner&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r, &fEmpty Blaze Burner&r, &fShaft&r."]
+	quest.773C4C0FE7FF56EC.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.773C4C0FE7FF56EC.title: "Burner"
+	quest.774088DC3EAC50EE.quest_desc: ["&bCrushed Raw Platinum&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fCrushed Raw Platinum&r."]
+	quest.774088DC3EAC50EE.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.774088DC3EAC50EE.title: "Crushed Raw Platinum"
+	quest.778731B0BA1D4053.quest_desc: ["&bPink Electrical Panel&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fElectrical Panel&r."]
+	quest.778731B0BA1D4053.quest_subtitle: "Kinetic-Electric Power"
+	quest.778731B0BA1D4053.title: "Pink Electrical Panel"
+	quest.78AB353A09C3FD1C.quest_desc: ["&bLidar&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fPrecision Mechanism&r, &fCable Relay&r, &fPlatinum Sheet&r."]
+	quest.78AB353A09C3FD1C.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.78AB353A09C3FD1C.title: "Lidar"
+	quest.78F8415C84622CEA.quest_desc: ["&bInsulator&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r."]
+	quest.78F8415C84622CEA.quest_subtitle: "Kinetic-Electric Power"
+	quest.78F8415C84622CEA.title: "Insulator"
+	quest.790AE5EC444B17CB.quest_desc: ["&bCopper Mechanical Harvester&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.790AE5EC444B17CB.quest_subtitle: "Create \\& Casings"
+	quest.790AE5EC444B17CB.title: "Copper Mechanical Harvester"
+	quest.79455BD6151561F9.quest_desc: ["Mechanical gearboxes, shafts, belts, and Create Encased custom casings."]
+	quest.79455BD6151561F9.quest_subtitle: "Create \\& Casings"
+	quest.79455BD6151561F9.title: "&eI. Create Mechanics \\& Brass/Sturdy Casings"
+	quest.7A82F6B80399EE76.quest_desc: ["&bPumpjack Crank&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r, &fShaft&r."]
+	quest.7A82F6B80399EE76.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.7A82F6B80399EE76.title: "Pumpjack Crank"
+	quest.7A884CCFF1AD7B10.quest_desc: ["&bCopper Shaft&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7A884CCFF1AD7B10.quest_subtitle: "Create \\& Casings"
+	quest.7A884CCFF1AD7B10.title: "Copper Shaft"
+	quest.7A8D66C45B8CE23E.quest_desc: ["&bRadiator Panel&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r."]
+	quest.7A8D66C45B8CE23E.quest_subtitle: "Kinetic-Electric Power"
+	quest.7A8D66C45B8CE23E.title: "Radiator Panel"
+	quest.7BF4518A76283077.quest_desc: ["&bSmall Filling Tank&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fFluid Tank&r."]
+	quest.7BF4518A76283077.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.7BF4518A76283077.title: "Small Filling Tank"
+	quest.7C09CCA084604CD5.quest_desc: ["&bFlamethrower&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r, &fBlaze Burner&r, &fHeat Engine&r."]
+	quest.7C09CCA084604CD5.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.7C09CCA084604CD5.title: "Flamethrower"
+	quest.7C4091F9FDFF1006.quest_desc: ["&bZinc Axe&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7C4091F9FDFF1006.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.7C4091F9FDFF1006.title: "Zinc Axe"
+	quest.7C5E125224F74B10.quest_desc: ["&bBasic Motor&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fAndesite Casing&r, &fShaft&r, &fMagnetite Block&r."]
+	quest.7C5E125224F74B10.quest_subtitle: "Kinetic-Electric Power"
+	quest.7C5E125224F74B10.title: "Basic Motor"
+	quest.7CEA466A0780226E.quest_desc: ["&bHammer&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r."]
+	quest.7CEA466A0780226E.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.7CEA466A0780226E.title: "Hammer"
+	quest.7D229C709AD4CB2A.quest_desc: ["&bShadow Steel Clutch&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7D229C709AD4CB2A.quest_subtitle: "Create \\& Casings"
+	quest.7D229C709AD4CB2A.title: "Shadow Steel Clutch"
+	quest.7D9B3ABB87AA2AB2.quest_desc: ["&bPumpjack Head&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nRecipe ingredients include: &fAndesite Alloy&r."]
+	quest.7D9B3ABB87AA2AB2.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.7D9B3ABB87AA2AB2.title: "Pumpjack Head"
+	quest.7DABFE025BD90093.quest_desc: ["&bCopper Encased Fan&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7DABFE025BD90093.quest_subtitle: "Create \\& Casings"
+	quest.7DABFE025BD90093.title: "Copper Encased Fan"
+	quest.7DBFF8B96363580D.quest_desc: ["&bCopper Gearshift&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7DBFF8B96363580D.quest_subtitle: "Create \\& Casings"
+	quest.7DBFF8B96363580D.title: "Copper Gearshift"
+	quest.7DF97C47F3947F69.quest_desc: ["&bOvercharged Golden Wire&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fOvercharged Golden Wire Block&r."]
+	quest.7DF97C47F3947F69.quest_subtitle: "Kinetic-Electric Power"
+	quest.7DF97C47F3947F69.title: "Overcharged Golden Wire"
+	quest.7E0EF12B10E0F68B.quest_desc: ["&bBrass Shovel&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7E0EF12B10E0F68B.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.7E0EF12B10E0F68B.title: "Brass Shovel"
+	quest.7EB8B1961446D3C9.quest_desc: ["&bAdvanced Solar Heating Plate&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fHeat Pipe&r, &fOvercharged Iron&r."]
+	quest.7EB8B1961446D3C9.quest_subtitle: "Kinetic-Electric Power"
+	quest.7EB8B1961446D3C9.title: "Advanced Solar Heating Plate"
+	quest.7EEFE7D8393033E4.quest_desc: ["&bBrass Pickaxe&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7EEFE7D8393033E4.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.7EEFE7D8393033E4.title: "Brass Pickaxe"
+	quest.7F175AE3E9D9533F.quest_desc: ["&bCopper Pickaxe&r - part of the &ePropulsion \\& Fuel Engines&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7F175AE3E9D9533F.quest_subtitle: "Propulsion \\& Fuel Engines"
+	quest.7F175AE3E9D9533F.title: "Copper Pickaxe"
+	quest.7F431C7C23B64488.quest_desc: ["&bDouble Connector&r - part of the &eKinetic-Electric Power&r progression track.\\n\\nRecipe ingredients include: &fConnector&r."]
+	quest.7F431C7C23B64488.quest_subtitle: "Kinetic-Electric Power"
+	quest.7F431C7C23B64488.title: "Double Connector"
+	quest.7FC120ADE4906123.quest_desc: ["&bCopper Mechanical Saw&r - part of the &eCreate \\& Casings&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7FC120ADE4906123.quest_subtitle: "Create \\& Casings"
+	quest.7FC120ADE4906123.title: "Copper Mechanical Saw"
+}

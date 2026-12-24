@@ -1,0 +1,734 @@
+{
+	quest.00089E44999D1D4A.quest_desc: ["&bPurple Iron Tank Valve&r - part of the &eRail Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.00089E44999D1D4A.quest_subtitle: "Rail Infrastructure"
+	quest.00089E44999D1D4A.title: "Purple Iron Tank Valve"
+	quest.0067C4ECCF03A8B6.quest_desc: ["&bPurple Iron Tank Gauge&r - part of the &eRail Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0067C4ECCF03A8B6.quest_subtitle: "Rail Infrastructure"
+	quest.0067C4ECCF03A8B6.title: "Purple Iron Tank Gauge"
+	quest.00A9F49D24D6CC7A.quest_desc: ["&bGreen Iron Tank Valve&r - part of the &eRail Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.00A9F49D24D6CC7A.quest_subtitle: "Rail Infrastructure"
+	quest.00A9F49D24D6CC7A.title: "Green Iron Tank Valve"
+	quest.00BE6CEED49899B2.quest_desc: ["&bYellow Floppy Disk&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.00BE6CEED49899B2.quest_subtitle: "Automation \\& Quarrying"
+	quest.00BE6CEED49899B2.title: "Yellow Floppy Disk"
+	quest.0131A978F5B5E1FC.quest_desc: ["&bWhite Floppy Disk&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0131A978F5B5E1FC.quest_subtitle: "Automation \\& Quarrying"
+	quest.0131A978F5B5E1FC.title: "White Floppy Disk"
+	quest.01715C4D9B4D4C59.quest_desc: ["&bIron Embarking Track&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fEmbarking Track Kit&r."]
+	quest.01715C4D9B4D4C59.quest_subtitle: "Heavy Rail Industry"
+	quest.01715C4D9B4D4C59.title: "Iron Embarking Track"
+	quest.02126A33CD60EB3C.quest_desc: ["&bCyan Iron Tank Valve&r - part of the &eRail Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.02126A33CD60EB3C.quest_subtitle: "Rail Infrastructure"
+	quest.02126A33CD60EB3C.title: "Cyan Iron Tank Valve"
+	quest.0223C0B929BCD453.quest_desc: ["&bIron Dumping Track&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fDumping Track Kit&r."]
+	quest.0223C0B929BCD453.quest_subtitle: "Heavy Rail Industry"
+	quest.0223C0B929BCD453.title: "Iron Dumping Track"
+	quest.022B5426EEE24B57.quest_desc: ["&bAdvanced Green Connector&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nRecipe ingredients include: &fGreen Connector&r."]
+	quest.022B5426EEE24B57.quest_subtitle: "Automation \\& Quarrying"
+	quest.022B5426EEE24B57.title: "Advanced Green Connector"
+	quest.02D22F33E31A287B.quest_desc: ["&bLatch&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.02D22F33E31A287B.quest_subtitle: "Automation \\& Quarrying"
+	quest.02D22F33E31A287B.title: "Latch"
+	quest.03A291C843D6F45E.quest_desc: ["&bIron Launcher Track&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fLauncher Track Kit&r."]
+	quest.03A291C843D6F45E.quest_subtitle: "Heavy Rail Industry"
+	quest.03A291C843D6F45E.title: "Iron Launcher Track"
+	quest.046BDF23C19BE4FF.quest_desc: ["&bBlack Steel Tank Valve&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.046BDF23C19BE4FF.quest_subtitle: "Heavy Rail Industry"
+	quest.046BDF23C19BE4FF.title: "Black Steel Tank Valve"
+	quest.048C79F833840A4B.quest_desc: ["&bIron Tunnel Bore Head&r - part of the &eRail Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.048C79F833840A4B.quest_subtitle: "Rail Infrastructure"
+	quest.048C79F833840A4B.title: "Iron Tunnel Bore Head"
+	quest.053360B7C13DC7EA.quest_desc: ["&bRedstone Proxy (update)&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nRecipe ingredients include: &fRedstone Proxy&r."]
+	quest.053360B7C13DC7EA.quest_subtitle: "Automation \\& Quarrying"
+	quest.053360B7C13DC7EA.title: "Redstone Proxy (update)"
+	quest.05BFCC326B9C3E00.quest_desc: ["&bMagenta Sticky Note&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.05BFCC326B9C3E00.quest_subtitle: "Automation \\& Quarrying"
+	quest.05BFCC326B9C3E00.title: "Magenta Sticky Note"
+	quest.0620331E56D8179F.quest_desc: ["&bBattery&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nRecipe ingredients include: &fRedstone Bit&r."]
+	quest.0620331E56D8179F.quest_subtitle: "Automation \\& Quarrying"
+	quest.0620331E56D8179F.title: "Battery"
+	quest.06D5CE5ECABA972A.quest_desc: ["&bGreen Steel Tank Gauge&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.06D5CE5ECABA972A.quest_subtitle: "Heavy Rail Industry"
+	quest.06D5CE5ECABA972A.title: "Green Steel Tank Gauge"
+	quest.0706A5E38D4B2E7E.quest_desc: ["&bBlack Floppy Disk&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0706A5E38D4B2E7E.quest_subtitle: "Automation \\& Quarrying"
+	quest.0706A5E38D4B2E7E.title: "Black Floppy Disk"
+	quest.080FBE0AFB50AF20.quest_desc: ["&bPurple Steel Tank Valve&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.080FBE0AFB50AF20.quest_subtitle: "Heavy Rail Industry"
+	quest.080FBE0AFB50AF20.title: "Purple Steel Tank Valve"
+	quest.0829CD7603518BEB.quest_desc: ["&bAdvanced Routing Connector (NOT)&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nRecipe ingredients include: &fRouting Connector&r."]
+	quest.0829CD7603518BEB.quest_subtitle: "Automation \\& Quarrying"
+	quest.0829CD7603518BEB.title: "Advanced Routing Connector (NOT)"
+	quest.08DCE07CC22C7833.quest_desc: ["Fire up Railcraft boilers, turbines, locomotives, and industrial carts."]
+	quest.08DCE07CC22C7833.quest_subtitle: "Heavy Rail Industry"
+	quest.08DCE07CC22C7833.title: "&6II. Locomotives, Rolling Machine \\& Boilers"
+	quest.095036A26D9069F4.quest_desc: ["&bLight Gray Steel Tank Valve&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.095036A26D9069F4.quest_subtitle: "Heavy Rail Industry"
+	quest.095036A26D9069F4.title: "Light Gray Steel Tank Valve"
+	quest.09A9F7C58268B2E0.quest_desc: ["&bWooden Rail&r - part of the &eRail Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fWooden Tie&r."]
+	quest.09A9F7C58268B2E0.quest_subtitle: "Rail Infrastructure"
+	quest.09A9F7C58268B2E0.title: "Wooden Rail"
+	quest.09EBA10522B51D0E.quest_desc: ["&bSilver Nugget&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fSilver Ingot&r."]
+	quest.09EBA10522B51D0E.quest_subtitle: "Heavy Rail Industry"
+	quest.09EBA10522B51D0E.title: "Silver Nugget"
+	quest.0A0ABBFDF371C99B.quest_desc: ["&bBronze Ingot&r - part of the &eRail Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fBlock of Bronze&r, &fBronze Nugget&r."]
+	quest.0A0ABBFDF371C99B.quest_subtitle: "Rail Infrastructure"
+	quest.0A0ABBFDF371C99B.title: "Bronze Ingot"
+	quest.0A11D8E04E22AFC5.quest_desc: ["&bRedstone Proxy&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nRecipe ingredients include: &fMachine Frame&r."]
+	quest.0A11D8E04E22AFC5.quest_subtitle: "Automation \\& Quarrying"
+	quest.0A11D8E04E22AFC5.title: "Redstone Proxy"
+	quest.0A59F2DE03E66643.quest_desc: ["&bYellow Connector&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0A59F2DE03E66643.quest_subtitle: "Automation \\& Quarrying"
+	quest.0A59F2DE03E66643.title: "Yellow Connector"
+	quest.0B35E142FF3E0643.quest_desc: ["&bAntenna Dish&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0B35E142FF3E0643.quest_subtitle: "Automation \\& Quarrying"
+	quest.0B35E142FF3E0643.title: "Antenna Dish"
+	quest.0BDF639422A22A4F.quest_desc: ["&bPink Steel Tank Gauge&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0BDF639422A22A4F.quest_subtitle: "Heavy Rail Industry"
+	quest.0BDF639422A22A4F.title: "Pink Steel Tank Gauge"
+	quest.0C5D6490F400B302.quest_desc: ["&bLight Blue Steel Tank Gauge&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0C5D6490F400B302.quest_subtitle: "Heavy Rail Industry"
+	quest.0C5D6490F400B302.title: "Light Blue Steel Tank Gauge"
+	quest.0CA21DEABF995437.quest_desc: ["&bWhite Iron Tank Valve&r - part of the &eRail Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0CA21DEABF995437.quest_subtitle: "Rail Infrastructure"
+	quest.0CA21DEABF995437.title: "White Iron Tank Valve"
+	quest.0CAEBC8B894B32EC.quest_desc: ["&bBrown Steel Tank Gauge&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0CAEBC8B894B32EC.quest_subtitle: "Heavy Rail Industry"
+	quest.0CAEBC8B894B32EC.title: "Brown Steel Tank Gauge"
+	quest.0FBB396DAF276458.quest_desc: ["&bStrap Iron Coupler Track&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fCoupler Track Kit&r, &fStrap Iron Track&r."]
+	quest.0FBB396DAF276458.quest_subtitle: "Heavy Rail Industry"
+	quest.0FBB396DAF276458.title: "Strap Iron Coupler Track"
+	quest.0FC0D7441ED81795.quest_desc: ["&bIron One-Way Track&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fOne-Way Track Kit&r."]
+	quest.0FC0D7441ED81795.quest_subtitle: "Heavy Rail Industry"
+	quest.0FC0D7441ED81795.title: "Iron One-Way Track"
+	quest.1157C0DD3CDA333E.quest_desc: ["&bBlack Iron Tank Valve&r - part of the &eRail Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1157C0DD3CDA333E.quest_subtitle: "Rail Infrastructure"
+	quest.1157C0DD3CDA333E.title: "Black Iron Tank Valve"
+	quest.117DAA5339B49FB2.quest_desc: ["&bCyan Floppy Disk&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.117DAA5339B49FB2.quest_subtitle: "Automation \\& Quarrying"
+	quest.117DAA5339B49FB2.title: "Cyan Floppy Disk"
+	quest.127D0E948E8EB3A7.quest_desc: ["&bGray Logic Array&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.127D0E948E8EB3A7.quest_subtitle: "Automation \\& Quarrying"
+	quest.127D0E948E8EB3A7.title: "Gray Logic Array"
+	quest.128D68AA43482CD7.quest_desc: ["&bGreen Steel Tank Valve&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.128D68AA43482CD7.quest_subtitle: "Heavy Rail Industry"
+	quest.128D68AA43482CD7.title: "Green Steel Tank Valve"
+	quest.131B67D98583ED0F.quest_desc: ["&bFaster Work Module&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.131B67D98583ED0F.quest_subtitle: "Automation \\& Quarrying"
+	quest.131B67D98583ED0F.title: "Faster Work Module"
+	quest.132EDD543B1FCC42.quest_desc: ["&bStone Plate&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.132EDD543B1FCC42.quest_subtitle: "Automation \\& Quarrying"
+	quest.132EDD543B1FCC42.title: "Stone Plate"
+	quest.140EFFDCFF2082A1.quest_desc: ["&bGreen Sticky Note&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.140EFFDCFF2082A1.quest_subtitle: "Automation \\& Quarrying"
+	quest.140EFFDCFF2082A1.title: "Green Sticky Note"
+	quest.1435EB381F0B06E4.quest_desc: ["&bPurple Floppy Disk&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1435EB381F0B06E4.quest_subtitle: "Automation \\& Quarrying"
+	quest.1435EB381F0B06E4.title: "Purple Floppy Disk"
+	quest.15A2D0D6190AD78F.quest_desc: ["&bMagenta Iron Tank Valve&r - part of the &eRail Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.15A2D0D6190AD78F.quest_subtitle: "Rail Infrastructure"
+	quest.15A2D0D6190AD78F.title: "Magenta Iron Tank Valve"
+	quest.15FB728791FA6A73.quest_desc: ["&bLight Gray Iron Tank Gauge&r - part of the &eRail Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.15FB728791FA6A73.quest_subtitle: "Rail Infrastructure"
+	quest.15FB728791FA6A73.title: "Light Gray Iron Tank Gauge"
+	quest.1722CC2348575491.quest_desc: ["&bCyan Steel Tank Valve&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1722CC2348575491.quest_subtitle: "Heavy Rail Industry"
+	quest.1722CC2348575491.title: "Cyan Steel Tank Valve"
+	quest.17237718003519A4.quest_desc: ["&bBrown Logic Array&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.17237718003519A4.quest_subtitle: "Automation \\& Quarrying"
+	quest.17237718003519A4.title: "Brown Logic Array"
+	quest.176DE62427FD50EC.quest_desc: ["&bGreen Iron Tank Gauge&r - part of the &eRail Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.176DE62427FD50EC.quest_subtitle: "Rail Infrastructure"
+	quest.176DE62427FD50EC.title: "Green Iron Tank Gauge"
+	quest.17D31229946AF482.quest_desc: ["&bWhite Logic Array&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.17D31229946AF482.quest_subtitle: "Automation \\& Quarrying"
+	quest.17D31229946AF482.title: "White Logic Array"
+	quest.182AE8EDCFC17C37.quest_desc: ["&bPolished Quarried Stone&r - part of the &eRail Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fQuarried Cobblestone&r, &fQuarried Stone&r."]
+	quest.182AE8EDCFC17C37.quest_subtitle: "Rail Infrastructure"
+	quest.182AE8EDCFC17C37.title: "Polished Quarried Stone"
+	quest.18B09EAD264A29BB.quest_desc: ["&bStrap Iron Booster Track&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fBooster Track Kit&r, &fStrap Iron Track&r."]
+	quest.18B09EAD264A29BB.quest_subtitle: "Heavy Rail Industry"
+	quest.18B09EAD264A29BB.title: "Strap Iron Booster Track"
+	quest.195769117299DCDD.quest_desc: ["&bStrap Iron Junction Track&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fWooden Rail&r, &fWooden Railbed&r."]
+	quest.195769117299DCDD.quest_subtitle: "Heavy Rail Industry"
+	quest.195769117299DCDD.title: "Strap Iron Junction Track"
+	quest.196A1368224F3231.quest_desc: ["&bMagenta Logic Array&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.196A1368224F3231.quest_subtitle: "Automation \\& Quarrying"
+	quest.196A1368224F3231.title: "Magenta Logic Array"
+	quest.19E116D409318715.quest_desc: ["&bYellow Iron Tank Gauge&r - part of the &eRail Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.19E116D409318715.quest_subtitle: "Rail Infrastructure"
+	quest.19E116D409318715.title: "Yellow Iron Tank Gauge"
+	quest.1BB20470A727A24E.quest_desc: ["&bGreen Logic Array&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1BB20470A727A24E.quest_subtitle: "Automation \\& Quarrying"
+	quest.1BB20470A727A24E.title: "Green Logic Array"
+	quest.1C0B52D819184D6E.quest_desc: ["&bZinc-Silver Battery&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fMedium Charge Wire Spool&r, &fCharge Terminal&r, &fSilver Electrode&r, &fZinc Electrode&r."]
+	quest.1C0B52D819184D6E.quest_subtitle: "Heavy Rail Industry"
+	quest.1C0B52D819184D6E.title: "Zinc-Silver Battery"
+	quest.1C360A73CB0DB5D8.quest_desc: ["&bPink Steel Tank Valve&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1C360A73CB0DB5D8.quest_subtitle: "Heavy Rail Industry"
+	quest.1C360A73CB0DB5D8.title: "Pink Steel Tank Valve"
+	quest.1CA4F5E5BDB0B502.quest_desc: ["&bOrange Sticky Note&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1CA4F5E5BDB0B502.quest_subtitle: "Automation \\& Quarrying"
+	quest.1CA4F5E5BDB0B502.title: "Orange Sticky Note"
+	quest.1CD5B40DC2A20D97.quest_desc: ["&bPurple Steel Tank Gauge&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1CD5B40DC2A20D97.quest_subtitle: "Heavy Rail Industry"
+	quest.1CD5B40DC2A20D97.title: "Purple Steel Tank Gauge"
+	quest.1D24B015B8A0D766.quest_desc: ["&bLead Ingot&r - part of the &eRail Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fDeepslate Lead Ore&r, &fBlock of Lead&r, &fLead Nugget&r, &fLead Ore&r, &fRaw Lead&r."]
+	quest.1D24B015B8A0D766.quest_subtitle: "Rail Infrastructure"
+	quest.1D24B015B8A0D766.title: "Lead Ingot"
+	quest.1E0F2EF5FB13BDD1.quest_desc: ["&bIron Detector Track&r - part of the &eRail Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fDetector Track Kit&r."]
+	quest.1E0F2EF5FB13BDD1.quest_subtitle: "Rail Infrastructure"
+	quest.1E0F2EF5FB13BDD1.title: "Iron Detector Track"
+	quest.1E9FD8030DBE4FB9.quest_desc: ["&bMultiplexer&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1E9FD8030DBE4FB9.quest_subtitle: "Automation \\& Quarrying"
+	quest.1E9FD8030DBE4FB9.title: "Multiplexer"
+	quest.1EF7FEDBE27876A6.quest_desc: ["&bQuarry Exp Collect Module&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1EF7FEDBE27876A6.quest_subtitle: "Automation \\& Quarrying"
+	quest.1EF7FEDBE27876A6.title: "Quarry Exp Collect Module"
+	quest.1F5C28A5D7E50249.quest_desc: ["&bMagenta Floppy Disk&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1F5C28A5D7E50249.quest_subtitle: "Automation \\& Quarrying"
+	quest.1F5C28A5D7E50249.title: "Magenta Floppy Disk"
+	quest.203D24A4084F810A.quest_desc: ["&bRed Sticky Note&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.203D24A4084F810A.quest_subtitle: "Automation \\& Quarrying"
+	quest.203D24A4084F810A.title: "Red Sticky Note"
+	quest.20939F615EA8B5A0.quest_desc: ["&bLight Blue Iron Tank Valve&r - part of the &eRail Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.20939F615EA8B5A0.quest_subtitle: "Rail Infrastructure"
+	quest.20939F615EA8B5A0.title: "Light Blue Iron Tank Valve"
+	quest.217E929218D08127.quest_desc: ["&bRed Connector&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.217E929218D08127.quest_subtitle: "Automation \\& Quarrying"
+	quest.217E929218D08127.title: "Red Connector"
+	quest.21D6EFF2D354879E.quest_desc: ["&bCopper Gear&r - part of the &eRail Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fGear Bushing&r."]
+	quest.21D6EFF2D354879E.quest_subtitle: "Rail Infrastructure"
+	quest.21D6EFF2D354879E.title: "Copper Gear"
+	quest.221294AB1F9A755C.quest_desc: ["&bEtched Quarried Stone&r - part of the &eRail Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fPolished Quarried Stone&r."]
+	quest.221294AB1F9A755C.quest_subtitle: "Rail Infrastructure"
+	quest.221294AB1F9A755C.title: "Etched Quarried Stone"
+	quest.22554C528BC1EEC7.quest_desc: ["&bRedstone Bit&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.22554C528BC1EEC7.quest_subtitle: "Automation \\& Quarrying"
+	quest.22554C528BC1EEC7.title: "Redstone Bit"
+	quest.229E634D1F0DBE65.quest_desc: ["&bAdvanced Yellow Connector&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nRecipe ingredients include: &fYellow Connector&r."]
+	quest.229E634D1F0DBE65.quest_subtitle: "Automation \\& Quarrying"
+	quest.229E634D1F0DBE65.title: "Advanced Yellow Connector"
+	quest.22B0B750E09C281A.quest_desc: ["&bMagenta Steel Tank Valve&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.22B0B750E09C281A.quest_subtitle: "Heavy Rail Industry"
+	quest.22B0B750E09C281A.title: "Magenta Steel Tank Valve"
+	quest.22E1403D71B671A2.quest_desc: ["&bGray Sticky Note&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.22E1403D71B671A2.quest_subtitle: "Automation \\& Quarrying"
+	quest.22E1403D71B671A2.title: "Gray Sticky Note"
+	quest.231CE242A9DD7818.quest_desc: ["&bPolished Abyssal Stone&r - part of the &eRail Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fAbyssal Cobblestone&r, &fAbyssal Stone&r."]
+	quest.231CE242A9DD7818.quest_subtitle: "Rail Infrastructure"
+	quest.231CE242A9DD7818.title: "Polished Abyssal Stone"
+	quest.233226603EBC9CEE.quest_desc: ["&bTin Ingot&r - part of the &eRail Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fDeepslate Tin Ore&r, &fBlock of Tin&r, &fTin Nugget&r, &fTin Ore&r, &fRaw Tin&r."]
+	quest.233226603EBC9CEE.quest_subtitle: "Rail Infrastructure"
+	quest.233226603EBC9CEE.title: "Tin Ingot"
+	quest.234523FDC0B14AB5.quest_desc: ["&bAdvanced Blue Connector&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nRecipe ingredients include: &fBlue Connector&r."]
+	quest.234523FDC0B14AB5.quest_subtitle: "Automation \\& Quarrying"
+	quest.234523FDC0B14AB5.title: "Advanced Blue Connector"
+	quest.248A09B2D20096DE.quest_desc: ["&bCyan Microchip&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nRecipe ingredients include: &fRedstone Circuit Board&r."]
+	quest.248A09B2D20096DE.quest_subtitle: "Automation \\& Quarrying"
+	quest.248A09B2D20096DE.title: "Cyan Microchip"
+	quest.249B6C262165024D.quest_desc: ["&bIron Booster Track&r - part of the &eRail Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fBooster Track Kit&r."]
+	quest.249B6C262165024D.quest_subtitle: "Rail Infrastructure"
+	quest.249B6C262165024D.title: "Iron Booster Track"
+	quest.268C1D2C01795966.quest_desc: ["&bRouting Cart Detector&r - part of the &eRail Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.268C1D2C01795966.quest_subtitle: "Rail Infrastructure"
+	quest.268C1D2C01795966.title: "Routing Cart Detector"
+	quest.275DCE7FCF00D64A.quest_desc: ["&bRed Logic Array&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.275DCE7FCF00D64A.quest_subtitle: "Automation \\& Quarrying"
+	quest.275DCE7FCF00D64A.title: "Red Logic Array"
+	quest.27D76226DE3CA848.quest_desc: ["&bElectric Routing Track&r - part of the &eRail Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fElectric Track&r, &fRouting Track Kit&r."]
+	quest.27D76226DE3CA848.quest_subtitle: "Rail Infrastructure"
+	quest.27D76226DE3CA848.title: "Electric Routing Track"
+	quest.27FD9AB98B63596D.quest_desc: ["&bYellow Sticky Note&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.27FD9AB98B63596D.quest_subtitle: "Automation \\& Quarrying"
+	quest.27FD9AB98B63596D.title: "Yellow Sticky Note"
+	quest.289F0C5B9D657404.quest_desc: ["&bLime Floppy Disk&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.289F0C5B9D657404.quest_subtitle: "Automation \\& Quarrying"
+	quest.289F0C5B9D657404.title: "Lime Floppy Disk"
+	quest.294A6C79BA59C5EA.quest_desc: ["&bAdvanced Red Connector&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nRecipe ingredients include: &fRed Connector&r."]
+	quest.294A6C79BA59C5EA.quest_subtitle: "Automation \\& Quarrying"
+	quest.294A6C79BA59C5EA.title: "Advanced Red Connector"
+	quest.2953E712E35795FB.quest_desc: ["&bHexidecrubrometer&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2953E712E35795FB.quest_subtitle: "Automation \\& Quarrying"
+	quest.2953E712E35795FB.title: "Hexidecrubrometer"
+	quest.296F3293869AA500.quest_desc: ["&bIron Disembarking Track&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fDisembarking Track Kit&r."]
+	quest.296F3293869AA500.quest_subtitle: "Heavy Rail Industry"
+	quest.296F3293869AA500.title: "Iron Disembarking Track"
+	quest.29E2A6304F0802D5.quest_desc: ["&bWhite Iron Tank Gauge&r - part of the &eRail Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.29E2A6304F0802D5.quest_subtitle: "Rail Infrastructure"
+	quest.29E2A6304F0802D5.title: "White Iron Tank Gauge"
+	quest.2A4145210D2F4642.quest_desc: ["&bBrown Microchip&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nRecipe ingredients include: &fRedstone Circuit Board&r."]
+	quest.2A4145210D2F4642.quest_subtitle: "Automation \\& Quarrying"
+	quest.2A4145210D2F4642.title: "Brown Microchip"
+	quest.2AA8D76BD228EFD7.quest_desc: ["&bStrap Iron Launcher Track&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fLauncher Track Kit&r, &fStrap Iron Track&r."]
+	quest.2AA8D76BD228EFD7.quest_subtitle: "Heavy Rail Industry"
+	quest.2AA8D76BD228EFD7.title: "Strap Iron Launcher Track"
+	quest.2CF879B613E19B02.quest_desc: ["&bFacade&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2CF879B613E19B02.quest_subtitle: "Automation \\& Quarrying"
+	quest.2CF879B613E19B02.title: "Facade"
+	quest.2D0A67907722BF51.quest_desc: ["&bBlue Steel Tank Gauge&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2D0A67907722BF51.quest_subtitle: "Heavy Rail Industry"
+	quest.2D0A67907722BF51.title: "Blue Steel Tank Gauge"
+	quest.2D2DC5CB5FC96B8E.quest_desc: ["&bGray Iron Tank Gauge&r - part of the &eRail Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2D2DC5CB5FC96B8E.quest_subtitle: "Rail Infrastructure"
+	quest.2D2DC5CB5FC96B8E.title: "Gray Iron Tank Gauge"
+	quest.2D459041711476B5.quest_desc: ["&bMarker Plus&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2D459041711476B5.quest_subtitle: "Automation \\& Quarrying"
+	quest.2D459041711476B5.title: "Marker Plus"
+	quest.2DFF60F3D409A098.quest_desc: ["&bStrap Iron Whistle Track&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fStrap Iron Track&r, &fWhistle Track Kit&r."]
+	quest.2DFF60F3D409A098.quest_subtitle: "Heavy Rail Industry"
+	quest.2DFF60F3D409A098.title: "Strap Iron Whistle Track"
+	quest.2EEBA9692166883D.quest_desc: ["&bRedstone Circuit Board&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2EEBA9692166883D.quest_subtitle: "Automation \\& Quarrying"
+	quest.2EEBA9692166883D.title: "Redstone Circuit Board"
+	quest.2FA7A203AAE6C4DE.quest_desc: ["&bBlue Logic Array&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2FA7A203AAE6C4DE.quest_subtitle: "Automation \\& Quarrying"
+	quest.2FA7A203AAE6C4DE.title: "Blue Logic Array"
+	quest.2FD4BB5B5984B5EE.quest_desc: ["&bBlack Microchip&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nRecipe ingredients include: &fRedstone Circuit Board&r."]
+	quest.2FD4BB5B5984B5EE.quest_subtitle: "Automation \\& Quarrying"
+	quest.2FD4BB5B5984B5EE.title: "Black Microchip"
+	quest.300A1C1719BDB68B.quest_desc: ["&bCut Firestone&r - part of the &eRail Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fRaw Firestone&r."]
+	quest.300A1C1719BDB68B.quest_subtitle: "Rail Infrastructure"
+	quest.300A1C1719BDB68B.title: "Cut Firestone"
+	quest.303243FB750CBBC0.quest_desc: ["&bStone Railbed&r - part of the &eRail Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fStone Tie&r."]
+	quest.303243FB750CBBC0.quest_subtitle: "Rail Infrastructure"
+	quest.303243FB750CBBC0.title: "Stone Railbed"
+	quest.3066915D0BE77195.quest_desc: ["&bYellow Logic Array&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3066915D0BE77195.quest_subtitle: "Automation \\& Quarrying"
+	quest.3066915D0BE77195.title: "Yellow Logic Array"
+	quest.3087845E1F2E00A9.quest_desc: ["&bStrap Iron Buffer Stop Track&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fBuffer Stop Track Kit&r, &fStrap Iron Track&r."]
+	quest.3087845E1F2E00A9.quest_subtitle: "Heavy Rail Industry"
+	quest.3087845E1F2E00A9.title: "Strap Iron Buffer Stop Track"
+	quest.30C73EBB6B402534.quest_desc: ["&bStrap Iron Locomotive Track&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fLocomotive Track Kit&r, &fStrap Iron Track&r."]
+	quest.30C73EBB6B402534.quest_subtitle: "Heavy Rail Industry"
+	quest.30C73EBB6B402534.title: "Strap Iron Locomotive Track"
+	quest.32169D2561B8EC96.quest_desc: ["&bIron Gated Track&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fGated Track Kit&r."]
+	quest.32169D2561B8EC96.quest_subtitle: "Heavy Rail Industry"
+	quest.32169D2561B8EC96.title: "Iron Gated Track"
+	quest.322F6F2DBFC6A724.quest_desc: ["&bStrap Iron One-Way Track&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fOne-Way Track Kit&r, &fStrap Iron Track&r."]
+	quest.322F6F2DBFC6A724.quest_subtitle: "Heavy Rail Industry"
+	quest.322F6F2DBFC6A724.title: "Strap Iron One-Way Track"
+	quest.33F12D146E9D2C5B.quest_desc: ["&bGreen Floppy Disk&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.33F12D146E9D2C5B.quest_subtitle: "Automation \\& Quarrying"
+	quest.33F12D146E9D2C5B.title: "Green Floppy Disk"
+	quest.340709D71C271089.quest_desc: ["&bDiode&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.340709D71C271089.quest_subtitle: "Automation \\& Quarrying"
+	quest.340709D71C271089.title: "Diode"
+	quest.34F65C68F3D98117.quest_desc: ["&bStrap Iron Detector Track&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fDetector Track Kit&r, &fStrap Iron Track&r."]
+	quest.34F65C68F3D98117.quest_subtitle: "Heavy Rail Industry"
+	quest.34F65C68F3D98117.title: "Strap Iron Detector Track"
+	quest.35F8689CE6D75D82.quest_desc: ["&bEtched Abyssal Stone&r - part of the &eRail Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fPolished Abyssal Stone&r."]
+	quest.35F8689CE6D75D82.quest_subtitle: "Rail Infrastructure"
+	quest.35F8689CE6D75D82.title: "Etched Abyssal Stone"
+	quest.36B76AFB032856AD.quest_desc: ["Compact redstone microchips, multi-channel XNet cables, and enchanted quarry machinery."]
+	quest.36B76AFB032856AD.quest_subtitle: "Automation \\& Quarrying"
+	quest.36B76AFB032856AD.title: "&cIII. Redstone Circuits, XNet \\& QuarryPlus"
+	quest.37BB2332F802FC70.quest_desc: ["&bBronze Nugget&r - part of the &eRail Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fBronze Ingot&r."]
+	quest.37BB2332F802FC70.quest_subtitle: "Rail Infrastructure"
+	quest.37BB2332F802FC70.title: "Bronze Nugget"
+	quest.39D53010BDB09BA8.quest_desc: ["&bRed Steel Tank Gauge&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.39D53010BDB09BA8.quest_subtitle: "Heavy Rail Industry"
+	quest.39D53010BDB09BA8.title: "Red Steel Tank Gauge"
+	quest.3A11903692438A8D.quest_desc: ["&bOrange Steel Tank Gauge&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3A11903692438A8D.quest_subtitle: "Heavy Rail Industry"
+	quest.3A11903692438A8D.title: "Orange Steel Tank Gauge"
+	quest.3A8603676D4A8B2E.quest_desc: ["&bPink Iron Tank Valve&r - part of the &eRail Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3A8603676D4A8B2E.quest_subtitle: "Rail Infrastructure"
+	quest.3A8603676D4A8B2E.title: "Pink Iron Tank Valve"
+	quest.3B25F40B04793D25.quest_desc: ["&bBlue Connector&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3B25F40B04793D25.quest_subtitle: "Automation \\& Quarrying"
+	quest.3B25F40B04793D25.title: "Blue Connector"
+	quest.3C47ACC817AE9DA0.quest_desc: ["&bCyan Sticky Note&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3C47ACC817AE9DA0.quest_subtitle: "Automation \\& Quarrying"
+	quest.3C47ACC817AE9DA0.title: "Cyan Sticky Note"
+	quest.3C4DCDF4F1C1F5BF.quest_desc: ["&bStrap Iron Gated Track&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fGated Track Kit&r, &fStrap Iron Track&r."]
+	quest.3C4DCDF4F1C1F5BF.quest_subtitle: "Heavy Rail Industry"
+	quest.3C4DCDF4F1C1F5BF.title: "Strap Iron Gated Track"
+	quest.3D01701DD60FBE67.quest_desc: ["&bPink Iron Tank Gauge&r - part of the &eRail Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3D01701DD60FBE67.quest_subtitle: "Rail Infrastructure"
+	quest.3D01701DD60FBE67.title: "Pink Iron Tank Gauge"
+	quest.3DCB6E793ADD0AFB.quest_desc: ["&bLime Logic Array&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3DCB6E793ADD0AFB.quest_subtitle: "Automation \\& Quarrying"
+	quest.3DCB6E793ADD0AFB.title: "Lime Logic Array"
+	quest.3F36CA99213C47D0.quest_desc: ["&bSteel Anvil&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3F36CA99213C47D0.quest_subtitle: "Heavy Rail Industry"
+	quest.3F36CA99213C47D0.title: "Steel Anvil"
+	quest.3F9A8413B5FF9192.quest_desc: ["&bPurple Sticky Note&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3F9A8413B5FF9192.quest_subtitle: "Automation \\& Quarrying"
+	quest.3F9A8413B5FF9192.title: "Purple Sticky Note"
+	quest.40681106E72D8DAD.quest_desc: ["Lay high-speed, reinforced, and electric railway networks."]
+	quest.40681106E72D8DAD.quest_subtitle: "Rail Infrastructure"
+	quest.40681106E72D8DAD.title: "&eI. Railcraft Tracks, Ties \\& Signals"
+	quest.408D1828117EDEEF.quest_desc: ["&bYellow Iron Tank Valve&r - part of the &eRail Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.408D1828117EDEEF.quest_subtitle: "Rail Infrastructure"
+	quest.408D1828117EDEEF.title: "Yellow Iron Tank Valve"
+	quest.4093CE112D12E10B.quest_desc: ["&bPlacer Plus&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4093CE112D12E10B.quest_subtitle: "Automation \\& Quarrying"
+	quest.4093CE112D12E10B.title: "Placer Plus"
+	quest.4141578FD2997F1C.quest_desc: ["&bOrange Floppy Disk&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4141578FD2997F1C.quest_subtitle: "Automation \\& Quarrying"
+	quest.4141578FD2997F1C.title: "Orange Floppy Disk"
+	quest.41688EFFE93ED705.quest_desc: ["&bLight Blue Steel Tank Valve&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.41688EFFE93ED705.quest_subtitle: "Heavy Rail Industry"
+	quest.41688EFFE93ED705.title: "Light Blue Steel Tank Valve"
+	quest.419FC32907A401B2.quest_desc: ["&bChiseled Abyssal Stone&r - part of the &eRail Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fPolished Abyssal Stone&r."]
+	quest.419FC32907A401B2.quest_subtitle: "Rail Infrastructure"
+	quest.419FC32907A401B2.title: "Chiseled Abyssal Stone"
+	quest.41C31D144F1E2C8B.quest_desc: ["&bIron Whistle Track&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fWhistle Track Kit&r."]
+	quest.41C31D144F1E2C8B.quest_subtitle: "Heavy Rail Industry"
+	quest.41C31D144F1E2C8B.title: "Iron Whistle Track"
+	quest.420D7FE1450E00A8.quest_desc: ["&bRed Iron Tank Valve&r - part of the &eRail Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.420D7FE1450E00A8.quest_subtitle: "Rail Infrastructure"
+	quest.420D7FE1450E00A8.title: "Red Iron Tank Valve"
+	quest.4274FD83ADE04843.quest_desc: ["&bOrange Iron Tank Gauge&r - part of the &eRail Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4274FD83ADE04843.quest_subtitle: "Rail Infrastructure"
+	quest.4274FD83ADE04843.title: "Orange Iron Tank Gauge"
+	quest.42B9F306929A5762.quest_desc: ["&bLight Gray Steel Tank Gauge&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.42B9F306929A5762.quest_subtitle: "Heavy Rail Industry"
+	quest.42B9F306929A5762.title: "Light Gray Steel Tank Gauge"
+	quest.42CF6FD3063F8D07.quest_desc: ["&bBlack Logic Array&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.42CF6FD3063F8D07.quest_subtitle: "Automation \\& Quarrying"
+	quest.42CF6FD3063F8D07.title: "Black Logic Array"
+	quest.431B461503A9882C.quest_desc: ["&bStrap Iron Disembarking Track&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fDisembarking Track Kit&r, &fStrap Iron Track&r."]
+	quest.431B461503A9882C.quest_subtitle: "Heavy Rail Industry"
+	quest.431B461503A9882C.title: "Strap Iron Disembarking Track"
+	quest.4321C9C81303AF4B.quest_desc: ["&bIron Junction Track&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fStandard Rail&r, &fWooden Railbed&r."]
+	quest.4321C9C81303AF4B.quest_subtitle: "Heavy Rail Industry"
+	quest.4321C9C81303AF4B.title: "Iron Junction Track"
+	quest.4339427DA77ED560.quest_desc: ["&bBlue Iron Tank Valve&r - part of the &eRail Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4339427DA77ED560.quest_subtitle: "Rail Infrastructure"
+	quest.4339427DA77ED560.title: "Blue Iron Tank Valve"
+	quest.43A701EC0BA7C10C.quest_desc: ["&bChiseled Quarried Stone&r - part of the &eRail Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fPolished Quarried Stone&r."]
+	quest.43A701EC0BA7C10C.quest_subtitle: "Rail Infrastructure"
+	quest.43A701EC0BA7C10C.title: "Chiseled Quarried Stone"
+	quest.44D036E5DF2D38C1.quest_desc: ["&bLime Iron Tank Gauge&r - part of the &eRail Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.44D036E5DF2D38C1.quest_subtitle: "Rail Infrastructure"
+	quest.44D036E5DF2D38C1.title: "Lime Iron Tank Gauge"
+	quest.45DA32FA7FC37CAA.quest_desc: ["&bIron Coupler Track&r - part of the &eRail Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fCoupler Track Kit&r."]
+	quest.45DA32FA7FC37CAA.quest_subtitle: "Rail Infrastructure"
+	quest.45DA32FA7FC37CAA.title: "Iron Coupler Track"
+	quest.46478FD417D5F711.quest_desc: ["&bTin Plate&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.46478FD417D5F711.quest_subtitle: "Heavy Rail Industry"
+	quest.46478FD417D5F711.title: "Tin Plate"
+	quest.4685D8C80E217A79.quest_desc: ["&bAbandoned Routing Track&r - part of the &eRail Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fAbandoned Track&r, &fRouting Track Kit&r."]
+	quest.4685D8C80E217A79.quest_subtitle: "Rail Infrastructure"
+	quest.4685D8C80E217A79.title: "Abandoned Routing Track"
+	quest.47432855B6CA6906.quest_desc: ["&bPink Logic Array&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.47432855B6CA6906.quest_subtitle: "Automation \\& Quarrying"
+	quest.47432855B6CA6906.title: "Pink Logic Array"
+	quest.479E0F47AB29310D.quest_desc: ["&bBlock of Bronze&r - part of the &eRail Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fBronze Ingot&r."]
+	quest.479E0F47AB29310D.quest_subtitle: "Rail Infrastructure"
+	quest.479E0F47AB29310D.title: "Block of Bronze"
+	quest.482D5BA78AAC2741.quest_desc: ["&bOrange Iron Tank Valve&r - part of the &eRail Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.482D5BA78AAC2741.quest_subtitle: "Rail Infrastructure"
+	quest.482D5BA78AAC2741.title: "Orange Iron Tank Valve"
+	quest.4898416AB5871658.quest_desc: ["&bIron Control Track&r - part of the &eRail Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fControl Track Kit&r."]
+	quest.4898416AB5871658.quest_subtitle: "Rail Infrastructure"
+	quest.4898416AB5871658.title: "Iron Control Track"
+	quest.49E7F9F91AF89FFD.quest_desc: ["&bBlue Floppy Disk&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.49E7F9F91AF89FFD.quest_subtitle: "Automation \\& Quarrying"
+	quest.49E7F9F91AF89FFD.title: "Blue Floppy Disk"
+	quest.49F6A09590C00650.quest_desc: ["&bTin Electrode&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.49F6A09590C00650.quest_subtitle: "Heavy Rail Industry"
+	quest.49F6A09590C00650.title: "Tin Electrode"
+	quest.4A5A32DBCE3F58EC.quest_desc: ["&bAntenna&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4A5A32DBCE3F58EC.quest_subtitle: "Automation \\& Quarrying"
+	quest.4A5A32DBCE3F58EC.title: "Antenna"
+	quest.4A6B6A0FE684DDB3.quest_desc: ["&bStrap Iron Activator Track&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fActivator Track Kit&r, &fStrap Iron Track&r."]
+	quest.4A6B6A0FE684DDB3.quest_subtitle: "Heavy Rail Industry"
+	quest.4A6B6A0FE684DDB3.title: "Strap Iron Activator Track"
+	quest.4AB431710D727D4E.quest_desc: ["&bBlue Iron Tank Gauge&r - part of the &eRail Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4AB431710D727D4E.quest_subtitle: "Rail Infrastructure"
+	quest.4AB431710D727D4E.title: "Blue Iron Tank Gauge"
+	quest.4B1569A4B92BB2D8.quest_desc: ["&bLight Blue Sticky Note&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4B1569A4B92BB2D8.quest_subtitle: "Automation \\& Quarrying"
+	quest.4B1569A4B92BB2D8.title: "Light Blue Sticky Note"
+	quest.4B4810E91953C9D5.quest_desc: ["&bIron Locomotive Track&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fLocomotive Track Kit&r."]
+	quest.4B4810E91953C9D5.quest_subtitle: "Heavy Rail Industry"
+	quest.4B4810E91953C9D5.title: "Iron Locomotive Track"
+	quest.4B4D03B040620122.quest_desc: ["&bStrap Iron Locking Track&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fLocking Track Kit&r, &fStrap Iron Track&r."]
+	quest.4B4D03B040620122.quest_subtitle: "Heavy Rail Industry"
+	quest.4B4D03B040620122.title: "Strap Iron Locking Track"
+	quest.4B630E23CC0430A4.quest_desc: ["&bBlock of Tin&r - part of the &eRail Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fTin Ingot&r."]
+	quest.4B630E23CC0430A4.quest_subtitle: "Rail Infrastructure"
+	quest.4B630E23CC0430A4.title: "Block of Tin"
+	quest.4CCC1AFE39032684.quest_desc: ["&bLime Steel Tank Gauge&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4CCC1AFE39032684.quest_subtitle: "Heavy Rail Industry"
+	quest.4CCC1AFE39032684.title: "Lime Steel Tank Gauge"
+	quest.4CDDB37FA0CF7D24.quest_desc: ["&bBlack Steel Tank Gauge&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4CDDB37FA0CF7D24.quest_subtitle: "Heavy Rail Industry"
+	quest.4CDDB37FA0CF7D24.title: "Black Steel Tank Gauge"
+	quest.4D15388CF2DCE0AA.quest_desc: ["&bCalculator&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nRecipe ingredients include: &fRedstone Bit&r."]
+	quest.4D15388CF2DCE0AA.quest_subtitle: "Automation \\& Quarrying"
+	quest.4D15388CF2DCE0AA.title: "Calculator"
+	quest.4D7BCCA0D61F6142.quest_desc: ["&bOrange Logic Array&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4D7BCCA0D61F6142.quest_subtitle: "Automation \\& Quarrying"
+	quest.4D7BCCA0D61F6142.title: "Orange Logic Array"
+	quest.4D99F6DE1E764444.quest_desc: ["&bPink Floppy Disk&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4D99F6DE1E764444.quest_subtitle: "Automation \\& Quarrying"
+	quest.4D99F6DE1E764444.title: "Pink Floppy Disk"
+	quest.4F058CC7DAFC10C8.quest_desc: ["&bCopper Plate&r - part of the &eRail Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4F058CC7DAFC10C8.quest_subtitle: "Rail Infrastructure"
+	quest.4F058CC7DAFC10C8.title: "Copper Plate"
+	quest.4F53E5C363036ADF.quest_desc: ["&bWooden Railbed&r - part of the &eRail Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fWooden Tie&r."]
+	quest.4F53E5C363036ADF.quest_subtitle: "Rail Infrastructure"
+	quest.4F53E5C363036ADF.title: "Wooden Railbed"
+	quest.52B245AEBB77A3C1.quest_desc: ["&bIron Throttle Track&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fThrottle Track Kit&r."]
+	quest.52B245AEBB77A3C1.quest_subtitle: "Heavy Rail Industry"
+	quest.52B245AEBB77A3C1.title: "Iron Throttle Track"
+	quest.5346029D129B42FD.quest_desc: ["Automate sprawling factories using Railcraft rails \\& boilers, Steve's Carts, Little Big Redstone, MoreRed logic, and QuarryPlus."]
+	quest.5346029D129B42FD.quest_subtitle: "Tracks, Steam Locomotives, XNet \\& Redstone Chips"
+	quest.5346029D129B42FD.title: "&7Railcraft, Carts \\& Logic Logistics"
+	quest.534CC72243C5D3E6.quest_desc: ["&bRed Steel Tank Valve&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.534CC72243C5D3E6.quest_subtitle: "Heavy Rail Industry"
+	quest.534CC72243C5D3E6.title: "Red Steel Tank Valve"
+	quest.539BE550DF82043B.quest_desc: ["&bPink Sticky Note&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.539BE550DF82043B.quest_subtitle: "Automation \\& Quarrying"
+	quest.539BE550DF82043B.title: "Pink Sticky Note"
+	quest.548999E0ED5C9449.quest_desc: ["&bRefined Firestone&r - part of the &eRail Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fCracked Firestone&r, &fCut Firestone&r, &fRaw Firestone&r."]
+	quest.548999E0ED5C9449.quest_subtitle: "Rail Infrastructure"
+	quest.548999E0ED5C9449.title: "Refined Firestone"
+	quest.54CFF62438372CF2.quest_desc: ["&bEnchantment Mover&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.54CFF62438372CF2.quest_subtitle: "Automation \\& Quarrying"
+	quest.54CFF62438372CF2.title: "Enchantment Mover"
+	quest.552DAA6B9AFD0294.quest_desc: ["&bBlock of Silver&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fSilver Ingot&r."]
+	quest.552DAA6B9AFD0294.quest_subtitle: "Heavy Rail Industry"
+	quest.552DAA6B9AFD0294.title: "Block of Silver"
+	quest.557768AACA8080F5.quest_desc: ["&bLime Sticky Note&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.557768AACA8080F5.quest_subtitle: "Automation \\& Quarrying"
+	quest.557768AACA8080F5.title: "Lime Sticky Note"
+	quest.55B5A671F29EECB1.quest_desc: ["&bSoldering Table&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.55B5A671F29EECB1.quest_subtitle: "Automation \\& Quarrying"
+	quest.55B5A671F29EECB1.title: "Soldering Table"
+	quest.56727C8C5EA88751.quest_desc: ["&bRouting Table Book&r - part of the &eRail Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.56727C8C5EA88751.quest_subtitle: "Rail Infrastructure"
+	quest.56727C8C5EA88751.title: "Routing Table Book"
+	quest.56FBAFF9C44584FF.quest_desc: ["&bStrap Iron Wye Track&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fWooden Rail&r, &fWooden Railbed&r."]
+	quest.56FBAFF9C44584FF.quest_subtitle: "Heavy Rail Industry"
+	quest.56FBAFF9C44584FF.title: "Strap Iron Wye Track"
+	quest.57D4C1FB967E371B.quest_desc: ["&bRed Floppy Disk&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.57D4C1FB967E371B.quest_subtitle: "Automation \\& Quarrying"
+	quest.57D4C1FB967E371B.title: "Red Floppy Disk"
+	quest.57D6D98B5CA5773B.quest_desc: ["&bLight Blue Floppy Disk&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.57D6D98B5CA5773B.quest_subtitle: "Automation \\& Quarrying"
+	quest.57D6D98B5CA5773B.title: "Light Blue Floppy Disk"
+	quest.57FE2325E65B30AA.quest_desc: ["&bGray Steel Tank Gauge&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.57FE2325E65B30AA.quest_subtitle: "Heavy Rail Industry"
+	quest.57FE2325E65B30AA.title: "Gray Steel Tank Gauge"
+	quest.58A67DC9AB9119A1.quest_desc: ["&bLight Blue Iron Tank Gauge&r - part of the &eRail Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.58A67DC9AB9119A1.quest_subtitle: "Rail Infrastructure"
+	quest.58A67DC9AB9119A1.title: "Light Blue Iron Tank Gauge"
+	quest.58FF553C8A805066.quest_desc: ["&bBronze Electrode&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.58FF553C8A805066.quest_subtitle: "Heavy Rail Industry"
+	quest.58FF553C8A805066.title: "Bronze Electrode"
+	quest.59494F1A59279ACA.quest_desc: ["&bCyan Steel Tank Gauge&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.59494F1A59279ACA.quest_subtitle: "Heavy Rail Industry"
+	quest.59494F1A59279ACA.title: "Cyan Steel Tank Gauge"
+	quest.595688C8976B42A8.quest_desc: ["&bSteel Tunnel Bore Head&r - part of the &eRail Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.595688C8976B42A8.quest_subtitle: "Rail Infrastructure"
+	quest.595688C8976B42A8.title: "Steel Tunnel Bore Head"
+	quest.5A6B7F4C873605CA.quest_desc: ["&bBronze Tunnel Bore Head&r - part of the &eRail Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5A6B7F4C873605CA.quest_subtitle: "Rail Infrastructure"
+	quest.5A6B7F4C873605CA.title: "Bronze Tunnel Bore Head"
+	quest.5B043A6B7D73BCF7.quest_desc: ["&bBronze Gear&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fGear Bushing&r."]
+	quest.5B043A6B7D73BCF7.quest_subtitle: "Heavy Rail Industry"
+	quest.5B043A6B7D73BCF7.title: "Bronze Gear"
+	quest.5BD31D8239643BC5.quest_desc: ["&bIron Turnout Track&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fStandard Rail&r, &fWooden Railbed&r."]
+	quest.5BD31D8239643BC5.quest_subtitle: "Heavy Rail Industry"
+	quest.5BD31D8239643BC5.title: "Iron Turnout Track"
+	quest.5BD6AFC16E244145.quest_desc: ["&bMagenta Iron Tank Gauge&r - part of the &eRail Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5BD6AFC16E244145.quest_subtitle: "Rail Infrastructure"
+	quest.5BD6AFC16E244145.title: "Magenta Iron Tank Gauge"
+	quest.5C1ACD49F1EE53AC.quest_desc: ["&bOrange Steel Tank Valve&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5C1ACD49F1EE53AC.quest_subtitle: "Heavy Rail Industry"
+	quest.5C1ACD49F1EE53AC.title: "Orange Steel Tank Valve"
+	quest.5D0E26701A540AC2.quest_desc: ["&bLead Nugget&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fLead Ingot&r."]
+	quest.5D0E26701A540AC2.quest_subtitle: "Heavy Rail Industry"
+	quest.5D0E26701A540AC2.title: "Lead Nugget"
+	quest.5D80339408871128.quest_desc: ["&bGreen Connector&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5D80339408871128.quest_subtitle: "Automation \\& Quarrying"
+	quest.5D80339408871128.title: "Green Connector"
+	quest.5DD821105A9BC200.quest_desc: ["&bUpgrade: Redstone Control&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5DD821105A9BC200.quest_subtitle: "Heavy Rail Industry"
+	quest.5DD821105A9BC200.title: "Upgrade: Redstone Control"
+	quest.5F2F8E7453F7458A.quest_desc: ["&bMagenta Steel Tank Gauge&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5F2F8E7453F7458A.quest_subtitle: "Heavy Rail Industry"
+	quest.5F2F8E7453F7458A.title: "Magenta Steel Tank Gauge"
+	quest.5F85E4066BE66C39.quest_desc: ["&bGray Iron Tank Valve&r - part of the &eRail Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5F85E4066BE66C39.quest_subtitle: "Rail Infrastructure"
+	quest.5F85E4066BE66C39.title: "Gray Iron Tank Valve"
+	quest.5FB701DA1A089EFD.quest_desc: ["&bGray Floppy Disk&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5FB701DA1A089EFD.quest_subtitle: "Automation \\& Quarrying"
+	quest.5FB701DA1A089EFD.title: "Gray Floppy Disk"
+	quest.5FC7234BFDC10E2D.quest_desc: ["&bLight Gray Floppy Disk&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5FC7234BFDC10E2D.quest_subtitle: "Automation \\& Quarrying"
+	quest.5FC7234BFDC10E2D.title: "Light Gray Floppy Disk"
+	quest.5FFD3E49505A08B5.quest_desc: ["&bLight Gray Iron Tank Valve&r - part of the &eRail Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5FFD3E49505A08B5.quest_subtitle: "Rail Infrastructure"
+	quest.5FFD3E49505A08B5.title: "Light Gray Iron Tank Valve"
+	quest.61012E2BD3B0AA4F.quest_desc: ["&bLime Steel Tank Valve&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.61012E2BD3B0AA4F.quest_subtitle: "Heavy Rail Industry"
+	quest.61012E2BD3B0AA4F.title: "Lime Steel Tank Valve"
+	quest.627AEBBE47A4B47A.quest_desc: ["&bIron Routing Track&r - part of the &eRail Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fRouting Track Kit&r."]
+	quest.627AEBBE47A4B47A.quest_subtitle: "Rail Infrastructure"
+	quest.627AEBBE47A4B47A.title: "Iron Routing Track"
+	quest.628D5FF666D5CF9C.quest_desc: ["&bBlue Steel Tank Valve&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.628D5FF666D5CF9C.quest_subtitle: "Heavy Rail Industry"
+	quest.628D5FF666D5CF9C.title: "Blue Steel Tank Valve"
+	quest.62CA28F94D0EC158.quest_desc: ["&bTin Gear&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fGear Bushing&r."]
+	quest.62CA28F94D0EC158.quest_subtitle: "Heavy Rail Industry"
+	quest.62CA28F94D0EC158.title: "Tin Gear"
+	quest.637F8CD8CF2A50A8.quest_desc: ["&bNickel-Iron Battery&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fMedium Charge Wire Spool&r, &fCharge Terminal&r, &fIron Electrode&r, &fNickel Electrode&r."]
+	quest.637F8CD8CF2A50A8.quest_subtitle: "Heavy Rail Industry"
+	quest.637F8CD8CF2A50A8.title: "Nickel-Iron Battery"
+	quest.63EF0E0C27532F5D.quest_desc: ["&bRouting Connector&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.63EF0E0C27532F5D.quest_subtitle: "Automation \\& Quarrying"
+	quest.63EF0E0C27532F5D.title: "Routing Connector"
+	quest.63F56FB59455FCFE.quest_desc: ["&bBrown Floppy Disk&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.63F56FB59455FCFE.quest_subtitle: "Automation \\& Quarrying"
+	quest.63F56FB59455FCFE.title: "Brown Floppy Disk"
+	quest.6408604BDC372918.quest_desc: ["&bLight Gray Logic Array&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6408604BDC372918.quest_subtitle: "Automation \\& Quarrying"
+	quest.6408604BDC372918.title: "Light Gray Logic Array"
+	quest.649872C951B4C722.quest_desc: ["&bStrap Iron Throttle Track&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fStrap Iron Track&r, &fThrottle Track Kit&r."]
+	quest.649872C951B4C722.quest_subtitle: "Heavy Rail Industry"
+	quest.649872C951B4C722.title: "Strap Iron Throttle Track"
+	quest.64C64C5CE8E07295.quest_desc: ["&bBlack Sticky Note&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.64C64C5CE8E07295.quest_subtitle: "Automation \\& Quarrying"
+	quest.64C64C5CE8E07295.title: "Black Sticky Note"
+	quest.64D4ED96357E12F7.quest_desc: ["&bBlack Iron Tank Gauge&r - part of the &eRail Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.64D4ED96357E12F7.quest_subtitle: "Rail Infrastructure"
+	quest.64D4ED96357E12F7.title: "Black Iron Tank Gauge"
+	quest.6556BB3DC0C23333.quest_desc: ["&bIron Locking Track&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fLocking Track Kit&r."]
+	quest.6556BB3DC0C23333.quest_subtitle: "Heavy Rail Industry"
+	quest.6556BB3DC0C23333.title: "Iron Locking Track"
+	quest.66E03637F461AE5B.quest_desc: ["&bAdvanced Pump&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.66E03637F461AE5B.quest_subtitle: "Automation \\& Quarrying"
+	quest.66E03637F461AE5B.title: "Advanced Pump"
+	quest.67050B37E9E95E2F.quest_desc: ["&bCyan Iron Tank Gauge&r - part of the &eRail Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.67050B37E9E95E2F.quest_subtitle: "Rail Infrastructure"
+	quest.67050B37E9E95E2F.title: "Cyan Iron Tank Gauge"
+	quest.67058880F07C16BD.quest_desc: ["&bGray Steel Tank Valve&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.67058880F07C16BD.quest_subtitle: "Heavy Rail Industry"
+	quest.67058880F07C16BD.title: "Gray Steel Tank Valve"
+	quest.6929748F53C12B68.quest_desc: ["&bSilver Ingot&r - part of the &eRail Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fDeepslate Silver Ore&r, &fBlock of Silver&r, &fSilver Nugget&r, &fSilver Ore&r, &fRaw Silver&r."]
+	quest.6929748F53C12B68.quest_subtitle: "Rail Infrastructure"
+	quest.6929748F53C12B68.title: "Silver Ingot"
+	quest.69378DD2071936B3.quest_desc: ["&bBrown Iron Tank Gauge&r - part of the &eRail Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.69378DD2071936B3.quest_subtitle: "Rail Infrastructure"
+	quest.69378DD2071936B3.title: "Brown Iron Tank Gauge"
+	quest.69B07D89C63F48AB.quest_desc: ["&bBlue Microchip&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nRecipe ingredients include: &fRedstone Circuit Board&r."]
+	quest.69B07D89C63F48AB.quest_subtitle: "Automation \\& Quarrying"
+	quest.69B07D89C63F48AB.title: "Blue Microchip"
+	quest.6C36C2B3DF1AC0EC.quest_desc: ["&bComparator&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nRecipe ingredients include: &fRedstone Bit&r."]
+	quest.6C36C2B3DF1AC0EC.quest_subtitle: "Automation \\& Quarrying"
+	quest.6C36C2B3DF1AC0EC.title: "Comparator"
+	quest.6D6FB922E2D19812.quest_desc: ["&bStrap Iron Control Track&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fControl Track Kit&r, &fStrap Iron Track&r."]
+	quest.6D6FB922E2D19812.quest_subtitle: "Heavy Rail Industry"
+	quest.6D6FB922E2D19812.title: "Strap Iron Control Track"
+	quest.6D74850E4D0A6C85.quest_desc: ["&bRouting Network Cable&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6D74850E4D0A6C85.quest_subtitle: "Automation \\& Quarrying"
+	quest.6D74850E4D0A6C85.title: "Routing Network Cable"
+	quest.6E727791DB087251.quest_desc: ["&bStrap Iron Routing Track&r - part of the &eRail Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fRouting Track Kit&r, &fStrap Iron Track&r."]
+	quest.6E727791DB087251.quest_subtitle: "Rail Infrastructure"
+	quest.6E727791DB087251.title: "Strap Iron Routing Track"
+	quest.6F4A15EA1ECEE165.quest_desc: ["&bCopper Electrode&r - part of the &eRail Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6F4A15EA1ECEE165.quest_subtitle: "Rail Infrastructure"
+	quest.6F4A15EA1ECEE165.title: "Copper Electrode"
+	quest.6F5A33DC2E7198CB.quest_desc: ["&bStrap Iron Dumping Track&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fDumping Track Kit&r, &fStrap Iron Track&r."]
+	quest.6F5A33DC2E7198CB.quest_subtitle: "Heavy Rail Industry"
+	quest.6F5A33DC2E7198CB.title: "Strap Iron Dumping Track"
+	quest.703E107272D9A024.quest_desc: ["&bStrap Iron Turnout Track&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fWooden Rail&r, &fWooden Railbed&r."]
+	quest.703E107272D9A024.quest_subtitle: "Heavy Rail Industry"
+	quest.703E107272D9A024.title: "Strap Iron Turnout Track"
+	quest.704103F16761A8E0.quest_desc: ["&bSteel Ingot&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fIron Crowbar&r, &fSteel Axe&r, &fBlock of Steel&r, &fSteel Boots&r, &fSteel Chestplate&r."]
+	quest.704103F16761A8E0.quest_subtitle: "Heavy Rail Industry"
+	quest.704103F16761A8E0.title: "Steel Ingot"
+	quest.7064AFA5F219073A.quest_desc: ["&bStrap Iron Embarking Track&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fEmbarking Track Kit&r, &fStrap Iron Track&r."]
+	quest.7064AFA5F219073A.quest_subtitle: "Heavy Rail Industry"
+	quest.7064AFA5F219073A.title: "Strap Iron Embarking Track"
+	quest.70C7DEFC5648B03D.quest_desc: ["&bConnector Upgrade Kit&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.70C7DEFC5648B03D.quest_subtitle: "Automation \\& Quarrying"
+	quest.70C7DEFC5648B03D.title: "Connector Upgrade Kit"
+	quest.710F924A68CE078D.quest_desc: ["&bRemove Bedrock Module&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.710F924A68CE078D.quest_subtitle: "Automation \\& Quarrying"
+	quest.710F924A68CE078D.title: "Remove Bedrock Module"
+	quest.7149271D66F58FCE.quest_desc: ["&bReinforced Routing Track&r - part of the &eRail Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fReinforced Track&r, &fRouting Track Kit&r."]
+	quest.7149271D66F58FCE.quest_subtitle: "Rail Infrastructure"
+	quest.7149271D66F58FCE.title: "Reinforced Routing Track"
+	quest.714C381EAE0B85AF.quest_desc: ["&bIron Wye Track&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fStandard Rail&r, &fWooden Railbed&r."]
+	quest.714C381EAE0B85AF.quest_subtitle: "Heavy Rail Industry"
+	quest.714C381EAE0B85AF.title: "Iron Wye Track"
+	quest.71E4C2A6A9E45DBF.quest_desc: ["&bWhite Sticky Note&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.71E4C2A6A9E45DBF.quest_subtitle: "Automation \\& Quarrying"
+	quest.71E4C2A6A9E45DBF.title: "White Sticky Note"
+	quest.7212CB4EC14CC685.quest_desc: ["&bAntenna Base&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7212CB4EC14CC685.quest_subtitle: "Automation \\& Quarrying"
+	quest.7212CB4EC14CC685.title: "Antenna Base"
+	quest.72CC38B1B1CBF7FD.quest_desc: ["&bBrown Steel Tank Valve&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.72CC38B1B1CBF7FD.quest_subtitle: "Heavy Rail Industry"
+	quest.72CC38B1B1CBF7FD.title: "Brown Steel Tank Valve"
+	quest.732AFF104E531C8F.quest_desc: ["&bLight Gray Sticky Note&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.732AFF104E531C8F.quest_subtitle: "Automation \\& Quarrying"
+	quest.732AFF104E531C8F.title: "Light Gray Sticky Note"
+	quest.7488D616730FB59B.quest_desc: ["&bIron Crowbar&r - part of the &eRail Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7488D616730FB59B.quest_subtitle: "Rail Infrastructure"
+	quest.7488D616730FB59B.title: "Iron Crowbar"
+	quest.74AF2609738FB3C9.quest_desc: ["&bStatusChecker&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.74AF2609738FB3C9.quest_subtitle: "Automation \\& Quarrying"
+	quest.74AF2609738FB3C9.title: "StatusChecker"
+	quest.77BE0F8FC3E19D3E.quest_desc: ["&bPurple Logic Array&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.77BE0F8FC3E19D3E.quest_subtitle: "Automation \\& Quarrying"
+	quest.77BE0F8FC3E19D3E.title: "Purple Logic Array"
+	quest.77DA2FA4063F7053.quest_desc: ["&bIron Activator Track&r - part of the &eRail Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fActivator Track Kit&r."]
+	quest.77DA2FA4063F7053.quest_subtitle: "Rail Infrastructure"
+	quest.77DA2FA4063F7053.title: "Iron Activator Track"
+	quest.7822A2221FCDBA30.quest_desc: ["&bQuarry Y Setter&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7822A2221FCDBA30.quest_subtitle: "Automation \\& Quarrying"
+	quest.7822A2221FCDBA30.title: "Quarry Y Setter"
+	quest.78CA1751DE8D917A.quest_desc: ["&bRed Alloy Wire&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.78CA1751DE8D917A.quest_subtitle: "Automation \\& Quarrying"
+	quest.78CA1751DE8D917A.title: "Red Alloy Wire"
+	quest.78CB0A00D08DC413.quest_desc: ["&bBlue Sticky Note&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.78CB0A00D08DC413.quest_subtitle: "Automation \\& Quarrying"
+	quest.78CB0A00D08DC413.title: "Blue Sticky Note"
+	quest.7935866A77C8FF5A.quest_desc: ["&bIron Buffer Stop Track&r - part of the &eRail Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fBuffer Stop Track Kit&r."]
+	quest.7935866A77C8FF5A.quest_subtitle: "Rail Infrastructure"
+	quest.7935866A77C8FF5A.title: "Iron Buffer Stop Track"
+	quest.7958C747DE37925E.quest_desc: ["&bCyan Logic Array&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7958C747DE37925E.quest_subtitle: "Automation \\& Quarrying"
+	quest.7958C747DE37925E.title: "Cyan Logic Array"
+	quest.79ECC4DFD6028308.quest_desc: ["&bBitwise Diode&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.79ECC4DFD6028308.quest_subtitle: "Automation \\& Quarrying"
+	quest.79ECC4DFD6028308.title: "Bitwise Diode"
+	quest.7AA63360EC82C3E8.quest_desc: ["&bBronze Plate&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7AA63360EC82C3E8.quest_subtitle: "Heavy Rail Industry"
+	quest.7AA63360EC82C3E8.title: "Bronze Plate"
+	quest.7B560B8265F62BEF.quest_desc: ["&bRed Iron Tank Gauge&r - part of the &eRail Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7B560B8265F62BEF.quest_subtitle: "Rail Infrastructure"
+	quest.7B560B8265F62BEF.title: "Red Iron Tank Gauge"
+	quest.7B8EE1D6AB97407F.quest_desc: ["&bLight Blue Logic Array&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7B8EE1D6AB97407F.quest_subtitle: "Automation \\& Quarrying"
+	quest.7B8EE1D6AB97407F.title: "Light Blue Logic Array"
+	quest.7BB1BCED683F4745.quest_desc: ["&bRed Alloy Ingot&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7BB1BCED683F4745.quest_subtitle: "Automation \\& Quarrying"
+	quest.7BB1BCED683F4745.title: "Red Alloy Ingot"
+	quest.7CCC16699F25056B.quest_desc: ["&bQuarry Pump Module&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7CCC16699F25056B.quest_subtitle: "Automation \\& Quarrying"
+	quest.7CCC16699F25056B.title: "Quarry Pump Module"
+	quest.7CEBD5B9C44D2DE5.quest_desc: ["&bVoid Module&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7CEBD5B9C44D2DE5.quest_subtitle: "Automation \\& Quarrying"
+	quest.7CEBD5B9C44D2DE5.title: "Void Module"
+	quest.7DB34202380F3098.quest_desc: ["&bBrown Sticky Note&r - part of the &eAutomation \\& Quarrying&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7DB34202380F3098.quest_subtitle: "Automation \\& Quarrying"
+	quest.7DB34202380F3098.title: "Brown Sticky Note"
+	quest.7ED3C3942138ED5C.quest_desc: ["&bBlock of Lead&r - part of the &eHeavy Rail Industry&r progression track.\\n\\nRecipe ingredients include: &fLead Ingot&r."]
+	quest.7ED3C3942138ED5C.quest_subtitle: "Heavy Rail Industry"
+	quest.7ED3C3942138ED5C.title: "Block of Lead"
+	quest.7F05CD17CE9B5D0B.quest_desc: ["&bTin Nugget&r - part of the &eRail Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fTin Ingot&r."]
+	quest.7F05CD17CE9B5D0B.quest_subtitle: "Rail Infrastructure"
+	quest.7F05CD17CE9B5D0B.title: "Tin Nugget"
+	quest.7FC6C5A628A4186B.quest_desc: ["&bBrown Iron Tank Valve&r - part of the &eRail Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7FC6C5A628A4186B.quest_subtitle: "Rail Infrastructure"
+	quest.7FC6C5A628A4186B.title: "Brown Iron Tank Valve"
+}

@@ -1,0 +1,764 @@
+{
+	quest.00B26F9403ADEA91.quest_desc: ["&bBlock of Raw Silver&r - part of the &eSpirit Summoning&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.00B26F9403ADEA91.quest_subtitle: "Spirit Summoning"
+	quest.00B26F9403ADEA91.title: "Block of Raw Silver"
+	quest.01998C945E50AE3C.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.01998C945E50AE3C.quest_subtitle: "Alchemical Multiplication"
+	quest.01998C945E50AE3C.title: "Alchemical Sulfur %s"
+	quest.01C2651FA5AD62A6.quest_desc: ["&bApothecary Mortar&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fCatalyzing Gland&r."]
+	quest.01C2651FA5AD62A6.quest_subtitle: "Natural Magic \\& Relics"
+	quest.01C2651FA5AD62A6.title: "Apothecary Mortar"
+	quest.0203ABC880DC7E2B.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0203ABC880DC7E2B.quest_subtitle: "Alchemical Multiplication"
+	quest.0203ABC880DC7E2B.title: "Alchemical Sulfur %s"
+	quest.021A712549EC4A22.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.021A712549EC4A22.quest_subtitle: "Alchemical Multiplication"
+	quest.021A712549EC4A22.title: "Alchemical Sulfur %s"
+	quest.02F545A9CBB4838E.quest_desc: ["&bBook of Binding: Djinni (Bound)&r - part of the &eSpirit Summoning&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.02F545A9CBB4838E.quest_subtitle: "Spirit Summoning"
+	quest.02F545A9CBB4838E.title: "Book of Binding: Djinni (Bound)"
+	quest.0461B97A356F7814.quest_desc: ["&bChelicerae&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0461B97A356F7814.quest_subtitle: "Natural Magic \\& Relics"
+	quest.0461B97A356F7814.title: "Chelicerae"
+	quest.04AD6EB8AB652256.quest_desc: ["&bTaboo Book&r - part of the &eSpirit Summoning&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.04AD6EB8AB652256.quest_subtitle: "Spirit Summoning"
+	quest.04AD6EB8AB652256.title: "Taboo Book"
+	quest.04B1D825F5988BFD.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.04B1D825F5988BFD.quest_subtitle: "Alchemical Multiplication"
+	quest.04B1D825F5988BFD.title: "Alchemical Sulfur %s"
+	quest.052AD8BF84BA59C5.quest_desc: ["&bBlue Chalk&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fImpure Blue Chalk&r."]
+	quest.052AD8BF84BA59C5.quest_subtitle: "Spirit Summoning"
+	quest.052AD8BF84BA59C5.title: "Blue Chalk"
+	quest.05D7E5656F21F5C1.quest_desc: ["&bGray Chalk&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fImpure Gray Chalk&r."]
+	quest.05D7E5656F21F5C1.quest_subtitle: "Spirit Summoning"
+	quest.05D7E5656F21F5C1.title: "Gray Chalk"
+	quest.06C8C9F8AF8A916C.quest_desc: ["Chalks, Otherworld metals, Dimensional Matrices, and spirit-bound storage/miners."]
+	quest.06C8C9F8AF8A916C.quest_subtitle: "Spirit Summoning"
+	quest.06C8C9F8AF8A916C.title: "&5II. Occultism Chalk, Pentacles \\& Djinni"
+	quest.06EC2643F20CDB53.quest_desc: ["&bAttuned Standing Stone&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.06EC2643F20CDB53.quest_subtitle: "Natural Magic \\& Relics"
+	quest.06EC2643F20CDB53.title: "Attuned Standing Stone"
+	quest.071D45D8C32E5CC0.quest_desc: ["&bSpirit Campfire&r - part of the &eSpirit Summoning&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.071D45D8C32E5CC0.quest_subtitle: "Spirit Summoning"
+	quest.071D45D8C32E5CC0.title: "Spirit Campfire"
+	quest.0785F6BBD21A9C56.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0785F6BBD21A9C56.quest_subtitle: "Alchemical Multiplication"
+	quest.0785F6BBD21A9C56.title: "Alchemical Sulfur %s"
+	quest.078FA30DAF46C8E2.quest_desc: ["&bMagicbane&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fNebulous Heart&r."]
+	quest.078FA30DAF46C8E2.quest_subtitle: "Natural Magic \\& Relics"
+	quest.078FA30DAF46C8E2.title: "Magicbane"
+	quest.08071317F729ABDB.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.08071317F729ABDB.quest_subtitle: "Alchemical Multiplication"
+	quest.08071317F729ABDB.title: "Alchemical Sulfur %s"
+	quest.08919DF9A6935FC3.quest_desc: ["&bBark Knife&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.08919DF9A6935FC3.quest_subtitle: "Natural Magic \\& Relics"
+	quest.08919DF9A6935FC3.title: "Bark Knife"
+	quest.08DE78E542F396F2.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.08DE78E542F396F2.quest_subtitle: "Alchemical Multiplication"
+	quest.08DE78E542F396F2.title: "Alchemical Sulfur %s"
+	quest.09A9C0782728D114.quest_desc: ["&bGuardian Spike&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.09A9C0782728D114.quest_subtitle: "Natural Magic \\& Relics"
+	quest.09A9C0782728D114.title: "Guardian Spike"
+	quest.0A0F633749E2A66F.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0A0F633749E2A66F.quest_subtitle: "Alchemical Multiplication"
+	quest.0A0F633749E2A66F.title: "Alchemical Sulfur %s"
+	quest.0A4D2D2B1A8B0F29.quest_desc: ["&bBotanist's Shovel&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fAncient Wood Rod&r, &fInfused Iron Ingot&r."]
+	quest.0A4D2D2B1A8B0F29.quest_subtitle: "Natural Magic \\& Relics"
+	quest.0A4D2D2B1A8B0F29.title: "Botanist's Shovel"
+	quest.0A9A86240F58A17D.quest_desc: ["&bGrowth Powder&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fPestle&r."]
+	quest.0A9A86240F58A17D.quest_subtitle: "Natural Magic \\& Relics"
+	quest.0A9A86240F58A17D.title: "Growth Powder"
+	quest.0AF5F779C0FF3BDC.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0AF5F779C0FF3BDC.quest_subtitle: "Alchemical Multiplication"
+	quest.0AF5F779C0FF3BDC.title: "Alchemical Sulfur %s"
+	quest.0B20FA6502BFF300.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0B20FA6502BFF300.quest_subtitle: "Alchemical Multiplication"
+	quest.0B20FA6502BFF300.title: "Alchemical Sulfur %s"
+	quest.0B3F9B5EA385F63F.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0B3F9B5EA385F63F.quest_subtitle: "Alchemical Multiplication"
+	quest.0B3F9B5EA385F63F.title: "Alchemical Sulfur %s"
+	quest.0C773679266E27D6.quest_desc: ["&bAlchemical Niter %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nRecipe ingredients include: &fAlchemical Niter %s&r, &fPurified Gold&r."]
+	quest.0C773679266E27D6.quest_subtitle: "Alchemical Multiplication"
+	quest.0C773679266E27D6.title: "Alchemical Niter %s"
+	quest.0CAA122E72EBE4BF.quest_desc: ["&bIncense Brazier&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0CAA122E72EBE4BF.quest_subtitle: "Natural Magic \\& Relics"
+	quest.0CAA122E72EBE4BF.title: "Incense Brazier"
+	quest.0CBFCB8BBBC8FC73.quest_desc: ["&bRaw Iesnium&r - part of the &eSpirit Summoning&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0CBFCB8BBBC8FC73.quest_subtitle: "Spirit Summoning"
+	quest.0CBFCB8BBBC8FC73.title: "Raw Iesnium"
+	quest.0DB605C99D5A78A1.quest_desc: ["&bLarge Black Candle&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fLarge Candle&r."]
+	quest.0DB605C99D5A78A1.quest_subtitle: "Spirit Summoning"
+	quest.0DB605C99D5A78A1.title: "Large Black Candle"
+	quest.0F27304F749965FF.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0F27304F749965FF.quest_subtitle: "Alchemical Multiplication"
+	quest.0F27304F749965FF.title: "Alchemical Sulfur %s"
+	quest.0F317669D330D5B2.quest_desc: ["&bLime Chalk&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fImpure Lime Chalk&r."]
+	quest.0F317669D330D5B2.quest_subtitle: "Spirit Summoning"
+	quest.0F317669D330D5B2.title: "Lime Chalk"
+	quest.0FD272CF37C43189.quest_desc: ["&bImperceptible Builder&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fInfused Iron Ingot&r."]
+	quest.0FD272CF37C43189.quest_subtitle: "Natural Magic \\& Relics"
+	quest.0FD272CF37C43189.title: "Imperceptible Builder"
+	quest.11D7FAAD6823833B.quest_desc: ["&bSoulstrider's Shoes&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fIngot of the Depths&r."]
+	quest.11D7FAAD6823833B.quest_subtitle: "Natural Magic \\& Relics"
+	quest.11D7FAAD6823833B.title: "Soulstrider's Shoes"
+	quest.127A221F0887A9E1.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.127A221F0887A9E1.quest_subtitle: "Alchemical Multiplication"
+	quest.127A221F0887A9E1.title: "Alchemical Sulfur %s"
+	quest.13307B17DFE6F210.quest_desc: ["&bDark Copper Sacrificial Bowl&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fDark Sacrificial Bowl&r."]
+	quest.13307B17DFE6F210.quest_subtitle: "Spirit Summoning"
+	quest.13307B17DFE6F210.title: "Dark Copper Sacrificial Bowl"
+	quest.1356B3CBB0DB0730.quest_desc: ["&bLarge Candle&r - part of the &eSpirit Summoning&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1356B3CBB0DB0730.quest_subtitle: "Spirit Summoning"
+	quest.1356B3CBB0DB0730.title: "Large Candle"
+	quest.13E2C5F7A71594DE.quest_desc: ["&bWraith Node&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fNebulous Heart&r."]
+	quest.13E2C5F7A71594DE.quest_subtitle: "Natural Magic \\& Relics"
+	quest.13E2C5F7A71594DE.title: "Wraith Node"
+	quest.14C8E21231B5517B.quest_desc: ["&bCatalyzing Gland&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.14C8E21231B5517B.quest_subtitle: "Natural Magic \\& Relics"
+	quest.14C8E21231B5517B.title: "Catalyzing Gland"
+	quest.14FAFDDB93D96026.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.14FAFDDB93D96026.quest_subtitle: "Alchemical Multiplication"
+	quest.14FAFDDB93D96026.title: "Alchemical Sulfur %s"
+	quest.1520E8A35548964A.quest_desc: ["&bWorld Eye&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fEnvironmental Eye&r."]
+	quest.1520E8A35548964A.quest_subtitle: "Natural Magic \\& Relics"
+	quest.1520E8A35548964A.title: "World Eye"
+	quest.152EE4122D1D31B4.quest_desc: ["&bAncient Wood Rod&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.152EE4122D1D31B4.quest_subtitle: "Natural Magic \\& Relics"
+	quest.152EE4122D1D31B4.title: "Ancient Wood Rod"
+	quest.1548CB2C498A86EC.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1548CB2C498A86EC.quest_subtitle: "Alchemical Multiplication"
+	quest.1548CB2C498A86EC.title: "Alchemical Sulfur %s"
+	quest.16266494690E3D2D.quest_desc: ["&bSoulstrider's Chestplate&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fAncient Wood Rod&r, &fIngot of the Depths&r."]
+	quest.16266494690E3D2D.quest_subtitle: "Natural Magic \\& Relics"
+	quest.16266494690E3D2D.title: "Soulstrider's Chestplate"
+	quest.16302DB6358B5217.quest_desc: ["&bLarge Brown Candle&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fLarge Candle&r."]
+	quest.16302DB6358B5217.quest_subtitle: "Spirit Summoning"
+	quest.16302DB6358B5217.title: "Large Brown Candle"
+	quest.16413E760CF67CD1.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.16413E760CF67CD1.quest_subtitle: "Alchemical Multiplication"
+	quest.16413E760CF67CD1.title: "Alchemical Sulfur %s"
+	quest.165054934FEB8612.quest_desc: ["&bOtherstone Pedestal&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fOtherstone&r."]
+	quest.165054934FEB8612.quest_subtitle: "Spirit Summoning"
+	quest.165054934FEB8612.title: "Otherstone Pedestal"
+	quest.166475187330D4CD.quest_desc: ["&bSilver Ingot&r - part of the &eSpirit Summoning&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.166475187330D4CD.quest_subtitle: "Spirit Summoning"
+	quest.166475187330D4CD.title: "Silver Ingot"
+	quest.16ACF8D57DF8232A.quest_desc: ["&bOtherworldly Tablet&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fOtherrock&r, &fOtherstone&r."]
+	quest.16ACF8D57DF8232A.quest_subtitle: "Spirit Summoning"
+	quest.16ACF8D57DF8232A.title: "Otherworldly Tablet"
+	quest.16B6538D226C77EC.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.16B6538D226C77EC.quest_subtitle: "Alchemical Multiplication"
+	quest.16B6538D226C77EC.title: "Alchemical Sulfur %s"
+	quest.170A06B2FBE77C23.quest_desc: ["&bCrystallized Lava&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.170A06B2FBE77C23.quest_subtitle: "Alchemical Multiplication"
+	quest.170A06B2FBE77C23.title: "Crystallized Lava"
+	quest.177CFBB6FC590574.quest_desc: ["&bInfused Lenses&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fGlass Lenses&r."]
+	quest.177CFBB6FC590574.quest_subtitle: "Spirit Summoning"
+	quest.177CFBB6FC590574.title: "Infused Lenses"
+	quest.17936F6E2B32DB18.quest_desc: ["&bHopper Enhancement&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fInfused Iron Ingot&r."]
+	quest.17936F6E2B32DB18.quest_subtitle: "Natural Magic \\& Relics"
+	quest.17936F6E2B32DB18.title: "Hopper Enhancement"
+	quest.18D518641F898D28.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.18D518641F898D28.quest_subtitle: "Alchemical Multiplication"
+	quest.18D518641F898D28.title: "Alchemical Sulfur %s"
+	quest.190DD7A118C60F91.quest_desc: ["&bAncient Planks&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fAncient Bark&r, &fAncient Log&r."]
+	quest.190DD7A118C60F91.quest_subtitle: "Natural Magic \\& Relics"
+	quest.190DD7A118C60F91.title: "Ancient Planks"
+	quest.1A313177AE999615.quest_desc: ["&bTallow Block&r - part of the &eSpirit Summoning&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1A313177AE999615.quest_subtitle: "Spirit Summoning"
+	quest.1A313177AE999615.title: "Tallow Block"
+	quest.1A8F2674736C584A.quest_desc: ["&bEnvironmental Ocular&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fRose of Oblivion&r, &fEnvironmental Eye&r, &fGold Leaf&r, &fIngot of the Skies&r."]
+	quest.1A8F2674736C584A.quest_subtitle: "Natural Magic \\& Relics"
+	quest.1A8F2674736C584A.title: "Environmental Ocular"
+	quest.1A998CF857137881.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1A998CF857137881.quest_subtitle: "Alchemical Multiplication"
+	quest.1A998CF857137881.title: "Alchemical Sulfur %s"
+	quest.1AAD89CA7236E171.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1AAD89CA7236E171.quest_subtitle: "Alchemical Multiplication"
+	quest.1AAD89CA7236E171.title: "Alchemical Sulfur %s"
+	quest.1AC8523638A43BB8.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1AC8523638A43BB8.quest_subtitle: "Alchemical Multiplication"
+	quest.1AC8523638A43BB8.title: "Alchemical Sulfur %s"
+	quest.1AE4B2C4EF0CAE9F.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1AE4B2C4EF0CAE9F.quest_subtitle: "Alchemical Multiplication"
+	quest.1AE4B2C4EF0CAE9F.title: "Alchemical Sulfur %s"
+	quest.1B45DC4D2DC1F73B.quest_desc: ["&bRib Bone&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1B45DC4D2DC1F73B.quest_subtitle: "Natural Magic \\& Relics"
+	quest.1B45DC4D2DC1F73B.title: "Rib Bone"
+	quest.1B87E4D72CEBFAB6.quest_desc: ["&bBurnt Otherrock&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fPolished Otherrock&r."]
+	quest.1B87E4D72CEBFAB6.quest_subtitle: "Spirit Summoning"
+	quest.1B87E4D72CEBFAB6.title: "Burnt Otherrock"
+	quest.1BC855B1F0A2B412.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1BC855B1F0A2B412.quest_subtitle: "Alchemical Multiplication"
+	quest.1BC855B1F0A2B412.title: "Alchemical Sulfur %s"
+	quest.1C063D99ED21B789.quest_desc: ["&bMortar&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1C063D99ED21B789.quest_subtitle: "Natural Magic \\& Relics"
+	quest.1C063D99ED21B789.title: "Mortar"
+	quest.1C40CB8821C2DAF9.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1C40CB8821C2DAF9.quest_subtitle: "Alchemical Multiplication"
+	quest.1C40CB8821C2DAF9.title: "Alchemical Sulfur %s"
+	quest.1E25B3E4DF2204B9.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1E25B3E4DF2204B9.quest_subtitle: "Alchemical Multiplication"
+	quest.1E25B3E4DF2204B9.title: "Alchemical Sulfur %s"
+	quest.1EEA28CF508D7EF1.quest_desc: ["&bBucket of Infinite Color&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fInfused Iron Ingot&r, &fToken of Euphoria&r."]
+	quest.1EEA28CF508D7EF1.quest_subtitle: "Natural Magic \\& Relics"
+	quest.1EEA28CF508D7EF1.title: "Bucket of Infinite Color"
+	quest.1F1C6C0179029CE7.quest_desc: ["&bSoulstrider's Leggings&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fIngot of the Depths&r."]
+	quest.1F1C6C0179029CE7.quest_subtitle: "Natural Magic \\& Relics"
+	quest.1F1C6C0179029CE7.title: "Soulstrider's Leggings"
+	quest.1F4C5C5F71141D7E.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1F4C5C5F71141D7E.quest_subtitle: "Alchemical Multiplication"
+	quest.1F4C5C5F71141D7E.title: "Alchemical Sulfur %s"
+	quest.2033BE5BABCE6D90.quest_desc: ["&bLight Blue Chalk&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fImpure Light Blue Chalk&r."]
+	quest.2033BE5BABCE6D90.quest_subtitle: "Spirit Summoning"
+	quest.2033BE5BABCE6D90.title: "Light Blue Chalk"
+	quest.208DB3CDABFAD76C.quest_desc: ["Aura Generators, Botanical brews, Roots Rituals, and Reliquary Mob Charms."]
+	quest.208DB3CDABFAD76C.quest_subtitle: "Natural Magic \\& Relics"
+	quest.208DB3CDABFAD76C.title: "&aIII. Nature's Aura, Roots Classic \\& Reliquary"
+	quest.21F7A7BA07E09BFE.quest_desc: ["&bStaff of Shadows&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fAncient Wood Rod&r, &fToken of Terror&r."]
+	quest.21F7A7BA07E09BFE.quest_subtitle: "Natural Magic \\& Relics"
+	quest.21F7A7BA07E09BFE.title: "Staff of Shadows"
+	quest.21FA2811C30AF7E1.quest_desc: ["&bAlchemical Niter %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.21FA2811C30AF7E1.quest_subtitle: "Alchemical Multiplication"
+	quest.21FA2811C30AF7E1.title: "Alchemical Niter %s"
+	quest.2222CB0450CA4CD2.quest_desc: ["&bCyan Chalk&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fImpure Cyan Chalk&r."]
+	quest.2222CB0450CA4CD2.quest_subtitle: "Spirit Summoning"
+	quest.2222CB0450CA4CD2.title: "Cyan Chalk"
+	quest.228E553796A6387D.quest_desc: ["&bSquid Beak&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.228E553796A6387D.quest_subtitle: "Natural Magic \\& Relics"
+	quest.228E553796A6387D.title: "Squid Beak"
+	quest.22AF87AEF151659F.quest_desc: ["&bSpirit Grindstone&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fSpirit Attuned Crystal&r."]
+	quest.22AF87AEF151659F.quest_subtitle: "Spirit Summoning"
+	quest.22AF87AEF151659F.title: "Spirit Grindstone"
+	quest.22E89992558B4826.quest_desc: ["&bSurprisingly Substantial Satchel&r - part of the &eSpirit Summoning&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.22E89992558B4826.quest_subtitle: "Spirit Summoning"
+	quest.22E89992558B4826.title: "Surprisingly Substantial Satchel"
+	quest.2341EC9F16D8F1A9.quest_desc: ["&bBlock of Silver&r - part of the &eSpirit Summoning&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2341EC9F16D8F1A9.quest_subtitle: "Spirit Summoning"
+	quest.2341EC9F16D8F1A9.title: "Block of Silver"
+	quest.23FDCA0F58BEC7EA.quest_desc: ["&bImbuer&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.23FDCA0F58BEC7EA.quest_subtitle: "Natural Magic \\& Relics"
+	quest.23FDCA0F58BEC7EA.title: "Imbuer"
+	quest.2432C361F651F8D5.quest_desc: ["&bAlchemical Niter %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nRecipe ingredients include: &fAlchemical Niter %s&r, &fPurified Gold&r."]
+	quest.2432C361F651F8D5.quest_subtitle: "Alchemical Multiplication"
+	quest.2432C361F651F8D5.title: "Alchemical Niter %s"
+	quest.2528B68D837AA3AB.quest_desc: ["&bBotanist's Leggings&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fInfused Iron Ingot&r."]
+	quest.2528B68D837AA3AB.quest_subtitle: "Natural Magic \\& Relics"
+	quest.2528B68D837AA3AB.title: "Botanist's Leggings"
+	quest.271D1327D5200DCF.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.271D1327D5200DCF.quest_subtitle: "Alchemical Multiplication"
+	quest.271D1327D5200DCF.title: "Alchemical Sulfur %s"
+	quest.27EED7A04422BE5D.quest_desc: ["&bCrimson Cloth&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fNebulous Heart&r."]
+	quest.27EED7A04422BE5D.quest_subtitle: "Natural Magic \\& Relics"
+	quest.27EED7A04422BE5D.title: "Crimson Cloth"
+	quest.2890C840678FF47B.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2890C840678FF47B.quest_subtitle: "Alchemical Multiplication"
+	quest.2890C840678FF47B.title: "Alchemical Sulfur %s"
+	quest.28BB07C28B6E67BF.quest_desc: ["&bOtherstone Frame&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fOtherstone&r."]
+	quest.28BB07C28B6E67BF.quest_subtitle: "Spirit Summoning"
+	quest.28BB07C28B6E67BF.title: "Otherstone Frame"
+	quest.28CCB6C7036DBC84.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.28CCB6C7036DBC84.quest_subtitle: "Alchemical Multiplication"
+	quest.28CCB6C7036DBC84.title: "Alchemical Sulfur %s"
+	quest.2901B76056FC7D65.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2901B76056FC7D65.quest_subtitle: "Alchemical Multiplication"
+	quest.2901B76056FC7D65.title: "Alchemical Sulfur %s"
+	quest.29D72D32D398FE1A.quest_desc: ["&bSkyseeker's Shoes&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fIngot of the Skies&r."]
+	quest.29D72D32D398FE1A.quest_subtitle: "Natural Magic \\& Relics"
+	quest.29D72D32D398FE1A.title: "Skyseeker's Shoes"
+	quest.29DDB3BFB3808DFA.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.29DDB3BFB3808DFA.quest_subtitle: "Alchemical Multiplication"
+	quest.29DDB3BFB3808DFA.title: "Alchemical Sulfur %s"
+	quest.2A2A5ED796E6D416.quest_desc: ["&bLarge Orange Candle&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fLarge Candle&r."]
+	quest.2A2A5ED796E6D416.quest_subtitle: "Spirit Summoning"
+	quest.2A2A5ED796E6D416.title: "Large Orange Candle"
+	quest.2A38FDDB922F3F36.quest_desc: ["&bBook of Calling: Foliot Transporter&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fBook of Binding: Foliot (Bound)&r."]
+	quest.2A38FDDB922F3F36.quest_subtitle: "Spirit Summoning"
+	quest.2A38FDDB922F3F36.title: "Book of Calling: Foliot Transporter"
+	quest.2A8E567EE3D1E1C5.quest_desc: ["&bBurnt Otherstone&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fPolished Otherstone&r."]
+	quest.2A8E567EE3D1E1C5.quest_subtitle: "Spirit Summoning"
+	quest.2A8E567EE3D1E1C5.title: "Burnt Otherstone"
+	quest.2ACFC2D2D3C7FE6B.quest_desc: ["&bTwilight Cloak&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fCrimson Cloth&r."]
+	quest.2ACFC2D2D3C7FE6B.quest_subtitle: "Natural Magic \\& Relics"
+	quest.2ACFC2D2D3C7FE6B.title: "Twilight Cloak"
+	quest.2B8847F2ADF3B009.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nRecipe ingredients include: &fCrystallized Water&r."]
+	quest.2B8847F2ADF3B009.quest_subtitle: "Alchemical Multiplication"
+	quest.2B8847F2ADF3B009.title: "Alchemical Sulfur %s"
+	quest.2BE2925A9982423E.quest_desc: ["&bEntity Wormhole&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fOtherstone Frame&r."]
+	quest.2BE2925A9982423E.quest_subtitle: "Spirit Summoning"
+	quest.2BE2925A9982423E.title: "Entity Wormhole"
+	quest.2C95A78E6AAB8430.quest_desc: ["&bRaw Silver&r - part of the &eSpirit Summoning&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2C95A78E6AAB8430.quest_subtitle: "Spirit Summoning"
+	quest.2C95A78E6AAB8430.title: "Raw Silver"
+	quest.2D61E7DB79C1F1AB.quest_desc: ["&bEnder Satchel&r - part of the &eSpirit Summoning&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2D61E7DB79C1F1AB.quest_subtitle: "Spirit Summoning"
+	quest.2D61E7DB79C1F1AB.title: "Ender Satchel"
+	quest.2DA9461450EDA0B2.quest_desc: ["&bPestle&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2DA9461450EDA0B2.quest_subtitle: "Natural Magic \\& Relics"
+	quest.2DA9461450EDA0B2.title: "Pestle"
+	quest.2DB83558EA133C61.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2DB83558EA133C61.quest_subtitle: "Alchemical Multiplication"
+	quest.2DB83558EA133C61.title: "Alchemical Sulfur %s"
+	quest.2E408CFDC9489A0C.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2E408CFDC9489A0C.quest_subtitle: "Alchemical Multiplication"
+	quest.2E408CFDC9489A0C.title: "Alchemical Sulfur %s"
+	quest.2E8DBB9B40385422.quest_desc: ["&bBlack Chalk&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fImpure Black Chalk&r."]
+	quest.2E8DBB9B40385422.quest_subtitle: "Spirit Summoning"
+	quest.2E8DBB9B40385422.title: "Black Chalk"
+	quest.3091757702B1518D.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3091757702B1518D.quest_subtitle: "Alchemical Multiplication"
+	quest.3091757702B1518D.title: "Alchemical Sulfur %s"
+	quest.30C3D9F40BE76C82.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.30C3D9F40BE76C82.quest_subtitle: "Alchemical Multiplication"
+	quest.30C3D9F40BE76C82.title: "Alchemical Sulfur %s"
+	quest.30CCED3FD6BFE5D2.quest_desc: ["&bGreen Chalk&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fImpure Green Chalk&r."]
+	quest.30CCED3FD6BFE5D2.quest_subtitle: "Spirit Summoning"
+	quest.30CCED3FD6BFE5D2.title: "Green Chalk"
+	quest.30CE1D287CCE538B.quest_desc: ["&bFarming Stencil&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fBotanist's Hoe&r."]
+	quest.30CE1D287CCE538B.quest_subtitle: "Natural Magic \\& Relics"
+	quest.30CE1D287CCE538B.title: "Farming Stencil"
+	quest.31994F8B50DFE073.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.31994F8B50DFE073.quest_subtitle: "Alchemical Multiplication"
+	quest.31994F8B50DFE073.title: "Alchemical Sulfur %s"
+	quest.3270048EA684002E.quest_desc: ["&bOtherplanks&r - part of the &eSpirit Summoning&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3270048EA684002E.quest_subtitle: "Spirit Summoning"
+	quest.3270048EA684002E.title: "Otherplanks"
+	quest.33BAA747604C28D6.quest_desc: ["&bRooty Stew&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fOld Root&r."]
+	quest.33BAA747604C28D6.quest_subtitle: "Natural Magic \\& Relics"
+	quest.33BAA747604C28D6.title: "Rooty Stew"
+	quest.34E14C2AD7FF7E93.quest_desc: ["&bEye of the Storm&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fCatalyzing Gland&r."]
+	quest.34E14C2AD7FF7E93.quest_subtitle: "Natural Magic \\& Relics"
+	quest.34E14C2AD7FF7E93.title: "Eye of the Storm"
+	quest.35DE93E6695CD062.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.35DE93E6695CD062.quest_subtitle: "Alchemical Multiplication"
+	quest.35DE93E6695CD062.title: "Alchemical Sulfur %s"
+	quest.36B112F1A7ED91F0.quest_desc: ["Calcination ovens, alembic distillers, sal ammoniac, and element sulfur."]
+	quest.36B112F1A7ED91F0.quest_subtitle: "Alchemical Multiplication"
+	quest.36B112F1A7ED91F0.title: "&bI. Theurgy Calcination, Mercurial \\& Sulfur"
+	quest.3713C594AC8942D1.quest_desc: ["&bRedstone Aura Vaporizer&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fInfused Iron Ingot&r."]
+	quest.3713C594AC8942D1.quest_subtitle: "Natural Magic \\& Relics"
+	quest.3713C594AC8942D1.title: "Redstone Aura Vaporizer"
+	quest.379316F3942F51FD.quest_desc: ["&bOtherrock Pedestal&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fOtherrock&r."]
+	quest.379316F3942F51FD.quest_subtitle: "Spirit Summoning"
+	quest.379316F3942F51FD.title: "Otherrock Pedestal"
+	quest.3889DC439A6FE6E3.quest_desc: ["&bAura Detector&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fEnvironmental Eye&r, &fInfused Rock&r."]
+	quest.3889DC439A6FE6E3.quest_subtitle: "Natural Magic \\& Relics"
+	quest.3889DC439A6FE6E3.title: "Aura Detector"
+	quest.389E1DAE3A29489A.quest_desc: ["&bInfused Brick&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fInfused Rock&r."]
+	quest.389E1DAE3A29489A.quest_subtitle: "Natural Magic \\& Relics"
+	quest.389E1DAE3A29489A.title: "Infused Brick"
+	quest.38E54CD2825B75E3.quest_desc: ["&bLarge Green Candle&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fLarge Candle&r."]
+	quest.38E54CD2825B75E3.quest_subtitle: "Spirit Summoning"
+	quest.38E54CD2825B75E3.title: "Large Green Candle"
+	quest.3949E7087CAC4BC2.quest_desc: ["&bLarge Red Candle&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fLarge Candle&r."]
+	quest.3949E7087CAC4BC2.quest_subtitle: "Spirit Summoning"
+	quest.3949E7087CAC4BC2.title: "Large Red Candle"
+	quest.39FED208E25DFFDD.quest_desc: ["&bBarrel Assembly&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fNebulous Heart&r."]
+	quest.39FED208E25DFFDD.quest_subtitle: "Natural Magic \\& Relics"
+	quest.39FED208E25DFFDD.title: "Barrel Assembly"
+	quest.3A37762FE8DA4DED.quest_desc: ["&bYellow Chalk&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fImpure Yellow Chalk&r."]
+	quest.3A37762FE8DA4DED.quest_subtitle: "Spirit Summoning"
+	quest.3A37762FE8DA4DED.title: "Yellow Chalk"
+	quest.3ABF9219443D4567.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3ABF9219443D4567.quest_subtitle: "Alchemical Multiplication"
+	quest.3ABF9219443D4567.title: "Alchemical Sulfur %s"
+	quest.3B1F5483CFA5AC75.quest_desc: ["&bCrimson Meal&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3B1F5483CFA5AC75.quest_subtitle: "Natural Magic \\& Relics"
+	quest.3B1F5483CFA5AC75.title: "Crimson Meal"
+	quest.3B40DC43D3360325.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3B40DC43D3360325.quest_subtitle: "Alchemical Multiplication"
+	quest.3B40DC43D3360325.title: "Alchemical Sulfur %s"
+	quest.3C268E584946455A.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3C268E584946455A.quest_subtitle: "Alchemical Multiplication"
+	quest.3C268E584946455A.title: "Alchemical Sulfur %s"
+	quest.3C8FCF32F06D5E31.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3C8FCF32F06D5E31.quest_subtitle: "Alchemical Multiplication"
+	quest.3C8FCF32F06D5E31.title: "Alchemical Sulfur %s"
+	quest.3CB1E95AC06C07DF.quest_desc: ["&bLarge Light Blue Candle&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fLarge Candle&r."]
+	quest.3CB1E95AC06C07DF.quest_subtitle: "Spirit Summoning"
+	quest.3CB1E95AC06C07DF.title: "Large Light Blue Candle"
+	quest.3D847659C63678DC.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3D847659C63678DC.quest_subtitle: "Alchemical Multiplication"
+	quest.3D847659C63678DC.title: "Alchemical Sulfur %s"
+	quest.3D9A7D1704DB15E5.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3D9A7D1704DB15E5.quest_subtitle: "Alchemical Multiplication"
+	quest.3D9A7D1704DB15E5.title: "Alchemical Sulfur %s"
+	quest.3EC9E1D8DD1C1036.quest_desc: ["&bMysterious Egg Icon&r - part of the &eSpirit Summoning&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3EC9E1D8DD1C1036.quest_subtitle: "Spirit Summoning"
+	quest.3EC9E1D8DD1C1036.title: "Mysterious Egg Icon"
+	quest.3F1A03AC7DEC85E5.quest_desc: ["&bInfused Rock&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3F1A03AC7DEC85E5.quest_subtitle: "Natural Magic \\& Relics"
+	quest.3F1A03AC7DEC85E5.title: "Infused Rock"
+	quest.3FB4E30995045F38.quest_desc: ["Multiply ores through Theurgy Mercurial \\& Sulfur alchemy, summon Marid \\& Afrit spirits in Occultism, harness Nature's Aura, and craft Reliquary \\& Roots charms."]
+	quest.3FB4E30995045F38.quest_subtitle: "Alchemical Sulfur, Spirit Summoning \\& Ancient Relics"
+	quest.3FB4E30995045F38.title: "&2Theurgy, Occultism, Aura \\& Reliquary"
+	quest.40285D21D8618E1D.quest_desc: ["&bHand of Time&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.40285D21D8618E1D.quest_subtitle: "Natural Magic \\& Relics"
+	quest.40285D21D8618E1D.title: "Hand of Time"
+	quest.40325058CF896350.quest_desc: ["&bMolten Core&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.40325058CF896350.quest_subtitle: "Natural Magic \\& Relics"
+	quest.40325058CF896350.title: "Molten Core"
+	quest.408EF8E4C62C7EC3.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.408EF8E4C62C7EC3.quest_subtitle: "Alchemical Multiplication"
+	quest.408EF8E4C62C7EC3.title: "Alchemical Sulfur %s"
+	quest.40C75639615565F9.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.40C75639615565F9.quest_subtitle: "Alchemical Multiplication"
+	quest.40C75639615565F9.title: "Alchemical Sulfur %s"
+	quest.41001730708449FA.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.41001730708449FA.quest_subtitle: "Alchemical Multiplication"
+	quest.41001730708449FA.title: "Alchemical Sulfur %s"
+	quest.418945BDF825113F.quest_desc: ["&bLarge Cyan Candle&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fLarge Candle&r."]
+	quest.418945BDF825113F.quest_subtitle: "Spirit Summoning"
+	quest.418945BDF825113F.title: "Large Cyan Candle"
+	quest.41FE51D0793404B7.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.41FE51D0793404B7.quest_subtitle: "Alchemical Multiplication"
+	quest.41FE51D0793404B7.title: "Alchemical Sulfur %s"
+	quest.42400AFC46DC7483.quest_desc: ["&bBlock of the Depths&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fIngot of the Depths&r."]
+	quest.42400AFC46DC7483.quest_subtitle: "Natural Magic \\& Relics"
+	quest.42400AFC46DC7483.title: "Block of the Depths"
+	quest.4283647AB904025A.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4283647AB904025A.quest_subtitle: "Alchemical Multiplication"
+	quest.4283647AB904025A.title: "Alchemical Sulfur %s"
+	quest.42BEAF3FE0D10394.quest_desc: ["&bWitherless Rose&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fFertile Essence&r."]
+	quest.42BEAF3FE0D10394.quest_subtitle: "Natural Magic \\& Relics"
+	quest.42BEAF3FE0D10394.title: "Witherless Rose"
+	quest.4341D449E6DBC30D.quest_desc: ["&bItem Grounder&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fInfused Iron Ingot&r."]
+	quest.4341D449E6DBC30D.quest_subtitle: "Natural Magic \\& Relics"
+	quest.4341D449E6DBC30D.title: "Item Grounder"
+	quest.448655664CCE0297.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.448655664CCE0297.quest_subtitle: "Alchemical Multiplication"
+	quest.448655664CCE0297.title: "Alchemical Sulfur %s"
+	quest.44CFE1AB0951479B.quest_desc: ["&bMutating Powder&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fGrowth Powder&r, &fPestle&r."]
+	quest.44CFE1AB0951479B.quest_subtitle: "Natural Magic \\& Relics"
+	quest.44CFE1AB0951479B.title: "Mutating Powder"
+	quest.45025381EA1958A6.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.45025381EA1958A6.quest_subtitle: "Alchemical Multiplication"
+	quest.45025381EA1958A6.title: "Alchemical Sulfur %s"
+	quest.45955A32D1B54EC1.quest_desc: ["&bAncient Bark&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fAncient Log&r."]
+	quest.45955A32D1B54EC1.quest_subtitle: "Natural Magic \\& Relics"
+	quest.45955A32D1B54EC1.title: "Ancient Bark"
+	quest.45C999438D5FA327.quest_desc: ["&bLarge Purple Candle&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fLarge Candle&r."]
+	quest.45C999438D5FA327.quest_subtitle: "Spirit Summoning"
+	quest.45C999438D5FA327.title: "Large Purple Candle"
+	quest.46488BE1799ACC09.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.46488BE1799ACC09.quest_subtitle: "Alchemical Multiplication"
+	quest.46488BE1799ACC09.title: "Alchemical Sulfur %s"
+	quest.46625DD39DEB18BE.quest_desc: ["&bGlowing Water&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fCondensed Potion Vial&r."]
+	quest.46625DD39DEB18BE.quest_subtitle: "Natural Magic \\& Relics"
+	quest.46625DD39DEB18BE.title: "Glowing Water"
+	quest.467F8CE12385C07D.quest_desc: ["&bLarge Light Gray Candle&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fLarge Candle&r."]
+	quest.467F8CE12385C07D.quest_subtitle: "Spirit Summoning"
+	quest.467F8CE12385C07D.title: "Large Light Gray Candle"
+	quest.4695F3022390B9B2.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4695F3022390B9B2.quest_subtitle: "Alchemical Multiplication"
+	quest.4695F3022390B9B2.title: "Alchemical Sulfur %s"
+	quest.472BC2866DD2F120.quest_desc: ["&bEldritch Chalice&r - part of the &eSpirit Summoning&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.472BC2866DD2F120.quest_subtitle: "Spirit Summoning"
+	quest.472BC2866DD2F120.title: "Eldritch Chalice"
+	quest.47B490D3513C46EF.quest_desc: ["&bPolished Otherstone&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fOtherstone&r."]
+	quest.47B490D3513C46EF.quest_subtitle: "Spirit Summoning"
+	quest.47B490D3513C46EF.title: "Polished Otherstone"
+	quest.47D9BDAD5E7FFF42.quest_desc: ["&bOtherstone Bricks&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fOtherstone&r."]
+	quest.47D9BDAD5E7FFF42.quest_subtitle: "Spirit Summoning"
+	quest.47D9BDAD5E7FFF42.title: "Otherstone Bricks"
+	quest.481C5119DFD2BE74.quest_desc: ["&bPink Chalk&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fImpure Pink Chalk&r."]
+	quest.481C5119DFD2BE74.quest_subtitle: "Spirit Summoning"
+	quest.481C5119DFD2BE74.title: "Pink Chalk"
+	quest.491BF05347CCF78E.quest_desc: ["&bAdept Hopper&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fInfused Iron Ingot&r."]
+	quest.491BF05347CCF78E.quest_subtitle: "Natural Magic \\& Relics"
+	quest.491BF05347CCF78E.title: "Adept Hopper"
+	quest.498B09B6796E77D7.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.498B09B6796E77D7.quest_subtitle: "Alchemical Multiplication"
+	quest.498B09B6796E77D7.title: "Alchemical Sulfur %s"
+	quest.49A853E42C7DB0D5.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.49A853E42C7DB0D5.quest_subtitle: "Alchemical Multiplication"
+	quest.49A853E42C7DB0D5.title: "Alchemical Sulfur %s"
+	quest.49C921FCA693E8AD.quest_desc: ["&bPurple Chalk&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fImpure Purple Chalk&r."]
+	quest.49C921FCA693E8AD.quest_subtitle: "Spirit Summoning"
+	quest.49C921FCA693E8AD.title: "Purple Chalk"
+	quest.4A44BDEF6254425A.quest_desc: ["&bFertile Potion&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fFertile Essence&r."]
+	quest.4A44BDEF6254425A.quest_subtitle: "Natural Magic \\& Relics"
+	quest.4A44BDEF6254425A.title: "Fertile Potion"
+	quest.4A564D73CF1BD708.quest_desc: ["&bBotanist's Hoe&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fAncient Wood Rod&r, &fInfused Iron Ingot&r."]
+	quest.4A564D73CF1BD708.quest_subtitle: "Natural Magic \\& Relics"
+	quest.4A564D73CF1BD708.title: "Botanist's Hoe"
+	quest.4BC0862EBD855FD6.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4BC0862EBD855FD6.quest_subtitle: "Alchemical Multiplication"
+	quest.4BC0862EBD855FD6.title: "Alchemical Sulfur %s"
+	quest.4D7E2CB27339F84E.quest_desc: ["&bGolden Nether Bricks&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fBrilliant Fiber&r."]
+	quest.4D7E2CB27339F84E.quest_subtitle: "Natural Magic \\& Relics"
+	quest.4D7E2CB27339F84E.title: "Golden Nether Bricks"
+	quest.4DB82F86FFE4B392.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4DB82F86FFE4B392.quest_subtitle: "Alchemical Multiplication"
+	quest.4DB82F86FFE4B392.title: "Alchemical Sulfur %s"
+	quest.4E3B6D79AFFB9886.quest_desc: ["&bCopper Sacrificial Bowl&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fSacrificial Bowl&r."]
+	quest.4E3B6D79AFFB9886.quest_subtitle: "Spirit Summoning"
+	quest.4E3B6D79AFFB9886.title: "Copper Sacrificial Bowl"
+	quest.4FBAACFB40B45380.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4FBAACFB40B45380.quest_subtitle: "Alchemical Multiplication"
+	quest.4FBAACFB40B45380.title: "Alchemical Sulfur %s"
+	quest.4FBC8B92603544EF.quest_desc: ["&bFamiliar Ring&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fSoul Gem&r."]
+	quest.4FBC8B92603544EF.quest_subtitle: "Spirit Summoning"
+	quest.4FBC8B92603544EF.title: "Familiar Ring"
+	quest.5066704D6A6B7225.quest_desc: ["&bDark Entity Wormhole&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fOtherrock Frame&r."]
+	quest.5066704D6A6B7225.quest_subtitle: "Spirit Summoning"
+	quest.5066704D6A6B7225.title: "Dark Entity Wormhole"
+	quest.50A424B5EDCB2B1B.quest_desc: ["&bCracked Otherrock Bricks&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fOtherrock Bricks&r."]
+	quest.50A424B5EDCB2B1B.quest_subtitle: "Spirit Summoning"
+	quest.50A424B5EDCB2B1B.title: "Cracked Otherrock Bricks"
+	quest.528243B60DCC7CD1.quest_desc: ["&bAlchemical Niter %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nRecipe ingredients include: &fAlchemical Niter %s&r."]
+	quest.528243B60DCC7CD1.quest_subtitle: "Alchemical Multiplication"
+	quest.528243B60DCC7CD1.title: "Alchemical Niter %s"
+	quest.53138BC9A0E0EEAE.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.53138BC9A0E0EEAE.quest_subtitle: "Alchemical Multiplication"
+	quest.53138BC9A0E0EEAE.title: "Alchemical Sulfur %s"
+	quest.5322AF0B9CB11735.quest_desc: ["&bShears of Winter&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fFrozen Core&r."]
+	quest.5322AF0B9CB11735.quest_subtitle: "Natural Magic \\& Relics"
+	quest.5322AF0B9CB11735.title: "Shears of Winter"
+	quest.5345956FE3F792BE.quest_desc: ["&bLarge Blue Candle&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fLarge Candle&r."]
+	quest.5345956FE3F792BE.quest_subtitle: "Spirit Summoning"
+	quest.5345956FE3F792BE.title: "Large Blue Candle"
+	quest.53A23AAF5B760FDB.quest_desc: ["&bEmperor's Chalice&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.53A23AAF5B760FDB.quest_subtitle: "Natural Magic \\& Relics"
+	quest.53A23AAF5B760FDB.title: "Emperor's Chalice"
+	quest.53AB1F2B5CB2D956.quest_desc: ["&bOrange Chalk&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fImpure Orange Chalk&r."]
+	quest.53AB1F2B5CB2D956.quest_subtitle: "Spirit Summoning"
+	quest.53AB1F2B5CB2D956.title: "Orange Chalk"
+	quest.53C0904A1F418F00.quest_desc: ["&bFragile Soul Gem&r - part of the &eSpirit Summoning&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.53C0904A1F418F00.quest_subtitle: "Spirit Summoning"
+	quest.53C0904A1F418F00.title: "Fragile Soul Gem"
+	quest.5479C8653B8BE5A9.quest_desc: ["&bAlchemical Niter %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5479C8653B8BE5A9.quest_subtitle: "Alchemical Multiplication"
+	quest.5479C8653B8BE5A9.title: "Alchemical Niter %s"
+	quest.552138532D0439D1.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.552138532D0439D1.quest_subtitle: "Alchemical Multiplication"
+	quest.552138532D0439D1.title: "Alchemical Sulfur %s"
+	quest.5522684E07E34702.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5522684E07E34702.quest_subtitle: "Alchemical Multiplication"
+	quest.5522684E07E34702.title: "Alchemical Sulfur %s"
+	quest.55752329741761E1.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.55752329741761E1.quest_subtitle: "Alchemical Multiplication"
+	quest.55752329741761E1.title: "Alchemical Sulfur %s"
+	quest.56C291308522D127.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.56C291308522D127.quest_subtitle: "Alchemical Multiplication"
+	quest.56C291308522D127.title: "Alchemical Sulfur %s"
+	quest.56E05126A8D810E6.quest_desc: ["&bInfused Iron Block&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fInfused Iron Ingot&r."]
+	quest.56E05126A8D810E6.quest_subtitle: "Natural Magic \\& Relics"
+	quest.56E05126A8D810E6.title: "Infused Iron Block"
+	quest.56F18DA0849AF09A.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.56F18DA0849AF09A.quest_subtitle: "Alchemical Multiplication"
+	quest.56F18DA0849AF09A.title: "Alchemical Sulfur %s"
+	quest.574B0160C9E1ED2A.quest_desc: ["&bOre Miner Djinni&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fIesnium Pickaxe&r, &fMiner Foliot&r, &fSpirit Attuned Crystal&r."]
+	quest.574B0160C9E1ED2A.quest_subtitle: "Spirit Summoning"
+	quest.574B0160C9E1ED2A.title: "Ore Miner Djinni"
+	quest.58B56CDDC7185E65.quest_desc: ["&bHammer Assembly&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fMolten Core&r."]
+	quest.58B56CDDC7185E65.quest_subtitle: "Natural Magic \\& Relics"
+	quest.58B56CDDC7185E65.title: "Hammer Assembly"
+	quest.58CAE65C6910D69B.quest_desc: ["&bLarge Lime Candle&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fLarge Candle&r."]
+	quest.58CAE65C6910D69B.quest_subtitle: "Spirit Summoning"
+	quest.58CAE65C6910D69B.title: "Large Lime Candle"
+	quest.58EA2509AAAA59A9.quest_desc: ["&bSlime Pearl&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.58EA2509AAAA59A9.quest_subtitle: "Natural Magic \\& Relics"
+	quest.58EA2509AAAA59A9.title: "Slime Pearl"
+	quest.5ADD2B314C5EADAF.quest_desc: ["&bLarge Gray Candle&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fLarge Candle&r."]
+	quest.5ADD2B314C5EADAF.quest_subtitle: "Spirit Summoning"
+	quest.5ADD2B314C5EADAF.title: "Large Gray Candle"
+	quest.5B1C05B184967C74.quest_desc: ["&bOtherflower&r - part of the &eSpirit Summoning&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5B1C05B184967C74.quest_subtitle: "Spirit Summoning"
+	quest.5B1C05B184967C74.title: "Otherflower"
+	quest.5B9383AF728A20A5.quest_desc: ["&bAlchemical Niter %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nRecipe ingredients include: &fAlchemical Niter %s&r, &fPurified Gold&r."]
+	quest.5B9383AF728A20A5.quest_subtitle: "Alchemical Multiplication"
+	quest.5B9383AF728A20A5.title: "Alchemical Niter %s"
+	quest.5C965F3B1BA76B1E.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5C965F3B1BA76B1E.quest_subtitle: "Alchemical Multiplication"
+	quest.5C965F3B1BA76B1E.title: "Alchemical Sulfur %s"
+	quest.5CD8E5554A83ED61.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5CD8E5554A83ED61.quest_subtitle: "Alchemical Multiplication"
+	quest.5CD8E5554A83ED61.title: "Alchemical Sulfur %s"
+	quest.5D353736F0503CC8.quest_desc: ["&bFrozen Core&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5D353736F0503CC8.quest_subtitle: "Natural Magic \\& Relics"
+	quest.5D353736F0503CC8.title: "Frozen Core"
+	quest.5DBD48CC6AAB4CF8.quest_desc: ["&bCrystallized Water&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5DBD48CC6AAB4CF8.quest_subtitle: "Alchemical Multiplication"
+	quest.5DBD48CC6AAB4CF8.title: "Crystallized Water"
+	quest.5DCEE7206F8C95C8.quest_desc: ["&bCorporeal Eye&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fEnvironmental Eye&r, &fInfused Brick&r."]
+	quest.5DCEE7206F8C95C8.quest_subtitle: "Natural Magic \\& Relics"
+	quest.5DCEE7206F8C95C8.title: "Corporeal Eye"
+	quest.5E945FB227706F4B.quest_desc: ["&bBotanist's Chestplate&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fAncient Wood Rod&r, &fInfused Iron Ingot&r."]
+	quest.5E945FB227706F4B.quest_subtitle: "Natural Magic \\& Relics"
+	quest.5E945FB227706F4B.title: "Botanist's Chestplate"
+	quest.5EC68F3D0BFCBC50.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5EC68F3D0BFCBC50.quest_subtitle: "Alchemical Multiplication"
+	quest.5EC68F3D0BFCBC50.title: "Alchemical Sulfur %s"
+	quest.5EEB7C315CE9B7B8.quest_desc: ["&bLarge White Candle&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fLarge Candle&r."]
+	quest.5EEB7C315CE9B7B8.quest_subtitle: "Spirit Summoning"
+	quest.5EEB7C315CE9B7B8.title: "Large White Candle"
+	quest.5F4E25AEB1CCF74A.quest_desc: ["&bRunic Tablet&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fOld Root&r."]
+	quest.5F4E25AEB1CCF74A.quest_subtitle: "Natural Magic \\& Relics"
+	quest.5F4E25AEB1CCF74A.title: "Runic Tablet"
+	quest.612956713F1D220F.quest_desc: ["&bLight Gray Chalk&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fImpure Light Gray Chalk&r."]
+	quest.612956713F1D220F.quest_subtitle: "Spirit Summoning"
+	quest.612956713F1D220F.title: "Light Gray Chalk"
+	quest.61AFBA7FD539E82F.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.61AFBA7FD539E82F.quest_subtitle: "Alchemical Multiplication"
+	quest.61AFBA7FD539E82F.title: "Alchemical Sulfur %s"
+	quest.622F2D4C10FF2D8D.quest_desc: ["&bWitch Hat&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.622F2D4C10FF2D8D.quest_subtitle: "Natural Magic \\& Relics"
+	quest.622F2D4C10FF2D8D.title: "Witch Hat"
+	quest.626765A67F4C5289.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.626765A67F4C5289.quest_subtitle: "Alchemical Multiplication"
+	quest.626765A67F4C5289.title: "Alchemical Sulfur %s"
+	quest.6316C8AFA2A568E9.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6316C8AFA2A568E9.quest_subtitle: "Alchemical Multiplication"
+	quest.6316C8AFA2A568E9.title: "Alchemical Sulfur %s"
+	quest.63278DF52828E80C.quest_desc: ["&bLilypad of Fertility&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fFertile Essence&r."]
+	quest.63278DF52828E80C.quest_subtitle: "Natural Magic \\& Relics"
+	quest.63278DF52828E80C.title: "Lilypad of Fertility"
+	quest.638194D6DE28F6A5.quest_desc: ["&bMagenta Chalk&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fImpure Magenta Chalk&r."]
+	quest.638194D6DE28F6A5.quest_subtitle: "Spirit Summoning"
+	quest.638194D6DE28F6A5.title: "Magenta Chalk"
+	quest.63B03EF0398D8A9C.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.63B03EF0398D8A9C.quest_subtitle: "Alchemical Multiplication"
+	quest.63B03EF0398D8A9C.title: "Alchemical Sulfur %s"
+	quest.63F682503FA77184.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.63F682503FA77184.quest_subtitle: "Alchemical Multiplication"
+	quest.63F682503FA77184.title: "Alchemical Sulfur %s"
+	quest.652C415BECDE88E0.quest_desc: ["&bEverlasting Spring&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fToken of Euphoria&r."]
+	quest.652C415BECDE88E0.quest_subtitle: "Natural Magic \\& Relics"
+	quest.652C415BECDE88E0.title: "Everlasting Spring"
+	quest.654F2A0B8A6C0CB1.quest_desc: ["&bChiseled Otherrock Bricks&r - part of the &eSpirit Summoning&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.654F2A0B8A6C0CB1.quest_subtitle: "Spirit Summoning"
+	quest.654F2A0B8A6C0CB1.title: "Chiseled Otherrock Bricks"
+	quest.6648115C5720B3FF.quest_desc: ["&bBlock of Raw Iesnium&r - part of the &eSpirit Summoning&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6648115C5720B3FF.quest_subtitle: "Spirit Summoning"
+	quest.6648115C5720B3FF.title: "Block of Raw Iesnium"
+	quest.668035CF409537A2.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.668035CF409537A2.quest_subtitle: "Alchemical Multiplication"
+	quest.668035CF409537A2.title: "Alchemical Sulfur %s"
+	quest.66F84AB71A58A721.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.66F84AB71A58A721.quest_subtitle: "Alchemical Multiplication"
+	quest.66F84AB71A58A721.title: "Alchemical Sulfur %s"
+	quest.670C291686E99193.quest_desc: ["&bIesnium Nugget&r - part of the &eSpirit Summoning&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.670C291686E99193.quest_subtitle: "Spirit Summoning"
+	quest.670C291686E99193.title: "Iesnium Nugget"
+	quest.68CA2013B3E600FB.quest_desc: ["&bLamp of Sanctuary&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fToken of Terror&r."]
+	quest.68CA2013B3E600FB.quest_subtitle: "Natural Magic \\& Relics"
+	quest.68CA2013B3E600FB.title: "Lamp of Sanctuary"
+	quest.691A68CC8EBC6EBC.quest_desc: ["&bSoulstrider's Hoe&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fAncient Wood Rod&r, &fIngot of the Depths&r."]
+	quest.691A68CC8EBC6EBC.quest_subtitle: "Natural Magic \\& Relics"
+	quest.691A68CC8EBC6EBC.title: "Soulstrider's Hoe"
+	quest.698D356BDBC2DA74.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.698D356BDBC2DA74.quest_subtitle: "Alchemical Multiplication"
+	quest.698D356BDBC2DA74.title: "Alchemical Sulfur %s"
+	quest.6A875AFABC46471E.quest_desc: ["&bLarge Magenta Candle&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fLarge Candle&r."]
+	quest.6A875AFABC46471E.quest_subtitle: "Spirit Summoning"
+	quest.6A875AFABC46471E.title: "Large Magenta Candle"
+	quest.6B16DC7EB0BD6254.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6B16DC7EB0BD6254.quest_subtitle: "Alchemical Multiplication"
+	quest.6B16DC7EB0BD6254.title: "Alchemical Sulfur %s"
+	quest.6B22C6304F233BF8.quest_desc: ["&b%s Charm&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &f%s Charm Fragment&r."]
+	quest.6B22C6304F233BF8.quest_subtitle: "Natural Magic \\& Relics"
+	quest.6B22C6304F233BF8.title: "%s Charm"
+	quest.6BE8E1D8C535CE04.quest_desc: ["&bDemon's Dream Essence&r - part of the &eSpirit Summoning&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6BE8E1D8C535CE04.quest_subtitle: "Spirit Summoning"
+	quest.6BE8E1D8C535CE04.title: "Demon's Dream Essence"
+	quest.6C11F78C8A82833B.quest_desc: ["&bMundane Standing Stone&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6C11F78C8A82833B.quest_subtitle: "Natural Magic \\& Relics"
+	quest.6C11F78C8A82833B.title: "Mundane Standing Stone"
+	quest.6C74C2E165026170.quest_desc: ["&bBrown Chalk&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fImpure Brown Chalk&r."]
+	quest.6C74C2E165026170.quest_subtitle: "Spirit Summoning"
+	quest.6C74C2E165026170.title: "Brown Chalk"
+	quest.6CCA04F5AD70F477.quest_desc: ["&bCelestial Chalice&r - part of the &eSpirit Summoning&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6CCA04F5AD70F477.quest_subtitle: "Spirit Summoning"
+	quest.6CCA04F5AD70F477.title: "Celestial Chalice"
+	quest.6CD631A60D787604.quest_desc: ["&bLarge Pink Candle&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fLarge Candle&r."]
+	quest.6CD631A60D787604.quest_subtitle: "Spirit Summoning"
+	quest.6CD631A60D787604.title: "Large Pink Candle"
+	quest.6DBD995D612F0EC9.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6DBD995D612F0EC9.quest_subtitle: "Alchemical Multiplication"
+	quest.6DBD995D612F0EC9.title: "Alchemical Sulfur %s"
+	quest.6F22060F40A373F0.quest_desc: ["&bRed Chalk&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fImpure Red Chalk&r."]
+	quest.6F22060F40A373F0.quest_subtitle: "Spirit Summoning"
+	quest.6F22060F40A373F0.title: "Red Chalk"
+	quest.6FFA9BAD9059EB70.quest_desc: ["&bSkyseeker's Leggings&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fIngot of the Skies&r."]
+	quest.6FFA9BAD9059EB70.quest_subtitle: "Natural Magic \\& Relics"
+	quest.6FFA9BAD9059EB70.title: "Skyseeker's Leggings"
+	quest.700BD80041690989.quest_desc: ["&bTainted Gold Block&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fTainted Gold Ingot&r."]
+	quest.700BD80041690989.quest_subtitle: "Natural Magic \\& Relics"
+	quest.700BD80041690989.title: "Tainted Gold Block"
+	quest.70353BD73CE26B1A.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.70353BD73CE26B1A.quest_subtitle: "Alchemical Multiplication"
+	quest.70353BD73CE26B1A.title: "Alchemical Sulfur %s"
+	quest.70B740E3A77102E6.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.70B740E3A77102E6.quest_subtitle: "Alchemical Multiplication"
+	quest.70B740E3A77102E6.title: "Alchemical Sulfur %s"
+	quest.71D92304BA5854A3.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.71D92304BA5854A3.quest_subtitle: "Alchemical Multiplication"
+	quest.71D92304BA5854A3.title: "Alchemical Sulfur %s"
+	quest.724DBFED3391CED0.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.724DBFED3391CED0.quest_subtitle: "Alchemical Multiplication"
+	quest.724DBFED3391CED0.title: "Alchemical Sulfur %s"
+	quest.7445EFFA5ABEFE4F.quest_desc: ["&bBottle and Cork&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7445EFFA5ABEFE4F.quest_subtitle: "Natural Magic \\& Relics"
+	quest.7445EFFA5ABEFE4F.title: "Bottle and Cork"
+	quest.7461C7E8AB5C82AE.quest_desc: ["&bWithered Rib&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7461C7E8AB5C82AE.quest_subtitle: "Natural Magic \\& Relics"
+	quest.7461C7E8AB5C82AE.title: "Withered Rib"
+	quest.76ACA44B1E5B9E15.quest_desc: ["&bBat Wing&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.76ACA44B1E5B9E15.quest_subtitle: "Natural Magic \\& Relics"
+	quest.76ACA44B1E5B9E15.title: "Bat Wing"
+	quest.772816E85C44FE78.quest_desc: ["&bSilver Nugget&r - part of the &eSpirit Summoning&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.772816E85C44FE78.quest_subtitle: "Spirit Summoning"
+	quest.772816E85C44FE78.title: "Silver Nugget"
+	quest.78AFFF0210A09C35.quest_desc: ["&bCracked Otherstone Bricks&r - part of the &eSpirit Summoning&r progression track.\\n\\nRecipe ingredients include: &fOtherstone Bricks&r."]
+	quest.78AFFF0210A09C35.quest_subtitle: "Spirit Summoning"
+	quest.78AFFF0210A09C35.title: "Cracked Otherstone Bricks"
+	quest.78BAA26FAC3CB2A0.quest_desc: ["&bCondensed Potion Vial&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.78BAA26FAC3CB2A0.quest_subtitle: "Natural Magic \\& Relics"
+	quest.78BAA26FAC3CB2A0.title: "Condensed Potion Vial"
+	quest.79A154AB8CF10076.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.79A154AB8CF10076.quest_subtitle: "Alchemical Multiplication"
+	quest.79A154AB8CF10076.title: "Alchemical Sulfur %s"
+	quest.79B25AC7A6865FBB.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.79B25AC7A6865FBB.quest_subtitle: "Alchemical Multiplication"
+	quest.79B25AC7A6865FBB.title: "Alchemical Sulfur %s"
+	quest.79F6A7BD4D53B19A.quest_desc: ["&bSpirit Torch&r - part of the &eSpirit Summoning&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.79F6A7BD4D53B19A.quest_subtitle: "Spirit Summoning"
+	quest.79F6A7BD4D53B19A.title: "Spirit Torch"
+	quest.7A493B7F42E0D261.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nRecipe ingredients include: &fCrystallized Lava&r."]
+	quest.7A493B7F42E0D261.quest_subtitle: "Alchemical Multiplication"
+	quest.7A493B7F42E0D261.title: "Alchemical Sulfur %s"
+	quest.7B7E82FBF9839FF2.quest_desc: ["&bTouchstone of Midas&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fCatalyzing Gland&r, &fMolten Core&r."]
+	quest.7B7E82FBF9839FF2.quest_subtitle: "Natural Magic \\& Relics"
+	quest.7B7E82FBF9839FF2.title: "Touchstone of Midas"
+	quest.7C1C2B3605F39949.quest_desc: ["&bOtherworld Ashes&r - part of the &eSpirit Summoning&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7C1C2B3605F39949.quest_subtitle: "Spirit Summoning"
+	quest.7C1C2B3605F39949.title: "Otherworld Ashes"
+	quest.7CC2E74D9D9DFFC4.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7CC2E74D9D9DFFC4.quest_subtitle: "Alchemical Multiplication"
+	quest.7CC2E74D9D9DFFC4.title: "Alchemical Sulfur %s"
+	quest.7CC6D7751A8DACB8.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7CC6D7751A8DACB8.quest_subtitle: "Alchemical Multiplication"
+	quest.7CC6D7751A8DACB8.title: "Alchemical Sulfur %s"
+	quest.7CE44DFC1B8EF682.quest_desc: ["&bBotanist's Shoes&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fInfused Iron Ingot&r."]
+	quest.7CE44DFC1B8EF682.quest_subtitle: "Natural Magic \\& Relics"
+	quest.7CE44DFC1B8EF682.title: "Botanist's Shoes"
+	quest.7DA1EE61B01AE826.quest_desc: ["&bTipped Arrow&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fLingering Condensed Potion&r."]
+	quest.7DA1EE61B01AE826.quest_subtitle: "Natural Magic \\& Relics"
+	quest.7DA1EE61B01AE826.title: "Tipped Arrow"
+	quest.7DC00038A157867B.quest_desc: ["&bAlchemical Sulfur %s&r - part of the &eAlchemical Multiplication&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7DC00038A157867B.quest_subtitle: "Alchemical Multiplication"
+	quest.7DC00038A157867B.title: "Alchemical Sulfur %s"
+	quest.7E3CCD190D565E46.quest_desc: ["&bChiseled Otherstone Bricks&r - part of the &eSpirit Summoning&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7E3CCD190D565E46.quest_subtitle: "Spirit Summoning"
+	quest.7E3CCD190D565E46.title: "Chiseled Otherstone Bricks"
+	quest.7EF80068E86B00E5.quest_desc: ["&bGlowing Bread&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fGlowing Water&r."]
+	quest.7EF80068E86B00E5.quest_subtitle: "Natural Magic \\& Relics"
+	quest.7EF80068E86B00E5.title: "Glowing Bread"
+	quest.7FD4349F21E2FE61.quest_desc: ["&bBlock of the Skies&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nRecipe ingredients include: &fIngot of the Skies&r."]
+	quest.7FD4349F21E2FE61.quest_subtitle: "Natural Magic \\& Relics"
+	quest.7FD4349F21E2FE61.title: "Block of the Skies"
+	quest.7FE48CA297D8D51A.quest_desc: ["&bGrip Assembly&r - part of the &eNatural Magic \\& Relics&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7FE48CA297D8D51A.quest_subtitle: "Natural Magic \\& Relics"
+	quest.7FE48CA297D8D51A.title: "Grip Assembly"
+}

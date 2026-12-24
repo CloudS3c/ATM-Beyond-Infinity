@@ -1,0 +1,704 @@
+{
+	quest.0028EF19A0743471.quest_desc: ["&bCorrupted Arcane Crystal Block&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fCorrupted Arcane Crystal&r."]
+	quest.0028EF19A0743471.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.0028EF19A0743471.title: "Corrupted Arcane Crystal Block"
+	quest.0042F6AF27F89D78.quest_desc: ["&bGemstone Torch&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nRecipe ingredients include: &fBurning GemStone&r, &fDark Stick&r."]
+	quest.0042F6AF27F89D78.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.0042F6AF27F89D78.title: "Gemstone Torch"
+	quest.0085928E139F92DA.quest_desc: ["&bBlue Quantum Catcher&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fQuantum Catcher&r."]
+	quest.0085928E139F92DA.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.0085928E139F92DA.title: "Blue Quantum Catcher"
+	quest.0117EBDDC28ADBCD.quest_desc: ["&bThrowable Alchemy Flask&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0117EBDDC28ADBCD.quest_subtitle: "Neo Vitae Equipment"
+	quest.0117EBDDC28ADBCD.title: "Throwable Alchemy Flask"
+	quest.0125248443C9A7FE.quest_desc: ["&bBlood-Waxed Coal&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nRecipe ingredients include: &fBlock of Blood-Waxed Coal&r."]
+	quest.0125248443C9A7FE.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.0125248443C9A7FE.title: "Blood-Waxed Coal"
+	quest.014B6958A2838D3C.quest_desc: ["&bVoid Sigil&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.014B6958A2838D3C.quest_subtitle: "Blood Altar Mastery"
+	quest.014B6958A2838D3C.title: "Void Sigil"
+	quest.026A86F4AAF72103.quest_desc: ["&bPlunderer's Glint III&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.026A86F4AAF72103.quest_subtitle: "Neo Vitae Equipment"
+	quest.026A86F4AAF72103.title: "Plunderer's Glint III"
+	quest.0277AD2E29111EFB.quest_desc: ["&bSlow-burning Oil XL&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0277AD2E29111EFB.quest_subtitle: "Neo Vitae Equipment"
+	quest.0277AD2E29111EFB.title: "Slow-burning Oil XL"
+	quest.02D6EECF82B4A751.quest_desc: ["&bDull Dust&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.02D6EECF82B4A751.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.02D6EECF82B4A751.title: "Dull Dust"
+	quest.041DDF55BC6DFF1D.quest_desc: ["&bDiamond Blacksmith Gavel&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fBlacksmith Gavel Head&r."]
+	quest.041DDF55BC6DFF1D.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.041DDF55BC6DFF1D.title: "Diamond Blacksmith Gavel"
+	quest.041F03865D825C52.quest_desc: ["&bFungal Charge&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.041F03865D825C52.quest_subtitle: "Neo Vitae Equipment"
+	quest.041F03865D825C52.title: "Fungal Charge"
+	quest.04CED6863541B36E.quest_desc: ["&bAcceleration Rune&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nRecipe ingredients include: &fSpeed Rune&r, &fTabula Spiritus&r."]
+	quest.04CED6863541B36E.quest_subtitle: "Blood Altar Mastery"
+	quest.04CED6863541B36E.title: "Acceleration Rune"
+	quest.065DF8D10C38E336.quest_desc: ["&bCut Soulless Sandstone&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fSoulless Sandstone&r."]
+	quest.065DF8D10C38E336.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.065DF8D10C38E336.title: "Cut Soulless Sandstone"
+	quest.065E97E18779F808.quest_desc: ["&bArcane Dragon Egg&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fGolden Dragon Scale&r."]
+	quest.065E97E18779F808.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.065E97E18779F808.title: "Arcane Dragon Egg"
+	quest.088959F744F6D7DD.quest_desc: ["&bMortar&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.088959F744F6D7DD.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.088959F744F6D7DD.title: "Mortar"
+	quest.090291CAD0665F59.quest_desc: ["&bRevenant Plating&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nRecipe ingredients include: &fHellforged Parts&r, &fRevenant Plate&r."]
+	quest.090291CAD0665F59.quest_subtitle: "Neo Vitae Equipment"
+	quest.090291CAD0665F59.title: "Revenant Plating"
+	quest.091B7F2EC5D03689.quest_desc: ["&bDeforester Charge&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.091B7F2EC5D03689.quest_subtitle: "Neo Vitae Equipment"
+	quest.091B7F2EC5D03689.title: "Deforester Charge"
+	quest.0926F20EB5CB9EF1.quest_desc: ["&bAugmented Capacity Rune&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nRecipe ingredients include: &fCapacity Rune&r, &fTabula Spiritus&r."]
+	quest.0926F20EB5CB9EF1.quest_subtitle: "Blood Altar Mastery"
+	quest.0926F20EB5CB9EF1.title: "Augmented Capacity Rune"
+	quest.0A5A8081FB3269D0.quest_desc: ["&bSpiritus Vindicta Essence&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0A5A8081FB3269D0.quest_subtitle: "Blood Altar Mastery"
+	quest.0A5A8081FB3269D0.title: "Spiritus Vindicta Essence"
+	quest.0A7376C4D60EE7D6.quest_desc: ["&bMaterialized Vengeance Essence&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nRecipe ingredients include: &fCrushed Dark Gem&r, &fVengeance Essence&r."]
+	quest.0A7376C4D60EE7D6.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.0A7376C4D60EE7D6.title: "Materialized Vengeance Essence"
+	quest.0AADDC04A8BD6BE0.quest_desc: ["&bEnder Tear&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0AADDC04A8BD6BE0.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.0AADDC04A8BD6BE0.title: "Ender Tear"
+	quest.0B934DAF899C2831.quest_desc: ["&bBiome Extract&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nRecipe ingredients include: &fDark Gem&r, &fCrushed Dark Gem&r."]
+	quest.0B934DAF899C2831.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.0B934DAF899C2831.title: "Biome Extract"
+	quest.0E6D80668051B641.quest_desc: ["&bLava Crystal&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0E6D80668051B641.quest_subtitle: "Blood Altar Mastery"
+	quest.0E6D80668051B641.title: "Lava Crystal"
+	quest.0E85FF2734498AB9.quest_desc: ["&bFortuna Extract XL&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0E85FF2734498AB9.quest_subtitle: "Neo Vitae Equipment"
+	quest.0E85FF2734498AB9.title: "Fortuna Extract XL"
+	quest.0EF041ADF9B3E8A5.quest_desc: ["&bDeepslate Dark Ore&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0EF041ADF9B3E8A5.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.0EF041ADF9B3E8A5.title: "Deepslate Dark Ore"
+	quest.0F032B13B0F1A28C.quest_desc: ["Flasks, living armor upgrades, sentience tools, and Demon Realm keys."]
+	quest.0F032B13B0F1A28C.quest_subtitle: "Neo Vitae Equipment"
+	quest.0F032B13B0F1A28C.title: "&cII. Living Armor, Alchemy \\& Dungeon Keys"
+	quest.11B1BF1AF3C05E22.quest_desc: ["&bNihilum Dungeon Stone Slab&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nRecipe ingredients include: &fNihilum Dungeon Brick&r, &fNihilum Dungeon Brick 2&r, &fNihilum Dungeon Brick 3&r, &fNihilum Dungeon Pillar Cap&r, &fNihilum Dungeon Pillar&r."]
+	quest.11B1BF1AF3C05E22.quest_subtitle: "Neo Vitae Equipment"
+	quest.11B1BF1AF3C05E22.title: "Nihilum Dungeon Stone Slab"
+	quest.128D1C67108D6EA2.quest_desc: ["&bSoulless Sandstone&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fSoulless Sand&r."]
+	quest.128D1C67108D6EA2.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.128D1C67108D6EA2.title: "Soulless Sandstone"
+	quest.12A200D960672D7E.quest_desc: ["&bMagitech Mana Circuit&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nRecipe ingredients include: &fPowdered Emerald&r."]
+	quest.12A200D960672D7E.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.12A200D960672D7E.title: "Magitech Mana Circuit"
+	quest.1324B1F3FCD083C2.quest_desc: ["&bWorn Stone Brick Path&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nRecipe ingredients include: &fStone Brick Path&r."]
+	quest.1324B1F3FCD083C2.quest_subtitle: "Neo Vitae Equipment"
+	quest.1324B1F3FCD083C2.title: "Worn Stone Brick Path"
+	quest.1374B1C973EBFA18.quest_desc: ["&bMystic Code - First Sorcery&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nRecipe ingredients include: &fFae Essence&r, &fPowdered Diamond&r, &fSpell Cloth&r."]
+	quest.1374B1C973EBFA18.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.1374B1C973EBFA18.title: "Mystic Code - First Sorcery"
+	quest.150CF39C9D218D4F.quest_desc: ["&bFortuna Extract&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.150CF39C9D218D4F.quest_subtitle: "Neo Vitae Equipment"
+	quest.150CF39C9D218D4F.title: "Fortuna Extract"
+	quest.15795D0FCD117880.quest_desc: ["&bBloody Cobblestone&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.15795D0FCD117880.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.15795D0FCD117880.title: "Bloody Cobblestone"
+	quest.15C870CEC14E7EA9.quest_desc: ["&bDeorum Block&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fDeorum Ingot&r."]
+	quest.15C870CEC14E7EA9.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.15C870CEC14E7EA9.title: "Deorum Block"
+	quest.16839B2541506690.quest_desc: ["&bLight Blue Quantum Catcher&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fQuantum Catcher&r."]
+	quest.16839B2541506690.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.16839B2541506690.title: "Light Blue Quantum Catcher"
+	quest.16E9167AF2299357.quest_desc: ["&bStone Brick Path&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.16E9167AF2299357.quest_subtitle: "Neo Vitae Equipment"
+	quest.16E9167AF2299357.title: "Stone Brick Path"
+	quest.1736814677EA8AE1.quest_desc: ["&bStone Tile Path&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nRecipe ingredients include: &fStone Brick Path&r."]
+	quest.1736814677EA8AE1.quest_subtitle: "Neo Vitae Equipment"
+	quest.1736814677EA8AE1.title: "Stone Tile Path"
+	quest.17DA7C63EDA3F504.quest_desc: ["&bFortuna Extract III&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.17DA7C63EDA3F504.quest_subtitle: "Neo Vitae Equipment"
+	quest.17DA7C63EDA3F504.title: "Fortuna Extract III"
+	quest.18FA25AA63658D34.quest_desc: ["&bDark Stick&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nRecipe ingredients include: &fDark Gem&r, &fUndead Planks&r."]
+	quest.18FA25AA63658D34.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.18FA25AA63658D34.title: "Dark Stick"
+	quest.19DB36F4413728CD.quest_desc: ["&bDexterity Alkahest XL&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.19DB36F4413728CD.quest_subtitle: "Neo Vitae Equipment"
+	quest.19DB36F4413728CD.title: "Dexterity Alkahest XL"
+	quest.19E175C4C05CA8D9.quest_desc: ["&bBound Blood Drop&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.19E175C4C05CA8D9.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.19E175C4C05CA8D9.title: "Bound Blood Drop"
+	quest.1A105F11317E05D9.quest_desc: ["&bReinforced Rune of Sacrifice&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nRecipe ingredients include: &fHellforged Parts&r, &fRune of Sacrifice&r."]
+	quest.1A105F11317E05D9.quest_subtitle: "Blood Altar Mastery"
+	quest.1A105F11317E05D9.title: "Reinforced Rune of Sacrifice"
+	quest.1A1C16E741F8C44A.quest_desc: ["&bGrand Spiritus Gem&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nRecipe ingredients include: &fAnimus Mote&r, &fPermafrost Core&r, &fGreater Spiritus Gem&r, &fTabula Aetherea&r."]
+	quest.1A1C16E741F8C44A.quest_subtitle: "Neo Vitae Equipment"
+	quest.1A1C16E741F8C44A.title: "Grand Spiritus Gem"
+	quest.1A4F0BCC176FA6F3.quest_desc: ["&bReinforced Augmented Capacity Rune&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nRecipe ingredients include: &fHellforged Parts&r, &fAugmented Capacity Rune&r."]
+	quest.1A4F0BCC176FA6F3.quest_subtitle: "Blood Altar Mastery"
+	quest.1A4F0BCC176FA6F3.title: "Reinforced Augmented Capacity Rune"
+	quest.1A5E8010691695F4.quest_desc: ["&bInfested Soul Sand&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1A5E8010691695F4.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.1A5E8010691695F4.title: "Infested Soul Sand"
+	quest.1A80E9F6383A1A19.quest_desc: ["&bSigil of the Phantom Bridge&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1A80E9F6383A1A19.quest_subtitle: "Blood Altar Mastery"
+	quest.1A80E9F6383A1A19.title: "Sigil of the Phantom Bridge"
+	quest.1AEBAD1B39475EA3.quest_desc: ["&bSigil of Bound Treasures&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1AEBAD1B39475EA3.quest_subtitle: "Blood Altar Mastery"
+	quest.1AEBAD1B39475EA3.title: "Sigil of Bound Treasures"
+	quest.1CC12407701BAD7D.quest_desc: ["&bVindicta Dungeon Stone&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nRecipe ingredients include: &fVindicta Dungeon Brick&r, &fVindicta Dungeon Brick 2&r, &fVindicta Dungeon Brick 3&r, &fVindicta Dungeon Pillar Cap&r, &fVindicta Dungeon Pillar&r."]
+	quest.1CC12407701BAD7D.quest_subtitle: "Neo Vitae Equipment"
+	quest.1CC12407701BAD7D.title: "Vindicta Dungeon Stone"
+	quest.1FEF34131072B126.quest_desc: ["&bFog Projector&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nRecipe ingredients include: &fPowdered Eye&r, &fSpell Cloth&r."]
+	quest.1FEF34131072B126.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.1FEF34131072B126.title: "Fog Projector"
+	quest.20FCE02F5C4EE442.quest_desc: ["&bMagenta Quantum Catcher&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fQuantum Catcher&r."]
+	quest.20FCE02F5C4EE442.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.20FCE02F5C4EE442.title: "Magenta Quantum Catcher"
+	quest.21FD529068890634.quest_desc: ["&bFaecake&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nRecipe ingredients include: &fFae Essence&r."]
+	quest.21FD529068890634.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.21FD529068890634.title: "Faecake"
+	quest.228C4D261035687E.quest_desc: ["&bCooked Tentacle&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fTentacle&r."]
+	quest.228C4D261035687E.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.228C4D261035687E.title: "Cooked Tentacle"
+	quest.22C4376128FD6DCC.quest_desc: ["&bDark Ore&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.22C4376128FD6DCC.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.22C4376128FD6DCC.title: "Dark Ore"
+	quest.2330918BA70B1759.quest_desc: ["&bSigil of the Frost Walker&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2330918BA70B1759.quest_subtitle: "Blood Altar Mastery"
+	quest.2330918BA70B1759.title: "Sigil of the Frost Walker"
+	quest.2333E6BE3ADCAC0B.quest_desc: ["&bMiner's Secrets&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2333E6BE3ADCAC0B.quest_subtitle: "Neo Vitae Equipment"
+	quest.2333E6BE3ADCAC0B.title: "Miner's Secrets"
+	quest.240D631A8BE20E2E.quest_desc: ["&bDark Nether Star&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fObsidiansteel Ingot&r."]
+	quest.240D631A8BE20E2E.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.240D631A8BE20E2E.title: "Dark Nether Star"
+	quest.241A9231A9B54024.quest_desc: ["&bLight Gray Quantum Catcher&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fQuantum Catcher&r."]
+	quest.241A9231A9B54024.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.241A9231A9B54024.title: "Light Gray Quantum Catcher"
+	quest.246409C81E9E7FF0.quest_desc: ["&bSigil of Teleposition&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.246409C81E9E7FF0.quest_subtitle: "Blood Altar Mastery"
+	quest.246409C81E9E7FF0.title: "Sigil of Teleposition"
+	quest.24982E0AB6021CB8.quest_desc: ["&bSigil of the Blood Lamp&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.24982E0AB6021CB8.quest_subtitle: "Blood Altar Mastery"
+	quest.24982E0AB6021CB8.title: "Sigil of the Blood Lamp"
+	quest.249A012ED6C212FA.quest_desc: ["&bWooden Exalted Crafter&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nRecipe ingredients include: &fCrushed Dark Gem&r."]
+	quest.249A012ED6C212FA.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.249A012ED6C212FA.title: "Wooden Exalted Crafter"
+	quest.25154E6D1F7028B3.quest_desc: ["&bCrystal Cluster Brick&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nRecipe ingredients include: &fCrystal Cluster&r."]
+	quest.25154E6D1F7028B3.quest_subtitle: "Blood Altar Mastery"
+	quest.25154E6D1F7028B3.title: "Crystal Cluster Brick"
+	quest.261072FC7AD9DFBD.quest_desc: ["&bSmithing Template&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fDarkstone&r."]
+	quest.261072FC7AD9DFBD.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.261072FC7AD9DFBD.title: "Smithing Template"
+	quest.26719BBEDCBE172B.quest_desc: ["&bSlow-burning Oil L&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.26719BBEDCBE172B.quest_subtitle: "Neo Vitae Equipment"
+	quest.26719BBEDCBE172B.title: "Slow-burning Oil L"
+	quest.2745C8C0D27D7C37.quest_desc: ["&bPolished Soulless Sandstone&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fSoulless Sandstone&r."]
+	quest.2745C8C0D27D7C37.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.2745C8C0D27D7C37.title: "Polished Soulless Sandstone"
+	quest.27CE0874BD444458.quest_desc: ["&bHellforged Trim Ingot&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nRecipe ingredients include: &fAnimus Mote&r, &fHellforged Ingot&r, &fWeak Blood Shard&r."]
+	quest.27CE0874BD444458.quest_subtitle: "Neo Vitae Equipment"
+	quest.27CE0874BD444458.title: "Hellforged Trim Ingot"
+	quest.287E3E89FED78763.quest_desc: ["&bInscription Tool: Air&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.287E3E89FED78763.quest_subtitle: "Neo Vitae Equipment"
+	quest.287E3E89FED78763.title: "Inscription Tool: Air"
+	quest.28E0749F6388ECDA.quest_desc: ["&bEarth Ritual Stone&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.28E0749F6388ECDA.quest_subtitle: "Blood Altar Mastery"
+	quest.28E0749F6388ECDA.title: "Earth Ritual Stone"
+	quest.28EBF272E2A21FA8.quest_desc: ["&bAmethyst Throwing Dagger&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.28EBF272E2A21FA8.quest_subtitle: "Blood Altar Mastery"
+	quest.28EBF272E2A21FA8.title: "Amethyst Throwing Dagger"
+	quest.2903D75FBBF41B3E.quest_desc: ["&bDeorum Glass&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2903D75FBBF41B3E.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.2903D75FBBF41B3E.title: "Deorum Glass"
+	quest.2A8B248DC2F8E39A.quest_desc: ["&bCyan Quantum Catcher&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fQuantum Catcher&r."]
+	quest.2A8B248DC2F8E39A.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.2A8B248DC2F8E39A.title: "Cyan Quantum Catcher"
+	quest.2B0AAB67AAE9B1CB.quest_desc: ["&bSigil of Suppression&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2B0AAB67AAE9B1CB.quest_subtitle: "Blood Altar Mastery"
+	quest.2B0AAB67AAE9B1CB.title: "Sigil of Suppression"
+	quest.2B1941CC5C7E0050.quest_desc: ["&bRitual Anchor&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nRecipe ingredients include: &fRitual Stone&r, &fTabula Spiritus&r."]
+	quest.2B1941CC5C7E0050.quest_subtitle: "Blood Altar Mastery"
+	quest.2B1941CC5C7E0050.title: "Ritual Anchor"
+	quest.2B268B17257A9CFE.quest_desc: ["&bCommon Spiritus Gem&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nRecipe ingredients include: &fLesser Spiritus Gem&r, &fTabula Animata&r."]
+	quest.2B268B17257A9CFE.quest_subtitle: "Neo Vitae Equipment"
+	quest.2B268B17257A9CFE.title: "Common Spiritus Gem"
+	quest.2BA5B9ABD540D030.quest_desc: ["&bDeus Ritual Stone&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2BA5B9ABD540D030.quest_subtitle: "Blood Altar Mastery"
+	quest.2BA5B9ABD540D030.title: "Deus Ritual Stone"
+	quest.2BA7A04B254FB02B.quest_desc: ["&bMystic Code&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nRecipe ingredients include: &fPowdered Gold&r, &fSpell Cloth&r."]
+	quest.2BA7A04B254FB02B.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.2BA7A04B254FB02B.title: "Mystic Code"
+	quest.2BD834C47D6594B3.quest_desc: ["&bEmpowered Exalted Crafter&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2BD834C47D6594B3.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.2BD834C47D6594B3.title: "Empowered Exalted Crafter"
+	quest.2C32FAAA183C6911.quest_desc: ["&bDeorum Nugget&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fDeorum Ingot&r."]
+	quest.2C32FAAA183C6911.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.2C32FAAA183C6911.title: "Deorum Nugget"
+	quest.2C9F33B2DD91CB71.quest_desc: ["&bWorn Stone Tile Path&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nRecipe ingredients include: &fWorn Stone Brick Path&r."]
+	quest.2C9F33B2DD91CB71.quest_subtitle: "Neo Vitae Equipment"
+	quest.2C9F33B2DD91CB71.title: "Worn Stone Tile Path"
+	quest.2E0DC590DC9CEF77.quest_desc: ["&bUndead Wood&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nRecipe ingredients include: &fUndead Log&r."]
+	quest.2E0DC590DC9CEF77.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.2E0DC590DC9CEF77.title: "Undead Wood"
+	quest.2EF7F2860C3B58EE.quest_desc: ["&bWax&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2EF7F2860C3B58EE.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.2EF7F2860C3B58EE.title: "Wax"
+	quest.2F0B07B1F1690A91.quest_desc: ["&bBurning GemStone&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nRecipe ingredients include: &fDark Block&r."]
+	quest.2F0B07B1F1690A91.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.2F0B07B1F1690A91.title: "Burning GemStone"
+	quest.303D17F232677722.quest_desc: ["&bSpike&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nRecipe ingredients include: &fDark Gem&r."]
+	quest.303D17F232677722.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.303D17F232677722.title: "Spike"
+	quest.30507F42C82C2175.quest_desc: ["Promise of Tenacity, Purifiers, Vengeance Spirits, Boundary Scrolls, and Mystic Eyes."]
+	quest.30507F42C82C2175.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.30507F42C82C2175.title: "&5IV. EvilCraft \\& Mahou Tsukai"
+	quest.30946F4B9AED36A2.quest_desc: ["&bExcrement Pile&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.30946F4B9AED36A2.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.30946F4B9AED36A2.title: "Excrement Pile"
+	quest.30A68D7AAC0F0EC4.quest_desc: ["&bAurum Wood&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fAurum Log&r."]
+	quest.30A68D7AAC0F0EC4.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.30A68D7AAC0F0EC4.title: "Aurum Wood"
+	quest.30E30FB69293573E.quest_desc: ["&bInfested Nether Bricks&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.30E30FB69293573E.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.30E30FB69293573E.title: "Infested Nether Bricks"
+	quest.310CF18A4493466E.quest_desc: ["&bEnvironmental Accumulator&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.310CF18A4493466E.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.310CF18A4493466E.title: "Environmental Accumulator"
+	quest.3153092CC8B5DA93.quest_desc: ["&bOrange Quantum Catcher&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fQuantum Catcher&r."]
+	quest.3153092CC8B5DA93.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.3153092CC8B5DA93.title: "Orange Quantum Catcher"
+	quest.315EE444A40E4EB4.quest_desc: ["&bInverted Master Ritual Stone&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.315EE444A40E4EB4.quest_subtitle: "Blood Altar Mastery"
+	quest.315EE444A40E4EB4.title: "Inverted Master Ritual Stone"
+	quest.32DD63B2578AC553.quest_desc: ["&bOmni Routing Node&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.32DD63B2578AC553.quest_subtitle: "Neo Vitae Equipment"
+	quest.32DD63B2578AC553.title: "Omni Routing Node"
+	quest.32F047651430CC25.quest_desc: ["&bDeorum Soul Lantern&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.32F047651430CC25.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.32F047651430CC25.title: "Deorum Soul Lantern"
+	quest.330E0D902F0CBFC4.quest_desc: ["&bVindicta Dungeon Stone Slab&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nRecipe ingredients include: &fVindicta Dungeon Brick&r, &fVindicta Dungeon Brick 2&r, &fVindicta Dungeon Brick 3&r, &fVindicta Dungeon Pillar Cap&r, &fVindicta Dungeon Pillar&r."]
+	quest.330E0D902F0CBFC4.quest_subtitle: "Neo Vitae Equipment"
+	quest.330E0D902F0CBFC4.title: "Vindicta Dungeon Stone Slab"
+	quest.335C4AF86AB96AAE.quest_desc: ["&bDusted Bowl of Promises&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nRecipe ingredients include: &fCrushed Dark Gem&r."]
+	quest.335C4AF86AB96AAE.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.335C4AF86AB96AAE.title: "Dusted Bowl of Promises"
+	quest.339DDAB99B87DB0E.quest_desc: ["&bMusic Disc&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.339DDAB99B87DB0E.quest_subtitle: "Neo Vitae Equipment"
+	quest.339DDAB99B87DB0E.title: "Music Disc"
+	quest.33BB2B0480A70B4B.quest_desc: ["&bPoison Bucket&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.33BB2B0480A70B4B.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.33BB2B0480A70B4B.title: "Poison Bucket"
+	quest.3431B2E005EBB097.quest_desc: ["&bRitual Stone&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nRecipe ingredients include: &fTabula Robur&r."]
+	quest.3431B2E005EBB097.quest_subtitle: "Blood Altar Mastery"
+	quest.3431B2E005EBB097.title: "Ritual Stone"
+	quest.350EE78CD90C1E80.quest_desc: ["&bLava Sigil&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.350EE78CD90C1E80.quest_subtitle: "Blood Altar Mastery"
+	quest.350EE78CD90C1E80.title: "Lava Sigil"
+	quest.35D4AA36662E2973.quest_desc: ["&bExalted Crafter&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nRecipe ingredients include: &fCrushed Dark Gem&r."]
+	quest.35D4AA36662E2973.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.35D4AA36662E2973.title: "Exalted Crafter"
+	quest.35ECC9606624EAD5.quest_desc: ["&bVindicta Dungeon Stone Stairs&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nRecipe ingredients include: &fVindicta Dungeon Brick&r, &fVindicta Dungeon Brick 2&r, &fVindicta Dungeon Brick 3&r, &fVindicta Dungeon Pillar Cap&r, &fVindicta Dungeon Pillar&r."]
+	quest.35ECC9606624EAD5.quest_subtitle: "Neo Vitae Equipment"
+	quest.35ECC9606624EAD5.title: "Vindicta Dungeon Stone Stairs"
+	quest.35F5763F89EAC226.quest_desc: ["&bReinforced Rune of the Orb&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nRecipe ingredients include: &fHellforged Parts&r, &fRune of the Orb&r."]
+	quest.35F5763F89EAC226.quest_subtitle: "Blood Altar Mastery"
+	quest.35F5763F89EAC226.title: "Reinforced Rune of the Orb"
+	quest.3644C0190A77FE99.quest_desc: ["&bPlunderer's Glint II&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3644C0190A77FE99.quest_subtitle: "Neo Vitae Equipment"
+	quest.3644C0190A77FE99.title: "Plunderer's Glint II"
+	quest.38DF696DCF3C9845.quest_desc: ["Progress through Blank -> Ethereal Slates, Blood Orbs, and Altar Runes."]
+	quest.38DF696DCF3C9845.quest_subtitle: "Blood Altar Mastery"
+	quest.38DF696DCF3C9845.title: "&4I. Neo Vitae Altars, Slates, Orbs \\& Runes"
+	quest.398E11415CE07AE4.quest_desc: ["&bFire Ritual Stone&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.398E11415CE07AE4.quest_subtitle: "Blood Altar Mastery"
+	quest.398E11415CE07AE4.title: "Fire Ritual Stone"
+	quest.39A95624E925A4C9.quest_desc: ["&bBlood Potash&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.39A95624E925A4C9.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.39A95624E925A4C9.title: "Blood Potash"
+	quest.3A126F69382139E8.quest_desc: ["&bArcane Edelwood Planks&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fEdelwood Planks&r."]
+	quest.3A126F69382139E8.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.3A126F69382139E8.title: "Arcane Edelwood Planks"
+	quest.3A42B9E4B7457505.quest_desc: ["&bSpectral Glasses&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nRecipe ingredients include: &fGarmonbozia&r, &fVengeance Ring&r."]
+	quest.3A42B9E4B7457505.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.3A42B9E4B7457505.title: "Spectral Glasses"
+	quest.3B596E8D23BCF56E.quest_desc: ["&bCrushed Dark Gem&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3B596E8D23BCF56E.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.3B596E8D23BCF56E.title: "Crushed Dark Gem"
+	quest.3B8A4F72F7591F5F.quest_desc: ["&bDark Brick&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nRecipe ingredients include: &fDark Block&r."]
+	quest.3B8A4F72F7591F5F.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.3B8A4F72F7591F5F.title: "Dark Brick"
+	quest.3CD44EE7CC6D2150.quest_desc: ["&bReinforced Rune of Self Sacrifice&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nRecipe ingredients include: &fHellforged Parts&r, &fRune of Self Sacrifice&r."]
+	quest.3CD44EE7CC6D2150.quest_subtitle: "Blood Altar Mastery"
+	quest.3CD44EE7CC6D2150.title: "Reinforced Rune of Self Sacrifice"
+	quest.3E06779DD8B41834.quest_desc: ["&bMana Circuit&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nRecipe ingredients include: &fFae Essence&r, &fPowdered Emerald&r."]
+	quest.3E06779DD8B41834.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.3E06779DD8B41834.title: "Mana Circuit"
+	quest.3E0ACD7770E34EAC.quest_desc: ["&bDivinus Activation Crystal&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nRecipe ingredients include: &fAwakened Activation Crystal&r, &fPrismatic Spiritus Gem&r."]
+	quest.3E0ACD7770E34EAC.quest_subtitle: "Blood Altar Mastery"
+	quest.3E0ACD7770E34EAC.title: "Divinus Activation Crystal"
+	quest.3E63A6930A53C139.quest_desc: ["&bBlood Pearl&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3E63A6930A53C139.quest_subtitle: "Neo Vitae Equipment"
+	quest.3E63A6930A53C139.title: "Blood Pearl"
+	quest.3FBDD3F7E44B4A5A.quest_desc: ["&bSpiritus Nihilum Essence&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3FBDD3F7E44B4A5A.quest_subtitle: "Blood Altar Mastery"
+	quest.3FBDD3F7E44B4A5A.title: "Spiritus Nihilum Essence"
+	quest.4035203F9E0F7A4B.quest_desc: ["&bSlow-burning Oil&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4035203F9E0F7A4B.quest_subtitle: "Neo Vitae Equipment"
+	quest.4035203F9E0F7A4B.title: "Slow-burning Oil"
+	quest.40C2C427573DC5E1.quest_desc: ["&bCracked Obsidian Skull&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fFragmented Obsidian Skull&r, &fObsidiansteel Ingot&r."]
+	quest.40C2C427573DC5E1.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.40C2C427573DC5E1.title: "Cracked Obsidian Skull"
+	quest.40F96F305DD6934A.quest_desc: ["&bFortuna Extract II&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.40F96F305DD6934A.quest_subtitle: "Neo Vitae Equipment"
+	quest.40F96F305DD6934A.title: "Fortuna Extract II"
+	quest.41901248E45F8BBD.quest_desc: ["&bPlunderer's Glint L&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.41901248E45F8BBD.quest_subtitle: "Neo Vitae Equipment"
+	quest.41901248E45F8BBD.title: "Plunderer's Glint L"
+	quest.429E47A2676C310C.quest_desc: ["&bCorrupted Tear&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.429E47A2676C310C.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.429E47A2676C310C.title: "Corrupted Tear"
+	quest.42B92F5C34200F44.quest_desc: ["&bRitual Designer&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.42B92F5C34200F44.quest_subtitle: "Blood Altar Mastery"
+	quest.42B92F5C34200F44.title: "Ritual Designer"
+	quest.43201E947D6CED62.quest_desc: ["&bRune of Self Sacrifice&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nRecipe ingredients include: &fBlank Rune&r, &fTabula Robur&r."]
+	quest.43201E947D6CED62.quest_subtitle: "Blood Altar Mastery"
+	quest.43201E947D6CED62.title: "Rune of Self Sacrifice"
+	quest.4394A1A51C792707.quest_desc: ["&bPrimitive Hydration Cell&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nRecipe ingredients include: &fTabula Rasa&r."]
+	quest.4394A1A51C792707.quest_subtitle: "Neo Vitae Equipment"
+	quest.4394A1A51C792707.title: "Primitive Hydration Cell"
+	quest.440DC8CA5F20B4ED.quest_desc: ["&bAwakened Activation Crystal&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.440DC8CA5F20B4ED.quest_subtitle: "Blood Altar Mastery"
+	quest.440DC8CA5F20B4ED.title: "Awakened Activation Crystal"
+	quest.44D497C0B91C6DAA.quest_desc: ["&bReinforced Speed Rune&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nRecipe ingredients include: &fHellforged Parts&r, &fSpeed Rune&r."]
+	quest.44D497C0B91C6DAA.quest_subtitle: "Blood Altar Mastery"
+	quest.44D497C0B91C6DAA.title: "Reinforced Speed Rune"
+	quest.452D17FADA404FC4.quest_desc: ["&bSpiritus Ruina Crystal Cluster&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nRecipe ingredients include: &fSpiritus Ruina Crystal&r."]
+	quest.452D17FADA404FC4.quest_subtitle: "Blood Altar Mastery"
+	quest.452D17FADA404FC4.title: "Spiritus Ruina Crystal Cluster"
+	quest.4570E28B430F4D22.quest_desc: ["&bSigil of the Green Grove&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4570E28B430F4D22.quest_subtitle: "Blood Altar Mastery"
+	quest.4570E28B430F4D22.title: "Sigil of the Green Grove"
+	quest.458DBA57969F0382.quest_desc: ["&bSpiritus Invictus Crystal Cluster&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nRecipe ingredients include: &fSpiritus Invictus Crystal&r."]
+	quest.458DBA57969F0382.quest_subtitle: "Blood Altar Mastery"
+	quest.458DBA57969F0382.title: "Spiritus Invictus Crystal Cluster"
+	quest.487044A7376D8BDA.quest_desc: ["&bAurum Planks&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.487044A7376D8BDA.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.487044A7376D8BDA.title: "Aurum Planks"
+	quest.487348108E5796E9.quest_desc: ["&bInscription Tool: Fire&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.487348108E5796E9.quest_subtitle: "Neo Vitae Equipment"
+	quest.487348108E5796E9.title: "Inscription Tool: Fire"
+	quest.490C4BE42C586173.quest_desc: ["&bSpiritus Invictus Essence&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.490C4BE42C586173.quest_subtitle: "Blood Altar Mastery"
+	quest.490C4BE42C586173.title: "Spiritus Invictus Essence"
+	quest.4951B19EF642AA40.quest_desc: ["&bEnhanced Teleposer Focus&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4951B19EF642AA40.quest_subtitle: "Neo Vitae Equipment"
+	quest.4951B19EF642AA40.title: "Enhanced Teleposer Focus"
+	quest.4A9B3C33D541740D.quest_desc: ["&bUtrem Jar&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fEdelwood Planks&r."]
+	quest.4A9B3C33D541740D.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.4A9B3C33D541740D.title: "Utrem Jar"
+	quest.4AD5731784529E81.quest_desc: ["&bDisplacement Rune&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nRecipe ingredients include: &fBlank Rune&r, &fTabula Animata&r."]
+	quest.4AD5731784529E81.quest_subtitle: "Blood Altar Mastery"
+	quest.4AD5731784529E81.title: "Displacement Rune"
+	quest.4BAFA2C0BA3F2E8D.quest_desc: ["&bFragmented Obsidian Skull&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fFading Obsidian Skull&r, &fObsidiansteel Ingot&r."]
+	quest.4BAFA2C0BA3F2E8D.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.4BAFA2C0BA3F2E8D.title: "Fragmented Obsidian Skull"
+	quest.4BE760E28E649E61.quest_desc: ["&bWater Ritual Stone&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4BE760E28E649E61.quest_subtitle: "Blood Altar Mastery"
+	quest.4BE760E28E649E61.title: "Water Ritual Stone"
+	quest.4CADBACEF69EF86B.quest_desc: ["&bEnder Pearl Fragment&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4CADBACEF69EF86B.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.4CADBACEF69EF86B.title: "Ender Pearl Fragment"
+	quest.4CAFCFC28C3ADF9E.quest_desc: ["&bRedstone Grenade&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4CAFCFC28C3ADF9E.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.4CAFCFC28C3ADF9E.title: "Redstone Grenade"
+	quest.4DC7A8A1F0BDBDD4.quest_desc: ["&bGolden String&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4DC7A8A1F0BDBDD4.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.4DC7A8A1F0BDBDD4.title: "Golden String"
+	quest.4DE2E233EE6801DA.quest_desc: ["&bCapacity Rune&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nRecipe ingredients include: &fBlank Rune&r, &fTabula Animata&r."]
+	quest.4DE2E233EE6801DA.quest_subtitle: "Blood Altar Mastery"
+	quest.4DE2E233EE6801DA.title: "Capacity Rune"
+	quest.4E595958CDABBF88.quest_desc: ["&bNihilum Dungeon Stone Stairs&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nRecipe ingredients include: &fNihilum Dungeon Brick&r, &fNihilum Dungeon Brick 2&r, &fNihilum Dungeon Brick 3&r, &fNihilum Dungeon Pillar Cap&r, &fNihilum Dungeon Pillar&r."]
+	quest.4E595958CDABBF88.quest_subtitle: "Neo Vitae Equipment"
+	quest.4E595958CDABBF88.title: "Nihilum Dungeon Stone Stairs"
+	quest.4E8851A6CE324487.quest_desc: ["&bAquatic Dragon Scale&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fArcane Crystal Dust&r, &fDragon Scale&r."]
+	quest.4E8851A6CE324487.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.4E8851A6CE324487.title: "Aquatic Dragon Scale"
+	quest.4EA605DD2FCD2E54.quest_desc: ["&bInscription Tool: Earth&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4EA605DD2FCD2E54.quest_subtitle: "Neo Vitae Equipment"
+	quest.4EA605DD2FCD2E54.title: "Inscription Tool: Earth"
+	quest.4F2DAEBE5583C021.quest_desc: ["&bMiner's Secrets L&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4F2DAEBE5583C021.quest_subtitle: "Neo Vitae Equipment"
+	quest.4F2DAEBE5583C021.title: "Miner's Secrets L"
+	quest.4F3150F69C1DE832.quest_desc: ["&bInverted Potentia&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nRecipe ingredients include: &fDark Gem&r, &fPotentia Sphere&r."]
+	quest.4F3150F69C1DE832.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.4F3150F69C1DE832.title: "Inverted Potentia"
+	quest.4F6CB9FABC2A08BE.quest_desc: ["&bMiner's Secrets II&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4F6CB9FABC2A08BE.quest_subtitle: "Neo Vitae Equipment"
+	quest.4F6CB9FABC2A08BE.title: "Miner's Secrets II"
+	quest.4F720ADFE09BB296.quest_desc: ["&bWooden Blacksmith Gavel&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fBlacksmith Gavel Head&r."]
+	quest.4F720ADFE09BB296.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.4F720ADFE09BB296.title: "Wooden Blacksmith Gavel"
+	quest.4FE1046E8D72E926.quest_desc: ["&bRuina Dungeon Stone Slab&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nRecipe ingredients include: &fRuina Dungeon Brick&r, &fRuina Dungeon Brick 2&r, &fRuina Dungeon Brick 3&r, &fRuina Dungeon Pillar Cap&r, &fRuina Dungeon Pillar&r."]
+	quest.4FE1046E8D72E926.quest_subtitle: "Neo Vitae Equipment"
+	quest.4FE1046E8D72E926.title: "Ruina Dungeon Stone Slab"
+	quest.50B93F1FDD6DEA01.quest_desc: ["&bBlock of Blood-Waxed Coal&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nRecipe ingredients include: &fBlood-Waxed Coal&r."]
+	quest.50B93F1FDD6DEA01.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.50B93F1FDD6DEA01.title: "Block of Blood-Waxed Coal"
+	quest.53A22676D0A42B35.quest_desc: ["&bReinforced Charging Rune&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nRecipe ingredients include: &fHellforged Parts&r, &fCharging Rune&r."]
+	quest.53A22676D0A42B35.quest_subtitle: "Blood Altar Mastery"
+	quest.53A22676D0A42B35.title: "Reinforced Charging Rune"
+	quest.53FAAEA224FD8D64.quest_desc: ["&bDarkened Apple&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nRecipe ingredients include: &fDark Gem&r."]
+	quest.53FAAEA224FD8D64.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.53FAAEA224FD8D64.title: "Darkened Apple"
+	quest.54A177EF10DABBF0.quest_desc: ["&bArcane Bone Meal&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fArcane Crystal Dust&r."]
+	quest.54A177EF10DABBF0.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.54A177EF10DABBF0.title: "Arcane Bone Meal"
+	quest.5539188B7BDDDFA8.quest_desc: ["&bHardened Blood&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5539188B7BDDDFA8.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.5539188B7BDDDFA8.title: "Hardened Blood"
+	quest.55C009B78D0673BC.quest_desc: ["&bLingering Alchemy Flask&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.55C009B78D0673BC.quest_subtitle: "Neo Vitae Equipment"
+	quest.55C009B78D0673BC.title: "Lingering Alchemy Flask"
+	quest.5659D259426A5AFD.quest_desc: ["&bReinforced Acceleration Rune&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nRecipe ingredients include: &fHellforged Parts&r, &fAcceleration Rune&r."]
+	quest.5659D259426A5AFD.quest_subtitle: "Blood Altar Mastery"
+	quest.5659D259426A5AFD.title: "Reinforced Acceleration Rune"
+	quest.567856F5F594606C.quest_desc: ["&bRaw Demonite Block&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nRecipe ingredients include: &fRaw Demonite&r."]
+	quest.567856F5F594606C.quest_subtitle: "Neo Vitae Equipment"
+	quest.567856F5F594606C.title: "Raw Demonite Block"
+	quest.56885E511AC69912.quest_desc: ["&bPotentia Sphere&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.56885E511AC69912.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.56885E511AC69912.title: "Potentia Sphere"
+	quest.574710F9B1908A54.quest_desc: ["&bDeorum Lantern&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.574710F9B1908A54.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.574710F9B1908A54.title: "Deorum Lantern"
+	quest.574AAA4F034B9BD3.quest_desc: ["&bKodoku&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.574AAA4F034B9BD3.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.574AAA4F034B9BD3.title: "Kodoku"
+	quest.580A5CD1BC0A30B0.quest_desc: ["&bEnvironmental Accumulation Core&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.580A5CD1BC0A30B0.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.580A5CD1BC0A30B0.title: "Environmental Accumulation Core"
+	quest.586462E1C9B838C9.quest_desc: ["&bPrimitive Fuel Cell&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nRecipe ingredients include: &fTabula Rasa&r."]
+	quest.586462E1C9B838C9.quest_subtitle: "Neo Vitae Equipment"
+	quest.586462E1C9B838C9.title: "Primitive Fuel Cell"
+	quest.588987E7BF70FCD0.quest_desc: ["&bMagic Wand&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fArcane Crystal&r, &fDeorum Ingot&r, &fEdelwood Stick&r."]
+	quest.588987E7BF70FCD0.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.588987E7BF70FCD0.title: "Magic Wand"
+	quest.594B126BC0BE0072.quest_desc: ["&bInscription Tool: Deus&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.594B126BC0BE0072.quest_subtitle: "Neo Vitae Equipment"
+	quest.594B126BC0BE0072.title: "Inscription Tool: Deus"
+	quest.5C2A8399B7DE6BDC.quest_desc: ["&bBoom Arrow&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5C2A8399B7DE6BDC.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.5C2A8399B7DE6BDC.title: "Boom Arrow"
+	quest.5C333550D68F7F01.quest_desc: ["&bDark Power Gem Block&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nRecipe ingredients include: &fDark Power Gem&r."]
+	quest.5C333550D68F7F01.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.5C333550D68F7F01.title: "Dark Power Gem Block"
+	quest.5D2A87AD7CF94B29.quest_desc: ["&bInvictus Dungeon Stone Stairs&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nRecipe ingredients include: &fInvictus Dungeon Brick&r, &fInvictus Dungeon Brick 2&r, &fInvictus Dungeon Brick 3&r, &fInvictus Dungeon Pillar Cap&r, &fInvictus Dungeon Pillar&r."]
+	quest.5D2A87AD7CF94B29.quest_subtitle: "Neo Vitae Equipment"
+	quest.5D2A87AD7CF94B29.title: "Invictus Dungeon Stone Stairs"
+	quest.5DC664E661A81D39.quest_desc: ["&bCorrupted Arcane Crystal&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fCorrupted Arcane Crystal Block&r."]
+	quest.5DC664E661A81D39.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.5DC664E661A81D39.title: "Corrupted Arcane Crystal"
+	quest.5E1463182B6AA191.quest_desc: ["&bStellarite Block&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fStellarite Piece&r."]
+	quest.5E1463182B6AA191.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.5E1463182B6AA191.title: "Stellarite Block"
+	quest.5E7D24924F1A8B62.quest_desc: ["&bRuina Dungeon Stone Stairs&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nRecipe ingredients include: &fRuina Dungeon Brick&r, &fRuina Dungeon Brick 2&r, &fRuina Dungeon Brick 3&r, &fRuina Dungeon Pillar Cap&r, &fRuina Dungeon Pillar&r."]
+	quest.5E7D24924F1A8B62.quest_subtitle: "Neo Vitae Equipment"
+	quest.5E7D24924F1A8B62.title: "Ruina Dungeon Stone Stairs"
+	quest.5F6D122E2CAEBC41.quest_desc: ["&bSpiritus Vindicta Crystal Cluster&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nRecipe ingredients include: &fSpiritus Vindicta Crystal&r."]
+	quest.5F6D122E2CAEBC41.quest_subtitle: "Blood Altar Mastery"
+	quest.5F6D122E2CAEBC41.title: "Spiritus Vindicta Crystal Cluster"
+	quest.601A47B6DB1DA0BC.quest_desc: ["&bFortuna Extract L&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.601A47B6DB1DA0BC.quest_subtitle: "Neo Vitae Equipment"
+	quest.601A47B6DB1DA0BC.title: "Fortuna Extract L"
+	quest.60B4ECFF31388FE0.quest_desc: ["&bFungyss Planks&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.60B4ECFF31388FE0.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.60B4ECFF31388FE0.title: "Fungyss Planks"
+	quest.611A75C3A2469741.quest_desc: ["&bCoal Dust&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nRecipe ingredients include: &fPlant Oil&r."]
+	quest.611A75C3A2469741.quest_subtitle: "Neo Vitae Equipment"
+	quest.611A75C3A2469741.title: "Coal Dust"
+	quest.6163C98B5D4F7019.quest_desc: ["&bPlunderer's Glint&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6163C98B5D4F7019.quest_subtitle: "Neo Vitae Equipment"
+	quest.6163C98B5D4F7019.title: "Plunderer's Glint"
+	quest.62B53B6510103CAA.quest_desc: ["&bSigil of the Damned&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nRecipe ingredients include: &fCinder Heart Fragment&r, &fPermafrost Core&r, &fGreater Spiritus Gem&r, &fTabula Spiritus&r."]
+	quest.62B53B6510103CAA.quest_subtitle: "Blood Altar Mastery"
+	quest.62B53B6510103CAA.title: "Sigil of the Damned"
+	quest.62F0D4297BF8FABC.quest_desc: ["&bInvictus Dungeon Stone&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nRecipe ingredients include: &fInvictus Dungeon Brick&r, &fInvictus Dungeon Brick 2&r, &fInvictus Dungeon Brick 3&r, &fInvictus Dungeon Pillar Cap&r, &fInvictus Dungeon Pillar&r."]
+	quest.62F0D4297BF8FABC.quest_subtitle: "Neo Vitae Equipment"
+	quest.62F0D4297BF8FABC.title: "Invictus Dungeon Stone"
+	quest.638BF39EBA8CF835.quest_desc: ["&bDexterity Alkahest L&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.638BF39EBA8CF835.quest_subtitle: "Neo Vitae Equipment"
+	quest.638BF39EBA8CF835.title: "Dexterity Alkahest L"
+	quest.64DB1A2E9FBFE8EB.quest_desc: ["&bGolden Blacksmith Gavel&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fBlacksmith Gavel Head&r."]
+	quest.64DB1A2E9FBFE8EB.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.64DB1A2E9FBFE8EB.title: "Golden Blacksmith Gavel"
+	quest.64FA18499A24848D.quest_desc: ["&bRunic Glass&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fRune&r."]
+	quest.64FA18499A24848D.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.64FA18499A24848D.title: "Runic Glass"
+	quest.64FDAB0A10255943.quest_desc: ["&bCorrupted Dust&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nRecipe ingredients include: &fTiny Corrupted Dust&r."]
+	quest.64FDAB0A10255943.quest_subtitle: "Neo Vitae Equipment"
+	quest.64FDAB0A10255943.title: "Corrupted Dust"
+	quest.65AD0896A38B6D2B.quest_desc: ["&bBloodstone Brick&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nRecipe ingredients include: &fWeak Blood Shard&r."]
+	quest.65AD0896A38B6D2B.quest_subtitle: "Neo Vitae Equipment"
+	quest.65AD0896A38B6D2B.title: "Bloodstone Brick"
+	quest.65E35E11EBD08C5B.quest_desc: ["&bBat Soup&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fBat Wing&r."]
+	quest.65E35E11EBD08C5B.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.65E35E11EBD08C5B.title: "Bat Soup"
+	quest.6648E75F06201FC7.quest_desc: ["&bSigil of Magnetism&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6648E75F06201FC7.quest_subtitle: "Blood Altar Mastery"
+	quest.6648E75F06201FC7.title: "Sigil of Magnetism"
+	quest.666FBA35DD5CDFB0.quest_desc: ["&bTiny Corrupted Dust&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nRecipe ingredients include: &fCorrupted Dust&r."]
+	quest.666FBA35DD5CDFB0.quest_subtitle: "Neo Vitae Equipment"
+	quest.666FBA35DD5CDFB0.title: "Tiny Corrupted Dust"
+	quest.66D736CACF7C8DF6.quest_desc: ["&bBrown Quantum Catcher&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fQuantum Catcher&r."]
+	quest.66D736CACF7C8DF6.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.66D736CACF7C8DF6.title: "Brown Quantum Catcher"
+	quest.677977415C596BAB.quest_desc: ["&bEdelwood Planks&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.677977415C596BAB.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.677977415C596BAB.title: "Edelwood Planks"
+	quest.68DB0D74DB6C1529.quest_desc: ["&bStripped Undead Wood&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nRecipe ingredients include: &fStripped Undead Log&r."]
+	quest.68DB0D74DB6C1529.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.68DB0D74DB6C1529.title: "Stripped Undead Wood"
+	quest.698A2ED195C0A4EA.quest_desc: ["&bInfested Netherrack&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.698A2ED195C0A4EA.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.698A2ED195C0A4EA.title: "Infested Netherrack"
+	quest.69C691AD61CC603F.quest_desc: ["&bRitual Diviner [Deus]&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nRecipe ingredients include: &fInscription Tool: Deus&r, &fPrismatic Spiritus Gem&r, &fRitual Diviner [Tenebrae]&r, &fTabula Aetherea&r."]
+	quest.69C691AD61CC603F.quest_subtitle: "Blood Altar Mastery"
+	quest.69C691AD61CC603F.title: "Ritual Diviner [Deus]"
+	quest.6A77FA93AA33E618.quest_desc: ["&bRuina Dungeon Stone&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nRecipe ingredients include: &fRuina Dungeon Brick&r, &fRuina Dungeon Brick 2&r, &fRuina Dungeon Brick 3&r, &fRuina Dungeon Pillar Cap&r, &fRuina Dungeon Pillar&r."]
+	quest.6A77FA93AA33E618.quest_subtitle: "Neo Vitae Equipment"
+	quest.6A77FA93AA33E618.title: "Ruina Dungeon Stone"
+	quest.6B5D766321C1EA66.quest_desc: ["&bDexterity Alkahest III&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6B5D766321C1EA66.quest_subtitle: "Neo Vitae Equipment"
+	quest.6B5D766321C1EA66.title: "Dexterity Alkahest III"
+	quest.6B6DA43F2992158F.quest_desc: ["&bMiner's Secrets III&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6B6DA43F2992158F.quest_subtitle: "Neo Vitae Equipment"
+	quest.6B6DA43F2992158F.title: "Miner's Secrets III"
+	quest.6B8D6F4724DE76E7.quest_desc: ["&bSpiritus Nihilum Crystal Cluster&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nRecipe ingredients include: &fSpiritus Nihilum Crystal&r."]
+	quest.6B8D6F4724DE76E7.quest_subtitle: "Blood Altar Mastery"
+	quest.6B8D6F4724DE76E7.title: "Spiritus Nihilum Crystal Cluster"
+	quest.6E6A0BF74E617A78.quest_desc: ["&bReinforced Resonator&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nRecipe ingredients include: &fSpiritus Crystal&r, &fTau Oil&r."]
+	quest.6E6A0BF74E617A78.quest_subtitle: "Blood Altar Mastery"
+	quest.6E6A0BF74E617A78.title: "Reinforced Resonator"
+	quest.6E91EB60EA345759.quest_desc: ["&bWater Sigil&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6E91EB60EA345759.quest_subtitle: "Blood Altar Mastery"
+	quest.6E91EB60EA345759.title: "Water Sigil"
+	quest.6F16B7DDB12842ED.quest_desc: ["&bLime Quantum Catcher&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fQuantum Catcher&r."]
+	quest.6F16B7DDB12842ED.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.6F16B7DDB12842ED.title: "Lime Quantum Catcher"
+	quest.6F2131471EC86AA2.quest_desc: ["&bDexterity Alkahest II&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6F2131471EC86AA2.quest_subtitle: "Neo Vitae Equipment"
+	quest.6F2131471EC86AA2.title: "Dexterity Alkahest II"
+	quest.7141C0BA97AC6C28.quest_desc: ["&bPlunderer's Glint XL&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7141C0BA97AC6C28.quest_subtitle: "Neo Vitae Equipment"
+	quest.7141C0BA97AC6C28.title: "Plunderer's Glint XL"
+	quest.7272A490C1DA4204.quest_desc: ["&bSilver Dragon Scale&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fArcane Crystal Dust&r, &fDragon Scale&r."]
+	quest.7272A490C1DA4204.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.7272A490C1DA4204.title: "Silver Dragon Scale"
+	quest.72C71BF3119F34E5.quest_desc: ["&bDeorum Chain&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.72C71BF3119F34E5.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.72C71BF3119F34E5.title: "Deorum Chain"
+	quest.7380BFFECBD831E9.quest_desc: ["&bHammer&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7380BFFECBD831E9.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.7380BFFECBD831E9.title: "Hammer"
+	quest.73B67F1948203458.quest_desc: ["&bObsidiansteel Block&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fObsidiansteel Ingot&r."]
+	quest.73B67F1948203458.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.73B67F1948203458.title: "Obsidiansteel Block"
+	quest.740AC33E022B7986.quest_desc: ["&bAir Ritual Stone&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.740AC33E022B7986.quest_subtitle: "Blood Altar Mastery"
+	quest.740AC33E022B7986.title: "Air Ritual Stone"
+	quest.7502DF633F4D6E12.quest_desc: ["&bUndead Planks&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7502DF633F4D6E12.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.7502DF633F4D6E12.title: "Undead Planks"
+	quest.7582C79C8F81A16D.quest_desc: ["&bBlack Quantum Catcher&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fQuantum Catcher&r."]
+	quest.7582C79C8F81A16D.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.7582C79C8F81A16D.title: "Black Quantum Catcher"
+	quest.75BD2CB1856EFCFD.quest_desc: ["&bIron Blacksmith Gavel&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fBlacksmith Gavel Head&r."]
+	quest.75BD2CB1856EFCFD.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.75BD2CB1856EFCFD.title: "Iron Blacksmith Gavel"
+	quest.763729F347773E31.quest_desc: ["&bReinforced Deforester Charge&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nRecipe ingredients include: &fFortuna Extract II&r, &fFortuna Extract L&r, &fSoft Grip L&r, &fSlow-burning Oil L&r, &fVoiding Essence&r."]
+	quest.763729F347773E31.quest_subtitle: "Neo Vitae Equipment"
+	quest.763729F347773E31.title: "Reinforced Deforester Charge"
+	quest.76DC8E416A22A4A9.quest_desc: ["&bSpiritus Ruina Essence&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.76DC8E416A22A4A9.quest_subtitle: "Blood Altar Mastery"
+	quest.76DC8E416A22A4A9.title: "Spiritus Ruina Essence"
+	quest.7755130002923134.quest_desc: ["&bQuantum Core&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fMundabitur Dust&r, &fRune&r."]
+	quest.7755130002923134.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.7755130002923134.title: "Quantum Core"
+	quest.77758F7A7DDCFBEE.quest_desc: ["&bInvictus Dungeon Stone Slab&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nRecipe ingredients include: &fInvictus Dungeon Brick&r, &fInvictus Dungeon Brick 2&r, &fInvictus Dungeon Brick 3&r, &fInvictus Dungeon Pillar Cap&r, &fInvictus Dungeon Pillar&r."]
+	quest.77758F7A7DDCFBEE.quest_subtitle: "Neo Vitae Equipment"
+	quest.77758F7A7DDCFBEE.title: "Invictus Dungeon Stone Slab"
+	quest.786BB27F8C802ABA.quest_desc: ["&bTenebrae Ritual Stone&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.786BB27F8C802ABA.quest_subtitle: "Blood Altar Mastery"
+	quest.786BB27F8C802ABA.title: "Tenebrae Ritual Stone"
+	quest.790A7F4FC9670CE2.quest_desc: ["&bRitual Ledger&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nRecipe ingredients include: &fRitual Stone&r, &fTabula Robur&r."]
+	quest.790A7F4FC9670CE2.quest_subtitle: "Blood Altar Mastery"
+	quest.790A7F4FC9670CE2.title: "Ritual Ledger"
+	quest.79BD1A40A8000A85.quest_desc: ["&bBlood Lantern&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.79BD1A40A8000A85.quest_subtitle: "Neo Vitae Equipment"
+	quest.79BD1A40A8000A85.title: "Blood Lantern"
+	quest.7AA9BB31D06FD15C.quest_desc: ["Master Neo Vitae (Blood Magic 1.21) slates \\& rituals, Forbidden \\& Arcanus eternal stella \\& Hephaestus smithing, EvilCraft blood vessels, and Mahou Tsukai."]
+	quest.7AA9BB31D06FD15C.quest_subtitle: "Blood Altars, Hephaestus Forge, Dark Blood \\& Mahou"
+	quest.7AA9BB31D06FD15C.title: "&4Neo Vitae, Forbidden Arcanus \\& Dark Magic"
+	quest.7AC73CD7AF882504.quest_desc: ["Aureal bottles, Arcane Crystals, Mundabitur dust, Tyr armor, and Hephaestus upgrades."]
+	quest.7AC73CD7AF882504.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.7AC73CD7AF882504.title: "&6III. Forbidden \\& Arcanus Hephaestus Forge"
+	quest.7B05A962093B0149.quest_desc: ["&bGray Quantum Catcher&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fQuantum Catcher&r."]
+	quest.7B05A962093B0149.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.7B05A962093B0149.title: "Gray Quantum Catcher"
+	quest.7B2E3AE86F191246.quest_desc: ["&bSyringe Throwing Dagger&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nRecipe ingredients include: &fAmethyst Throwing Dagger&r."]
+	quest.7B2E3AE86F191246.quest_subtitle: "Blood Altar Mastery"
+	quest.7B2E3AE86F191246.title: "Syringe Throwing Dagger"
+	quest.7BC74141DEC05926.quest_desc: ["&bDark Block&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nRecipe ingredients include: &fDark Gem&r."]
+	quest.7BC74141DEC05926.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.7BC74141DEC05926.title: "Dark Block"
+	quest.7C0267560671DD1F.quest_desc: ["&bGreen Quantum Catcher&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fQuantum Catcher&r."]
+	quest.7C0267560671DD1F.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.7C0267560671DD1F.title: "Green Quantum Catcher"
+	quest.7C2AE74E4736E8F2.quest_desc: ["&bFungyss Hyphae&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fFungyss Stem&r."]
+	quest.7C2AE74E4736E8F2.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.7C2AE74E4736E8F2.title: "Fungyss Hyphae"
+	quest.7CA43DA6E4D8F16F.quest_desc: ["&bGolden Dragon Scale&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fDeorum Ingot&r, &fDragon Scale&r."]
+	quest.7CA43DA6E4D8F16F.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.7CA43DA6E4D8F16F.title: "Golden Dragon Scale"
+	quest.7CAE51DFADC5F027.quest_desc: ["&bCharging Rune&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nRecipe ingredients include: &fBlank Rune&r, &fTabula Spiritus&r."]
+	quest.7CAE51DFADC5F027.quest_subtitle: "Blood Altar Mastery"
+	quest.7CAE51DFADC5F027.title: "Charging Rune"
+	quest.7CB3BE1A794248B9.quest_desc: ["&bObscured Glass&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nRecipe ingredients include: &fDark Gem&r."]
+	quest.7CB3BE1A794248B9.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.7CB3BE1A794248B9.title: "Obscured Glass"
+	quest.7CE0988D26B5B654.quest_desc: ["&bDraco Arcanus Arrow&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7CE0988D26B5B654.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.7CE0988D26B5B654.title: "Draco Arcanus Arrow"
+	quest.7D12B05BE81E5EE5.quest_desc: ["&bPestle&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7D12B05BE81E5EE5.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.7D12B05BE81E5EE5.title: "Pestle"
+	quest.7D5A5342E479C0DF.quest_desc: ["&bStone Blacksmith Gavel&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fBlacksmith Gavel Head&r."]
+	quest.7D5A5342E479C0DF.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.7D5A5342E479C0DF.title: "Stone Blacksmith Gavel"
+	quest.7DBA868A814AC3C0.quest_desc: ["&bBlight Whetstone&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nRecipe ingredients include: &fBlight Marrow&r, &fSpiritus Ruina Catalyst&r, &fTabula Spiritus&r."]
+	quest.7DBA868A814AC3C0.quest_subtitle: "Neo Vitae Equipment"
+	quest.7DBA868A814AC3C0.title: "Blight Whetstone"
+	quest.7E67405C9C7B15AA.quest_desc: ["&bEdelwood Ladder&r - part of the &eAureal \\& Dark Nether&r progression track.\\n\\nRecipe ingredients include: &fEdelwood Planks&r."]
+	quest.7E67405C9C7B15AA.quest_subtitle: "Aureal \\& Dark Nether"
+	quest.7E67405C9C7B15AA.title: "Edelwood Ladder"
+	quest.7E8B1DDCCA83514B.quest_desc: ["&bReinforced Displacement Rune&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nRecipe ingredients include: &fHellforged Parts&r, &fDisplacement Rune&r."]
+	quest.7E8B1DDCCA83514B.quest_subtitle: "Blood Altar Mastery"
+	quest.7E8B1DDCCA83514B.title: "Reinforced Displacement Rune"
+	quest.7E9C9272400868C3.quest_desc: ["&bDisplay Stand&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7E9C9272400868C3.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.7E9C9272400868C3.title: "Display Stand"
+	quest.7EA902FEB0C07BA7.quest_desc: ["&bLesser Spiritus Gem&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nRecipe ingredients include: &fPetty Spiritus Gem&r."]
+	quest.7EA902FEB0C07BA7.quest_subtitle: "Neo Vitae Equipment"
+	quest.7EA902FEB0C07BA7.title: "Lesser Spiritus Gem"
+	quest.7EF7B282AE050B46.quest_desc: ["&bEmpowered Wooden Exalted Crafter&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7EF7B282AE050B46.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.7EF7B282AE050B46.title: "Empowered Wooden Exalted Crafter"
+	quest.7F162A8EA44002BE.quest_desc: ["&bDexterity Alkahest&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7F162A8EA44002BE.quest_subtitle: "Neo Vitae Equipment"
+	quest.7F162A8EA44002BE.title: "Dexterity Alkahest"
+	quest.7F993CC5A2A91D06.quest_desc: ["&bPowdered Eye&r - part of the &eBlood Technology \\& Mana Circuits&r progression track.\\n\\nRecipe ingredients include: &fHammer&r, &fMortar and Pestle&r."]
+	quest.7F993CC5A2A91D06.quest_subtitle: "Blood Technology \\& Mana Circuits"
+	quest.7F993CC5A2A91D06.title: "Powdered Eye"
+	quest.7FAEED77DBD26DBD.quest_desc: ["&bRune of Efficiency&r - part of the &eBlood Altar Mastery&r progression track.\\n\\nRecipe ingredients include: &fHellforged Parts&r, &fBlank Rune&r, &fTabula Aetherea&r."]
+	quest.7FAEED77DBD26DBD.quest_subtitle: "Blood Altar Mastery"
+	quest.7FAEED77DBD26DBD.title: "Rune of Efficiency"
+	quest.7FF6E2122A8963A0.quest_desc: ["&bNihilum Dungeon Stone&r - part of the &eNeo Vitae Equipment&r progression track.\\n\\nRecipe ingredients include: &fNihilum Dungeon Brick&r, &fNihilum Dungeon Brick 2&r, &fNihilum Dungeon Brick 3&r, &fNihilum Dungeon Pillar Cap&r, &fNihilum Dungeon Pillar&r."]
+	quest.7FF6E2122A8963A0.quest_subtitle: "Neo Vitae Equipment"
+	quest.7FF6E2122A8963A0.title: "Nihilum Dungeon Stone"
+}

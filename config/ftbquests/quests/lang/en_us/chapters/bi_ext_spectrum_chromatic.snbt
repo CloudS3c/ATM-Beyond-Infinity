@@ -1,0 +1,758 @@
+{
+	quest.0081F1D1D108232D.quest_desc: ["&bResonant Pickaxe&r - part of the &eSpectrum Endgame&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0081F1D1D108232D.quest_subtitle: "Spectrum Endgame"
+	quest.0081F1D1D108232D.title: "Resonant Pickaxe"
+	quest.00F70B5B941FF272.quest_desc: ["&bBlock of Shattered Bedrock&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fShattered Bedrock&r."]
+	quest.00F70B5B941FF272.quest_subtitle: "Spectrum Chromatic Base"
+	quest.00F70B5B941FF272.title: "Block of Shattered Bedrock"
+	quest.01C7CC598FF17C86.quest_desc: ["&bBlock of Raw Azurite&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fRaw Azurite&r."]
+	quest.01C7CC598FF17C86.quest_subtitle: "Spectrum Chromatic Base"
+	quest.01C7CC598FF17C86.title: "Block of Raw Azurite"
+	quest.0265089D3C1093C5.quest_desc: ["&bCinderhearth Structure Placer&r - part of the &eSpectrum Multiblocks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0265089D3C1093C5.quest_subtitle: "Spectrum Multiblocks"
+	quest.0265089D3C1093C5.title: "Cinderhearth Structure Placer"
+	quest.03154E95AD77D01A.quest_desc: ["&bPure Redstone&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nRecipe ingredients include: &fBlock of Pure Redstone&r."]
+	quest.03154E95AD77D01A.quest_subtitle: "Carvings \\& Lore Items"
+	quest.03154E95AD77D01A.title: "Pure Redstone"
+	quest.039C9C510ADF1D64.quest_desc: ["Wield Bedrock tools, Crimson armor, Palantirs, Midnight Aberrations, and Malachite relics."]
+	quest.039C9C510ADF1D64.quest_subtitle: "Spectrum Endgame"
+	quest.039C9C510ADF1D64.title: "&8III. Deeper Down, Midnight \\& Bedrock Tools"
+	quest.03C939BE6212FEBB.quest_desc: ["&bCyan Pumpkin&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.03C939BE6212FEBB.quest_subtitle: "Carvings \\& Lore Items"
+	quest.03C939BE6212FEBB.title: "Cyan Pumpkin"
+	quest.04D3DAA3C97FAD20.quest_desc: ["&bBlock of Pure Redstone&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nRecipe ingredients include: &fPure Redstone&r."]
+	quest.04D3DAA3C97FAD20.quest_subtitle: "Carvings \\& Lore Items"
+	quest.04D3DAA3C97FAD20.title: "Block of Pure Redstone"
+	quest.06AB2155F964B6E8.quest_desc: ["&bMalachite Glass Ampoule&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.06AB2155F964B6E8.quest_subtitle: "Spectrum Chromatic Base"
+	quest.06AB2155F964B6E8.title: "Malachite Glass Ampoule"
+	quest.075152491FD9F321.quest_desc: ["&bRing of Aerial Grace&r - part of the &eSpectrum Endgame&r progression track.\\n\\nRecipe ingredients include: &fPaltaeria Fragments&r."]
+	quest.075152491FD9F321.quest_subtitle: "Spectrum Endgame"
+	quest.075152491FD9F321.title: "Ring of Aerial Grace"
+	quest.0835A2318515FCEB.quest_desc: ["&bRed Sapling&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0835A2318515FCEB.quest_subtitle: "Carvings \\& Lore Items"
+	quest.0835A2318515FCEB.title: "Red Sapling"
+	quest.08397A78FC6CD406.quest_desc: ["&bBlue Pumpkin&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.08397A78FC6CD406.quest_subtitle: "Carvings \\& Lore Items"
+	quest.08397A78FC6CD406.title: "Blue Pumpkin"
+	quest.090A6C4B165BE177.quest_desc: ["&bPure Iron&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nRecipe ingredients include: &fBlock of Pure Iron&r."]
+	quest.090A6C4B165BE177.quest_subtitle: "Carvings \\& Lore Items"
+	quest.090A6C4B165BE177.title: "Pure Iron"
+	quest.0920333A0C72CA92.quest_desc: ["&bAzuresque Dike Core&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nRecipe ingredients include: &fBlue Pigment&r, &fDownstone Fragments&r, &fPure Azurite&r."]
+	quest.0920333A0C72CA92.quest_subtitle: "Carvings \\& Lore Items"
+	quest.0920333A0C72CA92.title: "Azuresque Dike Core"
+	quest.096F0D463D513566.quest_desc: ["&bGlass Arrow&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.096F0D463D513566.quest_subtitle: "Spectrum Chromatic Base"
+	quest.096F0D463D513566.title: "Glass Arrow"
+	quest.09D2D6175A662D5D.quest_desc: ["&bOnyx Engraved Basalt&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.09D2D6175A662D5D.quest_subtitle: "Spectrum Chromatic Base"
+	quest.09D2D6175A662D5D.title: "Onyx Engraved Basalt"
+	quest.0B5CCBAB49F75442.quest_desc: ["&bBlock of Pure Gold&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nRecipe ingredients include: &fPure Gold&r."]
+	quest.0B5CCBAB49F75442.quest_subtitle: "Carvings \\& Lore Items"
+	quest.0B5CCBAB49F75442.title: "Block of Pure Gold"
+	quest.0B6A85D7FE8871C5.quest_desc: ["&bKnowledge Focus&r - part of the &eSpectrum Multiblocks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0B6A85D7FE8871C5.quest_subtitle: "Spectrum Multiblocks"
+	quest.0B6A85D7FE8871C5.title: "Knowledge Focus"
+	quest.0D2CFFC9BE3998D1.quest_desc: ["&bPyrite Plating&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nRecipe ingredients include: &fPyrite&r."]
+	quest.0D2CFFC9BE3998D1.quest_subtitle: "Carvings \\& Lore Items"
+	quest.0D2CFFC9BE3998D1.title: "Pyrite Plating"
+	quest.0D4603B1E67B51A5.quest_desc: ["&bBlock of Amethyst Powder&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fAmethyst Powder&r."]
+	quest.0D4603B1E67B51A5.quest_subtitle: "Spectrum Chromatic Base"
+	quest.0D4603B1E67B51A5.title: "Block of Amethyst Powder"
+	quest.0D5C24A13D3CCF32.quest_desc: ["&bBedrock Axe&r - part of the &eSpectrum Endgame&r progression track.\\n\\nRecipe ingredients include: &fShattered Bedrock&r, &fBlack Pigment&r, &fOnyx Powder&r, &fStratine Fragments&r, &fStratine Gem&r."]
+	quest.0D5C24A13D3CCF32.quest_subtitle: "Spectrum Endgame"
+	quest.0D5C24A13D3CCF32.title: "Bedrock Axe"
+	quest.0D9EAF86D6D98E72.quest_desc: ["&bCitrine Shard&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fPolished Citrine&r."]
+	quest.0D9EAF86D6D98E72.quest_subtitle: "Spectrum Chromatic Base"
+	quest.0D9EAF86D6D98E72.title: "Citrine Shard"
+	quest.0E53AC79052EBDC7.quest_desc: ["&bGlistering Melon&r - part of the &eSpectrum Endgame&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0E53AC79052EBDC7.quest_subtitle: "Spectrum Endgame"
+	quest.0E53AC79052EBDC7.title: "Glistering Melon"
+	quest.0EBEF1495B8F6082.quest_desc: ["&bCalcite Item Bowl&r - part of the &eSpectrum Endgame&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0EBEF1495B8F6082.quest_subtitle: "Spectrum Endgame"
+	quest.0EBEF1495B8F6082.title: "Calcite Item Bowl"
+	quest.0F6689E180AF2F87.quest_desc: ["&bPure Gold&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nRecipe ingredients include: &fBlock of Pure Gold&r."]
+	quest.0F6689E180AF2F87.quest_subtitle: "Carvings \\& Lore Items"
+	quest.0F6689E180AF2F87.title: "Pure Gold"
+	quest.0F767DDF4806DA24.quest_desc: ["&bCitrine Basalt Light&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0F767DDF4806DA24.quest_subtitle: "Spectrum Chromatic Base"
+	quest.0F767DDF4806DA24.title: "Citrine Basalt Light"
+	quest.0FCFC27293512B8C.quest_desc: ["&bPigment Pedestal&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fCitrine Shard&r, &fPolished Basalt&r, &fPolished Calcite&r."]
+	quest.0FCFC27293512B8C.quest_subtitle: "Spectrum Chromatic Base"
+	quest.0FCFC27293512B8C.title: "Pigment Pedestal"
+	quest.0FDCBD8766898280.quest_desc: ["&bFanciful Gloves&r - part of the &eSpectrum Endgame&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0FDCBD8766898280.quest_subtitle: "Spectrum Endgame"
+	quest.0FDCBD8766898280.title: "Fanciful Gloves"
+	quest.105A2F9F90FCADE5.quest_desc: ["&bPaltaeria Fragments&r - part of the &eSpectrum Endgame&r progression track.\\n\\nRecipe ingredients include: &fPaltaeria Floatblock&r, &fPaltaeria Gem&r, &fPaltaeria Ore&r."]
+	quest.105A2F9F90FCADE5.quest_subtitle: "Spectrum Endgame"
+	quest.105A2F9F90FCADE5.title: "Paltaeria Fragments"
+	quest.109EEF967F2212C6.quest_desc: ["&bCitrine Calcite Light&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.109EEF967F2212C6.quest_subtitle: "Spectrum Chromatic Base"
+	quest.109EEF967F2212C6.title: "Citrine Calcite Light"
+	quest.10BD08F4FFE39A93.quest_desc: ["&bRedstone Timer&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.10BD08F4FFE39A93.quest_subtitle: "Carvings \\& Lore Items"
+	quest.10BD08F4FFE39A93.title: "Redstone Timer"
+	quest.10DC06817EA8F291.quest_desc: ["&bDiorite Shimmerstone Light&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.10DC06817EA8F291.quest_subtitle: "Carvings \\& Lore Items"
+	quest.10DC06817EA8F291.title: "Diorite Shimmerstone Light"
+	quest.11BD9C9166ECCDFF.quest_desc: ["&bGolden Bristle Tea&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.11BD9C9166ECCDFF.quest_subtitle: "Carvings \\& Lore Items"
+	quest.11BD9C9166ECCDFF.title: "Golden Bristle Tea"
+	quest.11E588AD1213B2E9.quest_desc: ["&bCotton Cloud Boots&r - part of the &eSpectrum Endgame&r progression track.\\n\\nRecipe ingredients include: &fBrown Pigment&r, &fStardust&r."]
+	quest.11E588AD1213B2E9.quest_subtitle: "Spectrum Endgame"
+	quest.11E588AD1213B2E9.title: "Cotton Cloud Boots"
+	quest.124370C20490365B.quest_desc: ["&bRaw Malachite&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fBlock of Raw Malachite&r."]
+	quest.124370C20490365B.quest_subtitle: "Spectrum Chromatic Base"
+	quest.124370C20490365B.title: "Raw Malachite"
+	quest.13DC168D993EE728.quest_desc: ["&bPaltaeria Ore&r - part of the &eSpectrum Endgame&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.13DC168D993EE728.quest_subtitle: "Spectrum Endgame"
+	quest.13DC168D993EE728.title: "Paltaeria Ore"
+	quest.13F18B80C10F8C0F.quest_desc: ["&bDragonrending Pickaxe&r - part of the &eSpectrum Endgame&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.13F18B80C10F8C0F.quest_subtitle: "Spectrum Endgame"
+	quest.13F18B80C10F8C0F.title: "Dragonrending Pickaxe"
+	quest.15D6F3862FBBD83D.quest_desc: ["Upgrade Pedestals through CMY, Onyx, and Complex tiers alongside Shrines \\& Instillers."]
+	quest.15D6F3862FBBD83D.quest_subtitle: "Spectrum Multiblocks"
+	quest.15D6F3862FBBD83D.title: "&5II. Pedestals, Shrines, Enchanter \\& Cinderhearth"
+	quest.160393587653E95B.quest_desc: ["&bProduction Surge T2&r - part of the &eSpectrum Multiblocks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.160393587653E95B.quest_subtitle: "Spectrum Multiblocks"
+	quest.160393587653E95B.title: "Production Surge T2"
+	quest.1632D37756716A89.quest_desc: ["&bOminous Sapling&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1632D37756716A89.quest_subtitle: "Carvings \\& Lore Items"
+	quest.1632D37756716A89.title: "Ominous Sapling"
+	quest.168156D0D09E6385.quest_desc: ["&bRedstone Calculator&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.168156D0D09E6385.quest_subtitle: "Carvings \\& Lore Items"
+	quest.168156D0D09E6385.title: "Redstone Calculator"
+	quest.1710141AEE1CB1AD.quest_desc: ["&bMalachite Crossbow&r - part of the &eSpectrum Endgame&r progression track.\\n\\nRecipe ingredients include: &fMoonstone Powder&r, &fPaltaeria Fragments&r, &fPure Malachite&r, &fPure Quartz&r."]
+	quest.1710141AEE1CB1AD.quest_subtitle: "Spectrum Endgame"
+	quest.1710141AEE1CB1AD.title: "Malachite Crossbow"
+	quest.182D4EE43E2CE47F.quest_desc: ["&bTopaz Basalt Light&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.182D4EE43E2CE47F.quest_subtitle: "Spectrum Chromatic Base"
+	quest.182D4EE43E2CE47F.title: "Topaz Basalt Light"
+	quest.1979DEE301E15556.quest_desc: ["&bShimmerstone Gem&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fBlock of Shimmerstone&r."]
+	quest.1979DEE301E15556.quest_subtitle: "Spectrum Chromatic Base"
+	quest.1979DEE301E15556.title: "Shimmerstone Gem"
+	quest.19CB868500D909C5.quest_desc: ["&bTender Pickaxe&r - part of the &eSpectrum Endgame&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.19CB868500D909C5.quest_subtitle: "Spectrum Endgame"
+	quest.19CB868500D909C5.title: "Tender Pickaxe"
+	quest.1B0FDEA6C3893155.quest_desc: ["&bBlock of Stardust&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fStardust&r."]
+	quest.1B0FDEA6C3893155.quest_subtitle: "Spectrum Chromatic Base"
+	quest.1B0FDEA6C3893155.title: "Block of Stardust"
+	quest.1D0B2C3892B22CA5.quest_desc: ["&bRing of Pursuit&r - part of the &eSpectrum Endgame&r progression track.\\n\\nRecipe ingredients include: &fIncandescent Essence&r, &fMagenta Pigment&r, &fPyrite Chunk&r."]
+	quest.1D0B2C3892B22CA5.quest_subtitle: "Spectrum Endgame"
+	quest.1D0B2C3892B22CA5.title: "Ring of Pursuit"
+	quest.1D11540E0AC7CF1D.quest_desc: ["&bFusion Shrine&r - part of the &eSpectrum Multiblocks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1D11540E0AC7CF1D.quest_subtitle: "Spectrum Multiblocks"
+	quest.1D11540E0AC7CF1D.title: "Fusion Shrine"
+	quest.1D2B7BE99DBB3A8C.quest_desc: ["&bBedrock Sword&r - part of the &eSpectrum Endgame&r progression track.\\n\\nRecipe ingredients include: &fShattered Bedrock&r, &fBlack Pigment&r, &fOnyx Powder&r, &fStratine Fragments&r, &fStratine Gem&r."]
+	quest.1D2B7BE99DBB3A8C.quest_subtitle: "Spectrum Endgame"
+	quest.1D2B7BE99DBB3A8C.title: "Bedrock Sword"
+	quest.1D3F15352849071B.quest_desc: ["&bBlock of Pure Bloodstone&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nRecipe ingredients include: &fPure Bloodstone&r."]
+	quest.1D3F15352849071B.quest_subtitle: "Carvings \\& Lore Items"
+	quest.1D3F15352849071B.title: "Block of Pure Bloodstone"
+	quest.1F21C19BF8864587.quest_desc: ["&bOnyx Chime&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1F21C19BF8864587.quest_subtitle: "Spectrum Chromatic Base"
+	quest.1F21C19BF8864587.title: "Onyx Chime"
+	quest.1F2E09FA80BCF747.quest_desc: ["&bGreen Sapling&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1F2E09FA80BCF747.quest_subtitle: "Carvings \\& Lore Items"
+	quest.1F2E09FA80BCF747.title: "Green Sapling"
+	quest.1F31D8DF1C1E4F80.quest_desc: ["&bBedrock Pickaxe&r - part of the &eSpectrum Endgame&r progression track.\\n\\nRecipe ingredients include: &fShattered Bedrock&r, &fBlack Pigment&r, &fOnyx Powder&r, &fStratine Fragments&r, &fStratine Gem&r."]
+	quest.1F31D8DF1C1E4F80.quest_subtitle: "Spectrum Endgame"
+	quest.1F31D8DF1C1E4F80.title: "Bedrock Pickaxe"
+	quest.200A8D67B62867E7.quest_desc: ["&bMoonstone Pylon&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.200A8D67B62867E7.quest_subtitle: "Spectrum Chromatic Base"
+	quest.200A8D67B62867E7.title: "Moonstone Pylon"
+	quest.2155EE2A4AF7717F.quest_desc: ["&bWhite Sapling&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2155EE2A4AF7717F.quest_subtitle: "Carvings \\& Lore Items"
+	quest.2155EE2A4AF7717F.title: "White Sapling"
+	quest.2213B62A2E7EA274.quest_desc: ["&bBlock of Moonstone Powder&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fMoonstone Powder&r."]
+	quest.2213B62A2E7EA274.quest_subtitle: "Spectrum Chromatic Base"
+	quest.2213B62A2E7EA274.title: "Block of Moonstone Powder"
+	quest.22A075404C839966.quest_desc: ["&bStratine Fragments&r - part of the &eSpectrum Endgame&r progression track.\\n\\nRecipe ingredients include: &fStratine Floatblock&r, &fStratine Gem&r, &fStratine Ore&r."]
+	quest.22A075404C839966.quest_subtitle: "Spectrum Endgame"
+	quest.22A075404C839966.title: "Stratine Fragments"
+	quest.233D70F5B6520A17.quest_desc: ["&bBedrock Hoe&r - part of the &eSpectrum Endgame&r progression track.\\n\\nRecipe ingredients include: &fShattered Bedrock&r, &fBlack Pigment&r, &fOnyx Powder&r, &fStratine Fragments&r, &fStratine Gem&r."]
+	quest.233D70F5B6520A17.quest_subtitle: "Spectrum Endgame"
+	quest.233D70F5B6520A17.title: "Bedrock Hoe"
+	quest.235CFBB63973A40D.quest_desc: ["&bMoonstone Pillar&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fPolished Moonstone&r."]
+	quest.235CFBB63973A40D.quest_subtitle: "Spectrum Chromatic Base"
+	quest.235CFBB63973A40D.title: "Moonstone Pillar"
+	quest.23E303C78D58D8C3.quest_desc: ["&bBedrock Shears&r - part of the &eSpectrum Endgame&r progression track.\\n\\nRecipe ingredients include: &fShattered Bedrock&r, &fBlack Pigment&r, &fOnyx Powder&r, &fStratine Fragments&r."]
+	quest.23E303C78D58D8C3.quest_subtitle: "Spectrum Endgame"
+	quest.23E303C78D58D8C3.title: "Bedrock Shears"
+	quest.23ED30F5767EEA3C.quest_desc: ["&bSemi-Permeable Moonstone Glass&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.23ED30F5767EEA3C.quest_subtitle: "Spectrum Chromatic Base"
+	quest.23ED30F5767EEA3C.title: "Semi-Permeable Moonstone Glass"
+	quest.2444A59748C92FFA.quest_desc: ["Special Spectrum artifacts, flora, and ChromaCarvings pumpkins/relics."]
+	quest.2444A59748C92FFA.quest_subtitle: "Carvings \\& Lore Items"
+	quest.2444A59748C92FFA.title: "&eIV. ChromaCarvings \\& Chromatic Relics"
+	quest.24DACE09E5B5C72C.quest_desc: ["&bMidnight Aberration&r - part of the &eSpectrum Endgame&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.24DACE09E5B5C72C.quest_subtitle: "Spectrum Endgame"
+	quest.24DACE09E5B5C72C.title: "Midnight Aberration"
+	quest.2682A2D3EB383C0C.quest_desc: ["&bFusion Shrine Structure Placer&r - part of the &eSpectrum Multiblocks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2682A2D3EB383C0C.quest_subtitle: "Spectrum Multiblocks"
+	quest.2682A2D3EB383C0C.title: "Fusion Shrine Structure Placer"
+	quest.275ED0FB5C6B3B4B.quest_desc: ["&bMalachite Ultra Greatsword&r - part of the &eSpectrum Endgame&r progression track.\\n\\nRecipe ingredients include: &fMoonstone Powder&r, &fPaltaeria Fragments&r, &fPure Malachite&r, &fPure Quartz&r."]
+	quest.275ED0FB5C6B3B4B.quest_subtitle: "Spectrum Endgame"
+	quest.275ED0FB5C6B3B4B.title: "Malachite Ultra Greatsword"
+	quest.27BA6A94D3FB0EA3.quest_desc: ["&bBlue Sapling&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.27BA6A94D3FB0EA3.quest_subtitle: "Carvings \\& Lore Items"
+	quest.27BA6A94D3FB0EA3.title: "Blue Sapling"
+	quest.27FF9C64C7DB5C60.quest_desc: ["&bChiseled Onyx Glass&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.27FF9C64C7DB5C60.quest_subtitle: "Spectrum Chromatic Base"
+	quest.27FF9C64C7DB5C60.title: "Chiseled Onyx Glass"
+	quest.286CFF998E278ECE.quest_desc: ["&bPigment Pedestal&r - part of the &eSpectrum Multiblocks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.286CFF998E278ECE.quest_subtitle: "Spectrum Multiblocks"
+	quest.286CFF998E278ECE.title: "Pigment Pedestal"
+	quest.29ECA35F36015CC0.quest_desc: ["&bBedrock Chestplate&r - part of the &eSpectrum Endgame&r progression track.\\n\\nRecipe ingredients include: &fShattered Bedrock&r, &fBlack Pigment&r, &fOnyx Powder&r, &fStratine Gem&r."]
+	quest.29ECA35F36015CC0.quest_subtitle: "Spectrum Endgame"
+	quest.29ECA35F36015CC0.title: "Bedrock Chestplate"
+	quest.2A07E17B188ADD6C.quest_desc: ["&bBlock of Citrine Powder&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fCitrine Powder&r."]
+	quest.2A07E17B188ADD6C.quest_subtitle: "Spectrum Chromatic Base"
+	quest.2A07E17B188ADD6C.title: "Block of Citrine Powder"
+	quest.2C278450C9FBF8AF.quest_desc: ["&bAmethyst Powder&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fBlock of Amethyst Powder&r."]
+	quest.2C278450C9FBF8AF.quest_subtitle: "Spectrum Chromatic Base"
+	quest.2C278450C9FBF8AF.title: "Amethyst Powder"
+	quest.2CA1B1C8EE0B4D46.quest_desc: ["&bOnyx Glass&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2CA1B1C8EE0B4D46.quest_subtitle: "Spectrum Chromatic Base"
+	quest.2CA1B1C8EE0B4D46.title: "Onyx Glass"
+	quest.2CDBAE8EBB0362E3.quest_desc: ["Uncover Spectrum's hidden progression: Gemstones, Pigment Pedestals, Fusion Shrines, Spirit Instillers, Cinderhearth, Deeper Down, Midnight Aberrations, and ChromaCarvings."]
+	quest.2CDBAE8EBB0362E3.quest_subtitle: "Pigment Pedestals -> Deeper Dimension -> Bedrock"
+	quest.2CDBAE8EBB0362E3.title: "&dSpectrum: Pigment, Bedrock \\& Light"
+	quest.2D6422E2497ED053.quest_desc: ["&bBedrock Bow&r - part of the &eSpectrum Endgame&r progression track.\\n\\nRecipe ingredients include: &fShattered Bedrock&r, &fBlack Pigment&r, &fOnyx Powder&r, &fStratine Fragments&r."]
+	quest.2D6422E2497ED053.quest_subtitle: "Spectrum Endgame"
+	quest.2D6422E2497ED053.title: "Bedrock Bow"
+	quest.2E6A91DBA6394A36.quest_desc: ["&bTopaz Glass Arrow&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2E6A91DBA6394A36.quest_subtitle: "Spectrum Chromatic Base"
+	quest.2E6A91DBA6394A36.title: "Topaz Glass Arrow"
+	quest.2EA6B6BC577F27C3.quest_desc: ["&bRedstone Transceiver&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2EA6B6BC577F27C3.quest_subtitle: "Carvings \\& Lore Items"
+	quest.2EA6B6BC577F27C3.title: "Redstone Transceiver"
+	quest.2FFDC2B5D4396DA3.quest_desc: ["&bPolished Citrine&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fCitrine Shard&r."]
+	quest.2FFDC2B5D4396DA3.quest_subtitle: "Spectrum Chromatic Base"
+	quest.2FFDC2B5D4396DA3.title: "Polished Citrine"
+	quest.2FFE4BB45656C471.quest_desc: ["&bBlock of Citrine&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fCitrine Shard&r."]
+	quest.2FFE4BB45656C471.quest_subtitle: "Spectrum Chromatic Base"
+	quest.2FFE4BB45656C471.title: "Block of Citrine"
+	quest.303D098D558E7D19.quest_desc: ["&bPink Sapling&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.303D098D558E7D19.quest_subtitle: "Carvings \\& Lore Items"
+	quest.303D098D558E7D19.title: "Pink Sapling"
+	quest.304700A213913938.quest_desc: ["&bBasalt Item Bowl&r - part of the &eSpectrum Endgame&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.304700A213913938.quest_subtitle: "Spectrum Endgame"
+	quest.304700A213913938.title: "Basalt Item Bowl"
+	quest.30BD4ADC462E32B0.quest_desc: ["&bRaw Bloodstone&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nRecipe ingredients include: &fBlock of Raw Bloodstone&r."]
+	quest.30BD4ADC462E32B0.quest_subtitle: "Carvings \\& Lore Items"
+	quest.30BD4ADC462E32B0.title: "Raw Bloodstone"
+	quest.30BE4F57BF03127B.quest_desc: ["&bOnyx Pillar&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fPolished Onyx&r."]
+	quest.30BE4F57BF03127B.quest_subtitle: "Spectrum Chromatic Base"
+	quest.30BE4F57BF03127B.title: "Onyx Pillar"
+	quest.31CF3C07AD8FADAE.quest_desc: ["&bMagenta Sapling&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.31CF3C07AD8FADAE.quest_subtitle: "Carvings \\& Lore Items"
+	quest.31CF3C07AD8FADAE.title: "Magenta Sapling"
+	quest.32605641C5034776.quest_desc: ["&bGray Carved Pumpkin&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.32605641C5034776.quest_subtitle: "Carvings \\& Lore Items"
+	quest.32605641C5034776.title: "Gray Carved Pumpkin"
+	quest.32A1E502E0F837B7.quest_desc: ["&bBloodstone Glass Ampoule&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.32A1E502E0F837B7.quest_subtitle: "Carvings \\& Lore Items"
+	quest.32A1E502E0F837B7.title: "Bloodstone Glass Ampoule"
+	quest.3337691147190D21.quest_desc: ["&bPigment Pedestal&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3337691147190D21.quest_subtitle: "Spectrum Chromatic Base"
+	quest.3337691147190D21.title: "Pigment Pedestal"
+	quest.33B1D32FFEB50110.quest_desc: ["&bBedrock Helmet&r - part of the &eSpectrum Endgame&r progression track.\\n\\nRecipe ingredients include: &fShattered Bedrock&r, &fBlack Pigment&r, &fOnyx Powder&r, &fStratine Fragments&r."]
+	quest.33B1D32FFEB50110.quest_subtitle: "Spectrum Endgame"
+	quest.33B1D32FFEB50110.title: "Bedrock Helmet"
+	quest.33B9F5A1A4947128.quest_desc: ["&bPreservation Item Bowl&r - part of the &eSpectrum Endgame&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.33B9F5A1A4947128.quest_subtitle: "Spectrum Endgame"
+	quest.33B9F5A1A4947128.title: "Preservation Item Bowl"
+	quest.34E9EC6A225A6594.quest_desc: ["&bGloves of Dawn's Grasp&r - part of the &eSpectrum Endgame&r progression track.\\n\\nRecipe ingredients include: &fGreen Pigment&r, &fLight Blue Pigment&r, &fNeolith&r."]
+	quest.34E9EC6A225A6594.quest_subtitle: "Spectrum Endgame"
+	quest.34E9EC6A225A6594.title: "Gloves of Dawn's Grasp"
+	quest.34FFB492B9D2718D.quest_desc: ["&bPure Bloodstone&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nRecipe ingredients include: &fBlock of Pure Bloodstone&r."]
+	quest.34FFB492B9D2718D.quest_subtitle: "Carvings \\& Lore Items"
+	quest.34FFB492B9D2718D.title: "Pure Bloodstone"
+	quest.3512EA6A0BBE424D.quest_desc: ["&bStratine Gem&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3512EA6A0BBE424D.quest_subtitle: "Spectrum Chromatic Base"
+	quest.3512EA6A0BBE424D.title: "Stratine Gem"
+	quest.35163D155BC1F498.quest_desc: ["&bDragonbone Chunk&r - part of the &eSpectrum Endgame&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.35163D155BC1F498.quest_subtitle: "Spectrum Endgame"
+	quest.35163D155BC1F498.title: "Dragonbone Chunk"
+	quest.36256EC4C43143FA.quest_desc: ["&bBlock of Raw Bloodstone&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nRecipe ingredients include: &fRaw Bloodstone&r."]
+	quest.36256EC4C43143FA.quest_subtitle: "Carvings \\& Lore Items"
+	quest.36256EC4C43143FA.title: "Block of Raw Bloodstone"
+	quest.36C0D93804944557.quest_desc: ["&bEfficiency Slope&r - part of the &eSpectrum Multiblocks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.36C0D93804944557.quest_subtitle: "Spectrum Multiblocks"
+	quest.36C0D93804944557.title: "Efficiency Slope"
+	quest.3733956CCF92993C.quest_desc: ["&bDeepslate Shimmerstone Light&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3733956CCF92993C.quest_subtitle: "Carvings \\& Lore Items"
+	quest.3733956CCF92993C.title: "Deepslate Shimmerstone Light"
+	quest.37966B11F256CCC8.quest_desc: ["&bCyan Sapling&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.37966B11F256CCC8.quest_subtitle: "Carvings \\& Lore Items"
+	quest.37966B11F256CCC8.title: "Cyan Sapling"
+	quest.37AAAD0734E92D98.quest_desc: ["&bAmethyst Pylon&r - part of the &eSpectrum Multiblocks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.37AAAD0734E92D98.quest_subtitle: "Spectrum Multiblocks"
+	quest.37AAAD0734E92D98.title: "Amethyst Pylon"
+	quest.37AC10716FD7A4C6.quest_desc: ["&bPaltaeria Gem&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.37AC10716FD7A4C6.quest_subtitle: "Spectrum Chromatic Base"
+	quest.37AC10716FD7A4C6.title: "Paltaeria Gem"
+	quest.37E3BF811526875A.quest_desc: ["&bBlock Breaker&r - part of the &eSpectrum Multiblocks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.37E3BF811526875A.quest_subtitle: "Spectrum Multiblocks"
+	quest.37E3BF811526875A.title: "Block Breaker"
+	quest.382ABAAD58786135.quest_desc: ["&bBloodstone Bricks&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nRecipe ingredients include: &fBlock of Pure Bloodstone&r."]
+	quest.382ABAAD58786135.quest_subtitle: "Carvings \\& Lore Items"
+	quest.382ABAAD58786135.title: "Bloodstone Bricks"
+	quest.3A539DBF1631680A.quest_desc: ["&bTopaz Calcite Light&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3A539DBF1631680A.quest_subtitle: "Spectrum Chromatic Base"
+	quest.3A539DBF1631680A.title: "Topaz Calcite Light"
+	quest.3A8369EEBD704370.quest_desc: ["&bNeolith&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fBlock of Neolith&r."]
+	quest.3A8369EEBD704370.quest_subtitle: "Spectrum Chromatic Base"
+	quest.3A8369EEBD704370.title: "Neolith"
+	quest.3AF9405850588375.quest_desc: ["&bCitrine Bricks&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fBlock of Citrine&r."]
+	quest.3AF9405850588375.quest_subtitle: "Spectrum Chromatic Base"
+	quest.3AF9405850588375.title: "Citrine Bricks"
+	quest.3B0BD1AB6A94476F.quest_desc: ["&bOnyx Engraved Calcite&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3B0BD1AB6A94476F.quest_subtitle: "Spectrum Chromatic Base"
+	quest.3B0BD1AB6A94476F.title: "Onyx Engraved Calcite"
+	quest.3BD3639AB4AF44C6.quest_desc: ["&bSpirit Instiller Structure Placer&r - part of the &eSpectrum Multiblocks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3BD3639AB4AF44C6.quest_subtitle: "Spectrum Multiblocks"
+	quest.3BD3639AB4AF44C6.title: "Spirit Instiller Structure Placer"
+	quest.3C37490E18871DAF.quest_desc: ["&bSemi-Permeable Topaz Glass&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3C37490E18871DAF.quest_subtitle: "Spectrum Chromatic Base"
+	quest.3C37490E18871DAF.title: "Semi-Permeable Topaz Glass"
+	quest.3CD90C49014C40D0.quest_desc: ["&bCitrine Pylon&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3CD90C49014C40D0.quest_subtitle: "Spectrum Chromatic Base"
+	quest.3CD90C49014C40D0.title: "Citrine Pylon"
+	quest.3D85BF2409EAEB6D.quest_desc: ["&bCitrine Glass&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3D85BF2409EAEB6D.quest_subtitle: "Spectrum Chromatic Base"
+	quest.3D85BF2409EAEB6D.title: "Citrine Glass"
+	quest.3E11516245CF6C74.quest_desc: ["&bLight Blue Sapling&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3E11516245CF6C74.quest_subtitle: "Carvings \\& Lore Items"
+	quest.3E11516245CF6C74.title: "Light Blue Sapling"
+	quest.3E6EA608EC459696.quest_desc: ["&bGold Axolotl Head&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3E6EA608EC459696.quest_subtitle: "Carvings \\& Lore Items"
+	quest.3E6EA608EC459696.title: "Gold Axolotl Head"
+	quest.3EA050B8934A1E94.quest_desc: ["&bCitrine Chime&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3EA050B8934A1E94.quest_subtitle: "Spectrum Chromatic Base"
+	quest.3EA050B8934A1E94.title: "Citrine Chime"
+	quest.3FADF6D834986906.quest_desc: ["&bAzure Dike Ring&r - part of the &eSpectrum Endgame&r progression track.\\n\\nRecipe ingredients include: &fBlue Pigment&r, &fRaw Azurite&r."]
+	quest.3FADF6D834986906.quest_subtitle: "Spectrum Endgame"
+	quest.3FADF6D834986906.title: "Azure Dike Ring"
+	quest.3FD9898713495AFC.quest_desc: ["&bRedstone Sand&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3FD9898713495AFC.quest_subtitle: "Carvings \\& Lore Items"
+	quest.3FD9898713495AFC.title: "Redstone Sand"
+	quest.3FD994BBA2299AA4.quest_desc: ["&bMoonstone Glass Arrow&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3FD994BBA2299AA4.quest_subtitle: "Spectrum Chromatic Base"
+	quest.3FD994BBA2299AA4.title: "Moonstone Glass Arrow"
+	quest.3FF8C0512422E0AA.quest_desc: ["&bStone Shimmerstone Light&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3FF8C0512422E0AA.quest_subtitle: "Carvings \\& Lore Items"
+	quest.3FF8C0512422E0AA.title: "Stone Shimmerstone Light"
+	quest.4049D44B3D3B30DE.quest_desc: ["&bBlue Carved Pumpkin&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4049D44B3D3B30DE.quest_subtitle: "Carvings \\& Lore Items"
+	quest.4049D44B3D3B30DE.title: "Blue Carved Pumpkin"
+	quest.40685E6745042489.quest_desc: ["&bBedrock Crossbow&r - part of the &eSpectrum Endgame&r progression track.\\n\\nRecipe ingredients include: &fShattered Bedrock&r, &fBlack Pigment&r, &fOnyx Powder&r, &fStratine Fragments&r."]
+	quest.40685E6745042489.quest_subtitle: "Spectrum Endgame"
+	quest.40685E6745042489.title: "Bedrock Crossbow"
+	quest.40A7C98BF89A8274.quest_desc: ["&bChiseled Topaz&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fPolished Topaz&r."]
+	quest.40A7C98BF89A8274.quest_subtitle: "Spectrum Chromatic Base"
+	quest.40A7C98BF89A8274.title: "Chiseled Topaz"
+	quest.40AF3823BCB94B28.quest_desc: ["&bOnyx Pylon&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.40AF3823BCB94B28.quest_subtitle: "Spectrum Chromatic Base"
+	quest.40AF3823BCB94B28.title: "Onyx Pylon"
+	quest.40C9DB04186CBE00.quest_desc: ["&bChiseled Onyx&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fPolished Onyx&r."]
+	quest.40C9DB04186CBE00.quest_subtitle: "Spectrum Chromatic Base"
+	quest.40C9DB04186CBE00.title: "Chiseled Onyx"
+	quest.40DED30DEA08B660.quest_desc: ["&bGlass Crest Crossbow&r - part of the &eSpectrum Endgame&r progression track.\\n\\nRecipe ingredients include: &fPure Redstone&r, &fStar Fragment&r, &fWhite Pigment&r."]
+	quest.40DED30DEA08B660.quest_subtitle: "Spectrum Endgame"
+	quest.40DED30DEA08B660.title: "Glass Crest Crossbow"
+	quest.41A09B91337C126A.quest_desc: ["&bKnotted Sword&r - part of the &eSpectrum Endgame&r progression track.\\n\\nRecipe ingredients include: &fNightdew Sprout&r, &fPurple Pigment&r, &fQuitoxic Powder&r, &fVegetal&r."]
+	quest.41A09B91337C126A.quest_subtitle: "Spectrum Endgame"
+	quest.41A09B91337C126A.title: "Knotted Sword"
+	quest.41A11CA91E95767A.quest_desc: ["&bSemi-Permeable Tinted Glass&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.41A11CA91E95767A.quest_subtitle: "Carvings \\& Lore Items"
+	quest.41A11CA91E95767A.title: "Semi-Permeable Tinted Glass"
+	quest.449B3EE66D06E507.quest_desc: ["&bWaxed Hummingstone&r - part of the &eSpectrum Endgame&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.449B3EE66D06E507.quest_subtitle: "Spectrum Endgame"
+	quest.449B3EE66D06E507.title: "Waxed Hummingstone"
+	quest.45D39A227730E3E1.quest_desc: ["&bDraconic Twinsword&r - part of the &eSpectrum Endgame&r progression track.\\n\\nRecipe ingredients include: &fBlood Orchid Petal&r, &fMoonstruck Nectar&r, &fRaw Bloodstone&r, &fYellow Pigment&r."]
+	quest.45D39A227730E3E1.quest_subtitle: "Spectrum Endgame"
+	quest.45D39A227730E3E1.title: "Draconic Twinsword"
+	quest.45F00CE1E1F508C7.quest_desc: ["&bMoonstone Shard&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fPolished Moonstone&r."]
+	quest.45F00CE1E1F508C7.quest_subtitle: "Spectrum Chromatic Base"
+	quest.45F00CE1E1F508C7.title: "Moonstone Shard"
+	quest.47C6054255DF5E34.quest_desc: ["&bAndesite Shimmerstone Light&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.47C6054255DF5E34.quest_subtitle: "Carvings \\& Lore Items"
+	quest.47C6054255DF5E34.title: "Andesite Shimmerstone Light"
+	quest.47E34FD43D6B8AB7.quest_desc: ["&bBlock of Shimmerstone&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nRecipe ingredients include: &fShimmerstone Gem&r."]
+	quest.47E34FD43D6B8AB7.quest_subtitle: "Carvings \\& Lore Items"
+	quest.47E34FD43D6B8AB7.title: "Block of Shimmerstone"
+	quest.4845E724FE6E9781.quest_desc: ["&bBlack Carved Pumpkin&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4845E724FE6E9781.quest_subtitle: "Carvings \\& Lore Items"
+	quest.4845E724FE6E9781.title: "Black Carved Pumpkin"
+	quest.49AA5BDA55A49517.quest_desc: ["&bOnyx Calcite Light&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.49AA5BDA55A49517.quest_subtitle: "Spectrum Chromatic Base"
+	quest.49AA5BDA55A49517.title: "Onyx Calcite Light"
+	quest.4A8C140A43356F8F.quest_desc: ["&bSemi-Permeable Onyx Glass&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4A8C140A43356F8F.quest_subtitle: "Spectrum Chromatic Base"
+	quest.4A8C140A43356F8F.title: "Semi-Permeable Onyx Glass"
+	quest.4BA47E504203348E.quest_desc: ["&bCrafting Accelerator&r - part of the &eSpectrum Multiblocks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4BA47E504203348E.quest_subtitle: "Spectrum Multiblocks"
+	quest.4BA47E504203348E.title: "Crafting Accelerator"
+	quest.4D1D7263E3CB7DD7.quest_desc: ["&bCitrine Pillar&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fPolished Citrine&r."]
+	quest.4D1D7263E3CB7DD7.quest_subtitle: "Spectrum Chromatic Base"
+	quest.4D1D7263E3CB7DD7.title: "Citrine Pillar"
+	quest.4D2F396B24C25BE1.quest_desc: ["&bMixed Refined Crystal Bricks&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nRecipe ingredients include: &fBlock of Pure Azurite&r, &fBlock of Pure Bloodstone&r, &fBlock of Pure Malachite&r."]
+	quest.4D2F396B24C25BE1.quest_subtitle: "Carvings \\& Lore Items"
+	quest.4D2F396B24C25BE1.title: "Mixed Refined Crystal Bricks"
+	quest.4D822F0AFD0BD46E.quest_desc: ["&bTopaz Chime&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4D822F0AFD0BD46E.quest_subtitle: "Spectrum Chromatic Base"
+	quest.4D822F0AFD0BD46E.title: "Topaz Chime"
+	quest.4D8E0009F4FCF1DB.quest_desc: ["&bBlock of Raw Malachite&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fRaw Malachite&r."]
+	quest.4D8E0009F4FCF1DB.quest_subtitle: "Spectrum Chromatic Base"
+	quest.4D8E0009F4FCF1DB.title: "Block of Raw Malachite"
+	quest.4E0145B1D9AEBC1F.quest_desc: ["&bChiseled Citrine&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fPolished Citrine&r."]
+	quest.4E0145B1D9AEBC1F.quest_subtitle: "Spectrum Chromatic Base"
+	quest.4E0145B1D9AEBC1F.title: "Chiseled Citrine"
+	quest.4E1CA716CB0BC38E.quest_desc: ["&bBlock of Pure Iron&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nRecipe ingredients include: &fPure Iron&r."]
+	quest.4E1CA716CB0BC38E.quest_subtitle: "Carvings \\& Lore Items"
+	quest.4E1CA716CB0BC38E.title: "Block of Pure Iron"
+	quest.4E67F0F6975F46E1.quest_desc: ["&bCracked Dragonbone&r - part of the &eSpectrum Endgame&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4E67F0F6975F46E1.quest_subtitle: "Spectrum Endgame"
+	quest.4E67F0F6975F46E1.title: "Cracked Dragonbone"
+	quest.4E6B7CE28EEA62DA.quest_desc: ["&bMoonstone Bricks&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fBlock of Moonstone&r."]
+	quest.4E6B7CE28EEA62DA.quest_subtitle: "Spectrum Chromatic Base"
+	quest.4E6B7CE28EEA62DA.title: "Moonstone Bricks"
+	quest.4EA5B8E9DCDDBE3A.quest_desc: ["&bPigment Pedestal&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fPolished Basalt&r, &fPolished Calcite&r, &fTopaz Shard&r."]
+	quest.4EA5B8E9DCDDBE3A.quest_subtitle: "Spectrum Chromatic Base"
+	quest.4EA5B8E9DCDDBE3A.title: "Pigment Pedestal"
+	quest.4ECF9AC90383549D.quest_desc: ["&bOnyx Basalt Light&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4ECF9AC90383549D.quest_subtitle: "Spectrum Chromatic Base"
+	quest.4ECF9AC90383549D.title: "Onyx Basalt Light"
+	quest.4FF74D514E750095.quest_desc: ["&bSeven-League Boots&r - part of the &eSpectrum Endgame&r progression track.\\n\\nRecipe ingredients include: &fPurple Pigment&r."]
+	quest.4FF74D514E750095.quest_subtitle: "Spectrum Endgame"
+	quest.4FF74D514E750095.title: "Seven-League Boots"
+	quest.5093CFD909FDCD83.quest_desc: ["&bCrafting Accelerator T3&r - part of the &eSpectrum Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fCrafting Accelerator T2&r."]
+	quest.5093CFD909FDCD83.quest_subtitle: "Spectrum Multiblocks"
+	quest.5093CFD909FDCD83.title: "Crafting Accelerator T3"
+	quest.50B3210D324BC9E0.quest_desc: ["&bChiseled Moonstone Glass&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.50B3210D324BC9E0.quest_subtitle: "Spectrum Chromatic Base"
+	quest.50B3210D324BC9E0.title: "Chiseled Moonstone Glass"
+	quest.514EF6617C4E435E.quest_desc: ["&bGray Pumpkin&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.514EF6617C4E435E.quest_subtitle: "Carvings \\& Lore Items"
+	quest.514EF6617C4E435E.title: "Gray Pumpkin"
+	quest.51FA0A6AE3902E83.quest_desc: ["&bChiseled Topaz Glass&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.51FA0A6AE3902E83.quest_subtitle: "Spectrum Chromatic Base"
+	quest.51FA0A6AE3902E83.title: "Chiseled Topaz Glass"
+	quest.5207A5983EFFA1A5.quest_desc: ["&bEfficiency Slope T2&r - part of the &eSpectrum Multiblocks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5207A5983EFFA1A5.quest_subtitle: "Spectrum Multiblocks"
+	quest.5207A5983EFFA1A5.title: "Efficiency Slope T2"
+	quest.52AAC24D70BB1DD8.quest_desc: ["&bSemi-Permeable Citrine Glass&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.52AAC24D70BB1DD8.quest_subtitle: "Spectrum Chromatic Base"
+	quest.52AAC24D70BB1DD8.title: "Semi-Permeable Citrine Glass"
+	quest.533B534B3EA9D60C.quest_desc: ["&bBlock of Onyx&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fOnyx Shard&r."]
+	quest.533B534B3EA9D60C.quest_subtitle: "Spectrum Chromatic Base"
+	quest.533B534B3EA9D60C.title: "Block of Onyx"
+	quest.533D09088BD8B484.quest_desc: ["&bAzurite Glass Ampoule&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.533D09088BD8B484.quest_subtitle: "Spectrum Chromatic Base"
+	quest.533D09088BD8B484.title: "Azurite Glass Ampoule"
+	quest.539A9C4276E0DD5E.quest_desc: ["&bFanciful Tuff Ring&r - part of the &eSpectrum Endgame&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.539A9C4276E0DD5E.quest_subtitle: "Spectrum Endgame"
+	quest.539A9C4276E0DD5E.title: "Fanciful Tuff Ring"
+	quest.53BA5E85767039BD.quest_desc: ["&bBrown Sapling&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.53BA5E85767039BD.quest_subtitle: "Carvings \\& Lore Items"
+	quest.53BA5E85767039BD.title: "Brown Sapling"
+	quest.5428152708D22CD7.quest_desc: ["&bBlock of Pure Glowstone&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nRecipe ingredients include: &fPure Glowstone&r."]
+	quest.5428152708D22CD7.quest_subtitle: "Carvings \\& Lore Items"
+	quest.5428152708D22CD7.title: "Block of Pure Glowstone"
+	quest.54E8A65241BDD888.quest_desc: ["&bBudding Onyx&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.54E8A65241BDD888.quest_subtitle: "Spectrum Chromatic Base"
+	quest.54E8A65241BDD888.title: "Budding Onyx"
+	quest.556556A6B2CD3CD4.quest_desc: ["&bBottle of Forfeiture&r - part of the &eSpectrum Endgame&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.556556A6B2CD3CD4.quest_subtitle: "Spectrum Endgame"
+	quest.556556A6B2CD3CD4.title: "Bottle of Forfeiture"
+	quest.560A6E10B115CCB2.quest_desc: ["&bMoonstone Engraved Basalt&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.560A6E10B115CCB2.quest_subtitle: "Spectrum Chromatic Base"
+	quest.560A6E10B115CCB2.title: "Moonstone Engraved Basalt"
+	quest.5629D4438A9CE86C.quest_desc: ["&bBottle of Ruin&r - part of the &eSpectrum Endgame&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5629D4438A9CE86C.quest_subtitle: "Spectrum Endgame"
+	quest.5629D4438A9CE86C.title: "Bottle of Ruin"
+	quest.566BFC48D68199A3.quest_desc: ["&bBlock of Onyx Powder&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fOnyx Powder&r."]
+	quest.566BFC48D68199A3.quest_subtitle: "Spectrum Chromatic Base"
+	quest.566BFC48D68199A3.title: "Block of Onyx Powder"
+	quest.56FBEFF1565338C2.quest_desc: ["&bMoonstone Basalt Light&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.56FBEFF1565338C2.quest_subtitle: "Spectrum Chromatic Base"
+	quest.56FBEFF1565338C2.title: "Moonstone Basalt Light"
+	quest.5845D204DA2D70E6.quest_desc: ["&bStratine Ore&r - part of the &eSpectrum Endgame&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5845D204DA2D70E6.quest_subtitle: "Spectrum Endgame"
+	quest.5845D204DA2D70E6.title: "Stratine Ore"
+	quest.584791D0DA5D25C1.quest_desc: ["&bBedrock Shovel&r - part of the &eSpectrum Endgame&r progression track.\\n\\nRecipe ingredients include: &fShattered Bedrock&r, &fBlack Pigment&r, &fOnyx Powder&r, &fStratine Fragments&r, &fStratine Gem&r."]
+	quest.584791D0DA5D25C1.quest_subtitle: "Spectrum Endgame"
+	quest.584791D0DA5D25C1.title: "Bedrock Shovel"
+	quest.59340942E2C95076.quest_desc: ["&bMoonstone Calcite Light&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.59340942E2C95076.quest_subtitle: "Spectrum Chromatic Base"
+	quest.59340942E2C95076.title: "Moonstone Calcite Light"
+	quest.597B1EDAAC5C5ED3.quest_desc: ["&bGlass Crest Ultra Greatsword&r - part of the &eSpectrum Endgame&r progression track.\\n\\nRecipe ingredients include: &fPure Netherite Scrap&r, &fWhite Pigment&r."]
+	quest.597B1EDAAC5C5ED3.quest_subtitle: "Spectrum Endgame"
+	quest.597B1EDAAC5C5ED3.title: "Glass Crest Ultra Greatsword"
+	quest.59BD14C3AF3661F2.quest_desc: ["&bMidnight Chip&r - part of the &eSpectrum Endgame&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.59BD14C3AF3661F2.quest_subtitle: "Spectrum Endgame"
+	quest.59BD14C3AF3661F2.title: "Midnight Chip"
+	quest.5A2ECFAF5D083BE1.quest_desc: ["&bCrafting Tablet&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5A2ECFAF5D083BE1.quest_subtitle: "Carvings \\& Lore Items"
+	quest.5A2ECFAF5D083BE1.title: "Crafting Tablet"
+	quest.5ABF13A695539A7D.quest_desc: ["&bBrown Pumpkin&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5ABF13A695539A7D.quest_subtitle: "Carvings \\& Lore Items"
+	quest.5ABF13A695539A7D.title: "Brown Pumpkin"
+	quest.5BA8F23EA374617F.quest_desc: ["&bPigment Palette&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fRaw Azurite&r."]
+	quest.5BA8F23EA374617F.quest_subtitle: "Spectrum Chromatic Base"
+	quest.5BA8F23EA374617F.title: "Pigment Palette"
+	quest.5BAAD9F7118F5F3F.quest_desc: ["&bOblivion Pickaxe&r - part of the &eSpectrum Endgame&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5BAAD9F7118F5F3F.quest_subtitle: "Spectrum Endgame"
+	quest.5BAAD9F7118F5F3F.title: "Oblivion Pickaxe"
+	quest.5C3B1C9BB2C09987.quest_desc: ["&bBlock of Moonstone&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fMoonstone Shard&r."]
+	quest.5C3B1C9BB2C09987.quest_subtitle: "Spectrum Chromatic Base"
+	quest.5C3B1C9BB2C09987.title: "Block of Moonstone"
+	quest.5CEC67E912D07636.quest_desc: ["&bChiseled Citrine Glass&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5CEC67E912D07636.quest_subtitle: "Spectrum Chromatic Base"
+	quest.5CEC67E912D07636.title: "Chiseled Citrine Glass"
+	quest.5D6073B59574DA4B.quest_desc: ["&bBlack Sapling&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5D6073B59574DA4B.quest_subtitle: "Carvings \\& Lore Items"
+	quest.5D6073B59574DA4B.title: "Black Sapling"
+	quest.5F0D16E97D35B920.quest_desc: ["&bProduction Surge&r - part of the &eSpectrum Multiblocks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5F0D16E97D35B920.quest_subtitle: "Spectrum Multiblocks"
+	quest.5F0D16E97D35B920.title: "Production Surge"
+	quest.5F9D9917E82E3E0C.quest_desc: ["&bPolished Moonstone&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fMoonstone Shard&r."]
+	quest.5F9D9917E82E3E0C.quest_subtitle: "Spectrum Chromatic Base"
+	quest.5F9D9917E82E3E0C.title: "Polished Moonstone"
+	quest.6002DFD45CB6458F.quest_desc: ["&bMixed Gemstone Bricks&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fBlock of Citrine&r, &fBlock of Moonstone&r, &fBlock of Onyx&r, &fBlock of Topaz&r."]
+	quest.6002DFD45CB6458F.quest_subtitle: "Spectrum Chromatic Base"
+	quest.6002DFD45CB6458F.title: "Mixed Gemstone Bricks"
+	quest.6011E8C3F3E08235.quest_desc: ["&bShieldgrasp Amulet&r - part of the &eSpectrum Endgame&r progression track.\\n\\nRecipe ingredients include: &fBlue Pigment&r, &fRaw Azurite&r."]
+	quest.6011E8C3F3E08235.quest_subtitle: "Spectrum Endgame"
+	quest.6011E8C3F3E08235.title: "Shieldgrasp Amulet"
+	quest.60CB8D3207680626.quest_desc: ["&bNimble Idol&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.60CB8D3207680626.quest_subtitle: "Carvings \\& Lore Items"
+	quest.60CB8D3207680626.title: "Nimble Idol"
+	quest.60F689ECD9D9742E.quest_desc: ["&bCrystallarieum&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.60F689ECD9D9742E.quest_subtitle: "Carvings \\& Lore Items"
+	quest.60F689ECD9D9742E.title: "Crystallarieum"
+	quest.6100322319553A1C.quest_desc: ["Topaz, Citrine, Amethyst, Onyx, Moonstone, Azurite, and colored pigments."]
+	quest.6100322319553A1C.quest_subtitle: "Spectrum Chromatic Base"
+	quest.6100322319553A1C.title: "&dI. Gemstones, Pigments \\& Pedestal Catalysts"
+	quest.612F666A46D0BFFE.quest_desc: ["&bMoonstone Glass&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.612F666A46D0BFFE.quest_subtitle: "Spectrum Chromatic Base"
+	quest.612F666A46D0BFFE.title: "Moonstone Glass"
+	quest.61608B73636DF706.quest_desc: ["&bChiseled Moonstone&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fPolished Moonstone&r."]
+	quest.61608B73636DF706.quest_subtitle: "Spectrum Chromatic Base"
+	quest.61608B73636DF706.title: "Chiseled Moonstone"
+	quest.61894379764EFE27.quest_desc: ["&bRaw Azurite&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fBlock of Raw Azurite&r."]
+	quest.61894379764EFE27.quest_subtitle: "Spectrum Chromatic Base"
+	quest.61894379764EFE27.title: "Raw Azurite"
+	quest.61C738AB284AD0A2.quest_desc: ["&bCompacting Chest&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.61C738AB284AD0A2.quest_subtitle: "Carvings \\& Lore Items"
+	quest.61C738AB284AD0A2.title: "Compacting Chest"
+	quest.624562030763B33D.quest_desc: ["&bMoonstone Engraved Calcite&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.624562030763B33D.quest_subtitle: "Spectrum Chromatic Base"
+	quest.624562030763B33D.title: "Moonstone Engraved Calcite"
+	quest.626AB5BC207B44CF.quest_desc: ["&bAether-Graced Nectar Gloves&r - part of the &eSpectrum Endgame&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.626AB5BC207B44CF.quest_subtitle: "Spectrum Endgame"
+	quest.626AB5BC207B44CF.title: "Aether-Graced Nectar Gloves"
+	quest.628D1088EA446CF3.quest_desc: ["&bMalachite Bricks&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fBlock of Pure Malachite&r."]
+	quest.628D1088EA446CF3.quest_subtitle: "Spectrum Chromatic Base"
+	quest.628D1088EA446CF3.title: "Malachite Bricks"
+	quest.62D83BC01C5A648C.quest_desc: ["&bFanciful Bismuth Ring&r - part of the &eSpectrum Endgame&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.62D83BC01C5A648C.quest_subtitle: "Spectrum Endgame"
+	quest.62D83BC01C5A648C.title: "Fanciful Bismuth Ring"
+	quest.635562FA308D9797.quest_desc: ["&bMoonstone Chime&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.635562FA308D9797.quest_subtitle: "Spectrum Chromatic Base"
+	quest.635562FA308D9797.title: "Moonstone Chime"
+	quest.635CBD5318310407.quest_desc: ["&bSpectrum Focus Structure Placer&r - part of the &eSpectrum Multiblocks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.635CBD5318310407.quest_subtitle: "Spectrum Multiblocks"
+	quest.635CBD5318310407.title: "Spectrum Focus Structure Placer"
+	quest.642645269946423C.quest_desc: ["&bWandering Trader Head&r - part of the &eSpectrum Endgame&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.642645269946423C.quest_subtitle: "Spectrum Endgame"
+	quest.642645269946423C.title: "Wandering Trader Head"
+	quest.6531C1DBD9137B74.quest_desc: ["&bPaltaeria Floatblock&r - part of the &eSpectrum Endgame&r progression track.\\n\\nRecipe ingredients include: &fPaltaeria Fragments&r."]
+	quest.6531C1DBD9137B74.quest_subtitle: "Spectrum Endgame"
+	quest.6531C1DBD9137B74.title: "Paltaeria Floatblock"
+	quest.6549A64D6C5FDDAE.quest_desc: ["&bBismuth Crystal&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nRecipe ingredients include: &fBlock of Bismuth&r, &fBismuth Cluster&r."]
+	quest.6549A64D6C5FDDAE.quest_subtitle: "Carvings \\& Lore Items"
+	quest.6549A64D6C5FDDAE.title: "Bismuth Crystal"
+	quest.656D52461C36F322.quest_desc: ["&bBlack Pumpkin&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.656D52461C36F322.quest_subtitle: "Carvings \\& Lore Items"
+	quest.656D52461C36F322.title: "Black Pumpkin"
+	quest.658657F1F391F8B0.quest_desc: ["&bRing of Denser Steps&r - part of the &eSpectrum Endgame&r progression track.\\n\\nRecipe ingredients include: &fStratine Fragments&r."]
+	quest.658657F1F391F8B0.quest_subtitle: "Spectrum Endgame"
+	quest.658657F1F391F8B0.title: "Ring of Denser Steps"
+	quest.65A6E5C5872B2FDF.quest_desc: ["&bGlistering Melon Seeds&r - part of the &eSpectrum Endgame&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.65A6E5C5872B2FDF.quest_subtitle: "Spectrum Endgame"
+	quest.65A6E5C5872B2FDF.title: "Glistering Melon Seeds"
+	quest.65F0B826E42BCD77.quest_desc: ["&bEnchanter&r - part of the &eSpectrum Multiblocks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.65F0B826E42BCD77.quest_subtitle: "Spectrum Multiblocks"
+	quest.65F0B826E42BCD77.title: "Enchanter"
+	quest.6617389A33C7F06B.quest_desc: ["&bEnchanter Structure Placer&r - part of the &eSpectrum Multiblocks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6617389A33C7F06B.quest_subtitle: "Spectrum Multiblocks"
+	quest.6617389A33C7F06B.title: "Enchanter Structure Placer"
+	quest.669D2FCAABEE12E7.quest_desc: ["&bBottle of Decay Away&r - part of the &eSpectrum Endgame&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.669D2FCAABEE12E7.quest_subtitle: "Spectrum Endgame"
+	quest.669D2FCAABEE12E7.title: "Bottle of Decay Away"
+	quest.6700DFA64D5000EC.quest_desc: ["&bKnowledge Gem&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6700DFA64D5000EC.quest_subtitle: "Spectrum Chromatic Base"
+	quest.6700DFA64D5000EC.title: "Knowledge Gem"
+	quest.677801EBB00126F4.quest_desc: ["&bPurple Sapling&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.677801EBB00126F4.quest_subtitle: "Carvings \\& Lore Items"
+	quest.677801EBB00126F4.title: "Purple Sapling"
+	quest.6897275A004B7B0F.quest_desc: ["&bSpectrum Temple Structure Placer&r - part of the &eSpectrum Multiblocks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6897275A004B7B0F.quest_subtitle: "Spectrum Multiblocks"
+	quest.6897275A004B7B0F.title: "Spectrum Temple Structure Placer"
+	quest.692454A5FFC0AEF2.quest_desc: ["&bBottle of Failing&r - part of the &eSpectrum Endgame&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.692454A5FFC0AEF2.quest_subtitle: "Spectrum Endgame"
+	quest.692454A5FFC0AEF2.title: "Bottle of Failing"
+	quest.6934B5E758C42D21.quest_desc: ["&bA Neat Ring&r - part of the &eSpectrum Endgame&r progression track.\\n\\nRecipe ingredients include: &fMoonstone Shard&r, &fBlock of Pure Gold&r."]
+	quest.6934B5E758C42D21.quest_subtitle: "Spectrum Endgame"
+	quest.6934B5E758C42D21.title: "A Neat Ring"
+	quest.6952AB0ECAF35912.quest_desc: ["&bBedrock Leggings&r - part of the &eSpectrum Endgame&r progression track.\\n\\nRecipe ingredients include: &fShattered Bedrock&r, &fBlack Pigment&r, &fOnyx Powder&r, &fStratine Fragments&r."]
+	quest.6952AB0ECAF35912.quest_subtitle: "Spectrum Endgame"
+	quest.6952AB0ECAF35912.title: "Bedrock Leggings"
+	quest.6A05DF042A0CB55F.quest_desc: ["&bGlistering Jelly Tea&r - part of the &eSpectrum Endgame&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6A05DF042A0CB55F.quest_subtitle: "Spectrum Endgame"
+	quest.6A05DF042A0CB55F.title: "Glistering Jelly Tea"
+	quest.6ADF418D5B1C1FA4.quest_desc: ["&bCalcite Shimmerstone Light&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6ADF418D5B1C1FA4.quest_subtitle: "Carvings \\& Lore Items"
+	quest.6ADF418D5B1C1FA4.title: "Calcite Shimmerstone Light"
+	quest.6B45318DF97AE3DC.quest_desc: ["&bLight Gray Sapling&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6B45318DF97AE3DC.quest_subtitle: "Carvings \\& Lore Items"
+	quest.6B45318DF97AE3DC.title: "Light Gray Sapling"
+	quest.6BBE127287EC8205.quest_desc: ["&bPure Copper&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nRecipe ingredients include: &fBlock of Pure Copper&r."]
+	quest.6BBE127287EC8205.quest_subtitle: "Carvings \\& Lore Items"
+	quest.6BBE127287EC8205.title: "Pure Copper"
+	quest.6C0CEC2298F05BF4.quest_desc: ["&bBlock Placer&r - part of the &eSpectrum Multiblocks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6C0CEC2298F05BF4.quest_subtitle: "Spectrum Multiblocks"
+	quest.6C0CEC2298F05BF4.title: "Block Placer"
+	quest.6C2573A1803415F2.quest_desc: ["&bLime Sapling&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6C2573A1803415F2.quest_subtitle: "Carvings \\& Lore Items"
+	quest.6C2573A1803415F2.title: "Lime Sapling"
+	quest.6C85D681FCCF8703.quest_desc: ["&bGlistering Shooting Star&r - part of the &eSpectrum Endgame&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6C85D681FCCF8703.quest_subtitle: "Spectrum Endgame"
+	quest.6C85D681FCCF8703.title: "Glistering Shooting Star"
+	quest.6CFD0F5217ADC077.quest_desc: ["&bFetchling Helmet&r - part of the &eSpectrum Endgame&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6CFD0F5217ADC077.quest_subtitle: "Spectrum Endgame"
+	quest.6CFD0F5217ADC077.title: "Fetchling Helmet"
+	quest.6D7EEA84A9EDAA3A.quest_desc: ["&bOnyx Bricks&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fBlock of Onyx&r."]
+	quest.6D7EEA84A9EDAA3A.quest_subtitle: "Spectrum Chromatic Base"
+	quest.6D7EEA84A9EDAA3A.title: "Onyx Bricks"
+	quest.6DAA45EDC2702772.quest_desc: ["&bBrown Carved Pumpkin&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6DAA45EDC2702772.quest_subtitle: "Carvings \\& Lore Items"
+	quest.6DAA45EDC2702772.title: "Brown Carved Pumpkin"
+	quest.6DF1B73936FE2249.quest_desc: ["&bSylph Leggings&r - part of the &eSpectrum Endgame&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6DF1B73936FE2249.quest_subtitle: "Spectrum Endgame"
+	quest.6DF1B73936FE2249.title: "Sylph Leggings"
+	quest.6E15C83C0C0AFE45.quest_desc: ["&bCyan Carved Pumpkin&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6E15C83C0C0AFE45.quest_subtitle: "Carvings \\& Lore Items"
+	quest.6E15C83C0C0AFE45.title: "Cyan Carved Pumpkin"
+	quest.6E27EF289E748508.quest_desc: ["&bDragonbone&r - part of the &eSpectrum Endgame&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6E27EF289E748508.quest_subtitle: "Spectrum Endgame"
+	quest.6E27EF289E748508.title: "Dragonbone"
+	quest.6EF3CE125CF5FE19.quest_desc: ["&bEnchanted Golden Carrot&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nRecipe ingredients include: &fPure Gold&r, &fShimmerstone Gem&r."]
+	quest.6EF3CE125CF5FE19.quest_subtitle: "Carvings \\& Lore Items"
+	quest.6EF3CE125CF5FE19.title: "Enchanted Golden Carrot"
+	quest.6F20271F6AA4C8FF.quest_desc: ["&bOread Boots&r - part of the &eSpectrum Endgame&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6F20271F6AA4C8FF.quest_subtitle: "Spectrum Endgame"
+	quest.6F20271F6AA4C8FF.title: "Oread Boots"
+	quest.6F4AA2CA98C70802.quest_desc: ["&bOrange Sapling&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6F4AA2CA98C70802.quest_subtitle: "Carvings \\& Lore Items"
+	quest.6F4AA2CA98C70802.title: "Orange Sapling"
+	quest.6F817EAFC722169F.quest_desc: ["&bGray Sapling&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6F817EAFC722169F.quest_subtitle: "Carvings \\& Lore Items"
+	quest.6F817EAFC722169F.title: "Gray Sapling"
+	quest.703A0FE77B5D9BEB.quest_desc: ["&bBasalt Shimmerstone Light&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.703A0FE77B5D9BEB.quest_subtitle: "Carvings \\& Lore Items"
+	quest.703A0FE77B5D9BEB.title: "Basalt Shimmerstone Light"
+	quest.7099EC9A240042B7.quest_desc: ["&bBottle of Fading&r - part of the &eSpectrum Endgame&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7099EC9A240042B7.quest_subtitle: "Spectrum Endgame"
+	quest.7099EC9A240042B7.title: "Bottle of Fading"
+	quest.712A61A158CFC2E7.quest_desc: ["&bTopaz Pylon&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.712A61A158CFC2E7.quest_subtitle: "Spectrum Chromatic Base"
+	quest.712A61A158CFC2E7.title: "Topaz Pylon"
+	quest.7285633B626F0D3E.quest_desc: ["&bBedrock Boots&r - part of the &eSpectrum Endgame&r progression track.\\n\\nRecipe ingredients include: &fShattered Bedrock&r, &fBlack Pigment&r, &fOnyx Powder&r, &fStratine Fragments&r."]
+	quest.7285633B626F0D3E.quest_subtitle: "Spectrum Endgame"
+	quest.7285633B626F0D3E.title: "Bedrock Boots"
+	quest.73E8F0EB54A1762A.quest_desc: ["&bCrystal Apothecary&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.73E8F0EB54A1762A.quest_subtitle: "Carvings \\& Lore Items"
+	quest.73E8F0EB54A1762A.title: "Crystal Apothecary"
+	quest.7528C3C7C0F605BE.quest_desc: ["&bLucky Pickaxe&r - part of the &eSpectrum Endgame&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7528C3C7C0F605BE.quest_subtitle: "Spectrum Endgame"
+	quest.7528C3C7C0F605BE.title: "Lucky Pickaxe"
+	quest.752B9B360F1E6418.quest_desc: ["&bStardust&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fBlock of Stardust&r."]
+	quest.752B9B360F1E6418.quest_subtitle: "Spectrum Chromatic Base"
+	quest.752B9B360F1E6418.title: "Stardust"
+	quest.75AD0A634A338B43.quest_desc: ["&bShimmering Preservation Bricks&r - part of the &eSpectrum Endgame&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.75AD0A634A338B43.quest_subtitle: "Spectrum Endgame"
+	quest.75AD0A634A338B43.title: "Shimmering Preservation Bricks"
+	quest.75F00F39498C55AD.quest_desc: ["&bOnyx Glass Arrow&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.75F00F39498C55AD.quest_subtitle: "Spectrum Chromatic Base"
+	quest.75F00F39498C55AD.title: "Onyx Glass Arrow"
+	quest.77E5D4DF5721062B.quest_desc: ["&bEnder Hopper&r - part of the &eSpectrum Multiblocks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.77E5D4DF5721062B.quest_subtitle: "Spectrum Multiblocks"
+	quest.77E5D4DF5721062B.title: "Ender Hopper"
+	quest.78706C3A57B7579A.quest_desc: ["&bStratine Floatblock&r - part of the &eSpectrum Endgame&r progression track.\\n\\nRecipe ingredients include: &fStratine Fragments&r."]
+	quest.78706C3A57B7579A.quest_subtitle: "Spectrum Endgame"
+	quest.78706C3A57B7579A.title: "Stratine Floatblock"
+	quest.7871921AAB890E33.quest_desc: ["&bTopaz Shard&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fPolished Topaz&r."]
+	quest.7871921AAB890E33.quest_subtitle: "Spectrum Chromatic Base"
+	quest.7871921AAB890E33.title: "Topaz Shard"
+	quest.7963B27B6DE0FA36.quest_desc: ["&bYellow Sapling&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7963B27B6DE0FA36.quest_subtitle: "Carvings \\& Lore Items"
+	quest.7963B27B6DE0FA36.title: "Yellow Sapling"
+	quest.79BC7D5FFEAFAFB1.quest_desc: ["&bPure Glowstone&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nRecipe ingredients include: &fBlock of Pure Glowstone&r."]
+	quest.79BC7D5FFEAFAFB1.quest_subtitle: "Carvings \\& Lore Items"
+	quest.79BC7D5FFEAFAFB1.title: "Pure Glowstone"
+	quest.7A890E51617ED290.quest_desc: ["&bPigment Pedestal&r - part of the &eSpectrum Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fPolished Basalt&r, &fPolished Calcite&r."]
+	quest.7A890E51617ED290.quest_subtitle: "Spectrum Multiblocks"
+	quest.7A890E51617ED290.title: "Pigment Pedestal"
+	quest.7A95E97D951E57A3.quest_desc: ["&bOnyx Shard&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fCitrine Shard&r, &fPolished Onyx&r, &fTopaz Shard&r."]
+	quest.7A95E97D951E57A3.quest_subtitle: "Spectrum Chromatic Base"
+	quest.7A95E97D951E57A3.title: "Onyx Shard"
+	quest.7ACBEE21048765D3.quest_desc: ["&bSpectrum Palace Structure Placer&r - part of the &eSpectrum Multiblocks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7ACBEE21048765D3.quest_subtitle: "Spectrum Multiblocks"
+	quest.7ACBEE21048765D3.title: "Spectrum Palace Structure Placer"
+	quest.7ADF768DABA7CFE1.quest_desc: ["&bTinting Station&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7ADF768DABA7CFE1.quest_subtitle: "Carvings \\& Lore Items"
+	quest.7ADF768DABA7CFE1.title: "Tinting Station"
+	quest.7B004874BDD8FEF9.quest_desc: ["&bAzurite Bricks&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fBlock of Pure Azurite&r."]
+	quest.7B004874BDD8FEF9.quest_subtitle: "Spectrum Chromatic Base"
+	quest.7B004874BDD8FEF9.title: "Azurite Bricks"
+	quest.7B1D75D247001D45.quest_desc: ["&bCitrine Glass Arrow&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7B1D75D247001D45.quest_subtitle: "Spectrum Chromatic Base"
+	quest.7B1D75D247001D45.title: "Citrine Glass Arrow"
+	quest.7BDEF5401893FC38.quest_desc: ["&bBedrock Fishing Rod&r - part of the &eSpectrum Endgame&r progression track.\\n\\nRecipe ingredients include: &fShattered Bedrock&r, &fBlack Pigment&r, &fOnyx Powder&r, &fStratine Fragments&r."]
+	quest.7BDEF5401893FC38.quest_subtitle: "Spectrum Endgame"
+	quest.7BDEF5401893FC38.title: "Bedrock Fishing Rod"
+	quest.7C028C560FFC8840.quest_desc: ["&bGranite Shimmerstone Light&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7C028C560FFC8840.quest_subtitle: "Carvings \\& Lore Items"
+	quest.7C028C560FFC8840.title: "Granite Shimmerstone Light"
+	quest.7C4C24C13A0F3E7E.quest_desc: ["&bKnowledge Focus T2&r - part of the &eSpectrum Multiblocks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7C4C24C13A0F3E7E.quest_subtitle: "Spectrum Multiblocks"
+	quest.7C4C24C13A0F3E7E.title: "Knowledge Focus T2"
+	quest.7CAA2069F9715AA2.quest_desc: ["&bTopaz Glass&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7CAA2069F9715AA2.quest_subtitle: "Spectrum Chromatic Base"
+	quest.7CAA2069F9715AA2.title: "Topaz Glass"
+	quest.7D42DA6BF307387D.quest_desc: ["&bMoonstone Powder&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fLarge Moonstone Bud&r, &fMedium Moonstone Bud&r, &fBlock of Moonstone&r, &fMoonstone Cluster&r, &fBlock of Moonstone Powder&r."]
+	quest.7D42DA6BF307387D.quest_subtitle: "Spectrum Chromatic Base"
+	quest.7D42DA6BF307387D.title: "Moonstone Powder"
+	quest.7D5812696A28B581.quest_desc: ["&bBlock of Pure Copper&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nRecipe ingredients include: &fPure Copper&r."]
+	quest.7D5812696A28B581.quest_subtitle: "Carvings \\& Lore Items"
+	quest.7D5812696A28B581.title: "Block of Pure Copper"
+	quest.7D5D906961790EF0.quest_desc: ["&bDragonbone Broth&r - part of the &eSpectrum Endgame&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7D5D906961790EF0.quest_subtitle: "Spectrum Endgame"
+	quest.7D5D906961790EF0.title: "Dragonbone Broth"
+	quest.7E4AB77C07E157CA.quest_desc: ["&bBlock of Neolith&r - part of the &eSpectrum Chromatic Base&r progression track.\\n\\nRecipe ingredients include: &fNeolith&r."]
+	quest.7E4AB77C07E157CA.quest_subtitle: "Spectrum Chromatic Base"
+	quest.7E4AB77C07E157CA.title: "Block of Neolith"
+	quest.7F854216D1ACBAA9.quest_desc: ["&bBlackslag Shimmerstone Light&r - part of the &eCarvings \\& Lore Items&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7F854216D1ACBAA9.quest_subtitle: "Carvings \\& Lore Items"
+	quest.7F854216D1ACBAA9.title: "Blackslag Shimmerstone Light"
+	quest.7FCB9F7D202ECCBE.quest_desc: ["&bCrafting Accelerator T2&r - part of the &eSpectrum Multiblocks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7FCB9F7D202ECCBE.quest_subtitle: "Spectrum Multiblocks"
+	quest.7FCB9F7D202ECCBE.title: "Crafting Accelerator T2"
+	quest.7FE3542ACD7CD13E.quest_desc: ["&bFerocious Chestplate&r - part of the &eSpectrum Endgame&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7FE3542ACD7CD13E.quest_subtitle: "Spectrum Endgame"
+	quest.7FE3542ACD7CD13E.title: "Ferocious Chestplate"
+}

@@ -1,0 +1,740 @@
+{
+	quest.0001152617F3AE7C.quest_desc: ["&bRune of Stone Ward&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0001152617F3AE7C.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.0001152617F3AE7C.title: "Rune of Stone Ward"
+	quest.00AEF90B034970A2.quest_desc: ["&bBlock of Malignant Lead&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nRecipe ingredients include: &fMalignant Lead&r."]
+	quest.00AEF90B034970A2.quest_subtitle: "Malum Combat \\& Curios"
+	quest.00AEF90B034970A2.title: "Block of Malignant Lead"
+	quest.01297AE2CD9B3E9C.quest_desc: ["&bUranium Node&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.01297AE2CD9B3E9C.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.01297AE2CD9B3E9C.title: "Uranium Node"
+	quest.01834E72299E2203.quest_desc: ["&bStellar Mechanism&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.01834E72299E2203.quest_subtitle: "Malum Combat \\& Curios"
+	quest.01834E72299E2203.title: "Stellar Mechanism"
+	quest.019B7155A468DBB8.quest_desc: ["&bRing of Arcane Prowess&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.019B7155A468DBB8.quest_subtitle: "Malum Combat \\& Curios"
+	quest.019B7155A468DBB8.title: "Ring of Arcane Prowess"
+	quest.01A01DA39985BFCE.quest_desc: ["&bArcana Pylon&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.01A01DA39985BFCE.quest_subtitle: "Malum Combat \\& Curios"
+	quest.01A01DA39985BFCE.title: "Arcana Pylon"
+	quest.02900FD75F3D3F2B.quest_desc: ["&bRunewood Log&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.02900FD75F3D3F2B.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.02900FD75F3D3F2B.title: "Runewood Log"
+	quest.02D9D57B4EC59D77.quest_desc: ["&bBrilliant Obelisk&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.02D9D57B4EC59D77.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.02D9D57B4EC59D77.title: "Brilliant Obelisk"
+	quest.0513DA6C43E0256C.quest_desc: ["&bAerial Spirited Glass&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0513DA6C43E0256C.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.0513DA6C43E0256C.title: "Aerial Spirited Glass"
+	quest.05CEDB37F3476791.quest_desc: ["&bEldritch Spirit&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.05CEDB37F3476791.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.05CEDB37F3476791.title: "Eldritch Spirit"
+	quest.0610BDB042261044.quest_desc: ["&bMusic Disc&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0610BDB042261044.quest_subtitle: "Malum Combat \\& Curios"
+	quest.0610BDB042261044.title: "Music Disc"
+	quest.06E1C690C4EB9901.quest_desc: ["&bIntricate Assembly&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.06E1C690C4EB9901.quest_subtitle: "Malum Combat \\& Curios"
+	quest.06E1C690C4EB9901.title: "Intricate Assembly"
+	quest.082548447E15A8AA.quest_desc: ["&bBelt of the Prospector&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.082548447E15A8AA.quest_subtitle: "Malum Combat \\& Curios"
+	quest.082548447E15A8AA.title: "Belt of the Prospector"
+	quest.083E1CFD70BD767A.quest_desc: ["&bTainted Rock Item Pedestal&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nRecipe ingredients include: &fTainted Rock&r."]
+	quest.083E1CFD70BD767A.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.083E1CFD70BD767A.title: "Tainted Rock Item Pedestal"
+	quest.087AEBA25344E914.quest_desc: ["&bRing of the Hoarder&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.087AEBA25344E914.quest_subtitle: "Malum Combat \\& Curios"
+	quest.087AEBA25344E914.title: "Ring of the Hoarder"
+	quest.08BB59FC44A29F33.quest_desc: ["&bRune of Burning Fervor&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.08BB59FC44A29F33.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.08BB59FC44A29F33.title: "Rune of Burning Fervor"
+	quest.09373F3A5E58E3C7.quest_desc: ["&bSoulstained Steel Leggings&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.09373F3A5E58E3C7.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.09373F3A5E58E3C7.title: "Soulstained Steel Leggings"
+	quest.099FE9E3D8D7A162.quest_desc: ["&bSoulstained Steel Ingot&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fBlock of Soulstained Steel&r, &fSoulstained Steel Nugget&r."]
+	quest.099FE9E3D8D7A162.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.099FE9E3D8D7A162.title: "Soulstained Steel Ingot"
+	quest.0A97591D1136143E.quest_desc: ["&bZinc Impetus&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0A97591D1136143E.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.0A97591D1136143E.title: "Zinc Impetus"
+	quest.0A9D61C62E84C89E.quest_desc: ["&bLead Impetus&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0A9D61C62E84C89E.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.0A9D61C62E84C89E.title: "Lead Impetus"
+	quest.0AC83C7E2EE52A7F.quest_desc: ["&bAlchemical Impetus&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0AC83C7E2EE52A7F.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.0AC83C7E2EE52A7F.title: "Alchemical Impetus"
+	quest.0B49A0B6C7759169.quest_desc: ["&bResonance Tuner&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0B49A0B6C7759169.quest_subtitle: "Malum Combat \\& Curios"
+	quest.0B49A0B6C7759169.title: "Resonance Tuner"
+	quest.0B4A7105ECE62810.quest_desc: ["&bRune of Good Tides&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0B4A7105ECE62810.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.0B4A7105ECE62810.title: "Rune of Good Tides"
+	quest.0B6ABA462E420175.quest_desc: ["&bWeeping Well Center&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0B6ABA462E420175.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.0B6ABA462E420175.title: "Weeping Well Center"
+	quest.0BCFED4086E4642B.quest_desc: ["&bSoulstained Steel Nugget&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fSoulstained Steel Ingot&r."]
+	quest.0BCFED4086E4642B.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.0BCFED4086E4642B.title: "Soulstained Steel Nugget"
+	quest.0CBA84E5400781DE.quest_desc: ["&bHallowed Gold Ingot&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fBlock of Hallowed Gold&r, &fHallowed Gold Nugget&r."]
+	quest.0CBA84E5400781DE.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.0CBA84E5400781DE.title: "Hallowed Gold Ingot"
+	quest.0D43643BF3026C6F.quest_desc: ["&bCoal Fragment&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0D43643BF3026C6F.quest_subtitle: "Malum Combat \\& Curios"
+	quest.0D43643BF3026C6F.title: "Coal Fragment"
+	quest.0D749075B4CCEE4C.quest_desc: ["&bWeeping Well Column Base&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0D749075B4CCEE4C.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.0D749075B4CCEE4C.title: "Weeping Well Column Base"
+	quest.0F239601F0150558.quest_desc: ["&bSoulwood Log&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0F239601F0150558.quest_subtitle: "Malum Combat \\& Curios"
+	quest.0F239601F0150558.title: "Soulwood Log"
+	quest.10BED05BBEF3A2F3.quest_desc: ["&bBlock of Soulstone&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nRecipe ingredients include: &fRefined Soulstone&r."]
+	quest.10BED05BBEF3A2F3.quest_subtitle: "Malum Combat \\& Curios"
+	quest.10BED05BBEF3A2F3.title: "Block of Soulstone"
+	quest.11137ED92F3FDFB9.quest_desc: ["&bVertical Runewood Planks&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nRecipe ingredients include: &fRunewood Planks&r."]
+	quest.11137ED92F3FDFB9.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.11137ED92F3FDFB9.title: "Vertical Runewood Planks"
+	quest.12C12F8E46380128.quest_desc: ["&bCharcoal Fragment&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.12C12F8E46380128.quest_subtitle: "Malum Combat \\& Curios"
+	quest.12C12F8E46380128.title: "Charcoal Fragment"
+	quest.12D845B3EDFF9172.quest_desc: ["&bSoulwood Beam&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.12D845B3EDFF9172.quest_subtitle: "Malum Combat \\& Curios"
+	quest.12D845B3EDFF9172.title: "Soulwood Beam"
+	quest.139AD34C99EF0321.quest_desc: ["&bAccelerating Inlay&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.139AD34C99EF0321.quest_subtitle: "Malum Combat \\& Curios"
+	quest.139AD34C99EF0321.title: "Accelerating Inlay"
+	quest.13B8F72DA025F1C2.quest_desc: ["&bNickel Impetus&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.13B8F72DA025F1C2.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.13B8F72DA025F1C2.title: "Nickel Impetus"
+	quest.13C518B626533221.quest_desc: ["&bRite Unweaver&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.13C518B626533221.quest_subtitle: "Malum Combat \\& Curios"
+	quest.13C518B626533221.title: "Rite Unweaver"
+	quest.1415A3ED419E5B14.quest_desc: ["&bIron Impetus&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1415A3ED419E5B14.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.1415A3ED419E5B14.title: "Iron Impetus"
+	quest.142661284117E30D.quest_desc: ["&bRustic Runewood Planks&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nRecipe ingredients include: &fRunewood Planks&r, &fRustic Runewood Tiles&r."]
+	quest.142661284117E30D.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.142661284117E30D.title: "Rustic Runewood Planks"
+	quest.1429AE53861B4871.quest_desc: ["&bSundering Anchor&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1429AE53861B4871.quest_subtitle: "Malum Combat \\& Curios"
+	quest.1429AE53861B4871.title: "Sundering Anchor"
+	quest.143ECB65A8B75554.quest_desc: ["&bVertical Runewood Boards&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nRecipe ingredients include: &fRunewood Boards&r."]
+	quest.143ECB65A8B75554.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.143ECB65A8B75554.title: "Vertical Runewood Boards"
+	quest.1441EB45710D4480.quest_desc: ["&bNickel Node&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1441EB45710D4480.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.1441EB45710D4480.title: "Nickel Node"
+	quest.160185EA2ADE6B28.quest_desc: ["&bRavenous Pouch&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.160185EA2ADE6B28.quest_subtitle: "Malum Combat \\& Curios"
+	quest.160185EA2ADE6B28.title: "Ravenous Pouch"
+	quest.166935C8D95F721B.quest_desc: ["&bBelt of the Limitless&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.166935C8D95F721B.quest_subtitle: "Malum Combat \\& Curios"
+	quest.166935C8D95F721B.title: "Belt of the Limitless"
+	quest.16B0FA02463F1242.quest_desc: ["&bSoulwood Sapling&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.16B0FA02463F1242.quest_subtitle: "Malum Combat \\& Curios"
+	quest.16B0FA02463F1242.title: "Soulwood Sapling"
+	quest.16D815FFC5A77B03.quest_desc: ["&bRefined Soulstone&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nRecipe ingredients include: &fBlock of Soulstone&r, &fCrushed Soulstone&r, &fDeepslate Soulstone Ore&r, &fRaw Soulstone&r, &fSoulstone Ore&r."]
+	quest.16D815FFC5A77B03.quest_subtitle: "Malum Combat \\& Curios"
+	quest.16D815FFC5A77B03.title: "Refined Soulstone"
+	quest.16E570B9C44EF12D.quest_desc: ["&bSoulstained Steel Sword&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fSoulstained Steel Ingot&r."]
+	quest.16E570B9C44EF12D.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.16E570B9C44EF12D.title: "Soulstained Steel Sword"
+	quest.171415A0CAD39163.quest_desc: ["&bRune of Radial Empowerment&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.171415A0CAD39163.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.171415A0CAD39163.title: "Rune of Radial Empowerment"
+	quest.1741210398D7FE28.quest_desc: ["&bSoulwood Totem Base&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1741210398D7FE28.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.1741210398D7FE28.title: "Soulwood Totem Base"
+	quest.174F13AC110390A8.quest_desc: ["&bOrnate Soulwood Item Pedestal&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nRecipe ingredients include: &fSoulstained Steel Nugget&r, &fSoulwood Item Pedestal&r."]
+	quest.174F13AC110390A8.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.174F13AC110390A8.title: "Ornate Soulwood Item Pedestal"
+	quest.17A078F05B704A69.quest_desc: ["&bAluminum Node&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.17A078F05B704A69.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.17A078F05B704A69.title: "Aluminum Node"
+	quest.17D2A9C65A214431.quest_desc: ["&bGold Impetus&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.17D2A9C65A214431.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.17D2A9C65A214431.title: "Gold Impetus"
+	quest.17FE62C6BFF95773.quest_desc: ["&bRunewood Item Pedestal&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.17FE62C6BFF95773.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.17FE62C6BFF95773.title: "Runewood Item Pedestal"
+	quest.18117117BE38F4E6.quest_desc: ["&bLamplighter's Tongs&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.18117117BE38F4E6.quest_subtitle: "Malum Combat \\& Curios"
+	quest.18117117BE38F4E6.title: "Lamplighter's Tongs"
+	quest.188C230DAF75DD49.quest_desc: ["Harvest elemental spirits with Scythes, infuse alloys at the Spirit Altar, awaken the Weeping Well Void Conduit, and forge Malignant Pewter for Eldritch Voidsteel."]
+	quest.188C230DAF75DD49.quest_subtitle: "Sacred -> Arcane -> Malignant Pewter"
+	quest.188C230DAF75DD49.title: "&5Malum: Spirit Alchemy \\& The Void"
+	quest.1AB02D492255853E.quest_desc: ["&bNecklace of Blissful Harmony&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1AB02D492255853E.quest_subtitle: "Malum Combat \\& Curios"
+	quest.1AB02D492255853E.title: "Necklace of Blissful Harmony"
+	quest.1ACFB0F8D4F7FB26.quest_desc: ["&bRustic Runewood Tiles&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nRecipe ingredients include: &fRunewood Tiles&r, &fVertical Rustic Runewood Planks&r."]
+	quest.1ACFB0F8D4F7FB26.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.1ACFB0F8D4F7FB26.title: "Rustic Runewood Tiles"
+	quest.1C20549555E20D3B.quest_desc: ["&bFractured Gold Impetus&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1C20549555E20D3B.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.1C20549555E20D3B.title: "Fractured Gold Impetus"
+	quest.1D2D635D5F8B191F.quest_desc: ["&bRunewood Boards&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nRecipe ingredients include: &fVertical Runewood Boards&r."]
+	quest.1D2D635D5F8B191F.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.1D2D635D5F8B191F.title: "Runewood Boards"
+	quest.1EF3A785BA598C8D.quest_desc: ["&bAzure Runewood Sapling&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1EF3A785BA598C8D.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.1EF3A785BA598C8D.title: "Azure Runewood Sapling"
+	quest.1EFFFFA128AEA0B0.quest_desc: ["&bBlighted Gunk&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fMass of Blighted Gunk&r."]
+	quest.1EFFFFA128AEA0B0.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.1EFFFFA128AEA0B0.title: "Blighted Gunk"
+	quest.1F4069D21E53E35E.quest_desc: ["&bAerial Spirit&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1F4069D21E53E35E.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.1F4069D21E53E35E.title: "Aerial Spirit"
+	quest.1F7E048AF7D943F0.quest_desc: ["&bMalignant Pewter Plating&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fMalignant Pewter Ingot&r, &fMalignant Pewter Nugget&r."]
+	quest.1F7E048AF7D943F0.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.1F7E048AF7D943F0.title: "Malignant Pewter Plating"
+	quest.1FA951B056EA1DD7.quest_desc: ["&bRune of Volatile Distortion&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1FA951B056EA1DD7.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.1FA951B056EA1DD7.title: "Rune of Volatile Distortion"
+	quest.1FC8F0E88EA8DDCF.quest_desc: ["&bEldritch Varnished Terracotta&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1FC8F0E88EA8DDCF.quest_subtitle: "Malum Combat \\& Curios"
+	quest.1FC8F0E88EA8DDCF.title: "Eldritch Varnished Terracotta"
+	quest.207F71976F103F45.quest_desc: ["&bRune of Reinforcement&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.207F71976F103F45.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.207F71976F103F45.title: "Rune of Reinforcement"
+	quest.2146659DB41BEA6B.quest_desc: ["&bSoulstained Steel Scythe&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2146659DB41BEA6B.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.2146659DB41BEA6B.title: "Soulstained Steel Scythe"
+	quest.21FB72A285867350.quest_desc: ["&bCopper Node&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.21FB72A285867350.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.21FB72A285867350.title: "Copper Node"
+	quest.220CFAFA5E79DA95.quest_desc: ["&bRune of Culling&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.220CFAFA5E79DA95.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.220CFAFA5E79DA95.title: "Rune of Culling"
+	quest.221AB72159429015.quest_desc: ["&bMalignant Lead&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nRecipe ingredients include: &fBlock of Malignant Lead&r."]
+	quest.221AB72159429015.quest_subtitle: "Malum Combat \\& Curios"
+	quest.221AB72159429015.title: "Malignant Lead"
+	quest.2222BC09E1EC9828.quest_desc: ["&bFractured Tin Impetus&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2222BC09E1EC9828.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.2222BC09E1EC9828.title: "Fractured Tin Impetus"
+	quest.2225102DA948FE07.quest_desc: ["&bFractured Silver Impetus&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2225102DA948FE07.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.2225102DA948FE07.title: "Fractured Silver Impetus"
+	quest.225CC470BA2BB6BF.quest_desc: ["&bBlock of Mnemonic Fragment&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fMnemonic Fragment&r."]
+	quest.225CC470BA2BB6BF.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.225CC470BA2BB6BF.title: "Block of Mnemonic Fragment"
+	quest.22C1B0D4312E5867.quest_desc: ["&bBlock of Hallowed Gold&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fHallowed Gold Ingot&r."]
+	quest.22C1B0D4312E5867.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.22C1B0D4312E5867.title: "Block of Hallowed Gold"
+	quest.2322D02A023A826A.quest_desc: ["&bConcentrated Gluttony&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2322D02A023A826A.quest_subtitle: "Malum Combat \\& Curios"
+	quest.2322D02A023A826A.title: "Concentrated Gluttony"
+	quest.232DD468E3B73C17.quest_desc: ["&bRing of Gruesome Concentration&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.232DD468E3B73C17.quest_subtitle: "Malum Combat \\& Curios"
+	quest.232DD468E3B73C17.title: "Ring of Gruesome Concentration"
+	quest.2400DEF23951DD82.quest_desc: ["&bRunewood Tiles&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nRecipe ingredients include: &fVertical Runewood Planks&r."]
+	quest.2400DEF23951DD82.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.2400DEF23951DD82.title: "Runewood Tiles"
+	quest.240891BAFD3314DF.quest_desc: ["&bGilded Runewood Item Pedestal&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nRecipe ingredients include: &fHallowed Gold Nugget&r, &fRunewood Item Pedestal&r."]
+	quest.240891BAFD3314DF.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.240891BAFD3314DF.title: "Gilded Runewood Item Pedestal"
+	quest.2439A08B2FEDAA11.quest_desc: ["&bRune of Spell Mastery&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2439A08B2FEDAA11.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.2439A08B2FEDAA11.title: "Rune of Spell Mastery"
+	quest.2517C081C229E09A.quest_desc: ["&bOsmium Impetus&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2517C081C229E09A.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.2517C081C229E09A.title: "Osmium Impetus"
+	quest.25F25590BBF8D2F2.quest_desc: ["&bRune of Twinned Duration&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.25F25590BBF8D2F2.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.25F25590BBF8D2F2.title: "Rune of Twinned Duration"
+	quest.269223949D636F68.quest_desc: ["&bLead Node&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.269223949D636F68.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.269223949D636F68.title: "Lead Node"
+	quest.2A302734C6919DC8.quest_desc: ["&bWaveform Runewood Totem Base&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2A302734C6919DC8.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.2A302734C6919DC8.title: "Waveform Runewood Totem Base"
+	quest.2A3E948DCD162476.quest_desc: ["&bArcane Spirit&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2A3E948DCD162476.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.2A3E948DCD162476.title: "Arcane Spirit"
+	quest.2AA3DE88F511F34D.quest_desc: ["&bSoulstained Steel Chestplate&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2AA3DE88F511F34D.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.2AA3DE88F511F34D.title: "Soulstained Steel Chestplate"
+	quest.2AF90BEA793CA72D.quest_desc: ["&bFractured Lead Impetus&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2AF90BEA793CA72D.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.2AF90BEA793CA72D.title: "Fractured Lead Impetus"
+	quest.2B54D0C3C9F98FDE.quest_desc: ["&bRepair Pylon&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2B54D0C3C9F98FDE.quest_subtitle: "Malum Combat \\& Curios"
+	quest.2B54D0C3C9F98FDE.title: "Repair Pylon"
+	quest.2BFBDA224C8B2F05.quest_desc: ["&bArtificer's Claw&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2BFBDA224C8B2F05.quest_subtitle: "Malum Combat \\& Curios"
+	quest.2BFBDA224C8B2F05.title: "Artificer's Claw"
+	quest.2C980259AC481A1F.quest_desc: ["&bRune of Howling Gale&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2C980259AC481A1F.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.2C980259AC481A1F.title: "Rune of Howling Gale"
+	quest.2E6F2AF9211B97F6.quest_desc: ["&bShielding Apparatus&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2E6F2AF9211B97F6.quest_subtitle: "Malum Combat \\& Curios"
+	quest.2E6F2AF9211B97F6.title: "Shielding Apparatus"
+	quest.2F8AC6660A548E69.quest_desc: ["&bSoulhunter Cloak&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2F8AC6660A548E69.quest_subtitle: "Malum Combat \\& Curios"
+	quest.2F8AC6660A548E69.title: "Soulhunter Cloak"
+	quest.304FFD8E30EF23DE.quest_desc: ["&bPrismatic Focus Lens&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.304FFD8E30EF23DE.quest_subtitle: "Malum Combat \\& Curios"
+	quest.304FFD8E30EF23DE.title: "Prismatic Focus Lens"
+	quest.30873A0B26A91DDE.quest_desc: ["&bRune of Heresy&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.30873A0B26A91DDE.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.30873A0B26A91DDE.title: "Rune of Heresy"
+	quest.30A870F26714FC32.quest_desc: ["&bComplete Design&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.30A870F26714FC32.quest_subtitle: "Malum Combat \\& Curios"
+	quest.30A870F26714FC32.title: "Complete Design"
+	quest.30DEF194B1C67828.quest_desc: ["&bCthonic Gold&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fBlock of Cthonic Gold&r, &fCthonic Gold Fragment&r."]
+	quest.30DEF194B1C67828.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.30DEF194B1C67828.title: "Cthonic Gold"
+	quest.31F61A8D6B18DC5F.quest_desc: ["&bRing of Esoteric Spoils&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.31F61A8D6B18DC5F.quest_subtitle: "Malum Combat \\& Curios"
+	quest.31F61A8D6B18DC5F.title: "Ring of Esoteric Spoils"
+	quest.3345FB67EBE0359B.quest_desc: ["&bRing of Growing Flesh&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3345FB67EBE0359B.quest_subtitle: "Malum Combat \\& Curios"
+	quest.3345FB67EBE0359B.title: "Ring of Growing Flesh"
+	quest.334BE1D5D05B0592.quest_desc: ["&bMalignant Pewter Nugget&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fMalignant Pewter Ingot&r."]
+	quest.334BE1D5D05B0592.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.334BE1D5D05B0592.title: "Malignant Pewter Nugget"
+	quest.34D86B6F8386E9A5.quest_desc: ["&bSplash of Gluttony&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.34D86B6F8386E9A5.quest_subtitle: "Malum Combat \\& Curios"
+	quest.34D86B6F8386E9A5.title: "Splash of Gluttony"
+	quest.3520DB6152C09259.quest_desc: ["&bWeeping Well Side&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3520DB6152C09259.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.3520DB6152C09259.title: "Weeping Well Side"
+	quest.35215B43D46E4429.quest_desc: ["&bEncyclopedia Esoterica&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.35215B43D46E4429.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.35215B43D46E4429.title: "Encyclopedia Esoterica"
+	quest.36637A642E72C6C2.quest_desc: ["&bSoulhunter Robe&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.36637A642E72C6C2.quest_subtitle: "Malum Combat \\& Curios"
+	quest.36637A642E72C6C2.title: "Soulhunter Robe"
+	quest.367CC428D4CFD3B2.quest_desc: ["&bRotting Essence&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nRecipe ingredients include: &fBlock of Rotting Essence&r."]
+	quest.367CC428D4CFD3B2.quest_subtitle: "Malum Combat \\& Curios"
+	quest.367CC428D4CFD3B2.title: "Rotting Essence"
+	quest.36ACF13F8B363439.quest_desc: ["&bRing of the Endless Well&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.36ACF13F8B363439.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.36ACF13F8B363439.title: "Ring of the Endless Well"
+	quest.36BE4676966E04D5.quest_desc: ["&bCobalt Impetus&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.36BE4676966E04D5.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.36BE4676966E04D5.title: "Cobalt Impetus"
+	quest.36CDB2ED109AB078.quest_desc: ["&bRunewood Beam&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.36CDB2ED109AB078.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.36CDB2ED109AB078.title: "Runewood Beam"
+	quest.37035E1BD8B8B1E1.quest_desc: ["&bSoulstained Steel Boots&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.37035E1BD8B8B1E1.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.37035E1BD8B8B1E1.title: "Soulstained Steel Boots"
+	quest.385593B9DF056D7A.quest_desc: ["&bWicked Spirit&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.385593B9DF056D7A.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.385593B9DF056D7A.title: "Wicked Spirit"
+	quest.385D369EF87AA82A.quest_desc: ["&bAnomalous Design&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.385D369EF87AA82A.quest_subtitle: "Malum Combat \\& Curios"
+	quest.385D369EF87AA82A.title: "Anomalous Design"
+	quest.38ADDC94C4A6CF6C.quest_desc: ["&bRune of Igneous Solace&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.38ADDC94C4A6CF6C.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.38ADDC94C4A6CF6C.title: "Rune of Igneous Solace"
+	quest.3A00F3C50F34EDDC.quest_desc: ["&bCobalt Node&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3A00F3C50F34EDDC.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.3A00F3C50F34EDDC.title: "Cobalt Node"
+	quest.3A26E08FB0DF3C2C.quest_desc: ["&bZinc Node&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3A26E08FB0DF3C2C.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.3A26E08FB0DF3C2C.title: "Zinc Node"
+	quest.3A27471AC193E916.quest_desc: ["&bIron Node&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3A27471AC193E916.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.3A27471AC193E916.title: "Iron Node"
+	quest.3A62079E281A4007.quest_desc: ["&bTwisted Ether Brazier&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nRecipe ingredients include: &fEther&r, &fTwisted Rock&r."]
+	quest.3A62079E281A4007.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.3A62079E281A4007.title: "Twisted Ether Brazier"
+	quest.3A747CD4B195B050.quest_desc: ["&bBlighted Earth&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3A747CD4B195B050.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.3A747CD4B195B050.title: "Blighted Earth"
+	quest.3A8235635348C9C0.quest_desc: ["&bBlock of Malignant Pewter&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fMalignant Pewter Ingot&r."]
+	quest.3A8235635348C9C0.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.3A8235635348C9C0.title: "Block of Malignant Pewter"
+	quest.3A8D3B5292F2FAE4.quest_desc: ["&bBlazing Diode&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3A8D3B5292F2FAE4.quest_subtitle: "Malum Combat \\& Curios"
+	quest.3A8D3B5292F2FAE4.title: "Blazing Diode"
+	quest.3B63711C0303453F.quest_desc: ["&bSilver Impetus&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3B63711C0303453F.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.3B63711C0303453F.title: "Silver Impetus"
+	quest.3B83FCBBCC0ADE3A.quest_desc: ["&bBlock of Raw Soulstone&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nRecipe ingredients include: &fRaw Soulstone&r."]
+	quest.3B83FCBBCC0ADE3A.quest_subtitle: "Malum Combat \\& Curios"
+	quest.3B83FCBBCC0ADE3A.title: "Block of Raw Soulstone"
+	quest.3DEA4E7319E68780.quest_desc: ["&bVoid Salts&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fBlock of Void Salts&r."]
+	quest.3DEA4E7319E68780.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.3DEA4E7319E68780.title: "Void Salts"
+	quest.3ECFE7B79AF15912.quest_desc: ["&bRing of the Howling Maelstrom&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3ECFE7B79AF15912.quest_subtitle: "Malum Combat \\& Curios"
+	quest.3ECFE7B79AF15912.title: "Ring of the Howling Maelstrom"
+	quest.3F1E898ED582002E.quest_desc: ["&bWeeping Well Column&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3F1E898ED582002E.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.3F1E898ED582002E.title: "Weeping Well Column"
+	quest.3FDE0DD91A2C9361.quest_desc: ["&bBlock of Alchemical Calx&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fAlchemical Calx&r."]
+	quest.3FDE0DD91A2C9361.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.3FDE0DD91A2C9361.title: "Block of Alchemical Calx"
+	quest.3FEA3727EBCE216D.quest_desc: ["&bSoulstained Steel Pickaxe&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fSoulstained Steel Ingot&r."]
+	quest.3FEA3727EBCE216D.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.3FEA3727EBCE216D.title: "Soulstained Steel Pickaxe"
+	quest.41DEFDF70E236B9B.quest_desc: ["&bWeaver's Workbench&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nRecipe ingredients include: &fHallowed Gold Ingot&r, &fHex Ash&r."]
+	quest.41DEFDF70E236B9B.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.41DEFDF70E236B9B.title: "Weaver's Workbench"
+	quest.42585CDD6BB0A69A.quest_desc: ["&bTainted Iridescent Ether Brazier&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nRecipe ingredients include: &fIridescent Ether&r, &fTainted Rock&r."]
+	quest.42585CDD6BB0A69A.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.42585CDD6BB0A69A.title: "Tainted Iridescent Ether Brazier"
+	quest.439B55E0C42D3BA5.quest_desc: ["&bMusic Disc&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.439B55E0C42D3BA5.quest_subtitle: "Malum Combat \\& Curios"
+	quest.439B55E0C42D3BA5.title: "Music Disc"
+	quest.4585DE0895359159.quest_desc: ["&bRunewood Panel&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4585DE0895359159.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.4585DE0895359159.title: "Runewood Panel"
+	quest.45900CE123AD6187.quest_desc: ["&bSoulstained Steel Hoe&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fSoulstained Steel Ingot&r."]
+	quest.45900CE123AD6187.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.45900CE123AD6187.title: "Soulstained Steel Hoe"
+	quest.45D5185AC5984D9E.quest_desc: ["&bHallowed Gold Nugget&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fHallowed Gold Ingot&r."]
+	quest.45D5185AC5984D9E.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.45D5185AC5984D9E.title: "Hallowed Gold Nugget"
+	quest.469C2683D50F5158.quest_desc: ["&bTotemic Staff&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.469C2683D50F5158.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.469C2683D50F5158.title: "Totemic Staff"
+	quest.46CED61FE1DE23DE.quest_desc: ["&bFused Consciousness&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.46CED61FE1DE23DE.quest_subtitle: "Malum Combat \\& Curios"
+	quest.46CED61FE1DE23DE.title: "Fused Consciousness"
+	quest.47196815D5D6E932.quest_desc: ["&bRunewood Totem Base&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.47196815D5D6E932.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.47196815D5D6E932.title: "Runewood Totem Base"
+	quest.47D306B0A8FBA894.quest_desc: ["&bAqueous Spirited Glass&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.47D306B0A8FBA894.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.47D306B0A8FBA894.title: "Aqueous Spirited Glass"
+	quest.49BC92943E796BFF.quest_desc: ["&bSoulwoven Silk&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.49BC92943E796BFF.quest_subtitle: "Malum Combat \\& Curios"
+	quest.49BC92943E796BFF.title: "Soulwoven Silk"
+	quest.4A0F14D1A50DCE02.quest_desc: ["&bSoulbinding Brazier&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nRecipe ingredients include: &fCthonic Gold&r, &fHallowed Gold Ingot&r, &fTainted Rock&r."]
+	quest.4A0F14D1A50DCE02.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.4A0F14D1A50DCE02.title: "Soulbinding Brazier"
+	quest.4AA84263A8EDF065.quest_desc: ["&bRaw Soulstone&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nRecipe ingredients include: &fBlock of Raw Soulstone&r."]
+	quest.4AA84263A8EDF065.quest_subtitle: "Malum Combat \\& Curios"
+	quest.4AA84263A8EDF065.title: "Raw Soulstone"
+	quest.4BB36FB0EE75A1EA.quest_desc: ["&bRevealed Runewood Log&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4BB36FB0EE75A1EA.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.4BB36FB0EE75A1EA.title: "Revealed Runewood Log"
+	quest.4C17648E2425E3F7.quest_desc: ["&bInfernal Varnished Terracotta&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4C17648E2425E3F7.quest_subtitle: "Malum Combat \\& Curios"
+	quest.4C17648E2425E3F7.title: "Infernal Varnished Terracotta"
+	quest.4C31D24DB5683477.quest_desc: ["&bNecklace of the Watcher&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4C31D24DB5683477.quest_subtitle: "Malum Combat \\& Curios"
+	quest.4C31D24DB5683477.title: "Necklace of the Watcher"
+	quest.4D04FCF7CD68B6A3.quest_desc: ["&bRune of Ailment Cleansing&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4D04FCF7CD68B6A3.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.4D04FCF7CD68B6A3.title: "Rune of Ailment Cleansing"
+	quest.4D21F1586A33C70A.quest_desc: ["&bRing of Curative Talent&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4D21F1586A33C70A.quest_subtitle: "Malum Combat \\& Curios"
+	quest.4D21F1586A33C70A.title: "Ring of Curative Talent"
+	quest.4E0347E414A66573.quest_desc: ["&bCthonic Gold Fragment&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fCthonic Gold&r."]
+	quest.4E0347E414A66573.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.4E0347E414A66573.title: "Cthonic Gold Fragment"
+	quest.4EDBF09D69CF8206.quest_desc: ["&bSpirit Jar&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fHallowed Gold Ingot&r."]
+	quest.4EDBF09D69CF8206.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.4EDBF09D69CF8206.title: "Spirit Jar"
+	quest.4EFC444C477B14BD.quest_desc: ["&bSoulstained Steel Shovel&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fSoulstained Steel Ingot&r."]
+	quest.4EFC444C477B14BD.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.4EFC444C477B14BD.title: "Soulstained Steel Shovel"
+	quest.4EFE66D4B5EB7DB0.quest_desc: ["&bTwisted Rock Item Pedestal&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nRecipe ingredients include: &fTwisted Rock&r."]
+	quest.4EFE66D4B5EB7DB0.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.4EFE66D4B5EB7DB0.title: "Twisted Rock Item Pedestal"
+	quest.4F4A16AC0D619661.quest_desc: ["&bTin Impetus&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4F4A16AC0D619661.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.4F4A16AC0D619661.title: "Tin Impetus"
+	quest.4F9CB48A8A7EF8B4.quest_desc: ["&bSoulwood Item Stand&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4F9CB48A8A7EF8B4.quest_subtitle: "Malum Combat \\& Curios"
+	quest.4F9CB48A8A7EF8B4.title: "Soulwood Item Stand"
+	quest.4FDDE7FF01B87A7E.quest_desc: ["Soul-stained Scythes, Edge of Deliverance, rings, necklaces, and Soulwoven armor."]
+	quest.4FDDE7FF01B87A7E.quest_subtitle: "Malum Combat \\& Curios"
+	quest.4FDDE7FF01B87A7E.title: "&cIII. Scythes, Curios \\& Soulbound Gear"
+	quest.505483FDA3D322EE.quest_desc: ["&bEdge of Deliverance&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.505483FDA3D322EE.quest_subtitle: "Malum Combat \\& Curios"
+	quest.505483FDA3D322EE.title: "Edge of Deliverance"
+	quest.50BEBBB6119D7E34.quest_desc: ["&bBlock of Cthonic Gold&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fCthonic Gold&r."]
+	quest.50BEBBB6119D7E34.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.50BEBBB6119D7E34.title: "Block of Cthonic Gold"
+	quest.50E732BC06333586.quest_desc: ["&bVertical Rustic Runewood Planks&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nRecipe ingredients include: &fRustic Runewood Planks&r, &fVertical Runewood Planks&r."]
+	quest.50E732BC06333586.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.50E732BC06333586.title: "Vertical Rustic Runewood Planks"
+	quest.5197DB74A6C3324F.quest_desc: ["&bBlock of Void Salts&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fVoid Salts&r."]
+	quest.5197DB74A6C3324F.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.5197DB74A6C3324F.title: "Block of Void Salts"
+	quest.526B259AC74A8B71.quest_desc: ["&bEsoteric Spool&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.526B259AC74A8B71.quest_subtitle: "Malum Combat \\& Curios"
+	quest.526B259AC74A8B71.title: "Esoteric Spool"
+	quest.535A042151B1E1F6.quest_desc: ["&bRaw Brilliance&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nRecipe ingredients include: &fBlock of Brilliance&r."]
+	quest.535A042151B1E1F6.quest_subtitle: "Malum Combat \\& Curios"
+	quest.535A042151B1E1F6.title: "Raw Brilliance"
+	quest.5410E354FA762B01.quest_desc: ["&bInfernal Spirited Glass&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5410E354FA762B01.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.5410E354FA762B01.title: "Infernal Spirited Glass"
+	quest.54A91D18B3433E9E.quest_desc: ["&bRune of Oaken Might&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.54A91D18B3433E9E.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.54A91D18B3433E9E.title: "Rune of Oaken Might"
+	quest.54E9BDA312EFC0C8.quest_desc: ["Spirit Altar, Runic Workbench, Spirit Crucible, Totemic Staff, and Soulwood rites."]
+	quest.54E9BDA312EFC0C8.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.54E9BDA312EFC0C8.title: "&5II. Altars, Runes, Totems \\& Void Conduits"
+	quest.56307C311C20B758.quest_desc: ["&bAluminum Impetus&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.56307C311C20B758.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.56307C311C20B758.title: "Aluminum Impetus"
+	quest.5675022ACD101CCF.quest_desc: ["&bGold Node&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5675022ACD101CCF.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.5675022ACD101CCF.title: "Gold Node"
+	quest.56C5E3A33ADDA33A.quest_desc: ["&bAqueous Spirit&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.56C5E3A33ADDA33A.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.56C5E3A33ADDA33A.title: "Aqueous Spirit"
+	quest.57279BD8675B9D26.quest_desc: ["&bSoulstained Steel Knife&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fSoulstained Steel Ingot&r."]
+	quest.57279BD8675B9D26.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.57279BD8675B9D26.title: "Soulstained Steel Knife"
+	quest.580AA3A899A54C26.quest_desc: ["&bEldritch Spirited Glass&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.580AA3A899A54C26.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.580AA3A899A54C26.title: "Eldritch Spirited Glass"
+	quest.580ECBC93755CCE8.quest_desc: ["Sacred, Wicked, Arcane, Eldritch, Aerial, Aqueous, Earthen, and Infernal spirits plus spirit metals."]
+	quest.580ECBC93755CCE8.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.580ECBC93755CCE8.title: "&bI. Spirits, Hallowed Gold \\& Soul-Stained Steel"
+	quest.5811E4252FC9945C.quest_desc: ["&bAlchemical Calx&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fBlock of Alchemical Calx&r."]
+	quest.5811E4252FC9945C.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.5811E4252FC9945C.title: "Alchemical Calx"
+	quest.583FD2C88CA7D3E4.quest_desc: ["&bRing of Desperate Voracity&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.583FD2C88CA7D3E4.quest_subtitle: "Malum Combat \\& Curios"
+	quest.583FD2C88CA7D3E4.title: "Ring of Desperate Voracity"
+	quest.58FB340D126F3AD9.quest_desc: ["&bGluttonous Brooch&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.58FB340D126F3AD9.quest_subtitle: "Malum Combat \\& Curios"
+	quest.58FB340D126F3AD9.title: "Gluttonous Brooch"
+	quest.58FF1D45AA383A83.quest_desc: ["&bBelt of the Magebane&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.58FF1D45AA383A83.quest_subtitle: "Malum Combat \\& Curios"
+	quest.58FF1D45AA383A83.title: "Belt of the Magebane"
+	quest.59AE7D40466D4F00.quest_desc: ["&bRing of the Demolitionist&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.59AE7D40466D4F00.quest_subtitle: "Malum Combat \\& Curios"
+	quest.59AE7D40466D4F00.title: "Ring of the Demolitionist"
+	quest.59AFFAFEA54AC83A.quest_desc: ["&bRune of Scorching&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.59AFFAFEA54AC83A.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.59AFFAFEA54AC83A.title: "Rune of Scorching"
+	quest.59CEFEFD112DA529.quest_desc: ["&bMending Diffuser&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.59CEFEFD112DA529.quest_subtitle: "Malum Combat \\& Curios"
+	quest.59CEFEFD112DA529.title: "Mending Diffuser"
+	quest.59D7FAF45600430F.quest_desc: ["&bTainted Ether Brazier&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nRecipe ingredients include: &fEther&r, &fTainted Rock&r."]
+	quest.59D7FAF45600430F.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.59D7FAF45600430F.title: "Tainted Ether Brazier"
+	quest.59E590A719F98128.quest_desc: ["&bExposed Soulwood Log&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.59E590A719F98128.quest_subtitle: "Malum Combat \\& Curios"
+	quest.59E590A719F98128.title: "Exposed Soulwood Log"
+	quest.59E918CD1CBB6ED1.quest_desc: ["&bRune of Indomitability&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.59E918CD1CBB6ED1.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.59E918CD1CBB6ED1.title: "Rune of Indomitability"
+	quest.5B1C214F096F43BC.quest_desc: ["&bParacausal Flame&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5B1C214F096F43BC.quest_subtitle: "Malum Combat \\& Curios"
+	quest.5B1C214F096F43BC.title: "Paracausal Flame"
+	quest.5D845BBA331C113B.quest_desc: ["&bArcane Varnished Terracotta&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5D845BBA331C113B.quest_subtitle: "Malum Combat \\& Curios"
+	quest.5D845BBA331C113B.title: "Arcane Varnished Terracotta"
+	quest.5D9188F0BB610893.quest_desc: ["&bRevealed Soulwood Log&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5D9188F0BB610893.quest_subtitle: "Malum Combat \\& Curios"
+	quest.5D9188F0BB610893.title: "Revealed Soulwood Log"
+	quest.5E4B75565742F76C.quest_desc: ["&bWeeping Well Flagstone&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5E4B75565742F76C.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.5E4B75565742F76C.title: "Weeping Well Flagstone"
+	quest.5EDD9C959E450349.quest_desc: ["&bEarthen Spirited Glass&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5EDD9C959E450349.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.5EDD9C959E450349.title: "Earthen Spirited Glass"
+	quest.5F54B699773CC706.quest_desc: ["&bWeeping Well Column Cap&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5F54B699773CC706.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.5F54B699773CC706.title: "Weeping Well Column Cap"
+	quest.5F87AA407B64D478.quest_desc: ["&bSoulstained Steel Axe&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fSoulstained Steel Ingot&r."]
+	quest.5F87AA407B64D478.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.5F87AA407B64D478.title: "Soulstained Steel Axe"
+	quest.5F9F822F89FE2AFB.quest_desc: ["&bRunewood Planks&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nRecipe ingredients include: &fRunewood Tiles&r."]
+	quest.5F9F822F89FE2AFB.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.5F9F822F89FE2AFB.title: "Runewood Planks"
+	quest.607EABA0A4E1D8BB.quest_desc: ["&bSilver Node&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.607EABA0A4E1D8BB.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.607EABA0A4E1D8BB.title: "Silver Node"
+	quest.60AAD91D17ABA7E7.quest_desc: ["&bSoulstained Steel Plating&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fSoulstained Steel Ingot&r, &fSoulstained Steel Nugget&r."]
+	quest.60AAD91D17ABA7E7.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.60AAD91D17ABA7E7.title: "Soulstained Steel Plating"
+	quest.61236C2CA37E1117.quest_desc: ["&bErosion Scepter&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.61236C2CA37E1117.quest_subtitle: "Malum Combat \\& Curios"
+	quest.61236C2CA37E1117.title: "Erosion Scepter"
+	quest.612378D851953406.quest_desc: ["&bRune of Dexterity&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.612378D851953406.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.612378D851953406.title: "Rune of Dexterity"
+	quest.613D1A61BBF5733C.quest_desc: ["&bSoulstained Steel Helmet&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.613D1A61BBF5733C.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.613D1A61BBF5733C.title: "Soulstained Steel Helmet"
+	quest.6150579A43C6FBA3.quest_desc: ["&bBlock of Soulstained Steel&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fSoulstained Steel Ingot&r."]
+	quest.6150579A43C6FBA3.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.6150579A43C6FBA3.title: "Block of Soulstained Steel"
+	quest.61623CE9A5B622CF.quest_desc: ["&bSuspicious Device&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.61623CE9A5B622CF.quest_subtitle: "Malum Combat \\& Curios"
+	quest.61623CE9A5B622CF.title: "Suspicious Device"
+	quest.6166A256BCBEF304.quest_desc: ["&bRunewood Item Stand&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6166A256BCBEF304.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.6166A256BCBEF304.title: "Runewood Item Stand"
+	quest.6180619B5B51C16A.quest_desc: ["&bGilded Runewood Item Stand&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nRecipe ingredients include: &fHallowed Gold Nugget&r, &fRunewood Item Stand&r."]
+	quest.6180619B5B51C16A.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.6180619B5B51C16A.title: "Gilded Runewood Item Stand"
+	quest.6222A67CC59C4555.quest_desc: ["&bRite Anchor&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6222A67CC59C4555.quest_subtitle: "Malum Combat \\& Curios"
+	quest.6222A67CC59C4555.title: "Rite Anchor"
+	quest.62C9972A045A6A46.quest_desc: ["&bRunewood&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nRecipe ingredients include: &fRunewood Log&r."]
+	quest.62C9972A045A6A46.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.62C9972A045A6A46.title: "Runewood"
+	quest.6381E1BC41F148D5.quest_desc: ["&bWicked Spirited Glass&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6381E1BC41F148D5.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.6381E1BC41F148D5.title: "Wicked Spirited Glass"
+	quest.63D14C11AF97FE1C.quest_desc: ["&bCopper Impetus&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.63D14C11AF97FE1C.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.63D14C11AF97FE1C.title: "Copper Impetus"
+	quest.64CED1DABABF8627.quest_desc: ["&bInfernal Spirit&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.64CED1DABABF8627.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.64CED1DABABF8627.title: "Infernal Spirit"
+	quest.64FC367943C04E31.quest_desc: ["&bSacred Varnished Terracotta&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.64FC367943C04E31.quest_subtitle: "Malum Combat \\& Curios"
+	quest.64FC367943C04E31.title: "Sacred Varnished Terracotta"
+	quest.6724AC3047E1BB36.quest_desc: ["&bImpurity Stabilizer&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6724AC3047E1BB36.quest_subtitle: "Malum Combat \\& Curios"
+	quest.6724AC3047E1BB36.title: "Impurity Stabilizer"
+	quest.67DD5677C71B344E.quest_desc: ["&bCut Runewood Planks&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nRecipe ingredients include: &fRunewood Panel&r."]
+	quest.67DD5677C71B344E.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.67DD5677C71B344E.title: "Cut Runewood Planks"
+	quest.6808CFE2E3C96CB9.quest_desc: ["&bIridescent Ether&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6808CFE2E3C96CB9.quest_subtitle: "Malum Combat \\& Curios"
+	quest.6808CFE2E3C96CB9.title: "Iridescent Ether"
+	quest.6844CF9BD913DA1E.quest_desc: ["&bCopper Nugget&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6844CF9BD913DA1E.quest_subtitle: "Malum Combat \\& Curios"
+	quest.6844CF9BD913DA1E.title: "Copper Nugget"
+	quest.686B22FCF1BD7B5F.quest_desc: ["&bThe Weeping Well&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.686B22FCF1BD7B5F.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.686B22FCF1BD7B5F.title: "The Weeping Well"
+	quest.68C96639ABFB4A14.quest_desc: ["&bCthonic Gold Ore&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.68C96639ABFB4A14.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.68C96639ABFB4A14.title: "Cthonic Gold Ore"
+	quest.69411FCFABD52A9E.quest_desc: ["&bSoulwood Panel&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.69411FCFABD52A9E.quest_subtitle: "Malum Combat \\& Curios"
+	quest.69411FCFABD52A9E.title: "Soulwood Panel"
+	quest.69CDFD20B1DF8288.quest_desc: ["&bTwisted Iridescent Ether Brazier&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nRecipe ingredients include: &fIridescent Ether&r, &fTwisted Rock&r."]
+	quest.69CDFD20B1DF8288.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.69CDFD20B1DF8288.title: "Twisted Iridescent Ether Brazier"
+	quest.6A4F48D2D19AD430.quest_desc: ["&bEarthen Spirit&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6A4F48D2D19AD430.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.6A4F48D2D19AD430.title: "Earthen Spirit"
+	quest.6A513A4EDBFA5342.quest_desc: ["&bNecklace of the Hidden Blade&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6A513A4EDBFA5342.quest_subtitle: "Malum Combat \\& Curios"
+	quest.6A513A4EDBFA5342.title: "Necklace of the Hidden Blade"
+	quest.6A599C16432952B0.quest_desc: ["&bWeeping Well Side Mirror&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6A599C16432952B0.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.6A599C16432952B0.title: "Weeping Well Side Mirror"
+	quest.6B423B75B22DC1C3.quest_desc: ["&bRunewood Sapling&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6B423B75B22DC1C3.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.6B423B75B22DC1C3.title: "Runewood Sapling"
+	quest.6B8972EC7142AE14.quest_desc: ["&bCrushed Soulstone&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nRecipe ingredients include: &fDeepslate Soulstone Ore&r, &fSoulstone Ore&r."]
+	quest.6B8972EC7142AE14.quest_subtitle: "Malum Combat \\& Curios"
+	quest.6B8972EC7142AE14.title: "Crushed Soulstone"
+	quest.6BB6C3DF67E21BB3.quest_desc: ["&bRune of Bolstering&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6BB6C3DF67E21BB3.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.6BB6C3DF67E21BB3.title: "Rune of Bolstering"
+	quest.6C95F8D3493CCA50.quest_desc: ["&bGlass Brooch&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6C95F8D3493CCA50.quest_subtitle: "Malum Combat \\& Curios"
+	quest.6C95F8D3493CCA50.title: "Glass Brooch"
+	quest.6CB6DF414CCB91DF.quest_desc: ["&bAerial Varnished Terracotta&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6CB6DF414CCB91DF.quest_subtitle: "Malum Combat \\& Curios"
+	quest.6CB6DF414CCB91DF.title: "Aerial Varnished Terracotta"
+	quest.6CF8E5C22A5530C9.quest_desc: ["&bMnemonic Fragment&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fBlock of Mnemonic Fragment&r."]
+	quest.6CF8E5C22A5530C9.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.6CF8E5C22A5530C9.title: "Mnemonic Fragment"
+	quest.6DA2F89C55EF6CF6.quest_desc: ["&bNecklace of the Mystic Mirror&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6DA2F89C55EF6CF6.quest_subtitle: "Malum Combat \\& Curios"
+	quest.6DA2F89C55EF6CF6.title: "Necklace of the Mystic Mirror"
+	quest.6DC6644B115FF9EC.quest_desc: ["&bRune of Vitality&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6DC6644B115FF9EC.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.6DC6644B115FF9EC.title: "Rune of Vitality"
+	quest.6E23BC157E6D0A45.quest_desc: ["&bArcane Spirited Glass&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6E23BC157E6D0A45.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.6E23BC157E6D0A45.title: "Arcane Spirited Glass"
+	quest.6EA9DCF0B8EBE82A.quest_desc: ["&bBlock of Rotting Essence&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nRecipe ingredients include: &fRotting Essence&r."]
+	quest.6EA9DCF0B8EBE82A.quest_subtitle: "Malum Combat \\& Curios"
+	quest.6EA9DCF0B8EBE82A.title: "Block of Rotting Essence"
+	quest.6ECEAB80844A7078.quest_desc: ["&bRing of Echoing Arcana&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6ECEAB80844A7078.quest_subtitle: "Malum Combat \\& Curios"
+	quest.6ECEAB80844A7078.title: "Ring of Echoing Arcana"
+	quest.6F90652EB86EF6D3.quest_desc: ["&bGust Igniter&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6F90652EB86EF6D3.quest_subtitle: "Malum Combat \\& Curios"
+	quest.6F90652EB86EF6D3.title: "Gust Igniter"
+	quest.70D1D6B5BE71B413.quest_desc: ["&bOsmium Node&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.70D1D6B5BE71B413.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.70D1D6B5BE71B413.title: "Osmium Node"
+	quest.70E4D9793112DBDF.quest_desc: ["&bRing of Alchemical Mastery&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.70E4D9793112DBDF.quest_subtitle: "Malum Combat \\& Curios"
+	quest.70E4D9793112DBDF.title: "Ring of Alchemical Mastery"
+	quest.7197A97B4FF2EE88.quest_desc: ["&bRune of Protection&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7197A97B4FF2EE88.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.7197A97B4FF2EE88.title: "Rune of Protection"
+	quest.71F1ED5B4F1CD66F.quest_desc: ["&bFractured Copper Impetus&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.71F1ED5B4F1CD66F.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.71F1ED5B4F1CD66F.title: "Fractured Copper Impetus"
+	quest.7291EB2EBDC24E36.quest_desc: ["&bRune of Unnatural Stamina&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7291EB2EBDC24E36.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.7291EB2EBDC24E36.title: "Rune of Unnatural Stamina"
+	quest.767E1FC92860F6A7.quest_desc: ["&bSpirit Catalyzer&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.767E1FC92860F6A7.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.767E1FC92860F6A7.title: "Spirit Catalyzer"
+	quest.769A6B9FA2F3A523.quest_desc: ["&bRing of Manaweaving&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.769A6B9FA2F3A523.quest_subtitle: "Malum Combat \\& Curios"
+	quest.769A6B9FA2F3A523.title: "Ring of Manaweaving"
+	quest.76D3235FE5909942.quest_desc: ["&bMass of Blighted Gunk&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nRecipe ingredients include: &fBlighted Gunk&r."]
+	quest.76D3235FE5909942.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.76D3235FE5909942.title: "Mass of Blighted Gunk"
+	quest.76E21F6E15C75507.quest_desc: ["&bAqueous Varnished Terracotta&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.76E21F6E15C75507.quest_subtitle: "Malum Combat \\& Curios"
+	quest.76E21F6E15C75507.title: "Aqueous Varnished Terracotta"
+	quest.770B176B1FE4DA62.quest_desc: ["&bEther&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.770B176B1FE4DA62.quest_subtitle: "Malum Combat \\& Curios"
+	quest.770B176B1FE4DA62.title: "Ether"
+	quest.772FA49913685D2E.quest_desc: ["&bMnemonic Hex Staff&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.772FA49913685D2E.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.772FA49913685D2E.title: "Mnemonic Hex Staff"
+	quest.777A475510ACC1F1.quest_desc: ["&bSoulwood Item Pedestal&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.777A475510ACC1F1.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.777A475510ACC1F1.title: "Soulwood Item Pedestal"
+	quest.78C6EF0DA93F2F41.quest_desc: ["&bFractured Iron Impetus&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.78C6EF0DA93F2F41.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.78C6EF0DA93F2F41.title: "Fractured Iron Impetus"
+	quest.78DD471B958EDB08.quest_desc: ["&bExposed Runewood Log&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.78DD471B958EDB08.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.78DD471B958EDB08.title: "Exposed Runewood Log"
+	quest.79740B930D804720.quest_desc: ["&bZephyr Impetus&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.79740B930D804720.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.79740B930D804720.title: "Zephyr Impetus"
+	quest.7994841DCB906F2C.quest_desc: ["&bWaveform Soulwood Totem Base&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7994841DCB906F2C.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.7994841DCB906F2C.title: "Waveform Soulwood Totem Base"
+	quest.79D9F86EE7906B02.quest_desc: ["&bSacred Spirit&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.79D9F86EE7906B02.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.79D9F86EE7906B02.title: "Sacred Spirit"
+	quest.79F74AA248FA44DC.quest_desc: ["&bTin Node&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.79F74AA248FA44DC.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.79F74AA248FA44DC.title: "Tin Node"
+	quest.7A6619AC82448EDB.quest_desc: ["&bRing of the Rising Edge&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7A6619AC82448EDB.quest_subtitle: "Malum Combat \\& Curios"
+	quest.7A6619AC82448EDB.title: "Ring of the Rising Edge"
+	quest.7BF48FB762E6AD4D.quest_desc: ["&bRunewood Obelisk&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7BF48FB762E6AD4D.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.7BF48FB762E6AD4D.title: "Runewood Obelisk"
+	quest.7C244EE86A83BBD8.quest_desc: ["&bUranium Impetus&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7C244EE86A83BBD8.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.7C244EE86A83BBD8.title: "Uranium Impetus"
+	quest.7CCA28BB98D65489.quest_desc: ["&bRune of Fiery Embrace&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7CCA28BB98D65489.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.7CCA28BB98D65489.title: "Rune of Fiery Embrace"
+	quest.7E8FA95004D740BD.quest_desc: ["&bImitation Flesh&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7E8FA95004D740BD.quest_subtitle: "Malum Combat \\& Curios"
+	quest.7E8FA95004D740BD.title: "Imitation Flesh"
+	quest.7EABABF9D44EA220.quest_desc: ["&bSacred Spirited Glass&r - part of the &eMalum Spirits \\& Alloys&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7EABABF9D44EA220.quest_subtitle: "Malum Spirits \\& Alloys"
+	quest.7EABABF9D44EA220.title: "Sacred Spirited Glass"
+	quest.7EDB86B3D8A12005.quest_desc: ["&bEarthen Varnished Terracotta&r - part of the &eMalum Combat \\& Curios&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7EDB86B3D8A12005.quest_subtitle: "Malum Combat \\& Curios"
+	quest.7EDB86B3D8A12005.title: "Earthen Varnished Terracotta"
+	quest.7EE06DC90C0C7F36.quest_desc: ["&bWeeping Well Corner&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7EE06DC90C0C7F36.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.7EE06DC90C0C7F36.title: "Weeping Well Corner"
+	quest.7F0AFEF68475FCBF.quest_desc: ["&bRune of Sky Tether&r - part of the &eMalum Rituals \\& Tablets&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7F0AFEF68475FCBF.quest_subtitle: "Malum Rituals \\& Tablets"
+	quest.7F0AFEF68475FCBF.title: "Rune of Sky Tether"
+}

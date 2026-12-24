@@ -1,0 +1,917 @@
+{
+	quest.00701923159A958A.quest_desc: ["&bAdvanced Energy Laser Relay&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fEnori Crystal&r, &fEnergy Laser Relay&r, &fRestonia Crystal&r."]
+	quest.00701923159A958A.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.00701923159A958A.title: "Advanced Energy Laser Relay"
+	quest.00B03366ABD202D6.quest_desc: ["&bVibrant Alloy Block&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fVibrant Alloy Block 1x&r, &fVibrant Alloy Ingot&r."]
+	quest.00B03366ABD202D6.quest_subtitle: "Ender IO Tech"
+	quest.00B03366ABD202D6.title: "Vibrant Alloy Block"
+	quest.011610DC8432897C.quest_desc: ["&bPlatinum Dust&r - part of the &eOritech Machinery&r progression track.\\n\\nRecipe ingredients include: &fSmall Platinum Dust&r."]
+	quest.011610DC8432897C.quest_subtitle: "Oritech Machinery"
+	quest.011610DC8432897C.title: "Platinum Dust"
+	quest.01A4B0A8294D403F.quest_desc: ["&bRedstone Sensor Filter&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fRedstone Filter Base&r."]
+	quest.01A4B0A8294D403F.quest_subtitle: "Ender IO Tech"
+	quest.01A4B0A8294D403F.title: "Redstone Sensor Filter"
+	quest.01A6130E96FEBCCF.quest_desc: ["&bCharged Snowball&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.01A6130E96FEBCCF.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.01A6130E96FEBCCF.title: "Charged Snowball"
+	quest.01EB3286CC153EC5.quest_desc: ["&bAdvanced Item Filter&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fZ-Logic Controller&r."]
+	quest.01EB3286CC153EC5.quest_subtitle: "Ender IO Tech"
+	quest.01EB3286CC153EC5.title: "Advanced Item Filter"
+	quest.02085F74B081EF71.quest_desc: ["&bClock Screen Module&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.02085F74B081EF71.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.02085F74B081EF71.title: "Clock Screen Module"
+	quest.02618A738D519492.quest_desc: ["&bEmpowered Palis Crystal Block&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fEmpowered Palis Crystal&r, &fPalis Crystal Block&r."]
+	quest.02618A738D519492.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.02618A738D519492.title: "Empowered Palis Crystal Block"
+	quest.02B74461764F8919.quest_desc: ["&bPower Core (Medium)&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nRecipe ingredients include: &fDimensional Shard&r."]
+	quest.02B74461764F8919.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.02B74461764F8919.title: "Power Core (Medium)"
+	quest.039A9A099B532300.quest_desc: ["&bEmpowered Emeradic Crystal&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fEmeradic Crystal&r, &fEmpowered Emeradic Crystal Block&r."]
+	quest.039A9A099B532300.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.039A9A099B532300.title: "Empowered Emeradic Crystal"
+	quest.03A7C158E03BC026.quest_desc: ["&bRaw Yellorium Block&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nRecipe ingredients include: &fRaw Yellorium&r."]
+	quest.03A7C158E03BC026.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.03A7C158E03BC026.title: "Raw Yellorium Block"
+	quest.042EE322046D8751.quest_desc: ["&bIron Reinforced Plating&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.042EE322046D8751.quest_subtitle: "Oritech Machinery"
+	quest.042EE322046D8751.title: "Iron Reinforced Plating"
+	quest.04FB2798145703BF.quest_desc: ["&bPacked Wheat&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.04FB2798145703BF.quest_subtitle: "Oritech Machinery"
+	quest.04FB2798145703BF.title: "Packed Wheat"
+	quest.0510790334E770F7.quest_desc: ["&bRaw Platinum&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0510790334E770F7.quest_subtitle: "Oritech Machinery"
+	quest.0510790334E770F7.title: "Raw Platinum"
+	quest.0523ECBBCDBDE96A.quest_desc: ["RFTools Builders, Dimension utilities, Generator Galore, Powah, and CC Computers."]
+	quest.0523ECBBCDBDE96A.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.0523ECBBCDBDE96A.title: "&cIV. Extreme Reactors, Powah, RFTools \\& Computers"
+	quest.05ED8AB1C410F412.quest_desc: ["&bStone AIOT&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.05ED8AB1C410F412.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.05ED8AB1C410F412.title: "Stone AIOT"
+	quest.064341ED29F42D4C.quest_desc: ["&bCybernetic Research Station&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.064341ED29F42D4C.quest_subtitle: "Oritech Machinery"
+	quest.064341ED29F42D4C.title: "Cybernetic Research Station"
+	quest.06CFD3ED6115AC00.quest_desc: ["&bIron Dust&r - part of the &eOritech Machinery&r progression track.\\n\\nRecipe ingredients include: &fSmall Iron Dust&r."]
+	quest.06CFD3ED6115AC00.quest_subtitle: "Oritech Machinery"
+	quest.06CFD3ED6115AC00.title: "Iron Dust"
+	quest.071A5C6181AB5C0B.quest_desc: ["&bRedstone Alloy Block&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fRedstone Alloy Block 1x&r, &fRedstone Alloy Ingot&r."]
+	quest.071A5C6181AB5C0B.quest_subtitle: "Ender IO Tech"
+	quest.071A5C6181AB5C0B.title: "Redstone Alloy Block"
+	quest.0771AE752D68AEDF.quest_desc: ["&bOrange Machine Paint&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0771AE752D68AEDF.quest_subtitle: "Oritech Machinery"
+	quest.0771AE752D68AEDF.title: "Orange Machine Paint"
+	quest.084D89614F846FDD.quest_desc: ["&bTiny Coal&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.084D89614F846FDD.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.084D89614F846FDD.title: "Tiny Coal"
+	quest.0852D1CD4A3F9746.quest_desc: ["&bTransparent Hardened Conduit Facade&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fHardened Conduit Facade&r, &fTransparent Conduit Facade&r."]
+	quest.0852D1CD4A3F9746.quest_subtitle: "Ender IO Tech"
+	quest.0852D1CD4A3F9746.title: "Transparent Hardened Conduit Facade"
+	quest.08B5C8C7FF63E011.quest_desc: ["&bReactor Passive Forge Energy Power Tap (Basic)&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nRecipe ingredients include: &fReactor Casing (Basic)&r."]
+	quest.08B5C8C7FF63E011.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.08B5C8C7FF63E011.title: "Reactor Passive Forge Energy Power Tap (Basic)"
+	quest.08E72863223ED57A.quest_desc: ["&bUraninite Ore&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.08E72863223ED57A.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.08E72863223ED57A.title: "Uraninite Ore"
+	quest.090C17F2FE138AB7.quest_desc: ["&bDestination Analyzer&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nRecipe ingredients include: &fMachine Frame&r."]
+	quest.090C17F2FE138AB7.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.090C17F2FE138AB7.title: "Destination Analyzer"
+	quest.092B7587EEB7FE27.quest_desc: ["&bDark Steel Nugget&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fDark Steel Ingot&r."]
+	quest.092B7587EEB7FE27.quest_subtitle: "Ender IO Tech"
+	quest.092B7587EEB7FE27.title: "Dark Steel Nugget"
+	quest.096EC8E134B78B75.quest_desc: ["&bBlue Drill&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.096EC8E134B78B75.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.096EC8E134B78B75.title: "Blue Drill"
+	quest.0992F7152420D159.quest_desc: ["&bResetting Lever Inverted (1 minute)&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fResetting Lever (1 minute)&r, &fResetting Lever Inverted (30 seconds)&r."]
+	quest.0992F7152420D159.quest_subtitle: "Ender IO Tech"
+	quest.0992F7152420D159.title: "Resetting Lever Inverted (1 minute)"
+	quest.09C1D5094AA04490.quest_desc: ["&bEnergy Screen Module&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.09C1D5094AA04490.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.09C1D5094AA04490.title: "Energy Screen Module"
+	quest.0AF6EEDB6B4EE339.quest_desc: ["&bNickel Reinforced Plating&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0AF6EEDB6B4EE339.quest_subtitle: "Oritech Machinery"
+	quest.0AF6EEDB6B4EE339.title: "Nickel Reinforced Plating"
+	quest.0C80DCD090FED4F6.quest_desc: ["&bGolden AIOT&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0C80DCD090FED4F6.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.0C80DCD090FED4F6.title: "Golden AIOT"
+	quest.0D530565D8CAD53D.quest_desc: ["&bRedstone Alloy Grinding Ball&r - part of the &eEnder IO Tech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0D530565D8CAD53D.quest_subtitle: "Ender IO Tech"
+	quest.0D530565D8CAD53D.title: "Redstone Alloy Grinding Ball"
+	quest.0DF28695A1B395B6.quest_desc: ["&bRaw Silicon&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0DF28695A1B395B6.quest_subtitle: "Oritech Machinery"
+	quest.0DF28695A1B395B6.title: "Raw Silicon"
+	quest.0E3336DF9A62E8C3.quest_desc: ["&bDimensional Cell (Advanced)&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nRecipe ingredients include: &fInfused Diamond&r, &fDimensional Cell&r."]
+	quest.0E3336DF9A62E8C3.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.0E3336DF9A62E8C3.title: "Dimensional Cell (Advanced)"
+	quest.0E6B0CF7B10A7A27.quest_desc: ["&bBlock of Duratium&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0E6B0CF7B10A7A27.quest_subtitle: "Oritech Machinery"
+	quest.0E6B0CF7B10A7A27.title: "Block of Duratium"
+	quest.0EC04BFA3AA104F5.quest_desc: ["&bFlax Seeds&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0EC04BFA3AA104F5.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.0EC04BFA3AA104F5.title: "Flax Seeds"
+	quest.0EF952AF1D8B1B74.quest_desc: ["Build modular Oritech factories, Ender IO conduit \\& capacitor lines, PneumaticCraft pressure systems, Extreme Reactors, RFTools builders, and ComputerCraft automation."]
+	quest.0EF952AF1D8B1B74.quest_subtitle: "Conduits, Lasers, Reactors, RFTools \\& CC"
+	quest.0EF952AF1D8B1B74.title: "&3Ender IO, Oritech \\& Heavy Tech"
+	quest.0FBEFEEAB22D95AA.quest_desc: ["&bConductive Alloy Grinding Ball&r - part of the &eEnder IO Tech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0FBEFEEAB22D95AA.quest_subtitle: "Ender IO Tech"
+	quest.0FBEFEEAB22D95AA.title: "Conductive Alloy Grinding Ball"
+	quest.0FEB219C9265A508.quest_desc: ["&bEnticing Crystal&r - part of the &eEnder IO Tech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0FEB219C9265A508.quest_subtitle: "Ender IO Tech"
+	quest.0FEB219C9265A508.title: "Enticing Crystal"
+	quest.100AD0D067E70689.quest_desc: ["Dark steel, soul vials, powered spawners, conduits, and sag mills."]
+	quest.100AD0D067E70689.quest_subtitle: "Ender IO Tech"
+	quest.100AD0D067E70689.title: "&2I. Ender IO Capacitors, Conduits \\& Soul Tech"
+	quest.108D31A779E81C71.quest_desc: ["&bResetting Lever Inverted (5 seconds)&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fResetting Lever (5 seconds)&r."]
+	quest.108D31A779E81C71.quest_subtitle: "Ender IO Tech"
+	quest.108D31A779E81C71.title: "Resetting Lever Inverted (5 seconds)"
+	quest.111CA5C569DD5EE8.quest_desc: ["&bDrill Core&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fBasic Coil&r, &fEnori Crystal&r, &fRestonia Crystal&r."]
+	quest.111CA5C569DD5EE8.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.111CA5C569DD5EE8.title: "Drill Core"
+	quest.111DE61840A11AEA.quest_desc: ["&bVibrant Alloy Grinding Ball&r - part of the &eEnder IO Tech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.111DE61840A11AEA.quest_subtitle: "Ender IO Tech"
+	quest.111DE61840A11AEA.title: "Vibrant Alloy Grinding Ball"
+	quest.11350D4C42F37213.quest_desc: ["&bPalis Crystal&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fPalis Crystal Block&r, &fBlue Crystal Shard&r."]
+	quest.11350D4C42F37213.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.11350D4C42F37213.title: "Palis Crystal"
+	quest.114E5F8A07349918.quest_desc: ["&bEnori Crystal&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fEnori Crystal Block&r, &fWhite Crystal Shard&r."]
+	quest.114E5F8A07349918.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.114E5F8A07349918.title: "Enori Crystal"
+	quest.116A426BFDCC05C9.quest_desc: ["&bEnder to Halitosis Upgrade&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.116A426BFDCC05C9.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.116A426BFDCC05C9.title: "Ender to Halitosis Upgrade"
+	quest.11D90E6BC2A27F20.quest_desc: ["&bBlock Of Blazing Crystal&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nRecipe ingredients include: &fBlaze Rod Block&r, &fBlock Of Blazing Crystal 1x&r, &fBlazing Crystal&r."]
+	quest.11D90E6BC2A27F20.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.11D90E6BC2A27F20.title: "Block Of Blazing Crystal"
+	quest.11EE44CF3FF7388C.quest_desc: ["&bComputer&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.11EE44CF3FF7388C.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.11EE44CF3FF7388C.title: "Computer"
+	quest.13018CDDF0748603.quest_desc: ["&bVibrant Crystal&r - part of the &eEnder IO Tech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.13018CDDF0748603.quest_subtitle: "Ender IO Tech"
+	quest.13018CDDF0748603.title: "Vibrant Crystal"
+	quest.140CBE2273CA0BF1.quest_desc: ["&bPhantom Redstoneface&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fEmpowered Restonia Crystal&r, &fPhantom Itemface&r."]
+	quest.140CBE2273CA0BF1.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.140CBE2273CA0BF1.title: "Phantom Redstoneface"
+	quest.141704EFA24E10C0.quest_desc: ["&bWeather Crystal&r - part of the &eEnder IO Tech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.141704EFA24E10C0.quest_subtitle: "Ender IO Tech"
+	quest.141704EFA24E10C0.title: "Weather Crystal"
+	quest.14276D246920D328.quest_desc: ["&bOverpowered Husbandry Automata Core&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nRecipe ingredients include: &fHusbandry Automata Core&r."]
+	quest.14276D246920D328.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.14276D246920D328.title: "Overpowered Husbandry Automata Core"
+	quest.159E9003B89FB1F5.quest_desc: ["&b64x Iron Generator&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nRecipe ingredients include: &f8x Iron Generator&r."]
+	quest.159E9003B89FB1F5.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.159E9003B89FB1F5.title: "64x Iron Generator"
+	quest.15E26A6573FFBCA5.quest_desc: ["&bSteel Ingot&r - part of the &eOritech Machinery&r progression track.\\n\\nRecipe ingredients include: &fSteel Dust&r."]
+	quest.15E26A6573FFBCA5.quest_subtitle: "Oritech Machinery"
+	quest.15E26A6573FFBCA5.title: "Steel Ingot"
+	quest.166EF2F495919668.quest_desc: ["&bIron AIOT&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.166EF2F495919668.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.166EF2F495919668.title: "Iron AIOT"
+	quest.1681BE341727F9C2.quest_desc: ["&bEmpowered Void Crystal Block&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fEmpowered Void Crystal&r, &fVoid Crystal Block&r."]
+	quest.1681BE341727F9C2.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.1681BE341727F9C2.title: "Empowered Void Crystal Block"
+	quest.178B0740D1BC2A7D.quest_desc: ["&bGreen Crystal Shard&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fEmeradic Crystal&r."]
+	quest.178B0740D1BC2A7D.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.178B0740D1BC2A7D.title: "Green Crystal Shard"
+	quest.17C1D1C6794C0588.quest_desc: ["&bUranium Dust&r - part of the &eOritech Machinery&r progression track.\\n\\nRecipe ingredients include: &fSmall Uranium Dust&r."]
+	quest.17C1D1C6794C0588.quest_subtitle: "Oritech Machinery"
+	quest.17C1D1C6794C0588.title: "Uranium Dust"
+	quest.17EF6D109ACE4F10.quest_desc: ["&bPainting Machine&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fVoid Chassis&r."]
+	quest.17EF6D109ACE4F10.quest_subtitle: "Ender IO Tech"
+	quest.17EF6D109ACE4F10.title: "Painting Machine"
+	quest.18881E51866A96EC.quest_desc: ["&bIndustrial Machine Paint&r - part of the &eOritech Machinery&r progression track.\\n\\nRecipe ingredients include: &fIndustrial Glass&r."]
+	quest.18881E51866A96EC.quest_subtitle: "Oritech Machinery"
+	quest.18881E51866A96EC.title: "Industrial Machine Paint"
+	quest.18D79983FFB84F29.quest_desc: ["&bDark Steel Grinding Ball&r - part of the &eEnder IO Tech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.18D79983FFB84F29.quest_subtitle: "Ender IO Tech"
+	quest.18D79983FFB84F29.title: "Dark Steel Grinding Ball"
+	quest.19686BA92011AEC8.quest_desc: ["&bFluid Screen Module&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.19686BA92011AEC8.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.19686BA92011AEC8.title: "Fluid Screen Module"
+	quest.1972888953167C75.quest_desc: ["&bRedstone Transmitter&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nRecipe ingredients include: &fMachine Base&r."]
+	quest.1972888953167C75.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.1972888953167C75.title: "Redstone Transmitter"
+	quest.1A32288019F12B02.quest_desc: ["&bSpawner Core Shell&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fPressure Chamber Glass&r."]
+	quest.1A32288019F12B02.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.1A32288019F12B02.title: "Spawner Core Shell"
+	quest.1A7E7AB00295D3AF.quest_desc: ["&bCommand Computer&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1A7E7AB00295D3AF.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.1A7E7AB00295D3AF.title: "Command Computer"
+	quest.1ADB2C0BBCF13544.quest_desc: ["&bWooden AIOT&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1ADB2C0BBCF13544.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.1ADB2C0BBCF13544.title: "Wooden AIOT"
+	quest.1B8BF9C6C6A30B69.quest_desc: ["&bPrinted Pages&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1B8BF9C6C6A30B69.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.1B8BF9C6C6A30B69.title: "Printed Pages"
+	quest.1BE4291E9F478684.quest_desc: ["&bPrinted Book&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1BE4291E9F478684.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.1BE4291E9F478684.title: "Printed Book"
+	quest.1C04B6BC67215577.quest_desc: ["&bRedstone Timer Filter&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fRedstone Filter Base&r."]
+	quest.1C04B6BC67215577.quest_subtitle: "Ender IO Tech"
+	quest.1C04B6BC67215577.title: "Redstone Timer Filter"
+	quest.1C6FA895C831AAEF.quest_desc: ["&bPainted Redstone Block&r - part of the &eEnder IO Tech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1C6FA895C831AAEF.quest_subtitle: "Ender IO Tech"
+	quest.1C6FA895C831AAEF.title: "Painted Redstone Block"
+	quest.1C84D47A264D26D4.quest_desc: ["&bHanging Light&r - part of the &eOritech Machinery&r progression track.\\n\\nRecipe ingredients include: &fIndustrial Light&r."]
+	quest.1C84D47A264D26D4.quest_subtitle: "Oritech Machinery"
+	quest.1C84D47A264D26D4.title: "Hanging Light"
+	quest.1C9B2AD4BF486035.quest_desc: ["&bResetting Lever (1 minute)&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fResetting Lever Inverted (1 minute)&r, &fResetting Lever (30 seconds)&r."]
+	quest.1C9B2AD4BF486035.quest_subtitle: "Ender IO Tech"
+	quest.1C9B2AD4BF486035.title: "Resetting Lever (1 minute)"
+	quest.1CD7D9C5815D61F4.quest_desc: ["&bBasic Item Filter&r - part of the &eEnder IO Tech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1CD7D9C5815D61F4.quest_subtitle: "Ender IO Tech"
+	quest.1CD7D9C5815D61F4.title: "Basic Item Filter"
+	quest.1D071C9826C1B3EB.quest_desc: ["&bTurbine Redstone Port (Basic)&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nRecipe ingredients include: &fTurbine Housing (Basic)&r."]
+	quest.1D071C9826C1B3EB.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.1D071C9826C1B3EB.title: "Turbine Redstone Port (Basic)"
+	quest.1D0CCC116D792E7D.quest_desc: ["&bTurbine Redstone Port (Reinforced)&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nRecipe ingredients include: &fTurbine Housing (Reinforced)&r."]
+	quest.1D0CCC116D792E7D.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.1D0CCC116D792E7D.title: "Turbine Redstone Port (Reinforced)"
+	quest.1E384E86DC3DF736.quest_desc: ["&bPulsating Alloy Block&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fPulsating Alloy Block 1x&r, &fPulsating Alloy Ingot&r."]
+	quest.1E384E86DC3DF736.quest_subtitle: "Ender IO Tech"
+	quest.1E384E86DC3DF736.title: "Pulsating Alloy Block"
+	quest.1EBCAE9B11D95B8E.quest_desc: ["&bPulsating Photovoltaic Module&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fDouble-Layer Capacitor&r, &fEnergetic Photovoltaic Module&r, &fPhotovoltaic Plate&r."]
+	quest.1EBCAE9B11D95B8E.quest_subtitle: "Ender IO Tech"
+	quest.1EBCAE9B11D95B8E.title: "Pulsating Photovoltaic Module"
+	quest.1EC9823ADF3B7A69.quest_desc: ["&bSteel Compound&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1EC9823ADF3B7A69.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.1EC9823ADF3B7A69.title: "Steel Compound"
+	quest.1F0B9879879B9819.quest_desc: ["&b8x Iron Generator&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nRecipe ingredients include: &fIron Generator&r."]
+	quest.1F0B9879879B9819.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.1F0B9879879B9819.title: "8x Iron Generator"
+	quest.1F0D4EFE79D5168E.quest_desc: ["&bEnd Steel Block&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fEnd Steel Block 1x&r, &fEnd Steel Ingot&r."]
+	quest.1F0D4EFE79D5168E.quest_subtitle: "Ender IO Tech"
+	quest.1F0D4EFE79D5168E.title: "End Steel Block"
+	quest.1FC0A0F040093DF2.quest_desc: ["&bBlock of Plastic&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1FC0A0F040093DF2.quest_subtitle: "Oritech Machinery"
+	quest.1FC0A0F040093DF2.title: "Block of Plastic"
+	quest.1FCE61BADC2914C6.quest_desc: ["&bHardened Capacitor&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nRecipe ingredients include: &fBasic Capacitor (Large)&r, &fDielectric Paste&r, &fEnergized Steel&r."]
+	quest.1FCE61BADC2914C6.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.1FCE61BADC2914C6.title: "Hardened Capacitor"
+	quest.212713C1E2C2E2B9.quest_desc: ["&bResetting Lever Inverted (10 seconds)&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fResetting Lever Inverted (5 seconds)&r, &fResetting Lever (10 seconds)&r."]
+	quest.212713C1E2C2E2B9.quest_subtitle: "Ender IO Tech"
+	quest.212713C1E2C2E2B9.title: "Resetting Lever Inverted (10 seconds)"
+	quest.218B557EBD31722F.quest_desc: ["Reconstruct Empowered Crystals, pressure chambers, and MFFS forcefields."]
+	quest.218B557EBD31722F.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.218B557EBD31722F.title: "&eIII. Actually Additions, PneumaticCraft \\& MFFS"
+	quest.21DBF913D31C42FD.quest_desc: ["&bButton Screen Module&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.21DBF913D31C42FD.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.21DBF913D31C42FD.title: "Button Screen Module"
+	quest.235D031946653F17.quest_desc: ["&bQuantum Research Station&r - part of the &eOritech Machinery&r progression track.\\n\\nRecipe ingredients include: &fCentrifuge&r, &fDuratium Ingot&r."]
+	quest.235D031946653F17.quest_subtitle: "Oritech Machinery"
+	quest.235D031946653F17.title: "Quantum Research Station"
+	quest.2394A30361E2B1EA.quest_desc: ["&bResetting Lever Inverted (5 minutes)&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fResetting Lever Inverted (1 minute)&r, &fResetting Lever (5 minutes)&r."]
+	quest.2394A30361E2B1EA.quest_subtitle: "Ender IO Tech"
+	quest.2394A30361E2B1EA.title: "Resetting Lever Inverted (5 minutes)"
+	quest.2437AB5FA08FBD8F.quest_desc: ["&bHarvesting Drone&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fTurbine Rotor&r."]
+	quest.2437AB5FA08FBD8F.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.2437AB5FA08FBD8F.title: "Harvesting Drone"
+	quest.244CB2CF70D93658.quest_desc: ["&bBasic Capacitor (Large)&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nRecipe ingredients include: &fBasic Capacitor&r."]
+	quest.244CB2CF70D93658.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.244CB2CF70D93658.title: "Basic Capacitor (Large)"
+	quest.2525A3DC5BF96D4C.quest_desc: ["&bCopper Nugget&r - part of the &eOritech Machinery&r progression track.\\n\\nRecipe ingredients include: &fSmall Copper Dust&r."]
+	quest.2525A3DC5BF96D4C.quest_subtitle: "Oritech Machinery"
+	quest.2525A3DC5BF96D4C.title: "Copper Nugget"
+	quest.259C4F57C82978C7.quest_desc: ["&bIndustrial Glass&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.259C4F57C82978C7.quest_subtitle: "Oritech Machinery"
+	quest.259C4F57C82978C7.title: "Industrial Glass"
+	quest.25ECD62647CBAD53.quest_desc: ["&bEnder Crystal&r - part of the &eEnder IO Tech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.25ECD62647CBAD53.quest_subtitle: "Ender IO Tech"
+	quest.25ECD62647CBAD53.title: "Ender Crystal"
+	quest.25EF42DC78BFF8BC.quest_desc: ["&bIron Clump&r - part of the &eOritech Machinery&r progression track.\\n\\nRecipe ingredients include: &fSmall Iron Clump&r."]
+	quest.25EF42DC78BFF8BC.quest_subtitle: "Oritech Machinery"
+	quest.25EF42DC78BFF8BC.title: "Iron Clump"
+	quest.261CB5CC467C3E91.quest_desc: ["&bTurbine Passive Forge Fluid Port (Basic)&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nRecipe ingredients include: &fTurbine Housing (Basic)&r."]
+	quest.261CB5CC467C3E91.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.261CB5CC467C3E91.title: "Turbine Passive Forge Fluid Port (Basic)"
+	quest.2642A67E92245043.quest_desc: ["&bCoffee Seeds&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2642A67E92245043.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.2642A67E92245043.title: "Coffee Seeds"
+	quest.26E4367C97905202.quest_desc: ["&bBasic Battery&r - part of the &eOritech Machinery&r progression track.\\n\\nRecipe ingredients include: &fFluxite&r."]
+	quest.26E4367C97905202.quest_subtitle: "Oritech Machinery"
+	quest.26E4367C97905202.title: "Basic Battery"
+	quest.2907D5C63D8F9E53.quest_desc: ["&bVoid Crystal Block&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fVoid Crystal&r."]
+	quest.2907D5C63D8F9E53.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.2907D5C63D8F9E53.title: "Void Crystal Block"
+	quest.29448CD9EE3CF11B.quest_desc: ["&bEmeradic Crystal&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fEmeradic Crystal Block&r, &fGreen Crystal Shard&r."]
+	quest.29448CD9EE3CF11B.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.29448CD9EE3CF11B.title: "Emeradic Crystal"
+	quest.297688F14D50CB39.quest_desc: ["&bElectrum Ingot&r - part of the &eOritech Machinery&r progression track.\\n\\nRecipe ingredients include: &fElectrum Dust&r."]
+	quest.297688F14D50CB39.quest_subtitle: "Oritech Machinery"
+	quest.297688F14D50CB39.title: "Electrum Ingot"
+	quest.2A4D48E4E5F9AA47.quest_desc: ["&bEngineer's Infrared Goggles&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fEmpowered Restonia Crystal&r, &fEngineer's Goggles&r."]
+	quest.2A4D48E4E5F9AA47.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.2A4D48E4E5F9AA47.title: "Engineer's Infrared Goggles"
+	quest.2BA866798BA4A7A0.quest_desc: ["&bRedstone Module&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fPressure Tube&r."]
+	quest.2BA866798BA4A7A0.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.2BA866798BA4A7A0.title: "Redstone Module"
+	quest.2BCBA91AE63FE18A.quest_desc: ["&bRestonia Crystal Block&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fRestonia Crystal&r."]
+	quest.2BCBA91AE63FE18A.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.2BCBA91AE63FE18A.title: "Restonia Crystal Block"
+	quest.2C2B95691A2BEF58.quest_desc: ["&bNickel Dust&r - part of the &eOritech Machinery&r progression track.\\n\\nRecipe ingredients include: &fSmall Nickel Dust&r."]
+	quest.2C2B95691A2BEF58.quest_subtitle: "Oritech Machinery"
+	quest.2C2B95691A2BEF58.title: "Nickel Dust"
+	quest.2C5164E16A626547.quest_desc: ["&bEmpowered Void Crystal&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fEmpowered Void Crystal Block&r, &fVoid Crystal&r."]
+	quest.2C5164E16A626547.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.2C5164E16A626547.title: "Empowered Void Crystal"
+	quest.2CDF301626761FD9.quest_desc: ["&bVibrant Alloy Nugget&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fVibrant Alloy Ingot&r."]
+	quest.2CDF301626761FD9.quest_subtitle: "Ender IO Tech"
+	quest.2CDF301626761FD9.title: "Vibrant Alloy Nugget"
+	quest.2D1E103A736A8A9E.quest_desc: ["&bEmpowered Diamatine Crystal Block&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fDiamatine Crystal Block&r, &fEmpowered Diamatine Crystal&r."]
+	quest.2D1E103A736A8A9E.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.2D1E103A736A8A9E.title: "Empowered Diamatine Crystal Block"
+	quest.2D5C0AA309858F5A.quest_desc: ["&bSmart Glasses Interface&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2D5C0AA309858F5A.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.2D5C0AA309858F5A.title: "Smart Glasses Interface"
+	quest.2D811C186CD77566.quest_desc: ["&bSteel Ingot&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fSteel Compound&r."]
+	quest.2D811C186CD77566.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.2D811C186CD77566.title: "Steel Ingot"
+	quest.2DDADA18D7C565DC.quest_desc: ["&bBlock of Uranium&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2DDADA18D7C565DC.quest_subtitle: "Oritech Machinery"
+	quest.2DDADA18D7C565DC.title: "Block of Uranium"
+	quest.2E144D3BA5D32078.quest_desc: ["&bPowercell Card&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2E144D3BA5D32078.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.2E144D3BA5D32078.title: "Powercell Card"
+	quest.2E2EF4074F2CE8D4.quest_desc: ["&bReactor Redstone Port (Reinforced)&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nRecipe ingredients include: &fReactor Casing (Reinforced)&r."]
+	quest.2E2EF4074F2CE8D4.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.2E2EF4074F2CE8D4.title: "Reactor Redstone Port (Reinforced)"
+	quest.2E5129E246D35A30.quest_desc: ["&bClear Glass&r - part of the &eEnder IO Tech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2E5129E246D35A30.quest_subtitle: "Ender IO Tech"
+	quest.2E5129E246D35A30.title: "Clear Glass"
+	quest.2E87D6824D341184.quest_desc: ["&bPlatinum Clump&r - part of the &eOritech Machinery&r progression track.\\n\\nRecipe ingredients include: &fSmall Platinum Clump&r."]
+	quest.2E87D6824D341184.quest_subtitle: "Oritech Machinery"
+	quest.2E87D6824D341184.title: "Platinum Clump"
+	quest.2F2A6F1B027C289D.quest_desc: ["&bRaw Yellorium&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nRecipe ingredients include: &fRaw Yellorium Block&r."]
+	quest.2F2A6F1B027C289D.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.2F2A6F1B027C289D.title: "Raw Yellorium"
+	quest.2F328359A361BB8F.quest_desc: ["&bIndustrial Chiller&r - part of the &eOritech Machinery&r progression track.\\n\\nRecipe ingredients include: &fMotor&r."]
+	quest.2F328359A361BB8F.quest_subtitle: "Oritech Machinery"
+	quest.2F328359A361BB8F.title: "Industrial Chiller"
+	quest.2FB26541A5908E69.quest_desc: ["&bPulsating Alloy Nugget&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fPulsating Alloy Ingot&r."]
+	quest.2FB26541A5908E69.quest_subtitle: "Ender IO Tech"
+	quest.2FB26541A5908E69.title: "Pulsating Alloy Nugget"
+	quest.2FD3FF4F5F6ACE2F.quest_desc: ["&bCompressed Iron Gear&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2FD3FF4F5F6ACE2F.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.2FD3FF4F5F6ACE2F.title: "Compressed Iron Gear"
+	quest.304F44F03D960EA6.quest_desc: ["&bRaw Uranium&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.304F44F03D960EA6.quest_subtitle: "Oritech Machinery"
+	quest.304F44F03D960EA6.title: "Raw Uranium"
+	quest.3122A469544D5E46.quest_desc: ["&bRice Seeds&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fRice&r."]
+	quest.3122A469544D5E46.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.3122A469544D5E46.title: "Rice Seeds"
+	quest.32B06D57442B7FB3.quest_desc: ["&bUnholy Intelligence&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.32B06D57442B7FB3.quest_subtitle: "Oritech Machinery"
+	quest.32B06D57442B7FB3.title: "Unholy Intelligence"
+	quest.32FF1E08EB95A119.quest_desc: ["&bResetting Lever Inverted (30 seconds)&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fResetting Lever Inverted (10 seconds)&r, &fResetting Lever (30 seconds)&r."]
+	quest.32FF1E08EB95A119.quest_subtitle: "Ender IO Tech"
+	quest.32FF1E08EB95A119.title: "Resetting Lever Inverted (30 seconds)"
+	quest.33391467DB90AC8F.quest_desc: ["&bOverpowered End Automata Core&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nRecipe ingredients include: &fEnd Automata Core&r."]
+	quest.33391467DB90AC8F.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.33391467DB90AC8F.title: "Overpowered End Automata Core"
+	quest.33C319FEC01E99FC.quest_desc: ["&b64x Copper Generator&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nRecipe ingredients include: &f8x Copper Generator&r."]
+	quest.33C319FEC01E99FC.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.33C319FEC01E99FC.title: "64x Copper Generator"
+	quest.33D5F6AA9DD42592.quest_desc: ["&bNickel Ingot&r - part of the &eOritech Machinery&r progression track.\\n\\nRecipe ingredients include: &fCrushed Raw Nickel&r, &fNickel Dust&r, &fNickel Gem&r, &fNickel Nugget&r, &fRaw Nickel&r."]
+	quest.33D5F6AA9DD42592.quest_subtitle: "Oritech Machinery"
+	quest.33D5F6AA9DD42592.title: "Nickel Ingot"
+	quest.345E39E275EEE4E2.quest_desc: ["&bBlock of Raw Platinum&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.345E39E275EEE4E2.quest_subtitle: "Oritech Machinery"
+	quest.345E39E275EEE4E2.title: "Block of Raw Platinum"
+	quest.34BD12124783CE68.quest_desc: ["&bRedstone NAND Filter&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fRedstone AND Filter&r."]
+	quest.34BD12124783CE68.quest_subtitle: "Ender IO Tech"
+	quest.34BD12124783CE68.title: "Redstone NAND Filter"
+	quest.35128D88C5114698.quest_desc: ["&bConductive Alloy Nugget&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fConductive Alloy Ingot&r."]
+	quest.35128D88C5114698.quest_subtitle: "Ender IO Tech"
+	quest.35128D88C5114698.title: "Conductive Alloy Nugget"
+	quest.3587BAF88FFD01EE.quest_desc: ["&bBiosteel Dust&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3587BAF88FFD01EE.quest_subtitle: "Oritech Machinery"
+	quest.3587BAF88FFD01EE.title: "Biosteel Dust"
+	quest.35E006996E19AA13.quest_desc: ["&bRedstone XNOR Filter&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fRedstone XOR Filter&r."]
+	quest.35E006996E19AA13.quest_subtitle: "Ender IO Tech"
+	quest.35E006996E19AA13.title: "Redstone XNOR Filter"
+	quest.35F72619E457B061.quest_desc: ["&bRaw Salmon Tempura&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fSourdough&r."]
+	quest.35F72619E457B061.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.35F72619E457B061.title: "Raw Salmon Tempura"
+	quest.36627CA275D865E5.quest_desc: ["&bBlock of Electrum&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.36627CA275D865E5.quest_subtitle: "Oritech Machinery"
+	quest.36627CA275D865E5.title: "Block of Electrum"
+	quest.366C1349B6B848EC.quest_desc: ["&bResetting Lever (30 seconds)&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fResetting Lever (10 seconds)&r, &fResetting Lever Inverted (30 seconds)&r."]
+	quest.366C1349B6B848EC.quest_subtitle: "Ender IO Tech"
+	quest.366C1349B6B848EC.title: "Resetting Lever (30 seconds)"
+	quest.3680B00B87F3CF23.quest_desc: ["&bAdvanced Capacitor Bank&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fBasic Capacitor Bank&r, &fDouble-Layer Capacitor&r."]
+	quest.3680B00B87F3CF23.quest_subtitle: "Ender IO Tech"
+	quest.3680B00B87F3CF23.title: "Advanced Capacitor Bank"
+	quest.37135C2CD7FC0147.quest_desc: ["&bControl Unit Addon&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.37135C2CD7FC0147.quest_subtitle: "Oritech Machinery"
+	quest.37135C2CD7FC0147.title: "Control Unit Addon"
+	quest.376D0FCABE03EA22.quest_desc: ["&bBlock of Platinum&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.376D0FCABE03EA22.quest_subtitle: "Oritech Machinery"
+	quest.376D0FCABE03EA22.title: "Block of Platinum"
+	quest.37B2903B966B538A.quest_desc: ["&bLight Gray Drill&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.37B2903B966B538A.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.37B2903B966B538A.title: "Light Gray Drill"
+	quest.37DC3B0A4AF824F5.quest_desc: ["&bIndustrial Insulation&r - part of the &eEnder IO Tech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.37DC3B0A4AF824F5.quest_subtitle: "Ender IO Tech"
+	quest.37DC3B0A4AF824F5.title: "Industrial Insulation"
+	quest.38AC7814E1B87637.quest_desc: ["&bBlue Clear Glass&r - part of the &eEnder IO Tech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.38AC7814E1B87637.quest_subtitle: "Ender IO Tech"
+	quest.38AC7814E1B87637.title: "Blue Clear Glass"
+	quest.39228823E175257F.quest_desc: ["&bBlack Drill&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.39228823E175257F.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.39228823E175257F.title: "Black Drill"
+	quest.39462FD144CBA4D2.quest_desc: ["&bRedstone Screen Module&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.39462FD144CBA4D2.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.39462FD144CBA4D2.title: "Redstone Screen Module"
+	quest.3A045CD596BBA91B.quest_desc: ["&bSmall Uranium Dust&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3A045CD596BBA91B.quest_subtitle: "Oritech Machinery"
+	quest.3A045CD596BBA91B.title: "Small Uranium Dust"
+	quest.3A1D7718E4003AAE.quest_desc: ["&bEnder Core&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nRecipe ingredients include: &fBasic Capacitor (Tiny)&r, &fDielectric Casing&r."]
+	quest.3A1D7718E4003AAE.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.3A1D7718E4003AAE.title: "Ender Core"
+	quest.3AFC2D046905BEC3.quest_desc: ["&bBlock of Compressed Iron&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fBlock of Compressed Iron 1x&r."]
+	quest.3AFC2D046905BEC3.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.3AFC2D046905BEC3.title: "Block of Compressed Iron"
+	quest.3B1EF640D1FFAF33.quest_desc: ["&bAdvanced Pocket Computer&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nRecipe ingredients include: &fPocket Computer&r, &fSpeaker&r, &fEnder Modem&r, &fWireless Modem&r."]
+	quest.3B1EF640D1FFAF33.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.3B1EF640D1FFAF33.title: "Advanced Pocket Computer"
+	quest.3B2F17F4E3F1DE9E.quest_desc: ["&bPalis Crystal Block&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fPalis Crystal&r."]
+	quest.3B2F17F4E3F1DE9E.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.3B2F17F4E3F1DE9E.title: "Palis Crystal Block"
+	quest.3B54096E9B36CCAB.quest_desc: ["&bBlock Of Niotic Crystal&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nRecipe ingredients include: &fBlock Of Niotic Crystal 1x&r, &fNiotic Crystal&r."]
+	quest.3B54096E9B36CCAB.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.3B54096E9B36CCAB.title: "Block Of Niotic Crystal"
+	quest.3B911BBDD60BADE3.quest_desc: ["&bAdvanced Turtle&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Computer&r, &fSpeaker&r, &fTurtle&r, &fEnder Modem&r, &fWireless Modem&r."]
+	quest.3B911BBDD60BADE3.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.3B911BBDD60BADE3.title: "Advanced Turtle"
+	quest.3BC0BE228EFF7B9E.quest_desc: ["&bBlack Crystal Shard&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fVoid Crystal&r."]
+	quest.3BC0BE228EFF7B9E.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.3BC0BE228EFF7B9E.title: "Black Crystal Shard"
+	quest.3BC7551E64FABDE6.quest_desc: ["&bDiagnostic Subroutine&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3BC7551E64FABDE6.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.3BC7551E64FABDE6.title: "Diagnostic Subroutine"
+	quest.3C8CAB4DEDE387C7.quest_desc: ["&bOverpowered Weak Automata Core&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nRecipe ingredients include: &fWeak Automata Core&r."]
+	quest.3C8CAB4DEDE387C7.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.3C8CAB4DEDE387C7.title: "Overpowered Weak Automata Core"
+	quest.3CD3B5134AE97D78.quest_desc: ["&bExtreme Wrench&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3CD3B5134AE97D78.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.3CD3B5134AE97D78.title: "Extreme Wrench"
+	quest.3D2BE6B1408C1696.quest_desc: ["&bShape Card&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3D2BE6B1408C1696.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.3D2BE6B1408C1696.title: "Shape Card"
+	quest.3D8D0056489B0E6B.quest_desc: ["&bDark Steel Block&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fDark Steel Block 1x&r, &fDark Steel Ingot&r."]
+	quest.3D8D0056489B0E6B.quest_subtitle: "Ender IO Tech"
+	quest.3D8D0056489B0E6B.title: "Dark Steel Block"
+	quest.3DC54D07BCACA603.quest_desc: ["&bRestonia Crystal&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fRestonia Crystal Block&r, &fRed Crystal Shard&r."]
+	quest.3DC54D07BCACA603.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.3DC54D07BCACA603.title: "Restonia Crystal"
+	quest.3E8A4117E2C03618.quest_desc: ["&bFloppy Disk&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3E8A4117E2C03618.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.3E8A4117E2C03618.title: "Floppy Disk"
+	quest.3F44F3AF108D5F4C.quest_desc: ["&bRedstone Relay&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nRecipe ingredients include: &fWired Modem&r."]
+	quest.3F44F3AF108D5F4C.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.3F44F3AF108D5F4C.title: "Redstone Relay"
+	quest.3F525ECA9639AF89.quest_desc: ["&bDiamatine Crystal&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fDiamatine Crystal Block&r, &fLight Blue Crystal Shard&r."]
+	quest.3F525ECA9639AF89.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.3F525ECA9639AF89.title: "Diamatine Crystal"
+	quest.3F67ACBE0DFEEB84.quest_desc: ["&bBroken Spawner&r - part of the &eEnder IO Tech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3F67ACBE0DFEEB84.quest_subtitle: "Ender IO Tech"
+	quest.3F67ACBE0DFEEB84.title: "Broken Spawner"
+	quest.3F79D8CB4C166878.quest_desc: ["&bGold Clump&r - part of the &eOritech Machinery&r progression track.\\n\\nRecipe ingredients include: &fSmall Gold Clump&r."]
+	quest.3F79D8CB4C166878.quest_subtitle: "Oritech Machinery"
+	quest.3F79D8CB4C166878.title: "Gold Clump"
+	quest.3FA2269BBE7B7FEE.quest_desc: ["&bSpawner Cage&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3FA2269BBE7B7FEE.quest_subtitle: "Oritech Machinery"
+	quest.3FA2269BBE7B7FEE.title: "Spawner Cage"
+	quest.40152474B3D2DD8D.quest_desc: ["&bIndustrial Lever&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.40152474B3D2DD8D.quest_subtitle: "Oritech Machinery"
+	quest.40152474B3D2DD8D.title: "Industrial Lever"
+	quest.414E0D5706BB91A0.quest_desc: ["&bEnori Crystal Block&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fEnori Crystal&r."]
+	quest.414E0D5706BB91A0.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.414E0D5706BB91A0.title: "Enori Crystal Block"
+	quest.415E44DB3B4552C8.quest_desc: ["&b8x Copper Generator&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nRecipe ingredients include: &fCopper Generator&r."]
+	quest.415E44DB3B4552C8.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.415E44DB3B4552C8.title: "8x Copper Generator"
+	quest.417143B1B660E071.quest_desc: ["&bReactor Redstone Port&r - part of the &eOritech Machinery&r progression track.\\n\\nRecipe ingredients include: &fProcessing Unit&r."]
+	quest.417143B1B660E071.quest_subtitle: "Oritech Machinery"
+	quest.417143B1B660E071.title: "Reactor Redstone Port"
+	quest.418E5F28C511AB97.quest_desc: ["&bResetting Lever (5 minutes)&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fResetting Lever (1 minute)&r, &fResetting Lever Inverted (5 minutes)&r."]
+	quest.418E5F28C511AB97.quest_subtitle: "Ender IO Tech"
+	quest.418E5F28C511AB97.title: "Resetting Lever (5 minutes)"
+	quest.418F1B6D4A96265A.quest_desc: ["&bBlock of Raw Nickel&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.418F1B6D4A96265A.quest_subtitle: "Oritech Machinery"
+	quest.418F1B6D4A96265A.title: "Block of Raw Nickel"
+	quest.41B8554D0F5B24EC.quest_desc: ["&bReactor Redstone Port (Basic)&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nRecipe ingredients include: &fReactor Casing (Basic)&r."]
+	quest.41B8554D0F5B24EC.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.41B8554D0F5B24EC.title: "Reactor Redstone Port (Basic)"
+	quest.41FA82AD6B9CA23F.quest_desc: ["&bHardened Conduit Facade&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fConduit Facade&r."]
+	quest.41FA82AD6B9CA23F.quest_subtitle: "Ender IO Tech"
+	quest.41FA82AD6B9CA23F.title: "Hardened Conduit Facade"
+	quest.428F0CE67BA47467.quest_desc: ["&bEmpowered Restonia Crystal Block&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fEmpowered Restonia Crystal&r, &fRestonia Crystal Block&r."]
+	quest.428F0CE67BA47467.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.428F0CE67BA47467.title: "Empowered Restonia Crystal Block"
+	quest.43E120DC50C41DC0.quest_desc: ["&bAdvanced Monitor&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.43E120DC50C41DC0.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.43E120DC50C41DC0.title: "Advanced Monitor"
+	quest.440F8E28C49F84B8.quest_desc: ["&bAdvanced Battery&r - part of the &eOritech Machinery&r progression track.\\n\\nRecipe ingredients include: &fEnergite Ingot&r."]
+	quest.440F8E28C49F84B8.quest_subtitle: "Oritech Machinery"
+	quest.440F8E28C49F84B8.title: "Advanced Battery"
+	quest.4551C4DD27DBE736.quest_desc: ["&bYellorium Ingot&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nRecipe ingredients include: &fRaw Yellorium&r, &fYellorite Ore&r, &fYellorium Block&r."]
+	quest.4551C4DD27DBE736.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.4551C4DD27DBE736.title: "Yellorium Ingot"
+	quest.4552EF2BA8AAF17D.quest_desc: ["&bRedstone OR Filter&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fRedstone Filter Base&r, &fRedstone NOR Filter&r."]
+	quest.4552EF2BA8AAF17D.quest_subtitle: "Ender IO Tech"
+	quest.4552EF2BA8AAF17D.title: "Redstone OR Filter"
+	quest.4554C8B68776EE72.quest_desc: ["&bBlock of Adamant&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4554C8B68776EE72.quest_subtitle: "Oritech Machinery"
+	quest.4554C8B68776EE72.title: "Block of Adamant"
+	quest.45904F62588D5878.quest_desc: ["&bDiamatine Crystal Block&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fDiamatine Crystal&r."]
+	quest.45904F62588D5878.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.45904F62588D5878.title: "Diamatine Crystal Block"
+	quest.45CDAC91DE973360.quest_desc: ["&bOvercharged Crystal&r - part of the &eOritech Machinery&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Battery&r, &fSuperconductor&r."]
+	quest.45CDAC91DE973360.quest_subtitle: "Oritech Machinery"
+	quest.45CDAC91DE973360.title: "Overcharged Crystal"
+	quest.4601AB4783DC33B9.quest_desc: ["&bMemory Card&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4601AB4783DC33B9.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.4601AB4783DC33B9.title: "Memory Card"
+	quest.4601B0F4F5224631.quest_desc: ["&bBlock of Nickel&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4601B0F4F5224631.quest_subtitle: "Oritech Machinery"
+	quest.4601B0F4F5224631.title: "Block of Nickel"
+	quest.46B1F1FD32CEB224.quest_desc: ["&bBlock of Raw Uranium&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.46B1F1FD32CEB224.quest_subtitle: "Oritech Machinery"
+	quest.46B1F1FD32CEB224.title: "Block of Raw Uranium"
+	quest.46B9245F54E565AA.quest_desc: ["&bEnd Steel Grinding Ball&r - part of the &eEnder IO Tech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.46B9245F54E565AA.quest_subtitle: "Ender IO Tech"
+	quest.46B9245F54E565AA.title: "End Steel Grinding Ball"
+	quest.46E2BAF4D4699367.quest_desc: ["&bCarbon Plating Block&r - part of the &eOritech Machinery&r progression track.\\n\\nRecipe ingredients include: &fReinforced Carbon Sheet&r."]
+	quest.46E2BAF4D4699367.quest_subtitle: "Oritech Machinery"
+	quest.46E2BAF4D4699367.title: "Carbon Plating Block"
+	quest.470209B6B644BC77.quest_desc: ["&bCrystallized Canola Seeds&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fCanola Seeds&r."]
+	quest.470209B6B644BC77.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.470209B6B644BC77.title: "Crystallized Canola Seeds"
+	quest.473EBF0BCE599B12.quest_desc: ["&bSpace Card&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.473EBF0BCE599B12.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.473EBF0BCE599B12.title: "Space Card"
+	quest.47BBC86DD8AE2E32.quest_desc: ["&bPainted Glowstone&r - part of the &eEnder IO Tech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.47BBC86DD8AE2E32.quest_subtitle: "Ender IO Tech"
+	quest.47BBC86DD8AE2E32.title: "Painted Glowstone"
+	quest.4838E2AF8E571ABA.quest_desc: ["&bPower Core (High)&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nRecipe ingredients include: &fDimensional Shard&r."]
+	quest.4838E2AF8E571ABA.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.4838E2AF8E571ABA.title: "Power Core (High)"
+	quest.49A997079BA03ACE.quest_desc: ["&bBasic Capacitor&r - part of the &eEnder IO Tech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.49A997079BA03ACE.quest_subtitle: "Ender IO Tech"
+	quest.49A997079BA03ACE.title: "Basic Capacitor"
+	quest.4A39AA09C40FB782.quest_desc: ["&bIron to Gold Upgrade&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4A39AA09C40FB782.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.4A39AA09C40FB782.title: "Iron to Gold Upgrade"
+	quest.4A39FC406277F392.quest_desc: ["&bRedstone Machine Paint&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4A39FC406277F392.quest_subtitle: "Oritech Machinery"
+	quest.4A39FC406277F392.title: "Redstone Machine Paint"
+	quest.4B911457712E576B.quest_desc: ["&bGold to Culinary Upgrade&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4B911457712E576B.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.4B911457712E576B.title: "Gold to Culinary Upgrade"
+	quest.4C0C26E3A1527186.quest_desc: ["&bRedstone Alloy Nugget&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fRedstone Alloy Ingot&r."]
+	quest.4C0C26E3A1527186.quest_subtitle: "Ender IO Tech"
+	quest.4C0C26E3A1527186.title: "Redstone Alloy Nugget"
+	quest.4C44DDAE610A2BB4.quest_desc: ["&bPrinter&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4C44DDAE610A2BB4.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.4C44DDAE610A2BB4.title: "Printer"
+	quest.4E4283EEA25B9FFE.quest_desc: ["&bGreen Drill&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4E4283EEA25B9FFE.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.4E4283EEA25B9FFE.title: "Green Drill"
+	quest.4EE1BCF9E1516794.quest_desc: ["&bAdvanced Item Laser Relay&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Coil&r, &fBlack Quartz&r, &fItem Laser Relay&r."]
+	quest.4EE1BCF9E1516794.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.4EE1BCF9E1516794.title: "Advanced Item Laser Relay"
+	quest.4F9AF6819B152A00.quest_desc: ["&bCamo Machine Paint&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4F9AF6819B152A00.quest_subtitle: "Oritech Machinery"
+	quest.4F9AF6819B152A00.title: "Camo Machine Paint"
+	quest.4FE6E7805E8184DE.quest_desc: ["&bGray Drill&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4FE6E7805E8184DE.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.4FE6E7805E8184DE.title: "Gray Drill"
+	quest.50454BCEA3CA45F2.quest_desc: ["&bBrown Drill&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.50454BCEA3CA45F2.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.50454BCEA3CA45F2.title: "Brown Drill"
+	quest.519860B92F886690.quest_desc: ["&bCopper Clump&r - part of the &eOritech Machinery&r progression track.\\n\\nRecipe ingredients include: &fSmall Copper Clump&r."]
+	quest.519860B92F886690.quest_subtitle: "Oritech Machinery"
+	quest.519860B92F886690.title: "Copper Clump"
+	quest.51EDB7AE5B9FA843.quest_desc: ["&bSolid Biofuel&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.51EDB7AE5B9FA843.quest_subtitle: "Oritech Machinery"
+	quest.51EDB7AE5B9FA843.title: "Solid Biofuel"
+	quest.53B138388CACD57F.quest_desc: ["&bEnergy Core&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nRecipe ingredients include: &fAnglesite (PbSO4)&r."]
+	quest.53B138388CACD57F.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.53B138388CACD57F.title: "Energy Core"
+	quest.53B2B7F1025F3187.quest_desc: ["&bRedstone Filter Base&r - part of the &eEnder IO Tech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.53B2B7F1025F3187.quest_subtitle: "Ender IO Tech"
+	quest.53B2B7F1025F3187.title: "Redstone Filter Base"
+	quest.540A2CEB98CBFF3E.quest_desc: ["&bTiny Torch&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.540A2CEB98CBFF3E.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.540A2CEB98CBFF3E.title: "Tiny Torch"
+	quest.5481D4586034E047.quest_desc: ["&bPrescient Crystal&r - part of the &eEnder IO Tech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5481D4586034E047.quest_subtitle: "Ender IO Tech"
+	quest.5481D4586034E047.title: "Prescient Crystal"
+	quest.54A36878BC430827.quest_desc: ["&bDisk Drive&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.54A36878BC430827.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.54A36878BC430827.title: "Disk Drive"
+	quest.54AA2FB53DB384EB.quest_desc: ["&bEmpowered Enori Crystal&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fEmpowered Enori Crystal Block&r, &fEnori Crystal&r."]
+	quest.54AA2FB53DB384EB.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.54AA2FB53DB384EB.title: "Empowered Enori Crystal"
+	quest.5534636AE685FC0C.quest_desc: ["&bBlack Clear Glass&r - part of the &eEnder IO Tech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5534636AE685FC0C.quest_subtitle: "Ender IO Tech"
+	quest.5534636AE685FC0C.title: "Black Clear Glass"
+	quest.56222F5810E20ED0.quest_desc: ["&bWeak Automata Core&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nRecipe ingredients include: &fPeripheral Casing&r."]
+	quest.56222F5810E20ED0.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.56222F5810E20ED0.title: "Weak Automata Core"
+	quest.564E9FD3155E97C0.quest_desc: ["&bBlue Crystal Shard&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fPalis Crystal&r."]
+	quest.564E9FD3155E97C0.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.564E9FD3155E97C0.title: "Blue Crystal Shard"
+	quest.565350A80C9C9337.quest_desc: ["&bSoul Flowers&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.565350A80C9C9337.quest_subtitle: "Oritech Machinery"
+	quest.565350A80C9C9337.title: "Soul Flowers"
+	quest.569B8F638F4501B8.quest_desc: ["&bBasic Soul Filter&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fSoul Vial&r."]
+	quest.569B8F638F4501B8.quest_subtitle: "Ender IO Tech"
+	quest.569B8F638F4501B8.title: "Basic Soul Filter"
+	quest.57754DC735FE0076.quest_desc: ["&bCanola Seeds&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fCanola&r."]
+	quest.57754DC735FE0076.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.57754DC735FE0076.title: "Canola Seeds"
+	quest.5789AAAD203643B7.quest_desc: ["&bBlock of Fluxite&r - part of the &eOritech Machinery&r progression track.\\n\\nRecipe ingredients include: &fFluxite&r."]
+	quest.5789AAAD203643B7.quest_subtitle: "Oritech Machinery"
+	quest.5789AAAD203643B7.title: "Block of Fluxite"
+	quest.57F8C4951A123879.quest_desc: ["&bEmpowered Restonia Crystal&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fEmpowered Restonia Crystal Block&r, &fRestonia Crystal&r."]
+	quest.57F8C4951A123879.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.57F8C4951A123879.title: "Empowered Restonia Crystal"
+	quest.5935F8C2300A32C7.quest_desc: ["&bLight Blue Crystal Shard&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fDiamatine Crystal&r."]
+	quest.5935F8C2300A32C7.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.5935F8C2300A32C7.title: "Light Blue Crystal Shard"
+	quest.59A7114F784607EF.quest_desc: ["&bFermenting Barrel&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fCanola&r, &fEnori Crystal&r, &fWood Casing&r."]
+	quest.59A7114F784607EF.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.59A7114F784607EF.title: "Fermenting Barrel"
+	quest.59E57ACB3CBA3E7F.quest_desc: ["&bRedstone Toggle Filter&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fRedstone Filter Base&r."]
+	quest.59E57ACB3CBA3E7F.quest_subtitle: "Ender IO Tech"
+	quest.59E57ACB3CBA3E7F.title: "Redstone Toggle Filter"
+	quest.5AE3370FB10B75D8.quest_desc: ["&bSpeaker&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5AE3370FB10B75D8.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.5AE3370FB10B75D8.title: "Speaker"
+	quest.5CB4E6BF7A9F5274.quest_desc: ["&bBlock of Energite&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5CB4E6BF7A9F5274.quest_subtitle: "Oritech Machinery"
+	quest.5CB4E6BF7A9F5274.title: "Block of Energite"
+	quest.5CC167BD826583BD.quest_desc: ["&bBlock of Steel&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5CC167BD826583BD.quest_subtitle: "Oritech Machinery"
+	quest.5CC167BD826583BD.title: "Block of Steel"
+	quest.5D165E8B092CAFFC.quest_desc: ["&bEnvironmental Controller&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nRecipe ingredients include: &fMachine Frame&r."]
+	quest.5D165E8B092CAFFC.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.5D165E8B092CAFFC.title: "Environmental Controller"
+	quest.5D17D3D096DF09F3.quest_desc: ["&bBlock of Biomass&r - part of the &eOritech Machinery&r progression track.\\n\\nRecipe ingredients include: &fBiomass&r."]
+	quest.5D17D3D096DF09F3.quest_subtitle: "Oritech Machinery"
+	quest.5D17D3D096DF09F3.title: "Block of Biomass"
+	quest.5D2FD175845F2EF4.quest_desc: ["&bEnergetic Alloy Grinding Ball&r - part of the &eEnder IO Tech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5D2FD175845F2EF4.quest_subtitle: "Ender IO Tech"
+	quest.5D2FD175845F2EF4.title: "Energetic Alloy Grinding Ball"
+	quest.5D4F3CA35976C696.quest_desc: ["&bBlock of Silicon&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5D4F3CA35976C696.quest_subtitle: "Oritech Machinery"
+	quest.5D4F3CA35976C696.title: "Block of Silicon"
+	quest.5D58D3BF205F5650.quest_desc: ["&bNickel Clump&r - part of the &eOritech Machinery&r progression track.\\n\\nRecipe ingredients include: &fSmall Nickel Clump&r."]
+	quest.5D58D3BF205F5650.quest_subtitle: "Oritech Machinery"
+	quest.5D58D3BF205F5650.title: "Nickel Clump"
+	quest.5D6763E4F6D02B0F.quest_desc: ["&bEmpowered Emeradic Crystal Block&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fEmeradic Crystal Block&r, &fEmpowered Emeradic Crystal&r."]
+	quest.5D6763E4F6D02B0F.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.5D6763E4F6D02B0F.title: "Empowered Emeradic Crystal Block"
+	quest.5E56BC3A85D72AC7.quest_desc: ["&bElectrum Dust&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5E56BC3A85D72AC7.quest_subtitle: "Oritech Machinery"
+	quest.5E56BC3A85D72AC7.title: "Electrum Dust"
+	quest.5F5660E126E3B6E1.quest_desc: ["&bRedstone Receiver&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nRecipe ingredients include: &fMachine Base&r."]
+	quest.5F5660E126E3B6E1.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.5F5660E126E3B6E1.title: "Redstone Receiver"
+	quest.604AA4790E039E9F.quest_desc: ["&bEnergetic Alloy Nugget&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fEnergetic Alloy Ingot&r."]
+	quest.604AA4790E039E9F.quest_subtitle: "Ender IO Tech"
+	quest.604AA4790E039E9F.title: "Energetic Alloy Nugget"
+	quest.60A213F82C8F91B4.quest_desc: ["&bCopper Dust&r - part of the &eOritech Machinery&r progression track.\\n\\nRecipe ingredients include: &fSmall Copper Dust&r."]
+	quest.60A213F82C8F91B4.quest_subtitle: "Oritech Machinery"
+	quest.60A213F82C8F91B4.title: "Copper Dust"
+	quest.60A42D9A80D452D6.quest_desc: ["&bRedstone NOT Filter&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fRedstone Filter Base&r."]
+	quest.60A42D9A80D452D6.quest_subtitle: "Ender IO Tech"
+	quest.60A42D9A80D452D6.title: "Redstone NOT Filter"
+	quest.61F26C8EADEEEF94.quest_desc: ["&bConductive Alloy Block&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fConductive Alloy Block 1x&r, &fConductive Alloy Ingot&r."]
+	quest.61F26C8EADEEEF94.quest_subtitle: "Ender IO Tech"
+	quest.61F26C8EADEEEF94.title: "Conductive Alloy Block"
+	quest.621B798B65ADE244.quest_desc: ["&bResetting Lever (5 seconds)&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fResetting Lever Inverted (5 seconds)&r."]
+	quest.621B798B65ADE244.quest_subtitle: "Ender IO Tech"
+	quest.621B798B65ADE244.title: "Resetting Lever (5 seconds)"
+	quest.62EF71473D3A2FCA.quest_desc: ["&bStone Base&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fPressure Tube&r."]
+	quest.62EF71473D3A2FCA.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.62EF71473D3A2FCA.title: "Stone Base"
+	quest.636BB84E1EB50E40.quest_desc: ["&bInfinity Bimetal Gear&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fGrains of Infinity&r."]
+	quest.636BB84E1EB50E40.quest_subtitle: "Ender IO Tech"
+	quest.636BB84E1EB50E40.title: "Infinity Bimetal Gear"
+	quest.63F5EE63A365DB46.quest_desc: ["&bMagenta Drill&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.63F5EE63A365DB46.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.63F5EE63A365DB46.title: "Magenta Drill"
+	quest.65CB0B9E2F4F873A.quest_desc: ["&bPainted Crafting Table&r - part of the &eEnder IO Tech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.65CB0B9E2F4F873A.quest_subtitle: "Ender IO Tech"
+	quest.65CB0B9E2F4F873A.title: "Painted Crafting Table"
+	quest.66580CA8427D93CE.quest_desc: ["&bBlock Of Energized Steel&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nRecipe ingredients include: &fBlock Of Energized Steel 1x&r, &fEnergized Steel&r."]
+	quest.66580CA8427D93CE.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.66580CA8427D93CE.title: "Block Of Energized Steel"
+	quest.668B8EAC93A11DF2.quest_desc: ["&bRaw Nickel&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.668B8EAC93A11DF2.quest_subtitle: "Oritech Machinery"
+	quest.668B8EAC93A11DF2.title: "Raw Nickel"
+	quest.673970629CE1E4C7.quest_desc: ["&bWhite Crystal Shard&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fEnori Crystal&r."]
+	quest.673970629CE1E4C7.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.673970629CE1E4C7.title: "White Crystal Shard"
+	quest.687CDCC13D399415.quest_desc: ["&bGold Dust&r - part of the &eOritech Machinery&r progression track.\\n\\nRecipe ingredients include: &fSmall Gold Dust&r."]
+	quest.687CDCC13D399415.quest_subtitle: "Oritech Machinery"
+	quest.687CDCC13D399415.title: "Gold Dust"
+	quest.68E40E9EF65FB9F4.quest_desc: ["&bResetting Lever (10 seconds)&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fResetting Lever (5 seconds)&r, &fResetting Lever Inverted (10 seconds)&r."]
+	quest.68E40E9EF65FB9F4.quest_subtitle: "Ender IO Tech"
+	quest.68E40E9EF65FB9F4.title: "Resetting Lever (10 seconds)"
+	quest.68F3B738DB27EC00.quest_desc: ["&bLime Drill&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.68F3B738DB27EC00.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.68F3B738DB27EC00.title: "Lime Drill"
+	quest.6934F6C8DF6630AB.quest_desc: ["&bPulsating Crystal&r - part of the &eEnder IO Tech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6934F6C8DF6630AB.quest_subtitle: "Ender IO Tech"
+	quest.6934F6C8DF6630AB.title: "Pulsating Crystal"
+	quest.695FAE20AAB10819.quest_desc: ["&bCounter Screen Module&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.695FAE20AAB10819.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.695FAE20AAB10819.title: "Counter Screen Module"
+	quest.69A67C22CB3F60FE.quest_desc: ["&bRedstone Module&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.69A67C22CB3F60FE.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.69A67C22CB3F60FE.title: "Redstone Module"
+	quest.6A636B00D4ADE1DC.quest_desc: ["&bEmpowered Enori Crystal Block&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fEmpowered Enori Crystal&r, &fEnori Crystal Block&r."]
+	quest.6A636B00D4ADE1DC.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.6A636B00D4ADE1DC.title: "Empowered Enori Crystal Block"
+	quest.6A8CB7FFAA2B9B0B.quest_desc: ["&bPipe Wrench&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6A8CB7FFAA2B9B0B.quest_subtitle: "Oritech Machinery"
+	quest.6A8CB7FFAA2B9B0B.title: "Pipe Wrench"
+	quest.6B8D20B41B06EDBA.quest_desc: ["&bMonitor&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6B8D20B41B06EDBA.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.6B8D20B41B06EDBA.title: "Monitor"
+	quest.6C01BB1A279C25E3.quest_desc: ["&bCopper Reinforced Plating&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6C01BB1A279C25E3.quest_subtitle: "Oritech Machinery"
+	quest.6C01BB1A279C25E3.title: "Copper Reinforced Plating"
+	quest.6C70765EE030FB63.quest_desc: ["&bCyan Drill&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6C70765EE030FB63.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.6C70765EE030FB63.title: "Cyan Drill"
+	quest.6CBC6F31BB8D9F47.quest_desc: ["&bEnd Steel Bars&r - part of the &eEnder IO Tech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6CBC6F31BB8D9F47.quest_subtitle: "Ender IO Tech"
+	quest.6CBC6F31BB8D9F47.title: "End Steel Bars"
+	quest.6CD5872C60D7354A.quest_desc: ["&bBasic Capacitor Bank&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fBasic Capacitor&r."]
+	quest.6CD5872C60D7354A.quest_subtitle: "Ender IO Tech"
+	quest.6CD5872C60D7354A.title: "Basic Capacitor Bank"
+	quest.6CE18A0F7B8C11C7.quest_desc: ["&bReactor Forge Energy Charging Port (Basic)&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nRecipe ingredients include: &fReactor Active Forge Energy Power Tap (Basic)&r."]
+	quest.6CE18A0F7B8C11C7.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.6CE18A0F7B8C11C7.title: "Reactor Forge Energy Charging Port (Basic)"
+	quest.6D3F70C8A4556FB3.quest_desc: ["&bCopper Nugget&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6D3F70C8A4556FB3.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.6D3F70C8A4556FB3.title: "Copper Nugget"
+	quest.6DE2480D9602EAD7.quest_desc: ["&bBasic Fluid Filter&r - part of the &eEnder IO Tech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6DE2480D9602EAD7.quest_subtitle: "Ender IO Tech"
+	quest.6DE2480D9602EAD7.title: "Basic Fluid Filter"
+	quest.6E767BF88BB6F01C.quest_desc: ["&bRedstone NOR Filter&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fRedstone OR Filter&r."]
+	quest.6E767BF88BB6F01C.quest_subtitle: "Ender IO Tech"
+	quest.6E767BF88BB6F01C.title: "Redstone NOR Filter"
+	quest.6EB32F8DB70B9190.quest_desc: ["&bBlock Of Spirited Crystal&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nRecipe ingredients include: &fBlock Of Spirited Crystal 1x&r, &fSpirited Crystal&r."]
+	quest.6EB32F8DB70B9190.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.6EB32F8DB70B9190.title: "Block Of Spirited Crystal"
+	quest.6EC99B7C9040F3E5.quest_desc: ["&bEnvironment Detector&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nRecipe ingredients include: &fPeripheral Casing&r."]
+	quest.6EC99B7C9040F3E5.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.6EC99B7C9040F3E5.title: "Environment Detector"
+	quest.6F082B9AC8B6F165.quest_desc: ["&bTiny Charcoal&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6F082B9AC8B6F165.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.6F082B9AC8B6F165.title: "Tiny Charcoal"
+	quest.6F25BA37AA91391D.quest_desc: ["&bPulsating Alloy Grinding Ball&r - part of the &eEnder IO Tech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6F25BA37AA91391D.quest_subtitle: "Ender IO Tech"
+	quest.6F25BA37AA91391D.title: "Pulsating Alloy Grinding Ball"
+	quest.6FAFCC8ABCE5163B.quest_desc: ["&bCulinary to Honey Upgrade&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6FAFCC8ABCE5163B.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.6FAFCC8ABCE5163B.title: "Culinary to Honey Upgrade"
+	quest.6FB847743E664462.quest_desc: ["&bCopper to Iron Upgrade&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6FB847743E664462.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.6FB847743E664462.title: "Copper to Iron Upgrade"
+	quest.70E25AA32A8C756D.quest_desc: ["&bDark Steel Bars&r - part of the &eEnder IO Tech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.70E25AA32A8C756D.quest_subtitle: "Ender IO Tech"
+	quest.70E25AA32A8C756D.title: "Dark Steel Bars"
+	quest.713144155F844019.quest_desc: ["&bBig Advanced Item Filter&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Item Filter&r."]
+	quest.713144155F844019.quest_subtitle: "Ender IO Tech"
+	quest.713144155F844019.title: "Big Advanced Item Filter"
+	quest.713EFBE769A8D44A.quest_desc: ["&bEnd Steel Nugget&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fEnd Steel Ingot&r."]
+	quest.713EFBE769A8D44A.quest_subtitle: "Ender IO Tech"
+	quest.713EFBE769A8D44A.title: "End Steel Nugget"
+	quest.7222CAB272398697.quest_desc: ["&bTurbine Passive Forge Energy Power Tap (Basic)&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nRecipe ingredients include: &fTurbine Housing (Basic)&r."]
+	quest.7222CAB272398697.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.7222CAB272398697.title: "Turbine Passive Forge Energy Power Tap (Basic)"
+	quest.7284B804B4FB6EE4.quest_desc: ["&bCrafting Table On A Stick&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7284B804B4FB6EE4.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.7284B804B4FB6EE4.title: "Crafting Table On A Stick"
+	quest.72A87F4DD5B867A5.quest_desc: ["&bEnergetic Alloy Block&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fEnergetic Alloy Block 1x&r, &fEnergetic Alloy Ingot&r."]
+	quest.72A87F4DD5B867A5.quest_subtitle: "Ender IO Tech"
+	quest.72A87F4DD5B867A5.title: "Energetic Alloy Block"
+	quest.738AAEF6F680FD77.quest_desc: ["&bIndustrial Support Girder&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.738AAEF6F680FD77.quest_subtitle: "Oritech Machinery"
+	quest.738AAEF6F680FD77.title: "Industrial Support Girder"
+	quest.73C0D94007B4FEFD.quest_desc: ["&bScreen Link&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.73C0D94007B4FEFD.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.73C0D94007B4FEFD.title: "Screen Link"
+	quest.73E30BEAAFBDF032.quest_desc: ["&bParticle Accelerator Sensor&r - part of the &eOritech Machinery&r progression track.\\n\\nRecipe ingredients include: &fParticle Accelerator Guide Ring&r."]
+	quest.73E30BEAAFBDF032.quest_subtitle: "Oritech Machinery"
+	quest.73E30BEAAFBDF032.title: "Particle Accelerator Sensor"
+	quest.73E69F70C53ED600.quest_desc: ["&bEmpowered Diamatine Crystal&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fDiamatine Crystal&r, &fEmpowered Diamatine Crystal Block&r."]
+	quest.73E69F70C53ED600.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.73E69F70C53ED600.title: "Empowered Diamatine Crystal"
+	quest.74401131A257951F.quest_desc: ["&bAlloy Smelter&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fVoid Chassis&r."]
+	quest.74401131A257951F.quest_subtitle: "Ender IO Tech"
+	quest.74401131A257951F.title: "Alloy Smelter"
+	quest.74414D82CE485684.quest_desc: ["&bPlatinum Ingot&r - part of the &eOritech Machinery&r progression track.\\n\\nRecipe ingredients include: &fCrushed Raw Platinum&r, &fPlatinum Dust&r, &fPlatinum Gem&r, &fPlatinum Nugget&r, &fRaw Platinum&r."]
+	quest.74414D82CE485684.quest_subtitle: "Oritech Machinery"
+	quest.74414D82CE485684.title: "Platinum Ingot"
+	quest.7460ABAEF26016CE.quest_desc: ["&bAnimal Token&r - part of the &eEnder IO Tech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7460ABAEF26016CE.quest_subtitle: "Ender IO Tech"
+	quest.7460ABAEF26016CE.title: "Animal Token"
+	quest.74ECB4CB112D0B13.quest_desc: ["&bCulinary to Potion Upgrade&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.74ECB4CB112D0B13.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.74ECB4CB112D0B13.title: "Culinary to Potion Upgrade"
+	quest.74F8F731E05B5D03.quest_desc: ["&bSmall Plutonium Dust&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.74F8F731E05B5D03.quest_subtitle: "Oritech Machinery"
+	quest.74F8F731E05B5D03.title: "Small Plutonium Dust"
+	quest.754EE11CE75742DA.quest_desc: ["&bJetpack&r - part of the &eOritech Machinery&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Battery&r."]
+	quest.754EE11CE75742DA.quest_subtitle: "Oritech Machinery"
+	quest.754EE11CE75742DA.title: "Jetpack"
+	quest.767D3AEDF113978C.quest_desc: ["&bEmpowered Palis Crystal&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fEmpowered Palis Crystal Block&r, &fPalis Crystal&r."]
+	quest.767D3AEDF113978C.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.767D3AEDF113978C.title: "Empowered Palis Crystal"
+	quest.768E450C456214A7.quest_desc: ["&bUltimate Machine Core&r - part of the &eOritech Machinery&r progression track.\\n\\nRecipe ingredients include: &fPrometheum&r, &fSuperconductor&r."]
+	quest.768E450C456214A7.quest_subtitle: "Oritech Machinery"
+	quest.768E450C456214A7.title: "Ultimate Machine Core"
+	quest.769ABDE70B64B4A4.quest_desc: ["&bPlatinum Nugget&r - part of the &eOritech Machinery&r progression track.\\n\\nRecipe ingredients include: &fPlatinum Ingot&r, &fSmall Platinum Dust&r."]
+	quest.769ABDE70B64B4A4.quest_subtitle: "Oritech Machinery"
+	quest.769ABDE70B64B4A4.title: "Platinum Nugget"
+	quest.7701B7D7C8472F46.quest_desc: ["&bIron Casing&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fBlack Quartz&r."]
+	quest.7701B7D7C8472F46.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.7701B7D7C8472F46.title: "Iron Casing"
+	quest.7898B10D3261B140.quest_desc: ["&bIndustrial Support Beam&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7898B10D3261B140.quest_subtitle: "Oritech Machinery"
+	quest.7898B10D3261B140.title: "Industrial Support Beam"
+	quest.78C2A98D83389A10.quest_desc: ["&bEmeradic Crystal Block&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fEmeradic Crystal&r."]
+	quest.78C2A98D83389A10.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.78C2A98D83389A10.title: "Emeradic Crystal Block"
+	quest.792ED2A7531747C9.quest_desc: ["&bBlack Quartz Ore&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.792ED2A7531747C9.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.792ED2A7531747C9.title: "Black Quartz Ore"
+	quest.794C74ED56D95266.quest_desc: ["&bDark Steel Ladder&r - part of the &eEnder IO Tech&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.794C74ED56D95266.quest_subtitle: "Ender IO Tech"
+	quest.794C74ED56D95266.title: "Dark Steel Ladder"
+	quest.79D88AAAC8276D25.quest_desc: ["&bComputer Tool&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.79D88AAAC8276D25.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.79D88AAAC8276D25.title: "Computer Tool"
+	quest.7A1D6D7CAA8A12A7.quest_desc: ["&bCompressed Stone&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7A1D6D7CAA8A12A7.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.7A1D6D7CAA8A12A7.title: "Compressed Stone"
+	quest.7A2E404E55022B66.quest_desc: ["&bEmpowered Canola Seeds&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fCrystallized Canola Seeds&r."]
+	quest.7A2E404E55022B66.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.7A2E404E55022B66.title: "Empowered Canola Seeds"
+	quest.7ABD4C181EA6AD19.quest_desc: ["&bRed Crystal Shard&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fRestonia Crystal&r."]
+	quest.7ABD4C181EA6AD19.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.7ABD4C181EA6AD19.title: "Red Crystal Shard"
+	quest.7ACF96375DE90738.quest_desc: ["&bBasic Coil&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fBlack Quartz&r, &fRestonia Crystal&r."]
+	quest.7ACF96375DE90738.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.7ACF96375DE90738.title: "Basic Coil"
+	quest.7ADFCD1E20C30F82.quest_desc: ["&bAdvanced Leaf Blower&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fAdvanced Coil&r, &fDiamatine Crystal&r."]
+	quest.7ADFCD1E20C30F82.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.7ADFCD1E20C30F82.title: "Advanced Leaf Blower"
+	quest.7B082F34F2954451.quest_desc: ["&bWhite Machine Paint&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7B082F34F2954451.quest_subtitle: "Oritech Machinery"
+	quest.7B082F34F2954451.title: "White Machine Paint"
+	quest.7B3C927E4E7E35B9.quest_desc: ["&bRedstone AND Filter&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fRedstone Filter Base&r, &fRedstone NAND Filter&r."]
+	quest.7B3C927E4E7E35B9.quest_subtitle: "Ender IO Tech"
+	quest.7B3C927E4E7E35B9.title: "Redstone AND Filter"
+	quest.7B5D1A2D80542CA9.quest_desc: ["&bAdamant Dust&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7B5D1A2D80542CA9.quest_subtitle: "Oritech Machinery"
+	quest.7B5D1A2D80542CA9.title: "Adamant Dust"
+	quest.7B85A44738CA6643.quest_desc: ["&bRedstone Count Filter&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fRedstone Filter Base&r."]
+	quest.7B85A44738CA6643.quest_subtitle: "Ender IO Tech"
+	quest.7B85A44738CA6643.title: "Redstone Count Filter"
+	quest.7BC852A7FA85B9CF.quest_desc: ["&bCharged Porter&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7BC852A7FA85B9CF.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.7BC852A7FA85B9CF.title: "Charged Porter"
+	quest.7BCBEBD2B2523895.quest_desc: ["Assemble Oritech frames, laser arms, accelerators, and Fluxite alloys."]
+	quest.7BCBEBD2B2523895.quest_subtitle: "Oritech Machinery"
+	quest.7BCBEBD2B2523895.title: "&bII. Oritech Cores, Lasers \\& Particle Tech"
+	quest.7C1AB2FC7CDD40A5.quest_desc: ["&bAdvanced Computer&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nRecipe ingredients include: &fComputer&r."]
+	quest.7C1AB2FC7CDD40A5.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.7C1AB2FC7CDD40A5.title: "Advanced Computer"
+	quest.7C6EDE1C1EB605A0.quest_desc: ["&bLens of Disenchanting&r - part of the &eEmpowered Crystals \\& Force Fields&r progression track.\\n\\nRecipe ingredients include: &fEmpowered Diamatine Crystal&r, &fLens&r."]
+	quest.7C6EDE1C1EB605A0.quest_subtitle: "Empowered Crystals \\& Force Fields"
+	quest.7C6EDE1C1EB605A0.title: "Lens of Disenchanting"
+	quest.7DF196B1A36BD12C.quest_desc: ["&bFluxite Machine Paint&r - part of the &eOritech Machinery&r progression track.\\n\\nRecipe ingredients include: &fFluxite&r."]
+	quest.7DF196B1A36BD12C.quest_subtitle: "Oritech Machinery"
+	quest.7DF196B1A36BD12C.title: "Fluxite Machine Paint"
+	quest.7E612105549B4F3C.quest_desc: ["&bBlock of Biosteel&r - part of the &eOritech Machinery&r progression track.\\n\\nRecipe ingredients include: &fBiosteel Ingot&r."]
+	quest.7E612105549B4F3C.quest_subtitle: "Oritech Machinery"
+	quest.7E612105549B4F3C.title: "Block of Biosteel"
+	quest.7EFE8CF59A564897.quest_desc: ["&bVehicle Card&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7EFE8CF59A564897.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.7EFE8CF59A564897.title: "Vehicle Card"
+	quest.7F0743179585034C.quest_desc: ["&bInventory Screen Module&r - part of the &eEnergy, Builders \\& Peripherals&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7F0743179585034C.quest_subtitle: "Energy, Builders \\& Peripherals"
+	quest.7F0743179585034C.title: "Inventory Screen Module"
+	quest.7F8D5461D923BFCE.quest_desc: ["&bIndustrial Light&r - part of the &eOritech Machinery&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7F8D5461D923BFCE.quest_subtitle: "Oritech Machinery"
+	quest.7F8D5461D923BFCE.title: "Industrial Light"
+	quest.7FF673585DC025FD.quest_desc: ["&bRedstone XOR Filter&r - part of the &eEnder IO Tech&r progression track.\\n\\nRecipe ingredients include: &fRedstone Filter Base&r, &fRedstone XNOR Filter&r."]
+	quest.7FF673585DC025FD.quest_subtitle: "Ender IO Tech"
+	quest.7FF673585DC025FD.title: "Redstone XOR Filter"
+}

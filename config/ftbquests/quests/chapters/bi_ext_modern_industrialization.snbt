@@ -1,0 +1,5728 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "bi_ext_modern_industrialization"
+	group: "7A01B10000000001"
+	icon: {
+		id: "beyond_infinity:glitched_soul_surge"
+	}
+	id: "4865FA70955B1F59"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			icon: { id: "beyond_infinity:glitched_soul_surge" }
+			id: "7913099FAC8025ED"
+			min_width: 280
+			rewards: [
+				{
+					id: "4B39A25AD60A09ED"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "octagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "7CF06AD77D0E4B28"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7913099FAC8025ED"]
+			icon: { id: "modern_industrialization:soldering_alloy_tiny_dust" }
+			id: "7D4296E37D477C60"
+			min_width: 250
+			rewards: [
+				{
+					id: "13C33EC1A508209E"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "pentagon"
+			size: 1.35d
+			tasks: [
+				{
+					id: "6A63A4C4675F4178"
+					type: "checkmark"
+				}
+			]
+			x: 2.5d
+			y: -11.25d
+		}
+		{
+			dependencies: ["7D4296E37D477C60"]
+			id: "2F588F5A85874DF4"
+			rewards: [
+				{
+					id: "4A2A07E892AB62DB"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6C77C30009BEE8E1"
+					item: { count: 1, id: "modern_industrialization:soldering_alloy_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -15.0d
+		}
+		{
+			dependencies: ["2F588F5A85874DF4"]
+			id: "439DA29765DA77CE"
+			rewards: [
+				{
+					id: "4677D5047C602773"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "60491DFAA7A77F2F"
+					item: { count: 1, id: "modern_industrialization:copper_blade" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["439DA29765DA77CE"]
+			id: "7B7578CCA6F37BED"
+			rewards: [
+				{
+					id: "22564BE2EA562184"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "61A4146891A17684"
+					item: { count: 1, id: "modern_industrialization:copper_bolt" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -15.0d
+		}
+		{
+			dependencies: ["439DA29765DA77CE"]
+			id: "20D2E1F48A5AC4CA"
+			rewards: [
+				{
+					id: "20E1409694CA95D1"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5D3731B49CDC23C2"
+					item: { count: 1, id: "modern_industrialization:copper_rotor" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["20D2E1F48A5AC4CA"]
+			id: "4785961223B54F95"
+			rewards: [
+				{
+					id: "4FCFBBA7945AE4AB"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1C13B326F939A7CD"
+					item: { count: 1, id: "modern_industrialization:tin_blade" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -15.0d
+		}
+		{
+			dependencies: ["4785961223B54F95"]
+			id: "09D9443C6A58C8C1"
+			rewards: [
+				{
+					id: "4E19D3A56D8F4706"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "166E2D0A15DCC35F"
+					item: { count: 1, id: "modern_industrialization:tin_bolt" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["09D9443C6A58C8C1"]
+			id: "4C9584E115B85C84"
+			rewards: [
+				{
+					id: "7A67A3A9C223EB84"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "20376CF992D36FD3"
+					item: { count: 1, id: "modern_industrialization:tin_ring" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -15.0d
+		}
+		{
+			dependencies: ["4785961223B54F95"]
+			id: "630DE8EF859994C1"
+			rewards: [
+				{
+					id: "26E81213D2E272A8"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0EE4724288316C0C"
+					item: { count: 1, id: "modern_industrialization:tin_rotor" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["630DE8EF859994C1"]
+			id: "0A26D79FFC90B12D"
+			rewards: [
+				{
+					id: "769BF5B30BA756F7"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7D1787222A5DD4A2"
+					item: { count: 1, id: "modern_industrialization:bronze_blade" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -15.0d
+		}
+		{
+			dependencies: ["0A26D79FFC90B12D"]
+			id: "1297ABA3CC4D0C4D"
+			rewards: [
+				{
+					id: "2E325B50B4822D1A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1E4BD64881FC2CCA"
+					item: { count: 1, id: "modern_industrialization:bronze_bolt" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["1297ABA3CC4D0C4D"]
+			id: "44B82A2CEE1996CE"
+			rewards: [
+				{
+					id: "2833EEDC5E04B869"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "05FADE7D760AA27F"
+					item: { count: 1, id: "modern_industrialization:bronze_ring" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -15.0d
+		}
+		{
+			dependencies: ["0A26D79FFC90B12D"]
+			id: "29A0A1C82B6D2632"
+			rewards: [
+				{
+					id: "7DEAA71DB637FBF8"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5A2544FA70C46B9E"
+					item: { count: 1, id: "modern_industrialization:bronze_rotor" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["20D2E1F48A5AC4CA"]
+			id: "0CE25B3FC4228B30"
+			rewards: [
+				{
+					id: "44CB1186A171BA31"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2D2471D4B217D4E4"
+					item: { count: 1, id: "modern_industrialization:bronze_water_pump" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -15.0d
+		}
+		{
+			dependencies: ["0CE25B3FC4228B30"]
+			id: "7C05D9A3DE84E2C8"
+			rewards: [
+				{
+					id: "13D6399DA4D208DE"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "710D622A3AE7644D"
+					item: { count: 1, id: "modern_industrialization:annealed_copper_wire" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["7C05D9A3DE84E2C8"]
+			id: "196DBADC9CD77357"
+			rewards: [
+				{
+					id: "064BCCB1353B35B2"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "56BD3906A9E20489"
+					item: { count: 1, id: "modern_industrialization:annealed_copper_plate" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -15.0d
+		}
+		{
+			dependencies: ["196DBADC9CD77357"]
+			id: "0E32CD826632BFC4"
+			rewards: [
+				{
+					id: "49FC2F23AA82B2EB"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0A7D99C2D23D9764"
+					item: { count: 1, id: "modern_industrialization:copper_curved_plate" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -13.5d
+		}
+		{
+			dependencies: ["0E32CD826632BFC4"]
+			id: "7A10E84A2D5539C7"
+			rewards: [
+				{
+					id: "503356F43D954FCD"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "061AA2422F45241A"
+					item: { count: 1, id: "modern_industrialization:copper_plate" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -13.5d
+		}
+		{
+			dependencies: ["7A10E84A2D5539C7"]
+			id: "1EA6A1E1C484CD48"
+			rewards: [
+				{
+					id: "4F3E18A3EE45211D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1666C2A9588805BA"
+					item: { count: 1, id: "modern_industrialization:copper_rod" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -13.5d
+		}
+		{
+			dependencies: ["1EA6A1E1C484CD48"]
+			id: "77A86CB68FAA08E6"
+			rewards: [
+				{
+					id: "282E8F5ED938BC96"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6028AD9E24C1245B"
+					item: { count: 1, id: "modern_industrialization:iron_bolt" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -13.5d
+		}
+		{
+			dependencies: ["77A86CB68FAA08E6"]
+			id: "209D73205DED7816"
+			rewards: [
+				{
+					id: "3F6EE220FB91DED5"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5B5FCF550EE189C1"
+					item: { count: 1, id: "modern_industrialization:copper_cable" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -13.5d
+		}
+		{
+			dependencies: ["7B7578CCA6F37BED"]
+			id: "3FE95A36DEA61874"
+			rewards: [
+				{
+					id: "2FADBF4C6AD0297E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7BB1D80EEC7E28CA"
+					item: { count: 1, id: "modern_industrialization:copper_gear" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -13.5d
+		}
+		{
+			dependencies: ["77A86CB68FAA08E6"]
+			id: "72DA42E5CDF5A267"
+			rewards: [
+				{
+					id: "55FECE1E95FE36D0"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3022F068916DA81B"
+					item: { count: 1, id: "modern_industrialization:iron_ring" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -13.5d
+		}
+		{
+			dependencies: ["7C05D9A3DE84E2C8"]
+			id: "0FA9DAAAC1300F97"
+			rewards: [
+				{
+					id: "1964196C1CF699F5"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0894F4EF3E2CFAF2"
+					item: { count: 1, id: "modern_industrialization:annealed_copper_cable" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -13.5d
+		}
+		{
+			dependencies: ["0FA9DAAAC1300F97"]
+			id: "56F30804BB68F26A"
+			rewards: [
+				{
+					id: "1EA3611F5A8F0F06"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "68C2DE10838E5A5E"
+					item: { count: 1, id: "modern_industrialization:platinum_wire" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -13.5d
+		}
+		{
+			dependencies: ["56F30804BB68F26A"]
+			id: "49B9CDF21CE2AC24"
+			rewards: [
+				{
+					id: "630F6F023AA0AF4E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0901A2EE64606F14"
+					item: { count: 1, id: "modern_industrialization:tin_wire" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -13.5d
+		}
+		{
+			dependencies: ["56F30804BB68F26A"]
+			id: "25EB518DCD175544"
+			rewards: [
+				{
+					id: "20A081090B4126B5"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "59BD69CC7AE5247B"
+					item: { count: 1, id: "modern_industrialization:platinum_fine_wire" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -13.5d
+		}
+		{
+			dependencies: ["25EB518DCD175544"]
+			id: "42F363A5D82F977B"
+			rewards: [
+				{
+					id: "681DC788AFE9B39B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "75DADE7CCBAB9AA6"
+					item: { count: 1, id: "modern_industrialization:platinum_plate" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -13.5d
+		}
+		{
+			dependencies: ["42F363A5D82F977B"]
+			id: "6F8E764C9E429BDB"
+			rewards: [
+				{
+					id: "7E11692F97318A11"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4665BADA3F0F56F6"
+					item: { count: 1, id: "modern_industrialization:tin_curved_plate" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -13.5d
+		}
+		{
+			dependencies: ["6F8E764C9E429BDB"]
+			id: "76251FCCDBB707FE"
+			rewards: [
+				{
+					id: "2EF8AB385A8CE480"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "424BCB83111F36CE"
+					item: { count: 1, id: "modern_industrialization:tin_plate" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -13.5d
+		}
+		{
+			dependencies: ["76251FCCDBB707FE"]
+			id: "4F86D05019A18EE4"
+			rewards: [
+				{
+					id: "4B1C0DD42C833FA9"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "591BAB0FAFD5CCEB"
+					item: { count: 1, id: "modern_industrialization:tin_rod" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -13.5d
+		}
+		{
+			dependencies: ["56F30804BB68F26A"]
+			id: "7A601E408CB8B5B4"
+			rewards: [
+				{
+					id: "27C68C5F292B0028"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "57605B4433A49486"
+					item: { count: 1, id: "modern_industrialization:platinum_cable" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -12.0d
+		}
+		{
+			dependencies: ["7A601E408CB8B5B4"]
+			id: "57047465E5C8A41B"
+			rewards: [
+				{
+					id: "21453A97D1F90C9B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "02506C53094DBBB6"
+					item: { count: 1, id: "modern_industrialization:tin_gear" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["49B9CDF21CE2AC24"]
+			id: "420F8BD74787BD60"
+			rewards: [
+				{
+					id: "014DEF9A13C95E1A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2D317CE0A9222B07"
+					item: { count: 1, id: "modern_industrialization:tin_cable" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -12.0d
+		}
+		{
+			dependencies: ["420F8BD74787BD60"]
+			id: "17A419BE94B05A70"
+			rewards: [
+				{
+					id: "1ECB889E3AC92019"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "22D293EA2C67C0EF"
+					item: { count: 1, id: "modern_industrialization:bronze_curved_plate" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["17A419BE94B05A70"]
+			id: "08BCBFE64A83233D"
+			rewards: [
+				{
+					id: "1E3430AC3669B344"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "216A187BB590D89F"
+					item: { count: 1, id: "modern_industrialization:bronze_plate" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -12.0d
+		}
+		{
+			dependencies: ["08BCBFE64A83233D"]
+			id: "77F54F27A8093814"
+			rewards: [
+				{
+					id: "56ADAAB673E3CAB4"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "13765C6E3FFE757D"
+					item: { count: 1, id: "modern_industrialization:bronze_plated_bricks" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["77F54F27A8093814"]
+			id: "598FCBA45036DD7A"
+			rewards: [
+				{
+					id: "01D5F84AD3B11660"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "42B50CFB6CBCB73D"
+					item: { count: 1, id: "modern_industrialization:bronze_rod" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -12.0d
+		}
+		{
+			dependencies: ["598FCBA45036DD7A"]
+			id: "6B1025EAD6A8B116"
+			rewards: [
+				{
+					id: "41BACCB2D1D12478"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "107B8B266F7E649D"
+					item: { count: 1, id: "modern_industrialization:bronze_gear" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["6B1025EAD6A8B116"]
+			id: "47DF4F674BFA0147"
+			rewards: [
+				{
+					id: "7309251CBFD900A8"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4BBF8449B117FDE0"
+					item: { count: 1, id: "modern_industrialization:stainless_steel_bolt" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -12.0d
+		}
+		{
+			dependencies: ["47DF4F674BFA0147"]
+			id: "38F6426EBC030B98"
+			rewards: [
+				{
+					id: "6F04A8D3F3D41FA3"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0B7EF572D0906792"
+					item: { count: 1, id: "modern_industrialization:stainless_steel_blade" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["47DF4F674BFA0147"]
+			id: "7FB46DFB6C32AD35"
+			rewards: [
+				{
+					id: "42272BAA118ABA94"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5F1F1043AE2D0198"
+					item: { count: 1, id: "modern_industrialization:stainless_steel_ring" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -12.0d
+		}
+		{
+			dependencies: ["7FB46DFB6C32AD35"]
+			id: "158DD4B4805D2A12"
+			rewards: [
+				{
+					id: "1C7B5C6C48C8D16A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "60946C73172C57D5"
+					item: { count: 1, id: "modern_industrialization:steel_bolt" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["158DD4B4805D2A12"]
+			id: "3972FA1A38D5438E"
+			rewards: [
+				{
+					id: "430DFB2C56EA1F20"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1A8DE48BC8136759"
+					item: { count: 1, id: "modern_industrialization:steel_ring" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -12.0d
+		}
+		{
+			dependencies: ["3972FA1A38D5438E"]
+			id: "1DBAF00DD2DCCFB3"
+			rewards: [
+				{
+					id: "5B8FB17340CC33BC"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2BC121C02A1E191A"
+					item: { count: 1, id: "modern_industrialization:steel_water_pump" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["38F6426EBC030B98"]
+			id: "0C33733A86951D0F"
+			rewards: [
+				{
+					id: "0462855019AAD09C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1E930A4DE4E19114"
+					item: { count: 1, id: "modern_industrialization:stainless_steel_rotor" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -12.0d
+		}
+		{
+			dependencies: ["0C33733A86951D0F"]
+			id: "3FE18DE49A01B371"
+			rewards: [
+				{
+					id: "02FCC20051F24187"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "21B588BC4D73DA4F"
+					item: { count: 1, id: "modern_industrialization:iron_large_plate" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["3FE18DE49A01B371"]
+			id: "7BBFBF9C5CDF601D"
+			rewards: [
+				{
+					id: "154558F6343D89D0"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0C7527304C9FEE02"
+					item: { count: 1, id: "modern_industrialization:iron_plate" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["7BBFBF9C5CDF601D"]
+			id: "4837776D120DBF1F"
+			rewards: [
+				{
+					id: "21B51ADEFB764F29"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "66CDF6E7BFDE7AD1"
+					item: { count: 1, id: "modern_industrialization:iron_rod" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["4837776D120DBF1F"]
+			id: "1E82F90D392704DC"
+			rewards: [
+				{
+					id: "7AF0018ED64A7832"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1B2A30E825BEFDA4"
+					item: { count: 1, id: "modern_industrialization:iron_gear" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["1E82F90D392704DC"]
+			id: "7DE4447A8B0B1837"
+			rewards: [
+				{
+					id: "6D97FCF4C78CA1A3"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "70417BA22541A189"
+					item: { count: 1, id: "modern_industrialization:gold_bolt" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["7DE4447A8B0B1837"]
+			id: "5A90889E254E8DFC"
+			rewards: [
+				{
+					id: "78480462F53D513D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "31EF16B8550CADF8"
+					item: { count: 1, id: "modern_industrialization:gold_ring" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["5A90889E254E8DFC"]
+			id: "1B8964A6E2C21BFC"
+			rewards: [
+				{
+					id: "712261AF8656F3FF"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5026B15584766F84"
+					item: { count: 1, id: "modern_industrialization:aluminum_bolt" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["1B8964A6E2C21BFC"]
+			id: "22D334AE0858110B"
+			rewards: [
+				{
+					id: "36D53127026303F1"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3A3E71E5063B5B65"
+					item: { count: 1, id: "modern_industrialization:aluminum_blade" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["1B8964A6E2C21BFC"]
+			id: "119B7D5B447A0F11"
+			rewards: [
+				{
+					id: "632310DF3A421674"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0F552A73F5EA0604"
+					item: { count: 1, id: "modern_industrialization:aluminum_ring" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["119B7D5B447A0F11"]
+			id: "1E6C403249EB828A"
+			rewards: [
+				{
+					id: "4E790A6DDC2046B8"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "06A012C1A4A4DA42"
+					item: { count: 1, id: "modern_industrialization:lead_plate" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["22D334AE0858110B"]
+			id: "4F54B42DF880D6DD"
+			rewards: [
+				{
+					id: "36079B99082FCF82"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0F8E6559DF96DA39"
+					item: { count: 1, id: "modern_industrialization:aluminum_rotor" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["4F54B42DF880D6DD"]
+			id: "71DD332DEC49C570"
+			rewards: [
+				{
+					id: "5E6FC1F11C77AB1D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3410361D6F73E368"
+					item: { count: 1, id: "extended_industrialization:silver_curved_plate" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["71DD332DEC49C570"]
+			id: "0262E6D8990AEF46"
+			rewards: [
+				{
+					id: "030D25E26A5F853E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4874795FEE0878BF"
+					item: { count: 1, id: "modern_industrialization:silver_wire" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["0262E6D8990AEF46"]
+			id: "4545DE50FD03B8B2"
+			rewards: [
+				{
+					id: "076BBCB60C3F1B90"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0740145AF02CC674"
+					item: { count: 1, id: "modern_industrialization:silver_plate" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["0262E6D8990AEF46"]
+			id: "27525AC0FD416906"
+			rewards: [
+				{
+					id: "182E02632A5926CA"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "1CD8233AB46CDFAA"
+					item: { count: 1, id: "modern_industrialization:silver_cable" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["27525AC0FD416906"]
+			id: "1C5B4A5161219ECA"
+			rewards: [
+				{
+					id: "24E7937CF1A7674B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1A5F4AB75D3029D7"
+					item: { count: 1, id: "modern_industrialization:stainless_steel_curved_plate" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["1C5B4A5161219ECA"]
+			id: "080E8A372B21C66B"
+			rewards: [
+				{
+					id: "3D48E8610795DC6B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "65EF1DE6F011AEC7"
+					item: { count: 1, id: "modern_industrialization:stainless_steel_large_plate" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["080E8A372B21C66B"]
+			id: "0A94AD15B3388904"
+			rewards: [
+				{
+					id: "11629CE042635CAE"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2849BDC7DF7E0248"
+					item: { count: 1, id: "modern_industrialization:steel_large_plate" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["0A94AD15B3388904"]
+			id: "38FAE1C16F1010B9"
+			rewards: [
+				{
+					id: "0C8EB6CF004E9F74"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6C71B83256E356B3"
+					item: { count: 1, id: "modern_industrialization:steel_rod_magnetic" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["38FAE1C16F1010B9"]
+			id: "7B9728E32FA34971"
+			rewards: [
+				{
+					id: "31BF0968D27A1F18"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "54431446650BBADD"
+					item: { count: 1, id: "modern_industrialization:stainless_steel_plate" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["7B9728E32FA34971"]
+			id: "1D820AF8ED793680"
+			rewards: [
+				{
+					id: "4410185AC96E785B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "58BA0B18138718D4"
+					item: { count: 1, id: "modern_industrialization:steel_curved_plate" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["1D820AF8ED793680"]
+			id: "6027FED47BB9C1D7"
+			rewards: [
+				{
+					id: "5DAF2D86284A6E40"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "105386D5869F3C44"
+					item: { count: 1, id: "modern_industrialization:steel_plate" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["6027FED47BB9C1D7"]
+			id: "387FE7BFD435D3F3"
+			rewards: [
+				{
+					id: "26D3B8F194CAC299"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2746422F210E78F8"
+					item: { count: 1, id: "extended_industrialization:steel_plated_bricks" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["387FE7BFD435D3F3"]
+			id: "316DEE7D6077492F"
+			rewards: [
+				{
+					id: "6110BAC25EFA5156"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0B003B56880DF3BB"
+					item: { count: 1, id: "modern_industrialization:stainless_steel_gear" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["316DEE7D6077492F"]
+			id: "69B53EF048BB665A"
+			rewards: [
+				{
+					id: "2C5CD4F9BFE4F21E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "30275A4C4F1ED26C"
+					item: { count: 1, id: "modern_industrialization:stainless_steel_rod" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["69B53EF048BB665A"]
+			id: "7DE0066AEAFFD1AE"
+			rewards: [
+				{
+					id: "45DE7C05566C8CE8"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "27702C138016FA8E"
+					item: { count: 1, id: "modern_industrialization:steel_gear" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["38FAE1C16F1010B9"]
+			id: "78AF515316F3AAEE"
+			rewards: [
+				{
+					id: "345EC4AA9B0C4EE6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "780CF3413E7921FC"
+					item: { count: 1, id: "modern_industrialization:steel_rod" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["78AF515316F3AAEE"]
+			id: "007A92E6235687D9"
+			rewards: [
+				{
+					id: "77C396167CB458E9"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "24BEADD54F1B0F5D"
+					item: { count: 1, id: "modern_industrialization:battery_alloy_curved_plate" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["007A92E6235687D9"]
+			id: "315DBAC1824ADA87"
+			rewards: [
+				{
+					id: "70D68575B60FDEB8"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1835764D7D5A2115"
+					item: { count: 1, id: "modern_industrialization:blastproof_alloy_curved_plate" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["315DBAC1824ADA87"]
+			id: "006796537934A3F7"
+			rewards: [
+				{
+					id: "13307CBF3A566C45"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "16FAE1CFB3030295"
+					item: { count: 1, id: "modern_industrialization:blastproof_alloy_large_plate" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["006796537934A3F7"]
+			id: "2ABA1655EBEEBD07"
+			rewards: [
+				{
+					id: "00B43E16AF25783C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "12A7A1E8219A8F8E"
+					item: { count: 1, id: "modern_industrialization:nuclear_alloy_large_plate" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["2ABA1655EBEEBD07"]
+			id: "4817AFC0E2D1F1AE"
+			rewards: [
+				{
+					id: "32D96A4F331E0AEB"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "74D5BCE59C487FF5"
+					item: { count: 1, id: "modern_industrialization:battery_alloy_plate" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["4817AFC0E2D1F1AE"]
+			id: "0D9BA254A0576372"
+			rewards: [
+				{
+					id: "75C3E4C5F97B71AF"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "20890751922EB1F6"
+					item: { count: 1, id: "modern_industrialization:gold_curved_plate" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["0D9BA254A0576372"]
+			id: "0E6D764B2335397D"
+			rewards: [
+				{
+					id: "0845716EFC297265"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7E4FC02F76928A25"
+					item: { count: 1, id: "modern_industrialization:gold_plate" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["0E6D764B2335397D"]
+			id: "24CFF40A33BB429F"
+			rewards: [
+				{
+					id: "6EEB8F314A690DAE"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "48B0A2782AD2BDA8"
+					item: { count: 1, id: "modern_industrialization:gold_rod" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["24CFF40A33BB429F"]
+			id: "5F6017064E8B5E3F"
+			rewards: [
+				{
+					id: "14E21FD1FA0D87D0"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "140D36D9BDD1BBA0"
+					item: { count: 1, id: "modern_industrialization:packer_double_ingot_template" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["5F6017064E8B5E3F"]
+			id: "2153E65CA71AEECB"
+			rewards: [
+				{
+					id: "5BD31B6C6106F9FC"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "51DDF2C13F97278F"
+					item: { count: 1, id: "modern_industrialization:gold_gear" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["2153E65CA71AEECB"]
+			id: "371B88A981206697"
+			rewards: [
+				{
+					id: "36BE796852182C07"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "295570158C6F93FA"
+					item: { count: 1, id: "modern_industrialization:aluminum_curved_plate" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["371B88A981206697"]
+			id: "26F01478600EA4DF"
+			rewards: [
+				{
+					id: "3F1B59BCA8FAADDC"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "618A52344C0CB84F"
+					item: { count: 1, id: "modern_industrialization:aluminum_large_plate" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["26F01478600EA4DF"]
+			id: "4F0A04A9ACF4D039"
+			rewards: [
+				{
+					id: "14657D1578BA524E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "68F5A4E0EC78F729"
+					item: { count: 1, id: "modern_industrialization:aluminum_wire" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["4F0A04A9ACF4D039"]
+			id: "017B5207A663A8CB"
+			rewards: [
+				{
+					id: "72AAD99FADABB91F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6B4B50C19F4AC126"
+					item: { count: 1, id: "modern_industrialization:invar_bolt" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["017B5207A663A8CB"]
+			id: "7B89DB4FF5B4ADC7"
+			rewards: [
+				{
+					id: "61FAA916AFE87B0B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1715FFC12E6A49C1"
+					item: { count: 1, id: "modern_industrialization:invar_rotary_blade" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["7B89DB4FF5B4ADC7"]
+			id: "5278A75C08912BC0"
+			rewards: [
+				{
+					id: "108061798FAE7505"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2426F0E0F0F45D11"
+					item: { count: 1, id: "modern_industrialization:aluminum_plate" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["5278A75C08912BC0"]
+			id: "25976DBD9626E9DF"
+			rewards: [
+				{
+					id: "0BD4C0BF70CCB832"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "493E8DC47E7FB4F5"
+					item: { count: 1, id: "modern_industrialization:aluminum_rod" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["017B5207A663A8CB"]
+			id: "45053A5FF43AA88F"
+			rewards: [
+				{
+					id: "657466E84BE28F78"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "rsquare"
+			size: 1.15d
+			tasks: [
+				{
+					id: "211FF77280186BE3"
+					item: { count: 1, id: "modern_industrialization:invar_ring" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["7913099FAC8025ED"]
+			icon: { id: "modern_industrialization:redstone_tiny_dust" }
+			id: "7476AAC8F08CF46A"
+			min_width: 250
+			rewards: [
+				{
+					id: "6D639CF35D7DF4C7"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "pentagon"
+			size: 1.35d
+			tasks: [
+				{
+					id: "1360B6BB621FF143"
+					type: "checkmark"
+				}
+			]
+			x: 2.5d
+			y: -1.25d
+		}
+		{
+			dependencies: ["7476AAC8F08CF46A"]
+			id: "275CD667B68B5835"
+			rewards: [
+				{
+					id: "40E0D493C5035041"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "05B28D6E89B6F9C2"
+					item: { count: 1, id: "modern_industrialization:redstone_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["275CD667B68B5835"]
+			id: "26D668F7542E1556"
+			rewards: [
+				{
+					id: "3E8FCFD0F4497636"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3D052DCF9466EE2D"
+					item: { count: 1, id: "modern_industrialization:annealed_copper_dust" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["26D668F7542E1556"]
+			id: "782D1E3B2CB04BFE"
+			rewards: [
+				{
+					id: "4C2C6125E681936D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7AA7941478CD0592"
+					item: { count: 1, id: "modern_industrialization:annealed_copper_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["782D1E3B2CB04BFE"]
+			id: "153AE1A7C98492F3"
+			rewards: [
+				{
+					id: "14BE928D1FA6949E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "17C999BD2F1D24EA"
+					item: { count: 1, id: "modern_industrialization:copper_dust" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["153AE1A7C98492F3"]
+			id: "17EAE1AFE5B365FA"
+			rewards: [
+				{
+					id: "35C2C8AA4283988B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "414E9897B7CE776F"
+					item: { count: 1, id: "modern_industrialization:copper_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["17EAE1AFE5B365FA"]
+			id: "6329D2DC27130783"
+			rewards: [
+				{
+					id: "4EE20C87A7191B97"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6D13AA5208D5DD16"
+					item: { count: 1, id: "modern_industrialization:antimony_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["6329D2DC27130783"]
+			id: "7D7FC5C3C3A29736"
+			rewards: [
+				{
+					id: "3E605741CDB22C82"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0266491B4DBD0DBB"
+					item: { count: 1, id: "modern_industrialization:battery_alloy_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["7D7FC5C3C3A29736"]
+			id: "1EC30323774FC809"
+			rewards: [
+				{
+					id: "5EE718741DF732F7"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0AC0702A1B297CCE"
+					item: { count: 1, id: "modern_industrialization:bauxite_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["1EC30323774FC809"]
+			id: "1C606FB52BCCAF23"
+			rewards: [
+				{
+					id: "4AC9EFB92D08CDC8"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "72E5693B96D89240"
+					item: { count: 1, id: "modern_industrialization:beryllium_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["1C606FB52BCCAF23"]
+			id: "1EF2608032ACEB0F"
+			rewards: [
+				{
+					id: "132752D692040CAB"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "73F1DD06C16B0D01"
+					item: { count: 1, id: "modern_industrialization:brick_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["1EF2608032ACEB0F"]
+			id: "17525D82FC9EAFC3"
+			rewards: [
+				{
+					id: "2FA75CC7B04D2129"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "659906B1D79545DA"
+					item: { count: 1, id: "modern_industrialization:cadmium_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["17525D82FC9EAFC3"]
+			id: "14DF6EBD2B46CD1E"
+			rewards: [
+				{
+					id: "0AA22859F3636B55"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "36B894E2A5368733"
+					item: { count: 1, id: "modern_industrialization:carbon_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["14DF6EBD2B46CD1E"]
+			id: "3CA37CDDB386E547"
+			rewards: [
+				{
+					id: "13F54B1AA10C0240"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "51C915C44C0CC8A2"
+					item: { count: 1, id: "modern_industrialization:chromium_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["3CA37CDDB386E547"]
+			id: "177450DCB7463F8D"
+			rewards: [
+				{
+					id: "7616865C2453DD28"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3574934DBCAA4A4D"
+					item: { count: 1, id: "modern_industrialization:coal_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["177450DCB7463F8D"]
+			id: "73C984A6DC020B81"
+			rewards: [
+				{
+					id: "2A4C050E540CE8CB"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "2A0630320A09DD87"
+					item: { count: 1, id: "modern_industrialization:he_mox_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["73C984A6DC020B81"]
+			id: "144CF215DDF36554"
+			rewards: [
+				{
+					id: "5E895B09EB6FF459"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "612B10CCEFC65FDD"
+					item: { count: 1, id: "modern_industrialization:he_uranium_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["144CF215DDF36554"]
+			id: "305EDFE5479AD66E"
+			rewards: [
+				{
+					id: "70E03101DD947235"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6CA050F8BE72C046"
+					item: { count: 1, id: "modern_industrialization:iridium_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["305EDFE5479AD66E"]
+			id: "7BC11FD1B1F3E2E5"
+			rewards: [
+				{
+					id: "4C8A6584719ADBAE"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4F92FE0274247982"
+					item: { count: 1, id: "modern_industrialization:lapis_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["7BC11FD1B1F3E2E5"]
+			id: "266B844322C893CD"
+			rewards: [
+				{
+					id: "435772E5A4B27637"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5107497F130E35DA"
+					item: { count: 1, id: "modern_industrialization:le_mox_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["266B844322C893CD"]
+			id: "5BBD9DF09F75EE3A"
+			rewards: [
+				{
+					id: "28810E4853B5CCC4"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7A349C828F08B93E"
+					item: { count: 1, id: "modern_industrialization:le_uranium_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["5BBD9DF09F75EE3A"]
+			id: "3AAC94FF3AE00242"
+			rewards: [
+				{
+					id: "305819A48D299B1D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5F58F3814CE9AB5D"
+					item: { count: 1, id: "modern_industrialization:lead_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3AAC94FF3AE00242"]
+			id: "45EC3BD98F8FBFC5"
+			rewards: [
+				{
+					id: "12EC13C8F3A1FD96"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6AA4D80B5D0E84F9"
+					item: { count: 1, id: "modern_industrialization:lignite_coal_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["45EC3BD98F8FBFC5"]
+			id: "767F6738E8AB408B"
+			rewards: [
+				{
+					id: "497C86890C0DF0F4"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6B4F9B045F4488B1"
+					item: { count: 1, id: "modern_industrialization:manganese_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["767F6738E8AB408B"]
+			id: "4B73195B558EDAE9"
+			rewards: [
+				{
+					id: "4856BAB6ACADB1C5"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "174B0ABC5FEC63F3"
+					item: { count: 1, id: "modern_industrialization:monazite_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["4B73195B558EDAE9"]
+			id: "45787719564B591D"
+			rewards: [
+				{
+					id: "76232D36AAB9A160"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "28A5D7745418CB4B"
+					item: { count: 1, id: "modern_industrialization:neodymium_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["45787719564B591D"]
+			id: "384B08108DC2A588"
+			rewards: [
+				{
+					id: "3374FE3D8CCD98A3"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "17B5118E2E7F49EF"
+					item: { count: 1, id: "modern_industrialization:nickel_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["384B08108DC2A588"]
+			id: "20381C0F08460A43"
+			rewards: [
+				{
+					id: "2BE3FF238796154F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "780143C04485E265"
+					item: { count: 1, id: "modern_industrialization:quartz_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["20381C0F08460A43"]
+			id: "62BB1906F0332EF5"
+			rewards: [
+				{
+					id: "231B5D6718C1D2C3"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "446C1784213E8F14"
+					item: { count: 1, id: "modern_industrialization:raw_platinum" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["62BB1906F0332EF5"]
+			id: "314EE2E9813B27DD"
+			rewards: [
+				{
+					id: "61C7AB52542BEDBC"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2ECCE607D2038FD8"
+					item: { count: 1, id: "modern_industrialization:raw_platinum_block" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["314EE2E9813B27DD"]
+			id: "675E0FD350BEA1DD"
+			rewards: [
+				{
+					id: "65E9B91954D73CE2"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "584F333580F45E9D"
+					item: { count: 1, id: "modern_industrialization:raw_tin" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["675E0FD350BEA1DD"]
+			id: "2843BF3D6785B3CE"
+			rewards: [
+				{
+					id: "627F52E1C0A54F40"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4DF9F5FFB98B7FB8"
+					item: { count: 1, id: "modern_industrialization:raw_tin_block" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2843BF3D6785B3CE"]
+			id: "2D94E405F991C59D"
+			rewards: [
+				{
+					id: "1B01A4F68850CC3F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "65A673CB7F54DD69"
+					item: { count: 1, id: "modern_industrialization:ruby_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2D94E405F991C59D"]
+			id: "00A2A2BB559BB0D4"
+			rewards: [
+				{
+					id: "23524B6E74CE095C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "74F97F35C6EB56DE"
+					item: { count: 1, id: "modern_industrialization:salt_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["00A2A2BB559BB0D4"]
+			id: "2E1E0375225C22EB"
+			rewards: [
+				{
+					id: "4F7CD82965563A1E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "654123FC63C1F426"
+					item: { count: 1, id: "modern_industrialization:silicon_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2E1E0375225C22EB"]
+			id: "7E1AE7E31CF58358"
+			rewards: [
+				{
+					id: "4C89C760C318FDBC"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1A7859DF0118F54E"
+					item: { count: 1, id: "modern_industrialization:sodium_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7E1AE7E31CF58358"]
+			id: "4D8B0D4F57582003"
+			rewards: [
+				{
+					id: "7427B8E9EE7E2D14"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "23EA06A78946C729"
+					item: { count: 1, id: "modern_industrialization:sulfur_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4D8B0D4F57582003"]
+			id: "35B64AF9E109C351"
+			rewards: [
+				{
+					id: "5D0560EA9CC8C287"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "748E1FA1BA2E92A6"
+					item: { count: 1, id: "modern_industrialization:tin_ore" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["35B64AF9E109C351"]
+			id: "16C58647AA944009"
+			rewards: [
+				{
+					id: "342C9F343DA5F8F9"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1009881BEE474A2E"
+					item: { count: 1, id: "modern_industrialization:uranium_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["16C58647AA944009"]
+			id: "072661FA63526185"
+			rewards: [
+				{
+					id: "17796C271CABF110"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "519ABAE0370D9100"
+					item: { count: 1, id: "modern_industrialization:yttrium_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["072661FA63526185"]
+			id: "76404C79B5808695"
+			rewards: [
+				{
+					id: "3DF4A9E0B9875AEF"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "34469746E868BF1E"
+					item: { count: 1, id: "modern_industrialization:cupronickel_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["76404C79B5808695"]
+			id: "0C537B53D54A2863"
+			rewards: [
+				{
+					id: "202F4CC12C849221"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5EA904095944E41E"
+					item: { count: 1, id: "modern_industrialization:electrum_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["0C537B53D54A2863"]
+			id: "5260AC4FEA3A6258"
+			rewards: [
+				{
+					id: "76CB43638425274C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "50D0A56328F190D1"
+					item: { count: 1, id: "modern_industrialization:kanthal_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5260AC4FEA3A6258"]
+			id: "233D95B6C8A375E2"
+			rewards: [
+				{
+					id: "44F1D126E442AAAA"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "63DBD88929E2FAA3"
+					item: { count: 1, id: "modern_industrialization:platinum_dust" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["233D95B6C8A375E2"]
+			id: "73482D6C2C661D59"
+			rewards: [
+				{
+					id: "0ABF585137BCCA55"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5FFFF93900F1CC5E"
+					item: { count: 1, id: "modern_industrialization:platinum_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["73482D6C2C661D59"]
+			id: "62440753A7A8B648"
+			rewards: [
+				{
+					id: "69110278FA968766"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "3EDBC6AF44F77242"
+					item: { count: 1, id: "modern_industrialization:silver_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["62440753A7A8B648"]
+			id: "5293FE8152E96061"
+			rewards: [
+				{
+					id: "4A45A7794431E4D7"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "37EA9CDA0C3A4964"
+					item: { count: 1, id: "modern_industrialization:superconductor_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["5293FE8152E96061"]
+			id: "547948C20821C9D3"
+			rewards: [
+				{
+					id: "69F3FEFBB480DB6E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "24037ADD41021756"
+					item: { count: 1, id: "modern_industrialization:invar_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["547948C20821C9D3"]
+			id: "6D35BFC67A080506"
+			rewards: [
+				{
+					id: "26E44E298B4EA500"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "594B50C89E1283AA"
+					item: { count: 1, id: "modern_industrialization:iron_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["6D35BFC67A080506"]
+			id: "5C5B91E386C4BC3D"
+			rewards: [
+				{
+					id: "0EBAD3215D5C17F5"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1F6AF6E87442DE12"
+					item: { count: 1, id: "modern_industrialization:gold_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["5C5B91E386C4BC3D"]
+			id: "749AD9C8DC585B66"
+			rewards: [
+				{
+					id: "1B79BF90B33CBA69"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "25F1DDE644AC258E"
+					item: { count: 1, id: "modern_industrialization:steel_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["749AD9C8DC585B66"]
+			id: "2407684E90FB69C1"
+			rewards: [
+				{
+					id: "7A306E162306C758"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3FEEE58E44C79F34"
+					item: { count: 1, id: "modern_industrialization:tin_dust" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["2407684E90FB69C1"]
+			id: "4BFB9BD568FD58A3"
+			rewards: [
+				{
+					id: "7AB0B83B3598000D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7E974E01C8549C33"
+					item: { count: 1, id: "modern_industrialization:bronze_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["4BFB9BD568FD58A3"]
+			id: "609B1CE446DAF9BA"
+			rewards: [
+				{
+					id: "1E22E271CDDB4C22"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "50EFD50AE267C097"
+					item: { count: 1, id: "modern_industrialization:stainless_steel_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["2407684E90FB69C1"]
+			id: "17FF4726781A33C6"
+			rewards: [
+				{
+					id: "13E08A57C0F916B5"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "68B7D39F8654A45D"
+					item: { count: 1, id: "modern_industrialization:tin_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["17FF4726781A33C6"]
+			id: "0D9164D0AE0D9335"
+			rewards: [
+				{
+					id: "48062415DB5BD60C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "505CDB1046631B87"
+					item: { count: 1, id: "modern_industrialization:titanium_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["0D9164D0AE0D9335"]
+			id: "2EE68F474CCDA848"
+			rewards: [
+				{
+					id: "0EB2EC64A3D08E0A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "019C211F5E844642"
+					item: { count: 1, id: "modern_industrialization:aluminum_tiny_dust" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["4BFB9BD568FD58A3"]
+			id: "2E2C01B9EE9782A7"
+			rewards: [
+				{
+					id: "2B4E2FFE5CE16AB5"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "072BCB5C666D0D06"
+					item: { count: 1, id: "modern_industrialization:bronze_dust" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["6D35BFC67A080506"]
+			id: "506CCB457AC5BDC9"
+			rewards: [
+				{
+					id: "2C901CAABAD588CC"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "417BE8446A04D987"
+					item: { count: 1, id: "modern_industrialization:iron_dust" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["506CCB457AC5BDC9"]
+			id: "78E13493D8608F98"
+			rewards: [
+				{
+					id: "4DD400D04FE5C0FF"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7373CE9F17A9532C"
+					item: { count: 1, id: "modern_industrialization:annealed_copper_double_ingot" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["78E13493D8608F98"]
+			id: "444461BD648A983C"
+			rewards: [
+				{
+					id: "09F24AF5E866450A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "0B00B54D9061B246"
+					item: { count: 1, id: "modern_industrialization:copper_double_ingot" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["444461BD648A983C"]
+			id: "2EA752E0E928306C"
+			rewards: [
+				{
+					id: "3CB6DB7E15D68116"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "62160E81D8ABCE0D"
+					item: { count: 1, id: "modern_industrialization:lead_ore" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2EA752E0E928306C"]
+			id: "5890CBBAD36ECCEC"
+			rewards: [
+				{
+					id: "01D6590F871D7CF0"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3DDFD0233C91C166"
+					item: { count: 1, id: "modern_industrialization:raw_lead" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5890CBBAD36ECCEC"]
+			id: "728DB11E022FF1BF"
+			rewards: [
+				{
+					id: "156E3A4345533EB5"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "49D7FA951834A8CA"
+					item: { count: 1, id: "modern_industrialization:raw_lead_block" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["728DB11E022FF1BF"]
+			id: "634F41CE98F4C917"
+			rewards: [
+				{
+					id: "245ED7FD7065060F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7E7AEAD05DB1B085"
+					item: { count: 1, id: "modern_industrialization:lead_dust" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["634F41CE98F4C917"]
+			id: "480F949469E19E8D"
+			rewards: [
+				{
+					id: "5C3E46F226DB1D8E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4BAE53EAF48999B7"
+					item: { count: 1, id: "modern_industrialization:platinum_hot_ingot" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["480F949469E19E8D"]
+			id: "3CBA66E210EE4173"
+			rewards: [
+				{
+					id: "69A9F50B1C1F8B21"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "317E3B39C9C3FCA0"
+					item: { count: 1, id: "modern_industrialization:platinum_double_ingot" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3CBA66E210EE4173"]
+			id: "4AC3CE2A056CA84A"
+			rewards: [
+				{
+					id: "77ADB619854A2920"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7147EF72489397B7"
+					item: { count: 1, id: "modern_industrialization:tin_double_ingot" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["480F949469E19E8D"]
+			id: "2ECDFFC64A2DB731"
+			rewards: [
+				{
+					id: "1B5E35E4276D3D17"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "70F1E50F746E047A"
+					item: { count: 1, id: "modern_industrialization:platinum_ingot" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2407684E90FB69C1"]
+			id: "0639E589A1B427ED"
+			rewards: [
+				{
+					id: "2AED0B34AB81991C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4C3C9DDB0C57C7C0"
+					item: { count: 1, id: "modern_industrialization:tin_ingot" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["0639E589A1B427ED"]
+			id: "03E28353C3794B58"
+			rewards: [
+				{
+					id: "5A5A888E3A9C3CBF"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3691E20D9B5AFDD9"
+					item: { count: 1, id: "modern_industrialization:raw_silver" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["03E28353C3794B58"]
+			id: "0EC472BE922567AC"
+			rewards: [
+				{
+					id: "1DFF6052B5506DDF"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "203E1ED95D498340"
+					item: { count: 1, id: "modern_industrialization:raw_silver_block" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["0EC472BE922567AC"]
+			id: "45EECC857465254B"
+			rewards: [
+				{
+					id: "681FA974DC1AFA7D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3786D3FA3840E155"
+					item: { count: 1, id: "modern_industrialization:silver_dust" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["45EECC857465254B"]
+			id: "751FD5764C9EBAEE"
+			rewards: [
+				{
+					id: "05C9EED51A6219B3"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5332FABAD8CF1CCD"
+					item: { count: 1, id: "modern_industrialization:redstone_battery" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["751FD5764C9EBAEE"]
+			id: "6FC4689D443A1D92"
+			rewards: [
+				{
+					id: "2C724EB413506EA9"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "608865B1B210B4DD"
+					item: { count: 1, id: "modern_industrialization:redstone_control_module" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6FC4689D443A1D92"]
+			id: "6820E62C51A5D8E7"
+			rewards: [
+				{
+					id: "0CAF7E23E1F29797"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "7E91AC0EFB9B09FA"
+					item: { count: 1, id: "extended_industrialization:annealed_copper_tesla_winding" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["6820E62C51A5D8E7"]
+			id: "27828C7B500CFBF5"
+			rewards: [
+				{
+					id: "6D2DCDB88CD3DE77"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4F0C1317C5A2C4A2"
+					item: { count: 1, id: "extended_industrialization:copper_tesla_winding" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["27828C7B500CFBF5"]
+			id: "1AE2F37901F1C741"
+			rewards: [
+				{
+					id: "53D5516D3965819F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "728D23D8869EB9A8"
+					item: { count: 1, id: "modern_industrialization:annealed_copper_nugget" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["1AE2F37901F1C741"]
+			id: "043DFDA86D05CB12"
+			rewards: [
+				{
+					id: "0FE602311D143CDF"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1A538D8AC3BE6B2D"
+					item: { count: 1, id: "modern_industrialization:bronze_double_ingot" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["043DFDA86D05CB12"]
+			id: "50A52C752CAC4CDE"
+			rewards: [
+				{
+					id: "3680762C178D0478"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1EE9CD4CC736B0E3"
+					item: { count: 1, id: "modern_industrialization:copper_drill" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["50A52C752CAC4CDE"]
+			id: "7144B9D42CE3B8F4"
+			rewards: [
+				{
+					id: "7717D92A3A17EEA0"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6EBD55BDC1D32401"
+					item: { count: 1, id: "modern_industrialization:copper_nugget" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7144B9D42CE3B8F4"]
+			id: "76678E6BA382E50D"
+			rewards: [
+				{
+					id: "2E521AFBBB4E5FEF"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "00E0F65AA993C92F"
+					item: { count: 1, id: "modern_industrialization:annealed_copper_block" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["76678E6BA382E50D"]
+			id: "58BC861CEADC5CED"
+			rewards: [
+				{
+					id: "037F416F28DD6EB7"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "352010F5DA54BC78"
+					item: { count: 1, id: "modern_industrialization:copper_drill_head" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["58BC861CEADC5CED"]
+			id: "625B310DEB864B07"
+			rewards: [
+				{
+					id: "757374CB107F9C0B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "19E500500EF07AF5"
+					item: { count: 1, id: "modern_industrialization:bronze_ingot" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["625B310DEB864B07"]
+			id: "45A4BBA673637BE1"
+			rewards: [
+				{
+					id: "4F4CF6DAB1C0DCC0"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1DC9DDBC71F16A47"
+					item: { count: 1, id: "modern_industrialization:steel_dust" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["45A4BBA673637BE1"]
+			id: "382259B6391B2B2E"
+			rewards: [
+				{
+					id: "7107D9986AAF438B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5153F1C87CAF2ED1"
+					item: { count: 1, id: "extended_industrialization:tin_can" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2ECDFFC64A2DB731"]
+			id: "31FFB114698BC895"
+			rewards: [
+				{
+					id: "2AFECC8A168BA9AE"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0BFA52E49A5BD622"
+					item: { count: 1, id: "modern_industrialization:platinum_nugget" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["31FFB114698BC895"]
+			id: "2F47BB2911B28E7B"
+			rewards: [
+				{
+					id: "0851FD86A87BE955"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "200E6922FC208F5C"
+					item: { count: 1, id: "extended_industrialization:looting_module" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2F47BB2911B28E7B"]
+			id: "2A8106B317752538"
+			rewards: [
+				{
+					id: "31F2239EC82C2B48"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "32A172ADDF6D5304"
+					item: { count: 1, id: "modern_industrialization:platinum_block" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2A8106B317752538"]
+			id: "74456C6EB32BF514"
+			rewards: [
+				{
+					id: "361C96A02F446814"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "552F3A3FF4308E6D"
+					item: { count: 1, id: "modern_industrialization:tin_block" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["74456C6EB32BF514"]
+			id: "4DE8A81F09F52BFC"
+			rewards: [
+				{
+					id: "43BD8591119D88D7"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "rsquare"
+			size: 1.15d
+			tasks: [
+				{
+					id: "55B5DDE3A40EEA50"
+					item: { count: 1, id: "modern_industrialization:tin_nugget" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7913099FAC8025ED"]
+			icon: { id: "modern_industrialization:gold_dust" }
+			id: "4149C9DC3F10CAC3"
+			min_width: 250
+			rewards: [
+				{
+					id: "6DFDE72B9817020B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "pentagon"
+			size: 1.35d
+			tasks: [
+				{
+					id: "40FD85F6FEAF4B01"
+					type: "checkmark"
+				}
+			]
+			x: 2.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["4149C9DC3F10CAC3"]
+			id: "1AD3E303BFF028F2"
+			rewards: [
+				{
+					id: "23A4A6D2E0AEE693"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3C2189B84DF455B5"
+					item: { count: 1, id: "modern_industrialization:gold_dust" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1AD3E303BFF028F2"]
+			id: "0D2DA598974A49EA"
+			rewards: [
+				{
+					id: "4B5D3F90957FE638"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "74A9FF4C4609B4D1"
+					item: { count: 1, id: "modern_industrialization:iron_double_ingot" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["0D2DA598974A49EA"]
+			id: "3DA22D4327F48F19"
+			rewards: [
+				{
+					id: "7273FE261801B1D7"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0789477EDFDBAE8C"
+					item: { count: 1, id: "modern_industrialization:aluminum_dust" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3DA22D4327F48F19"]
+			id: "4E78E51ED75B05D5"
+			rewards: [
+				{
+					id: "07857ABE98D29B50"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "75EFC26FF4AE80DF"
+					item: { count: 1, id: "modern_industrialization:bronze_barrel" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["4E78E51ED75B05D5"]
+			id: "1DB8F08A8F5AB5F4"
+			rewards: [
+				{
+					id: "525C9208A8F701FD"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "53A072F682CFF076"
+					item: { count: 1, id: "modern_industrialization:bronze_tank" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1DB8F08A8F5AB5F4"]
+			id: "455FD861584FA749"
+			rewards: [
+				{
+					id: "6076C9F2A7AAEC47"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "43CF5D0583A37ADE"
+					item: { count: 1, id: "modern_industrialization:lead_double_ingot" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["455FD861584FA749"]
+			id: "53672C8B831203F5"
+			rewards: [
+				{
+					id: "2AF7B13695791379"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1129A658131B4558"
+					item: { count: 1, id: "modern_industrialization:bronze_block" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["53672C8B831203F5"]
+			id: "28DCF052DF4665BD"
+			rewards: [
+				{
+					id: "39ABEDFA3CDE46BD"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "74839A8BD079A8C1"
+					item: { count: 1, id: "modern_industrialization:bronze_drill_head" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["28DCF052DF4665BD"]
+			id: "6F93DD75C2350BA6"
+			rewards: [
+				{
+					id: "43AC35C0EB46B457"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "74EE5B4577B8018C"
+					item: { count: 1, id: "modern_industrialization:bronze_nugget" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["6F93DD75C2350BA6"]
+			id: "5FF781223683CCC6"
+			rewards: [
+				{
+					id: "2F9798B8B8CB6E56"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7878690D121DA10C"
+					item: { count: 1, id: "extended_industrialization:bronze_solar_boiler" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5FF781223683CCC6"]
+			id: "37AE50C0B0E391C9"
+			rewards: [
+				{
+					id: "4854E11FE99D67C0"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4745786BEF908C55"
+					item: { count: 1, id: "extended_industrialization:bronze_waste_collector" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["4E78E51ED75B05D5"]
+			id: "27D077DEE4ED0F56"
+			rewards: [
+				{
+					id: "07C9F906E401AB7E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0835FA1CE5264731"
+					item: { count: 1, id: "extended_industrialization:bronze_composter" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["27D077DEE4ED0F56"]
+			id: "3B949494C1485EA9"
+			rewards: [
+				{
+					id: "6A25EFB6E6DA3D86"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "66F5A44ABEFA6BD6"
+					item: { count: 1, id: "modern_industrialization:lead_ingot" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3B949494C1485EA9"]
+			id: "42491374BA265584"
+			rewards: [
+				{
+					id: "356A0F382AE3F136"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1B2368DD7D46A018"
+					item: { count: 1, id: "modern_industrialization:silver_double_ingot" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["42491374BA265584"]
+			id: "51A240F67BDBA331"
+			rewards: [
+				{
+					id: "659DE63C17514746"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "7EDCCFB7A8E6D1FB"
+					item: { count: 1, id: "modern_industrialization:silver_ingot" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["51A240F67BDBA331"]
+			id: "773E8DC327005161"
+			rewards: [
+				{
+					id: "52CD10952C4172C0"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0807780396625B73"
+					item: { count: 1, id: "modern_industrialization:iron_barrel" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["773E8DC327005161"]
+			id: "5BA54187372510FE"
+			rewards: [
+				{
+					id: "591E3A269884D217"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "69ACE2E4B15F4929"
+					item: { count: 1, id: "modern_industrialization:iron_tank" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5BA54187372510FE"]
+			id: "5D06EA3DCB863E82"
+			rewards: [
+				{
+					id: "0A715C200BA194A3"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2D23A3D412E7645B"
+					item: { count: 1, id: "modern_industrialization:iron_hammer" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5D06EA3DCB863E82"]
+			id: "0041010AFAB2081A"
+			rewards: [
+				{
+					id: "205143824F8B51EF"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "30274F0D926BB958"
+					item: { count: 1, id: "modern_industrialization:stainless_steel_double_ingot" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["0041010AFAB2081A"]
+			id: "72F00F843B8D2E4C"
+			rewards: [
+				{
+					id: "2E4324576D0BCB8B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0B49BE30AE434627"
+					item: { count: 1, id: "modern_industrialization:steel_double_ingot" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["3B949494C1485EA9"]
+			id: "37E4771DF6522AED"
+			rewards: [
+				{
+					id: "1C2616A1EAB53890"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "029AFFD6C4C088CE"
+					item: { count: 1, id: "modern_industrialization:lead_block" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["3B949494C1485EA9"]
+			id: "6BD3ACBC65717196"
+			rewards: [
+				{
+					id: "5204608502A68E6C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "61A8C523EA1B6799"
+					item: { count: 1, id: "modern_industrialization:lead_nugget" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["6BD3ACBC65717196"]
+			id: "67EFCB528EFEFBB6"
+			rewards: [
+				{
+					id: "766365E0EAFAFC73"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0DC7CA2E5B67D380"
+					item: { count: 1, id: "modern_industrialization:steel_ingot" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["67EFCB528EFEFBB6"]
+			id: "47F3CFE41BF43A2B"
+			rewards: [
+				{
+					id: "40DCE0DA9053DF5F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "218E9275CE3F2830"
+					item: { count: 1, id: "modern_industrialization:electrum_dust" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["47F3CFE41BF43A2B"]
+			id: "15AB366DA2001FAC"
+			rewards: [
+				{
+					id: "43E34C4F00AB54E8"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "464E2BBC0CD1E481"
+					item: { count: 1, id: "modern_industrialization:invar_dust" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["15AB366DA2001FAC"]
+			id: "3900C14789E24B79"
+			rewards: [
+				{
+					id: "64570A853BA71C44"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "45BC6227FFC9026E"
+					item: { count: 1, id: "extended_industrialization:silver_tesla_top_load" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["3900C14789E24B79"]
+			id: "531CF6B1F7F5EF11"
+			rewards: [
+				{
+					id: "6BA7FBDF7532F62D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4BFA7D4A76DBD611"
+					item: { count: 1, id: "modern_industrialization:gold_double_ingot" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["51A240F67BDBA331"]
+			id: "2CCA3313F1B4F817"
+			rewards: [
+				{
+					id: "4D489EF913F98FD2"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "74791118A0D986E0"
+					item: { count: 1, id: "modern_industrialization:silver_block" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["51A240F67BDBA331"]
+			id: "6988D20B4280783A"
+			rewards: [
+				{
+					id: "207972A61F31E8C7"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "747E696CB0A4CC8D"
+					item: { count: 1, id: "modern_industrialization:silver_nugget" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["6988D20B4280783A"]
+			id: "1C37435EC87454D0"
+			rewards: [
+				{
+					id: "53AF6FA2FF7BE0B7"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "0C7AE28DAC2597C2"
+					item: { count: 1, id: "modern_industrialization:aluminum_double_ingot" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["1C37435EC87454D0"]
+			id: "3DCF6A9FD55A370B"
+			rewards: [
+				{
+					id: "66676A456FD0387A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "620776DB50CDEB22"
+					item: { count: 1, id: "modern_industrialization:aluminum_ingot" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["3DCF6A9FD55A370B"]
+			id: "33BC995F1091D595"
+			rewards: [
+				{
+					id: "4670176657E171BE"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "42C3ECAAA89459D8"
+					item: { count: 1, id: "modern_industrialization:bronze_machine_casing_pipe" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["33BC995F1091D595"]
+			id: "4D86E49D6C33D8DC"
+			rewards: [
+				{
+					id: "0B7DCA92C5C48059"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "044577830D0DD61B"
+					item: { count: 1, id: "extended_industrialization:crystallized_honey" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["4D86E49D6C33D8DC"]
+			id: "63ED2A1EBFE0A572"
+			rewards: [
+				{
+					id: "54130C595AABBA2D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "40F88F70F51832B9"
+					item: { count: 1, id: "extended_industrialization:granite_dust" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["63ED2A1EBFE0A572"]
+			id: "724309434675B66E"
+			rewards: [
+				{
+					id: "4E1C10BE3B43A3C9"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "128A8D3DAE8EB976"
+					item: { count: 1, id: "modern_industrialization:bauxite_crushed_dust" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["724309434675B66E"]
+			id: "24E52156E6F23D38"
+			rewards: [
+				{
+					id: "5E8F7C837CF9BFCA"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2FB687AAF0BE7E25"
+					item: { count: 1, id: "modern_industrialization:coal_crushed_dust" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["24E52156E6F23D38"]
+			id: "0A49F7555E60A170"
+			rewards: [
+				{
+					id: "326FEB0D79CCD3B8"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "498FFA4E047CAFCB"
+					item: { count: 1, id: "modern_industrialization:lignite_coal_crushed_dust" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["0A49F7555E60A170"]
+			id: "141D0E273DB18629"
+			rewards: [
+				{
+					id: "4BB6C9F8140638DB"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6B5E8E667B45F3C2"
+					item: { count: 1, id: "modern_industrialization:monazite_crushed_dust" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["141D0E273DB18629"]
+			id: "510079434F6C5EFC"
+			rewards: [
+				{
+					id: "66D7B1ED16DAF97D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4B1A59228A129BB2"
+					item: { count: 1, id: "modern_industrialization:salt_crushed_dust" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["510079434F6C5EFC"]
+			id: "688B8433B05227EF"
+			rewards: [
+				{
+					id: "68DA793AB0A37058"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "217D3445B2CFFCE6"
+					item: { count: 1, id: "modern_industrialization:stainless_steel_barrel" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["688B8433B05227EF"]
+			id: "7C6F8F8AB6FDE4AC"
+			rewards: [
+				{
+					id: "0EB37045F003AFCF"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1B9A9D3C99E9E42A"
+					item: { count: 1, id: "modern_industrialization:stainless_steel_tank" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["7C6F8F8AB6FDE4AC"]
+			id: "2F403C1BE677D60E"
+			rewards: [
+				{
+					id: "64664519B6E3FB4C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "653E3DE9B33FC8FA"
+					item: { count: 1, id: "modern_industrialization:steel_barrel" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["2F403C1BE677D60E"]
+			id: "46F0DADE58C6AEA8"
+			rewards: [
+				{
+					id: "241CE1C972595904"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "14EC48A45E735279"
+					item: { count: 1, id: "modern_industrialization:steel_tank" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["46F0DADE58C6AEA8"]
+			id: "23206BCE8738F163"
+			rewards: [
+				{
+					id: "38D9311539E0B77B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "14B031B214657E73"
+					item: { count: 1, id: "modern_industrialization:antimony_dust" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["23206BCE8738F163"]
+			id: "399D0A99406727F4"
+			rewards: [
+				{
+					id: "431E2A5C01418BEF"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "52BCFE28D7551F86"
+					item: { count: 1, id: "modern_industrialization:bauxite_ore" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["399D0A99406727F4"]
+			id: "3C1B3778031BA948"
+			rewards: [
+				{
+					id: "05885163C6A661FE"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0C7D8DA47F032243"
+					item: { count: 1, id: "modern_industrialization:brick_dust" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["3C1B3778031BA948"]
+			id: "1B5AA326CDDA4EF4"
+			rewards: [
+				{
+					id: "7BCE6EFED8F4B525"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1AE5FE186737A145"
+					item: { count: 1, id: "modern_industrialization:coke_dust" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["3C1B3778031BA948"]
+			id: "4BC6AA85F8285381"
+			rewards: [
+				{
+					id: "30E78D70E5CBB6A4"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "3340F46493B2AE2E"
+					item: { count: 1, id: "modern_industrialization:fire_clay_dust" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["4BC6AA85F8285381"]
+			id: "1F94A629C6118EC6"
+			rewards: [
+				{
+					id: "6CC1F3D0FC704125"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "716F2F3D2E4BDC0A"
+					item: { count: 1, id: "modern_industrialization:lignite_coal_ore" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["1F94A629C6118EC6"]
+			id: "02B82EBD0C622AC4"
+			rewards: [
+				{
+					id: "161209CF2540AEF4"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7DB7DEC814D78763"
+					item: { count: 1, id: "modern_industrialization:monazite_ore" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["02B82EBD0C622AC4"]
+			id: "3641BB9B4DB83861"
+			rewards: [
+				{
+					id: "7AF4B134B65FD1BC"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "439584F946847CD2"
+					item: { count: 1, id: "modern_industrialization:nickel_ore" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["3641BB9B4DB83861"]
+			id: "51778471197574E6"
+			rewards: [
+				{
+					id: "0D170B68452EE90C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0C0A14EC46306AF8"
+					item: { count: 1, id: "modern_industrialization:raw_antimony" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["51778471197574E6"]
+			id: "17A815345F49A233"
+			rewards: [
+				{
+					id: "13ECC0D672FFD23B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6CC903F03E3CA71C"
+					item: { count: 1, id: "modern_industrialization:raw_antimony_block" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["17A815345F49A233"]
+			id: "715A50840BA1C1FF"
+			rewards: [
+				{
+					id: "699ADC7B9D95020C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "71D62B0799BDF80D"
+					item: { count: 1, id: "modern_industrialization:raw_iridium" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["715A50840BA1C1FF"]
+			id: "04CC4D616D7185AA"
+			rewards: [
+				{
+					id: "549E80ABCEAAA9C4"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4DA8736F505EBED9"
+					item: { count: 1, id: "modern_industrialization:raw_iridium_block" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["04CC4D616D7185AA"]
+			id: "49D9219056204BB5"
+			rewards: [
+				{
+					id: "22A1E24742012665"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7D579F64B260F69F"
+					item: { count: 1, id: "modern_industrialization:raw_nickel" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["49D9219056204BB5"]
+			id: "5883C10B1774CA60"
+			rewards: [
+				{
+					id: "312057B8F980867F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6D47A64EF4578513"
+					item: { count: 1, id: "modern_industrialization:raw_nickel_block" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["5883C10B1774CA60"]
+			id: "15B51E73601158CE"
+			rewards: [
+				{
+					id: "01B925D212EEFE2A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4AF307A3456B0128"
+					item: { count: 1, id: "modern_industrialization:raw_titanium" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["15B51E73601158CE"]
+			id: "57786EC488346D3F"
+			rewards: [
+				{
+					id: "1DD38A737F033B88"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0749E52A3E16CD0D"
+					item: { count: 1, id: "modern_industrialization:raw_titanium_block" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["57786EC488346D3F"]
+			id: "320DA02C9CE17CB2"
+			rewards: [
+				{
+					id: "4A28AC44D6822D3C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "79156FB00A5A4A01"
+					item: { count: 1, id: "modern_industrialization:raw_tungsten_block" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["320DA02C9CE17CB2"]
+			id: "47315C79F770A52C"
+			rewards: [
+				{
+					id: "3742BD65F50D8713"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2C246DA30B83E7C3"
+					item: { count: 1, id: "modern_industrialization:raw_uranium" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["47315C79F770A52C"]
+			id: "6EE140E399E48047"
+			rewards: [
+				{
+					id: "06FDB8DF09FD4F45"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4B0E5D4F6535E1BF"
+					item: { count: 1, id: "modern_industrialization:raw_uranium_block" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["6EE140E399E48047"]
+			id: "3BB044B4A0A8D078"
+			rewards: [
+				{
+					id: "4961F3DE9B4A3624"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "78CD5FCFABDFD8BE"
+					item: { count: 1, id: "modern_industrialization:ruby_dust" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["3BB044B4A0A8D078"]
+			id: "43DC789F3FB5CF94"
+			rewards: [
+				{
+					id: "0A0AB6A4FDDCB067"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2702865F0DD7000A"
+					item: { count: 1, id: "modern_industrialization:salt_ore" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["43DC789F3FB5CF94"]
+			id: "6D913CE7FD4C4DCC"
+			rewards: [
+				{
+					id: "0ABCD63CE63D38C5"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "42939D881378691D"
+					item: { count: 1, id: "modern_industrialization:stainless_steel_nugget" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["6D913CE7FD4C4DCC"]
+			id: "0D0F5823C2B4355E"
+			rewards: [
+				{
+					id: "32423B5BE38C7D2B"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5F98BC60D4B71DE9"
+					item: { count: 1, id: "modern_industrialization:steel_hammer" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["0D0F5823C2B4355E"]
+			id: "445138CC6B2A9A8B"
+			rewards: [
+				{
+					id: "4044FCDFF65E67D0"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "68F881A320699A78"
+					item: { count: 1, id: "modern_industrialization:titanium_ore" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["445138CC6B2A9A8B"]
+			id: "30B5A78CAAEE5C70"
+			rewards: [
+				{
+					id: "42016345EE4E11C6"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5F125117AE2AE02D"
+					item: { count: 1, id: "modern_industrialization:tungsten_ore" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["30B5A78CAAEE5C70"]
+			id: "10C30CDA22468916"
+			rewards: [
+				{
+					id: "405B2A50F20D62CB"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7E9C99366E898D80"
+					item: { count: 1, id: "modern_industrialization:uranium_235_dust" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["10C30CDA22468916"]
+			id: "5750E609B3737299"
+			rewards: [
+				{
+					id: "7633765726E30434"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "21F7A7677D198737"
+					item: { count: 1, id: "modern_industrialization:uranium_238_dust" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["5750E609B3737299"]
+			id: "4B0971F4F0BDFEDA"
+			rewards: [
+				{
+					id: "4F37BFD22011298D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2CB1526B3E345A9A"
+					item: { count: 1, id: "modern_industrialization:uranium_dust" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["4B0971F4F0BDFEDA"]
+			id: "260B110B684FFFF9"
+			rewards: [
+				{
+					id: "2AC54EB9310B3524"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "424A49EF60E39148"
+					item: { count: 1, id: "extended_industrialization:steel_combine" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["260B110B684FFFF9"]
+			id: "2EE3078B4BD1799E"
+			rewards: [
+				{
+					id: "329F8919B9DAF517"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "1CBA50062E5B64DD"
+					item: { count: 1, id: "extended_industrialization:steel_composter" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["2EE3078B4BD1799E"]
+			id: "437FEF3FA62524BD"
+			rewards: [
+				{
+					id: "4D314361CE47BD99"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5F1F6194537D95C4"
+					item: { count: 1, id: "extended_industrialization:steel_waste_collector" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["437FEF3FA62524BD"]
+			id: "7B5AB94112478B9D"
+			rewards: [
+				{
+					id: "770F9BE1956075F3"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "0AE1DC5B9360649B"
+					item: { count: 1, id: "modern_industrialization:antimony_ore" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["7B5AB94112478B9D"]
+			id: "395FB2FF5043DD58"
+			rewards: [
+				{
+					id: "33DA6C6330D6F463"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "514575520F3B0E50"
+					item: { count: 1, id: "modern_industrialization:beryllium_dust" }
+					type: "item"
+				}
+			]
+			x: 25.5d
+			y: 12.5d
+		}
+		{
+			dependencies: ["395FB2FF5043DD58"]
+			id: "0CA45D2E615D4A44"
+			rewards: [
+				{
+					id: "3568F14BC760BB77"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7664B89C69C7BD2A"
+					item: { count: 1, id: "modern_industrialization:coal_dust" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["0CA45D2E615D4A44"]
+			id: "27C0DE188F66E76C"
+			rewards: [
+				{
+					id: "3794B4BBA1A2672A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "0355A3ED4A5873DA"
+					item: { count: 1, id: "modern_industrialization:cupronickel_dust" }
+					type: "item"
+				}
+			]
+			x: 22.5d
+			y: 12.5d
+		}
+		{
+			dependencies: ["27C0DE188F66E76C"]
+			id: "538E9C0618B02A3C"
+			rewards: [
+				{
+					id: "0966DA068B94E84C"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4C14B25CAA606F67"
+					item: { count: 1, id: "modern_industrialization:iridium_dust" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["538E9C0618B02A3C"]
+			id: "05503C39DF8E9B2F"
+			rewards: [
+				{
+					id: "6C2D28786ED6ECEE"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "102E007D2C226899"
+					item: { count: 1, id: "modern_industrialization:lapis_dust" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 12.5d
+		}
+		{
+			dependencies: ["05503C39DF8E9B2F"]
+			id: "6CC129B98BE57567"
+			rewards: [
+				{
+					id: "69D7C2BFCB4F5BF8"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6AB76635E383891A"
+					item: { count: 1, id: "modern_industrialization:nickel_dust" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["6CC129B98BE57567"]
+			id: "498EC3233B44D941"
+			rewards: [
+				{
+					id: "7916ECAAF85BEF98"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "7CBB22E0F05364B3"
+					item: { count: 1, id: "modern_industrialization:quartz_dust" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 12.5d
+		}
+		{
+			dependencies: ["498EC3233B44D941"]
+			id: "1F546B0472B33869"
+			rewards: [
+				{
+					id: "2310CD92C11AD5F0"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5F071D09AE52EFCB"
+					item: { count: 1, id: "modern_industrialization:silicon_dust" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["1F546B0472B33869"]
+			id: "3EC2350B66D075BB"
+			rewards: [
+				{
+					id: "2CBF9DE351A39D3D"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "6885B8CA7E0AD94F"
+					item: { count: 1, id: "modern_industrialization:sodium_dust" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 12.5d
+		}
+		{
+			dependencies: ["3EC2350B66D075BB"]
+			id: "1DBAFAC03712E6E5"
+			rewards: [
+				{
+					id: "5666F8F127C3409E"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "20F23A201C082674"
+					item: { count: 1, id: "modern_industrialization:stainless_steel_block" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["1DBAFAC03712E6E5"]
+			id: "21E5C71983B420FF"
+			rewards: [
+				{
+					id: "75739CA80BB0B659"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "69DBD5C4C71C9077"
+					item: { count: 1, id: "modern_industrialization:stainless_steel_drill_head" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 12.5d
+		}
+		{
+			dependencies: ["21E5C71983B420FF"]
+			id: "1D5DEB3ABCE498F5"
+			rewards: [
+				{
+					id: "3ECFB9813AFAFADC"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "22626E33317585B6"
+					item: { count: 1, id: "modern_industrialization:steel_block" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["1D5DEB3ABCE498F5"]
+			id: "6002D1AFE3D9A00F"
+			rewards: [
+				{
+					id: "3C73C71DF33BCCB2"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "5B647C572B7F2070"
+					item: { count: 1, id: "modern_industrialization:steel_drill_head" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 12.5d
+		}
+		{
+			dependencies: ["6002D1AFE3D9A00F"]
+			id: "0873423C461FE21C"
+			rewards: [
+				{
+					id: "0FD1ABE7394A2524"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "2AB26B46EB81BFCB"
+					item: { count: 1, id: "modern_industrialization:steel_macerator" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["0873423C461FE21C"]
+			id: "1D9A6E52A417C103"
+			rewards: [
+				{
+					id: "60B6CBD2331246E3"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "41BDEE4D07A7C984"
+					item: { count: 1, id: "modern_industrialization:steel_mixer" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 12.5d
+		}
+		{
+			dependencies: ["1D9A6E52A417C103"]
+			id: "0221BA8E94DE595D"
+			rewards: [
+				{
+					id: "279AE5B403EB5BAD"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "09E1D4E9B7BA9935"
+					item: { count: 1, id: "modern_industrialization:steel_nugget" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 14.0d
+		}
+		{
+			dependencies: ["0221BA8E94DE595D"]
+			id: "4A0CA47D5BAA104A"
+			rewards: [
+				{
+					id: "36AA3AA92F9C35BF"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "27D6CE47D1DCA04C"
+					item: { count: 1, id: "modern_industrialization:sulfur_dust" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["4A0CA47D5BAA104A"]
+			id: "4725855D4786387F"
+			rewards: [
+				{
+					id: "2EE2C19B6C7FE42F"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4B0A3086792309D5"
+					item: { count: 1, id: "modern_industrialization:superconductor_dust" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 14.0d
+		}
+		{
+			dependencies: ["4725855D4786387F"]
+			id: "0E3EC4FF3F73246D"
+			rewards: [
+				{
+					id: "3B605986EBA28924"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "4B1E8B4F723C668A"
+					item: { count: 1, id: "modern_industrialization:uranium_ore" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["0E3EC4FF3F73246D"]
+			id: "74F186980EDC9EBB"
+			rewards: [
+				{
+					id: "35F7E36F15C82652"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "26CF0A8DB03E5A9D"
+					item: { count: 1, id: "extended_industrialization:steel_brewery" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 14.0d
+		}
+		{
+			dependencies: ["74F186980EDC9EBB"]
+			id: "686AB5627DAD8697"
+			rewards: [
+				{
+					id: "3B7FD1AA9CD4B070"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "63205B56E55CF9AB"
+					item: { count: 1, id: "extended_industrialization:steel_honey_extractor" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["686AB5627DAD8697"]
+			id: "7129B0C0699D063F"
+			rewards: [
+				{
+					id: "43C3B5AF6ED91D85"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "78EC60A599EFAC28"
+					item: { count: 1, id: "modern_industrialization:battery_alloy_dust" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 14.0d
+		}
+		{
+			dependencies: ["7129B0C0699D063F"]
+			id: "387ABB7B173C7481"
+			rewards: [
+				{
+					id: "293DC1E21340360A"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "15A6B4586C07DD5D"
+					item: { count: 1, id: "modern_industrialization:bauxite_dust" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["387ABB7B173C7481"]
+			id: "6E01FA66872923B0"
+			rewards: [
+				{
+					id: "1B45C3912F5DFE37"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "75A5FF78A7C30EE8"
+					item: { count: 1, id: "modern_industrialization:lignite_coal_dust" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 14.0d
+		}
+		{
+			dependencies: ["6E01FA66872923B0"]
+			id: "0313FAC59B586287"
+			rewards: [
+				{
+					id: "141014C73C33DE22"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "rsquare"
+			size: 1.15d
+			tasks: [
+				{
+					id: "7F58FE07ABB1E6CB"
+					item: { count: 1, id: "modern_industrialization:salt_dust" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 14.0d
+		}
+	]
+}

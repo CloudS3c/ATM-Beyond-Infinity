@@ -1,0 +1,797 @@
+{
+	quest.017492F70C230B85.quest_desc: ["&bEnchanter's Bangle&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.017492F70C230B85.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.017492F70C230B85.title: "Enchanter's Bangle"
+	quest.01EAAE530E5D2A36.quest_desc: ["&bVapor Essence&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.01EAAE530E5D2A36.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.01EAAE530E5D2A36.title: "Vapor Essence"
+	quest.02AF62E16A25C3A1.quest_desc: ["&bNereid's Shoes&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.02AF62E16A25C3A1.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.02AF62E16A25C3A1.title: "Nereid's Shoes"
+	quest.031FA05D6FD6AB49.quest_desc: ["&bPolished Sourcestone Magelight Lantern&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fSourcestone Magelight Lantern&r."]
+	quest.031FA05D6FD6AB49.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.031FA05D6FD6AB49.title: "Polished Sourcestone Magelight Lantern"
+	quest.03660A46292F2814.quest_desc: ["&bTyphon's Shoes&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.03660A46292F2814.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.03660A46292F2814.title: "Typhon's Shoes"
+	quest.036B18ECBE3ACF7F.quest_desc: ["&bSourcestone Lantern&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fPolished Sourcestone Lantern&r, &fSourcestone&r."]
+	quest.036B18ECBE3ACF7F.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.036B18ECBE3ACF7F.title: "Sourcestone Lantern"
+	quest.03ECEE6323FF249F.quest_desc: ["&bDull Trinket&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.03ECEE6323FF249F.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.03ECEE6323FF249F.title: "Dull Trinket"
+	quest.0400B2535DC26D22.quest_desc: ["&bBrazier&r - part of the &eArcane Spellcasting&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0400B2535DC26D22.quest_subtitle: "Arcane Spellcasting"
+	quest.0400B2535DC26D22.title: "Brazier"
+	quest.04593FA52F22E424.quest_desc: ["&bCharm of Darkvision&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.04593FA52F22E424.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.04593FA52F22E424.title: "Charm of Darkvision"
+	quest.04B69B2FEF24BF31.quest_desc: ["&bLesser Spell Slot Improvement&r - part of the &eArcane Spellcasting&r progression track.\\n\\nRecipe ingredients include: &fHogskin&r, &fArcane Cloth&r."]
+	quest.04B69B2FEF24BF31.quest_subtitle: "Arcane Spellcasting"
+	quest.04B69B2FEF24BF31.title: "Lesser Spell Slot Improvement"
+	quest.06648007D9007C33.quest_desc: ["&bEarth Bangle&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.06648007D9007C33.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.06648007D9007C33.title: "Earth Bangle"
+	quest.0665090B7AAA9390.quest_desc: ["&bMark of Mastery&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0665090B7AAA9390.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.0665090B7AAA9390.title: "Mark of Mastery"
+	quest.068A106BBAAC45BE.quest_desc: ["&bMire Essence&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.068A106BBAAC45BE.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.068A106BBAAC45BE.title: "Mire Essence"
+	quest.06B6E3CAAEFAEB5E.quest_desc: ["&bOlympian's Hood&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.06B6E3CAAEFAEB5E.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.06B6E3CAAEFAEB5E.title: "Olympian's Hood"
+	quest.079B5D4220C67351.quest_desc: ["&bSourcestone: Mosaic&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fSourcestone&r."]
+	quest.079B5D4220C67351.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.079B5D4220C67351.title: "Sourcestone: Mosaic"
+	quest.07F6BB0D5C69B897.quest_desc: ["&bEnder Source Jar&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.07F6BB0D5C69B897.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.07F6BB0D5C69B897.title: "Ender Source Jar"
+	quest.080F49C1ECD73A1A.quest_desc: ["&bCinder Essence&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.080F49C1ECD73A1A.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.080F49C1ECD73A1A.title: "Cinder Essence"
+	quest.0884DAB89469B2EB.quest_desc: ["&bSilt Bangle&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0884DAB89469B2EB.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.0884DAB89469B2EB.title: "Silt Bangle"
+	quest.0952D972C53EEA73.quest_desc: ["&bPyromaniac's Shoes&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0952D972C53EEA73.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.0952D972C53EEA73.title: "Pyromaniac's Shoes"
+	quest.098CC95274594B2C.quest_desc: ["&bPhoenix's Tunic&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.098CC95274594B2C.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.098CC95274594B2C.title: "Phoenix's Tunic"
+	quest.09B575FBE86F5363.quest_desc: ["&bFocus of Lava&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.09B575FBE86F5363.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.09B575FBE86F5363.title: "Focus of Lava"
+	quest.0AC062147539E9EB.quest_desc: ["&bSpores&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0AC062147539E9EB.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.0AC062147539E9EB.title: "Spores"
+	quest.0BE9AAB2237A9C8C.quest_desc: ["&bRing of Jumping&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0BE9AAB2237A9C8C.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.0BE9AAB2237A9C8C.title: "Ring of Jumping"
+	quest.0CFA4ABC1603B39C.quest_desc: ["&bShocking&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0CFA4ABC1603B39C.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.0CFA4ABC1603B39C.title: "Shocking"
+	quest.0D089CB95B41EAAE.quest_desc: ["&bForestation - Archwood&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nRecipe ingredients include: &fAir Essence&r, &fEarth Essence&r, &fFire Essence&r, &fForestation&r, &fWater Essence&r."]
+	quest.0D089CB95B41EAAE.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.0D089CB95B41EAAE.title: "Forestation - Archwood"
+	quest.0D7585BD80DF127A.quest_desc: ["&bLavamancer Robes&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0D7585BD80DF127A.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.0D7585BD80DF127A.title: "Lavamancer Robes"
+	quest.0D9868369B60CBCC.quest_desc: ["&bLavamancer Hat&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0D9868369B60CBCC.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.0D9868369B60CBCC.title: "Lavamancer Hat"
+	quest.0E28D3AA4E34210E.quest_desc: ["&bLesser Focus of Air&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0E28D3AA4E34210E.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.0E28D3AA4E34210E.title: "Lesser Focus of Air"
+	quest.0EAA91C665308E59.quest_desc: ["&bConjure Island: Archwood Forest&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nRecipe ingredients include: &fAbjuration Essence&r, &fConjuration Essence&r."]
+	quest.0EAA91C665308E59.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.0EAA91C665308E59.title: "Conjure Island: Archwood Forest"
+	quest.0F8A8D877E63E964.quest_desc: ["&bLava Bangle&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0F8A8D877E63E964.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.0F8A8D877E63E964.title: "Lava Bangle"
+	quest.0FE856A7E6804548.quest_desc: ["&bCharm of Void's Salvation&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0FE856A7E6804548.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.0FE856A7E6804548.title: "Charm of Void's Salvation"
+	quest.103B826C8D3511BB.quest_desc: ["&bProtection Upgrade Orb&r - part of the &eArcane Spellcasting&r progression track.\\n\\nRecipe ingredients include: &fProtective Rune&r, &fEmpty Upgrade Orb&r."]
+	quest.103B826C8D3511BB.quest_subtitle: "Arcane Spellcasting"
+	quest.103B826C8D3511BB.title: "Protection Upgrade Orb"
+	quest.10AF38479CF72E1B.quest_desc: ["&bArchwood Grate&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.10AF38479CF72E1B.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.10AF38479CF72E1B.title: "Archwood Grate"
+	quest.113573223FD7DDD8.quest_desc: ["&bCracked Sourcestone: Large Bricks&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fSourcestone&r."]
+	quest.113573223FD7DDD8.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.113573223FD7DDD8.title: "Cracked Sourcestone: Large Bricks"
+	quest.1223FED1FD9C407C.quest_desc: ["&bTiamat's Tunic&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1223FED1FD9C407C.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.1223FED1FD9C407C.title: "Tiamat's Tunic"
+	quest.12B7EFEFDFEF68C4.quest_desc: ["&bArcane Rune&r - part of the &eArcane Spellcasting&r progression track.\\n\\nRecipe ingredients include: &fArcane Essence&r, &fBlank Runestone&r."]
+	quest.12B7EFEFDFEF68C4.quest_subtitle: "Arcane Spellcasting"
+	quest.12B7EFEFDFEF68C4.title: "Arcane Rune"
+	quest.12BC783CE62ACF30.quest_desc: ["&bFocus of Cinder&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.12BC783CE62ACF30.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.12BC783CE62ACF30.title: "Focus of Cinder"
+	quest.1362DB9CADD00A1A.quest_desc: ["&bElemancer Bangle&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1362DB9CADD00A1A.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.1362DB9CADD00A1A.title: "Elemancer Bangle"
+	quest.138ABEA0C286F680.quest_desc: ["&bWarp Index&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.138ABEA0C286F680.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.138ABEA0C286F680.title: "Warp Index"
+	quest.1433D409B2FFA00B.quest_desc: ["&bAcceleration Prism Lens&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1433D409B2FFA00B.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.1433D409B2FFA00B.title: "Acceleration Prism Lens"
+	quest.144BF93CFBA8215D.quest_desc: ["&bTyphon's Hood&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.144BF93CFBA8215D.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.144BF93CFBA8215D.title: "Typhon's Hood"
+	quest.14C211E94DD754C5.quest_desc: ["&bGreater Potion of Healing&r - part of the &eArcane Spellcasting&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.14C211E94DD754C5.quest_subtitle: "Arcane Spellcasting"
+	quest.14C211E94DD754C5.title: "Greater Potion of Healing"
+	quest.1590F57096632D5A.quest_desc: ["Expand Source magic through Ars Nouveau, Ars Elemental, Ars Elemancy, Ars Additions, Ars Technica, StarbuncleMania, and Iron's Spells 'n Spellbooks."]
+	quest.1590F57096632D5A.quest_subtitle: "Glyphs, Source Machinery, Hybrid Schools \\& Eldritch Tomes"
+	quest.1590F57096632D5A.title: "&5Ars Nouveau, Elemental, Elemancy \\& Iron's Spells"
+	quest.15C19954DE7BEC17.quest_desc: ["&bForestation&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fEarth Essence&r, &fFlourishing Archwood Log&r, &fMendosteen&r."]
+	quest.15C19954DE7BEC17.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.15C19954DE7BEC17.title: "Forestation"
+	quest.1666B3EAC063BB3D.quest_desc: ["&bFlashjack Charm&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1666B3EAC063BB3D.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.1666B3EAC063BB3D.title: "Flashjack Charm"
+	quest.1688AC484914A129.quest_desc: ["&bAir Infused Turret&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1688AC484914A129.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.1688AC484914A129.title: "Air Infused Turret"
+	quest.16ADB42DF4CE70D5.quest_desc: ["&bBookwyrm Charm&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.16ADB42DF4CE70D5.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.16ADB42DF4CE70D5.title: "Bookwyrm Charm"
+	quest.18E5BBB21B268B6E.quest_desc: ["&bElemancer Shard&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.18E5BBB21B268B6E.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.18E5BBB21B268B6E.title: "Elemancer Shard"
+	quest.18F1044E3000919C.quest_desc: ["&bGilded Sourcestone: Small Bricks&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fSourcestone&r."]
+	quest.18F1044E3000919C.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.18F1044E3000919C.title: "Gilded Sourcestone: Small Bricks"
+	quest.19643E6A4189072F.quest_desc: ["&bPyromaniac's Tunic&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.19643E6A4189072F.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.19643E6A4189072F.title: "Pyromaniac's Tunic"
+	quest.1B4E059EEFDC4100.quest_desc: ["&bMagelight Torch&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1B4E059EEFDC4100.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.1B4E059EEFDC4100.title: "Magelight Torch"
+	quest.1C041F1B6744E57F.quest_desc: ["&bFocus of Air&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1C041F1B6744E57F.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.1C041F1B6744E57F.title: "Focus of Air"
+	quest.1C4DFC7BF556119D.quest_desc: ["&bSmooth Sourcestone&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fSourcestone Chain&r, &fSourcestone&r."]
+	quest.1C4DFC7BF556119D.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.1C4DFC7BF556119D.title: "Smooth Sourcestone"
+	quest.1CA177EB80240939.quest_desc: ["&bRing of %s Affinity&r - part of the &eArcane Spellcasting&r progression track.\\n\\nRecipe ingredients include: &fMithril Scrap&r."]
+	quest.1CA177EB80240939.quest_subtitle: "Arcane Spellcasting"
+	quest.1CA177EB80240939.title: "Ring of %s Affinity"
+	quest.1CCD09C0277B5A1C.quest_desc: ["&bEarth Infused Turret&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1CCD09C0277B5A1C.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.1CCD09C0277B5A1C.title: "Earth Infused Turret"
+	quest.1D145CADD9E4ACB1.quest_desc: ["&bCharm of Decay's End&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1D145CADD9E4ACB1.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.1D145CADD9E4ACB1.title: "Charm of Decay's End"
+	quest.1D96A6723A1BDBA8.quest_desc: ["&bRing of Recovery&r - part of the &eArcane Spellcasting&r progression track.\\n\\nRecipe ingredients include: &fMithril Scrap&r."]
+	quest.1D96A6723A1BDBA8.quest_subtitle: "Arcane Spellcasting"
+	quest.1D96A6723A1BDBA8.title: "Ring of Recovery"
+	quest.1DA995D5DFB13EE8.quest_desc: ["&bReach&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1DA995D5DFB13EE8.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.1DA995D5DFB13EE8.title: "Reach"
+	quest.1DD689F612D4E44F.quest_desc: ["&bCracked Sourcestone&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fSourcestone&r."]
+	quest.1DD689F612D4E44F.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.1DD689F612D4E44F.title: "Cracked Sourcestone"
+	quest.1E1276A35FE56A20.quest_desc: ["&bFireward Ring&r - part of the &eArcane Spellcasting&r progression track.\\n\\nRecipe ingredients include: &fCinder Essence&r, &fMithril Scrap&r."]
+	quest.1E1276A35FE56A20.quest_subtitle: "Arcane Spellcasting"
+	quest.1E1276A35FE56A20.title: "Fireward Ring"
+	quest.1E30493871DC245E.quest_desc: ["&bCharm of Second Wind&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1E30493871DC245E.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.1E30493871DC245E.title: "Charm of Second Wind"
+	quest.1E76B67F1C8337DE.quest_desc: ["&bCooldown Upgrade Orb&r - part of the &eArcane Spellcasting&r progression track.\\n\\nRecipe ingredients include: &fRecovery Rune&r, &fEmpty Upgrade Orb&r."]
+	quest.1E76B67F1C8337DE.quest_subtitle: "Arcane Spellcasting"
+	quest.1E76B67F1C8337DE.title: "Cooldown Upgrade Orb"
+	quest.1EB599C43C560D5B.quest_desc: ["&bLesser Focus of Fire&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1EB599C43C560D5B.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.1EB599C43C560D5B.title: "Lesser Focus of Fire"
+	quest.1ECE12DCA806C5BD.quest_desc: ["&bPhoenix's Hood&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1ECE12DCA806C5BD.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.1ECE12DCA806C5BD.title: "Phoenix's Hood"
+	quest.1F30A483C42D79D3.quest_desc: ["&bSourcestone Grate&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fSourcestone&r."]
+	quest.1F30A483C42D79D3.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.1F30A483C42D79D3.title: "Sourcestone Grate"
+	quest.1F62134786D74E81.quest_desc: ["&bLesser Focus of Earth&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1F62134786D74E81.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.1F62134786D74E81.title: "Lesser Focus of Earth"
+	quest.1F7001BDA7CD4662.quest_desc: ["&bUnstable Reliquary&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1F7001BDA7CD4662.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.1F7001BDA7CD4662.title: "Unstable Reliquary"
+	quest.1F97D260B0A530F9.quest_desc: ["&bCharm of Featherlight&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1F97D260B0A530F9.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.1F97D260B0A530F9.title: "Charm of Featherlight"
+	quest.212E9A80D34540FF.quest_desc: ["&bTiamat's Hood&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.212E9A80D34540FF.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.212E9A80D34540FF.title: "Tiamat's Hood"
+	quest.221894781AE72193.quest_desc: ["&bStarbuncle Token&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.221894781AE72193.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.221894781AE72193.title: "Starbuncle Token"
+	quest.224103175456F8A3.quest_desc: ["&bKirin's Tunic&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.224103175456F8A3.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.224103175456F8A3.title: "Kirin's Tunic"
+	quest.22877EA77899D169.quest_desc: ["&bFire Infused Turret&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.22877EA77899D169.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.22877EA77899D169.title: "Fire Infused Turret"
+	quest.23CC263318C1208C.quest_desc: ["&bSpell Mirror&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.23CC263318C1208C.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.23CC263318C1208C.title: "Spell Mirror"
+	quest.2417FC76C5BFE7B5.quest_desc: ["&bGold Grate&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2417FC76C5BFE7B5.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.2417FC76C5BFE7B5.title: "Gold Grate"
+	quest.2422A5C815D9860D.quest_desc: ["&bSilt Essence&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2422A5C815D9860D.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.2422A5C815D9860D.title: "Silt Essence"
+	quest.247C190317DAF832.quest_desc: ["&bCindermancer Hat&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.247C190317DAF832.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.247C190317DAF832.title: "Cindermancer Hat"
+	quest.24D5A692FF24B2DD.quest_desc: ["&bTempestmancer Robes&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.24D5A692FF24B2DD.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.24D5A692FF24B2DD.title: "Tempestmancer Robes"
+	quest.24EF8A42F6AA3606.quest_desc: ["&bKirin's Hood&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.24EF8A42F6AA3606.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.24EF8A42F6AA3606.title: "Kirin's Hood"
+	quest.24F21F33F9BEA8EA.quest_desc: ["&bConjurer's Talisman&r - part of the &eArcane Spellcasting&r progression track.\\n\\nRecipe ingredients include: &fMithril Scrap&r."]
+	quest.24F21F33F9BEA8EA.quest_subtitle: "Arcane Spellcasting"
+	quest.24F21F33F9BEA8EA.title: "Conjurer's Talisman"
+	quest.250E5C7D7825AF99.quest_desc: ["&bEnchanter's Eye&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.250E5C7D7825AF99.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.250E5C7D7825AF99.title: "Enchanter's Eye"
+	quest.253FF181EF1FA153.quest_desc: ["&bSpore Blossom (ground)&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.253FF181EF1FA153.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.253FF181EF1FA153.title: "Spore Blossom (ground)"
+	quest.25A229B986BC97A8.quest_desc: ["&bTempest Essence&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.25A229B986BC97A8.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.25A229B986BC97A8.title: "Tempest Essence"
+	quest.25E9B5DA81E7FD67.quest_desc: ["&bJar of Miner's Wisdom&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.25E9B5DA81E7FD67.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.25E9B5DA81E7FD67.title: "Jar of Miner's Wisdom"
+	quest.25EE680F5B5D08AE.quest_desc: ["&bInfernal Sorcerer Chestplate&r - part of the &eArcane Spellcasting&r progression track.\\n\\nRecipe ingredients include: &fDivine Soulshard&r, &fMithril Weave&r, &fPyromancer Robe&r."]
+	quest.25EE680F5B5D08AE.quest_subtitle: "Arcane Spellcasting"
+	quest.25EE680F5B5D08AE.title: "Infernal Sorcerer Chestplate"
+	quest.2625F58CFA03AEE0.quest_desc: ["&bTempestmancer Hat&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2625F58CFA03AEE0.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.2625F58CFA03AEE0.title: "Tempestmancer Hat"
+	quest.265D7A0F19A5E361.quest_desc: ["&bMiremancer Hat&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.265D7A0F19A5E361.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.265D7A0F19A5E361.title: "Miremancer Hat"
+	quest.269A3DEF2336745D.quest_desc: ["&bFocus of Fire&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.269A3DEF2336745D.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.269A3DEF2336745D.title: "Focus of Fire"
+	quest.269FF429D485A1AC.quest_desc: ["&bSphinx's Hood&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.269FF429D485A1AC.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.269FF429D485A1AC.title: "Sphinx's Hood"
+	quest.27E5A1B0F8010E70.quest_desc: ["&bFlow Splitter Relay&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.27E5A1B0F8010E70.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.27E5A1B0F8010E70.title: "Flow Splitter Relay"
+	quest.29B76A2079934AAF.quest_desc: ["&bCharm of Ender Serenity&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.29B76A2079934AAF.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.29B76A2079934AAF.title: "Charm of Ender Serenity"
+	quest.2AF6873B0CDACB02.quest_desc: ["&bAnima Bangle&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2AF6873B0CDACB02.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.2AF6873B0CDACB02.title: "Anima Bangle"
+	quest.2B7E5851A186BA4D.quest_desc: ["&bNymph's Shoes&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2B7E5851A186BA4D.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.2B7E5851A186BA4D.title: "Nymph's Shoes"
+	quest.2BC6D201114166B8.quest_desc: ["Fire, Water, Air, Earth, and Anima focuses, thread upgrades, and spell turrets."]
+	quest.2BC6D201114166B8.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.2BC6D201114166B8.title: "&bII. Ars Elemental \\& Hybrid Schools"
+	quest.2C49CA8C0EB699E7.quest_desc: ["&bMana Upgrade Orb&r - part of the &eArcane Spellcasting&r progression track.\\n\\nRecipe ingredients include: &fArcane Rune&r, &fEmpty Upgrade Orb&r."]
+	quest.2C49CA8C0EB699E7.quest_subtitle: "Arcane Spellcasting"
+	quest.2C49CA8C0EB699E7.title: "Mana Upgrade Orb"
+	quest.2D4BD2776256589C.quest_desc: ["&bTyros Statue&r - part of the &eArcane Spellcasting&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2D4BD2776256589C.quest_subtitle: "Arcane Spellcasting"
+	quest.2D4BD2776256589C.title: "Tyros Statue"
+	quest.2E2DBB4785064F59.quest_desc: ["&bGilded Sourcestone: Basketweave&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fSourcestone&r."]
+	quest.2E2DBB4785064F59.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.2E2DBB4785064F59.title: "Gilded Sourcestone: Basketweave"
+	quest.2E8BFA6808101B80.quest_desc: ["&bSlipstream Current Elevator&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2E8BFA6808101B80.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.2E8BFA6808101B80.title: "Slipstream Current Elevator"
+	quest.2F1B281270734928.quest_desc: ["&bSourcestone: Large Bricks&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fSourcestone&r."]
+	quest.2F1B281270734928.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.2F1B281270734928.title: "Sourcestone: Large Bricks"
+	quest.3000526EECDDF29F.quest_desc: ["&bVapor Bangle&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3000526EECDDF29F.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.3000526EECDDF29F.title: "Vapor Bangle"
+	quest.30268C303D0714B5.quest_desc: ["&bHellrazor&r - part of the &eArcane Spellcasting&r progression track.\\n\\nRecipe ingredients include: &fDecrepit Scythe&r, &fTimeless Slurry&r."]
+	quest.30268C303D0714B5.quest_subtitle: "Arcane Spellcasting"
+	quest.30268C303D0714B5.title: "Hellrazor"
+	quest.308E0DD5DEB54276.quest_desc: ["&bRedstone Relay&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.308E0DD5DEB54276.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.308E0DD5DEB54276.title: "Redstone Relay"
+	quest.32B945023AFD7D30.quest_desc: ["&bSiren Charm&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.32B945023AFD7D30.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.32B945023AFD7D30.title: "Siren Charm"
+	quest.32EFA6BFF65C9F4C.quest_desc: ["&bEnchanter's Gauntlet&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.32EFA6BFF65C9F4C.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.32EFA6BFF65C9F4C.title: "Enchanter's Gauntlet"
+	quest.33810B21AE707AF8.quest_desc: ["&bFrostward Ring&r - part of the &eArcane Spellcasting&r progression track.\\n\\nRecipe ingredients include: &fMithril Scrap&r, &fPermafrost Shard&r."]
+	quest.33810B21AE707AF8.quest_subtitle: "Arcane Spellcasting"
+	quest.33810B21AE707AF8.title: "Frostward Ring"
+	quest.339922F306DE904A.quest_desc: ["&bFocus of Tempest&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.339922F306DE904A.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.339922F306DE904A.title: "Focus of Tempest"
+	quest.3436258455D1454A.quest_desc: ["&bGreater Conjurer's Talisman&r - part of the &eArcane Spellcasting&r progression track.\\n\\nRecipe ingredients include: &fArcane Rune&r, &fBloody Vellum&r, &fConjurer's Talisman&r."]
+	quest.3436258455D1454A.quest_subtitle: "Arcane Spellcasting"
+	quest.3436258455D1454A.title: "Greater Conjurer's Talisman"
+	quest.343AF80603585A69.quest_desc: ["&bAir Bangle&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.343AF80603585A69.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.343AF80603585A69.title: "Air Bangle"
+	quest.344597E020FB78F5.quest_desc: ["&bOlympian's Pants&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.344597E020FB78F5.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.344597E020FB78F5.title: "Olympian's Pants"
+	quest.3453D5C6F0518ABB.quest_desc: ["&bSmooth Sourcestone Grate&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fSmooth Sourcestone&r."]
+	quest.3453D5C6F0518ABB.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.3453D5C6F0518ABB.title: "Smooth Sourcestone Grate"
+	quest.3502AD6E5709A488.quest_desc: ["&bHydra's Hood&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3502AD6E5709A488.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.3502AD6E5709A488.title: "Hydra's Hood"
+	quest.35827EDB823D110E.quest_desc: ["&bOlympian's Shoes&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.35827EDB823D110E.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.35827EDB823D110E.title: "Olympian's Shoes"
+	quest.3585E53F22E63D5A.quest_desc: ["&bKirin's Shoes&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3585E53F22E63D5A.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.3585E53F22E63D5A.title: "Kirin's Shoes"
+	quest.35DEB18F93613278.quest_desc: ["&bDivine Pearl&r - part of the &eArcane Spellcasting&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.35DEB18F93613278.quest_subtitle: "Arcane Spellcasting"
+	quest.35DEB18F93613278.title: "Divine Pearl"
+	quest.35FAB2893C5295C8.quest_desc: ["&bCharm of Resonant Shield&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.35FAB2893C5295C8.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.35FAB2893C5295C8.title: "Charm of Resonant Shield"
+	quest.36A2B910C43880D4.quest_desc: ["&bMusic Disc&r - part of the &eArcane Spellcasting&r progression track.\\n\\nRecipe ingredients include: &fDisc Fragment&r."]
+	quest.36A2B910C43880D4.quest_subtitle: "Arcane Spellcasting"
+	quest.36A2B910C43880D4.title: "Music Disc"
+	quest.381546388E5122C1.quest_desc: ["&bNereid's Hood&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.381546388E5122C1.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.381546388E5122C1.title: "Nereid's Hood"
+	quest.387B9F9A02737DDF.quest_desc: ["&bSourcestone: Basketweave&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fSourcestone&r."]
+	quest.387B9F9A02737DDF.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.387B9F9A02737DDF.title: "Sourcestone: Basketweave"
+	quest.38CC889A6A6A91E2.quest_desc: ["&bHydra's Tunic&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.38CC889A6A6A91E2.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.38CC889A6A6A91E2.title: "Hydra's Tunic"
+	quest.38CDAFFE328EBCF9.quest_desc: ["&bSourcestone: Small Bricks&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fSourcestone&r."]
+	quest.38CDAFFE328EBCF9.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.38CDAFFE328EBCF9.title: "Sourcestone: Small Bricks"
+	quest.39E1DE6338DB9E18.quest_desc: ["&bArc Prism Lens&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.39E1DE6338DB9E18.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.39E1DE6338DB9E18.title: "Arc Prism Lens"
+	quest.3A6A5757EFBC2D64.quest_desc: ["&bSourcestone Magelight Lantern&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fPolished Sourcestone Magelight Lantern&r, &fSource Gem&r, &fSourcestone&r."]
+	quest.3A6A5757EFBC2D64.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.3A6A5757EFBC2D64.title: "Sourcestone Magelight Lantern"
+	quest.3A7B38CD145D13F6.quest_desc: ["&bSmooth Sourcestone: Large Bricks&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fSourcestone&r."]
+	quest.3A7B38CD145D13F6.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.3A7B38CD145D13F6.title: "Smooth Sourcestone: Large Bricks"
+	quest.3AEF7F72E9E74E3F.quest_desc: ["&bCharm of Ocean's Breath&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3AEF7F72E9E74E3F.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.3AEF7F72E9E74E3F.title: "Charm of Ocean's Breath"
+	quest.3B3B8CC4D6D3F04C.quest_desc: ["&bRing of Expulsion&r - part of the &eArcane Spellcasting&r progression track.\\n\\nRecipe ingredients include: &fMithril Scrap&r."]
+	quest.3B3B8CC4D6D3F04C.quest_subtitle: "Arcane Spellcasting"
+	quest.3B3B8CC4D6D3F04C.title: "Ring of Expulsion"
+	quest.3BA89979B471A5C4.quest_desc: ["&bChaining Prism Lens&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3BA89979B471A5C4.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.3BA89979B471A5C4.title: "Chaining Prism Lens"
+	quest.3BDC77B93A243279.quest_desc: ["&bFocus of Silt&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3BDC77B93A243279.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.3BDC77B93A243279.title: "Focus of Silt"
+	quest.3C7461A28A5F2FA5.quest_desc: ["&bPolished Sourcestone Lantern&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fSourcestone Lantern&r."]
+	quest.3C7461A28A5F2FA5.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.3C7461A28A5F2FA5.title: "Polished Sourcestone Lantern"
+	quest.3C75CB2DCF167183.quest_desc: ["&bNymph's Pants&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3C75CB2DCF167183.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.3C75CB2DCF167183.title: "Nymph's Pants"
+	quest.3C7B78EE0C755DE7.quest_desc: ["&bGilded Sourcestone: Alternating&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fSourcestone&r."]
+	quest.3C7B78EE0C755DE7.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.3C7B78EE0C755DE7.title: "Gilded Sourcestone: Alternating"
+	quest.3C7F287CADADC385.quest_desc: ["&bWizard Robes&r - part of the &eArcane Spellcasting&r progression track.\\n\\nRecipe ingredients include: &fArcane Cloth&r."]
+	quest.3C7F287CADADC385.quest_subtitle: "Arcane Spellcasting"
+	quest.3C7F287CADADC385.title: "Wizard Robes"
+	quest.3CA1A6DF4E6F3BAA.quest_desc: ["&bShriving Stone&r - part of the &eArcane Spellcasting&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3CA1A6DF4E6F3BAA.quest_subtitle: "Arcane Spellcasting"
+	quest.3CA1A6DF4E6F3BAA.title: "Shriving Stone"
+	quest.3CA4AA6704FFC0E7.quest_desc: ["&bCinder Bangle&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3CA4AA6704FFC0E7.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.3CA4AA6704FFC0E7.title: "Cinder Bangle"
+	quest.3CF800E5C8EE7FC9.quest_desc: ["&bPolished Sourcestone Chain&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fSourcestone Chain&r."]
+	quest.3CF800E5C8EE7FC9.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.3CF800E5C8EE7FC9.title: "Polished Sourcestone Chain"
+	quest.3D018BE85CEAA7DD.quest_desc: ["&bGolden Magelight Lantern&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fSource Gem&r."]
+	quest.3D018BE85CEAA7DD.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.3D018BE85CEAA7DD.title: "Golden Magelight Lantern"
+	quest.3D4509494867B7A9.quest_desc: ["&bBannik's Hood&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3D4509494867B7A9.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.3D4509494867B7A9.title: "Bannik's Hood"
+	quest.3EFB38D9DFCB3F95.quest_desc: ["&bManipulation Essence&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3EFB38D9DFCB3F95.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.3EFB38D9DFCB3F95.title: "Manipulation Essence"
+	quest.3EFF6B634E3093D6.quest_desc: ["&bEnergized Core&r - part of the &eArcane Spellcasting&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3EFF6B634E3093D6.quest_subtitle: "Arcane Spellcasting"
+	quest.3EFF6B634E3093D6.title: "Energized Core"
+	quest.40727B5812A527D3.quest_desc: ["&bAbjuration Essence&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.40727B5812A527D3.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.40727B5812A527D3.title: "Abjuration Essence"
+	quest.40CED51EDC683B12.quest_desc: ["&bSmooth Gilded Sourcestone: Large Bricks&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fSourcestone&r."]
+	quest.40CED51EDC683B12.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.40CED51EDC683B12.title: "Smooth Gilded Sourcestone: Large Bricks"
+	quest.40EEFEEF32047261.quest_desc: ["&bGilded Sourcestone: Mosaic&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fSourcestone&r."]
+	quest.40EEFEEF32047261.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.40EEFEEF32047261.title: "Gilded Sourcestone: Mosaic"
+	quest.411149EF1AD4E0C5.quest_desc: ["&bAlchemist's Crown&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.411149EF1AD4E0C5.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.411149EF1AD4E0C5.title: "Alchemist's Crown"
+	quest.415F8D36CD4AEC6D.quest_desc: ["&bSmooth Sourcestone: Alternating&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fSourcestone&r."]
+	quest.415F8D36CD4AEC6D.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.415F8D36CD4AEC6D.title: "Smooth Sourcestone: Alternating"
+	quest.41ACA0693307133F.quest_desc: ["&bRing of Expediency&r - part of the &eArcane Spellcasting&r progression track.\\n\\nRecipe ingredients include: &fMithril Scrap&r."]
+	quest.41ACA0693307133F.quest_subtitle: "Arcane Spellcasting"
+	quest.41ACA0693307133F.title: "Ring of Expediency"
+	quest.42E09EE8BACCDFFE.quest_desc: ["&bTyphon's Pants&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.42E09EE8BACCDFFE.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.42E09EE8BACCDFFE.title: "Typhon's Pants"
+	quest.42F0791AF2A72DF4.quest_desc: ["&bProtective Rune&r - part of the &eArcane Spellcasting&r progression track.\\n\\nRecipe ingredients include: &fBlank Runestone&r."]
+	quest.42F0791AF2A72DF4.quest_subtitle: "Arcane Spellcasting"
+	quest.42F0791AF2A72DF4.title: "Protective Rune"
+	quest.437B04112948BD4A.quest_desc: ["&bNether Brick Pillar&r - part of the &eArcane Spellcasting&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.437B04112948BD4A.quest_subtitle: "Arcane Spellcasting"
+	quest.437B04112948BD4A.title: "Nether Brick Pillar"
+	quest.4390FE7E8C71D984.quest_desc: ["&bFocus of Elemancy&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4390FE7E8C71D984.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.4390FE7E8C71D984.title: "Focus of Elemancy"
+	quest.43B87F8140C469D0.quest_desc: ["&bBannik's Pants&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.43B87F8140C469D0.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.43B87F8140C469D0.title: "Bannik's Pants"
+	quest.43D4C18ECF9A8CF2.quest_desc: ["&bSmooth Gilded Sourcestone: Mosaic&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fSourcestone&r."]
+	quest.43D4C18ECF9A8CF2.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.43D4C18ECF9A8CF2.title: "Smooth Gilded Sourcestone: Mosaic"
+	quest.43DA11ABF2268E7A.quest_desc: ["&bPhoenix's Shoes&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.43DA11ABF2268E7A.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.43DA11ABF2268E7A.title: "Phoenix's Shoes"
+	quest.44C96854D0FC206D.quest_desc: ["&bPoisonward Ring&r - part of the &eArcane Spellcasting&r progression track.\\n\\nRecipe ingredients include: &fMithril Scrap&r, &fNature Rune&r."]
+	quest.44C96854D0FC206D.quest_subtitle: "Arcane Spellcasting"
+	quest.44C96854D0FC206D.title: "Poisonward Ring"
+	quest.44EEB999165814E8.quest_desc: ["&bSourcestone Sconce&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fPolished Sourcestone Sconce&r, &fSourcestone&r."]
+	quest.44EEB999165814E8.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.44EEB999165814E8.title: "Sourcestone Sconce"
+	quest.4579D668D714C12B.quest_desc: ["&bUrn of Endless Waters&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4579D668D714C12B.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.4579D668D714C12B.title: "Urn of Endless Waters"
+	quest.4588E7CDFBFDE937.quest_desc: ["&bSmooth Gilded Sourcestone: Basketweave&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fSourcestone&r."]
+	quest.4588E7CDFBFDE937.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.4588E7CDFBFDE937.title: "Smooth Gilded Sourcestone: Basketweave"
+	quest.45F914C771248B11.quest_desc: ["&bRecovery Rune&r - part of the &eArcane Spellcasting&r progression track.\\n\\nRecipe ingredients include: &fBlank Runestone&r."]
+	quest.45F914C771248B11.quest_subtitle: "Arcane Spellcasting"
+	quest.45F914C771248B11.title: "Recovery Rune"
+	quest.47DEDEAB7911719C.quest_desc: ["&bMithril Weave&r - part of the &eArcane Spellcasting&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.47DEDEAB7911719C.quest_subtitle: "Arcane Spellcasting"
+	quest.47DEDEAB7911719C.title: "Mithril Weave"
+	quest.48148F2F7239827F.quest_desc: ["&bDeceleration Prism Lens&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.48148F2F7239827F.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.48148F2F7239827F.title: "Deceleration Prism Lens"
+	quest.482F1E1041C6064D.quest_desc: ["&bSourcestone Chain&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fPolished Sourcestone Chain&r, &fSourcestone&r."]
+	quest.482F1E1041C6064D.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.482F1E1041C6064D.title: "Sourcestone Chain"
+	quest.4875A5231BFAD9BB.quest_desc: ["&bPyromaniac's Hood&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4875A5231BFAD9BB.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.4875A5231BFAD9BB.title: "Pyromaniac's Hood"
+	quest.48C2F51F4A1E0BB1.quest_desc: ["&bOlympian's Tunic&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.48C2F51F4A1E0BB1.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.48C2F51F4A1E0BB1.title: "Olympian's Tunic"
+	quest.492DF02794ED24AD.quest_desc: ["&bNymph's Hood&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.492DF02794ED24AD.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.492DF02794ED24AD.title: "Nymph's Hood"
+	quest.4A4F266B097E98F5.quest_desc: ["&bPrepared Ice Spider Egg&r - part of the &eArcane Spellcasting&r progression track.\\n\\nRecipe ingredients include: &fIce Spider Egg&r."]
+	quest.4A4F266B097E98F5.quest_subtitle: "Arcane Spellcasting"
+	quest.4A4F266B097E98F5.title: "Prepared Ice Spider Egg"
+	quest.4A501E007A280F73.quest_desc: ["&bWater Infused Turret&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4A501E007A280F73.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.4A501E007A280F73.title: "Water Infused Turret"
+	quest.4B9A9649682DDD18.quest_desc: ["Tempest, Cinder, Mire, Vapor, Silt, and Elemancer tier armor \\& essences."]
+	quest.4B9A9649682DDD18.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.4B9A9649682DDD18.title: "&5III. Ars Elemancy Dual-School Mastery"
+	quest.4BDD020BE1E57E75.quest_desc: ["&bStabilized Warp Index&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4BDD020BE1E57E75.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.4BDD020BE1E57E75.title: "Stabilized Warp Index"
+	quest.4BE2445A3D37E212.quest_desc: ["&bPiercing Prism Lens&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4BE2445A3D37E212.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.4BE2445A3D37E212.title: "Piercing Prism Lens"
+	quest.4C6E08EFEF811137.quest_desc: ["&bSmooth Sourcestone: Small Bricks&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fSourcestone&r."]
+	quest.4C6E08EFEF811137.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.4C6E08EFEF811137.title: "Smooth Sourcestone: Small Bricks"
+	quest.4C8E8E6F62105916.quest_desc: ["&bAdvanced Spell Prism&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nRecipe ingredients include: &fSpell Prism&r."]
+	quest.4C8E8E6F62105916.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.4C8E8E6F62105916.title: "Advanced Spell Prism"
+	quest.4D4429CF8D8BFB9B.quest_desc: ["&bHydra's Pants&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4D4429CF8D8BFB9B.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.4D4429CF8D8BFB9B.title: "Hydra's Pants"
+	quest.4E61BCB19CA86964.quest_desc: ["&bBlood Vial&r - part of the &eArcane Spellcasting&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4E61BCB19CA86964.quest_subtitle: "Arcane Spellcasting"
+	quest.4E61BCB19CA86964.title: "Blood Vial"
+	quest.4F502A997D20C355.quest_desc: ["&bWayfinder&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4F502A997D20C355.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.4F502A997D20C355.title: "Wayfinder"
+	quest.4FABA67A52C7136B.quest_desc: ["&bCindermancer Robes&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4FABA67A52C7136B.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.4FABA67A52C7136B.title: "Cindermancer Robes"
+	quest.511A60F3F09FDE95.quest_desc: ["&bHoming Prism Lens&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.511A60F3F09FDE95.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.511A60F3F09FDE95.title: "Homing Prism Lens"
+	quest.53AC2023C82A16C2.quest_desc: ["&bPortal Frame&r - part of the &eArcane Spellcasting&r progression track.\\n\\nRecipe ingredients include: &fArcane Ingot&r."]
+	quest.53AC2023C82A16C2.quest_subtitle: "Arcane Spellcasting"
+	quest.53AC2023C82A16C2.title: "Portal Frame"
+	quest.5460C6924DDA2E6B.quest_desc: ["&bSmooth Gilded Sourcestone: Alternating&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fSourcestone&r."]
+	quest.5460C6924DDA2E6B.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.5460C6924DDA2E6B.title: "Smooth Gilded Sourcestone: Alternating"
+	quest.55FA2958955DEBB8.quest_desc: ["&bRing of Mana&r - part of the &eArcane Spellcasting&r progression track.\\n\\nRecipe ingredients include: &fArcane Ingot&r."]
+	quest.55FA2958955DEBB8.quest_subtitle: "Arcane Spellcasting"
+	quest.55FA2958955DEBB8.title: "Ring of Mana"
+	quest.568490C4B07087FD.quest_desc: ["&bTiamat's Shoes&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.568490C4B07087FD.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.568490C4B07087FD.title: "Tiamat's Shoes"
+	quest.56F5A90D81D4A868.quest_desc: ["&bWind Warper Relay&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.56F5A90D81D4A868.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.56F5A90D81D4A868.title: "Wind Warper Relay"
+	quest.57AC3E84AA67B367.quest_desc: ["&bAdjustable Spell Turret&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fBasic Spell Turret&r."]
+	quest.57AC3E84AA67B367.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.57AC3E84AA67B367.title: "Adjustable Spell Turret"
+	quest.586F1F6B7008D8AF.quest_desc: ["&bSmooth Gilded Sourcestone: Small Bricks&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fSourcestone&r."]
+	quest.586F1F6B7008D8AF.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.586F1F6B7008D8AF.title: "Smooth Gilded Sourcestone: Small Bricks"
+	quest.588BC93B32E6A936.quest_desc: ["&bArcane Ingot&r - part of the &eArcane Spellcasting&r progression track.\\n\\nRecipe ingredients include: &fArcane Essence&r."]
+	quest.588BC93B32E6A936.quest_subtitle: "Arcane Spellcasting"
+	quest.588BC93B32E6A936.title: "Arcane Ingot"
+	quest.59A3F6F1D280F8C6.quest_desc: ["&bFocus of Vapor&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.59A3F6F1D280F8C6.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.59A3F6F1D280F8C6.title: "Focus of Vapor"
+	quest.59A76E665326F071.quest_desc: ["&bGolden Chain&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.59A76E665326F071.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.59A76E665326F071.title: "Golden Chain"
+	quest.5A68027022A69F2C.quest_desc: ["&bGreater Oakskin Elixir&r - part of the &eArcane Spellcasting&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5A68027022A69F2C.quest_subtitle: "Arcane Spellcasting"
+	quest.5A68027022A69F2C.title: "Greater Oakskin Elixir"
+	quest.5B33A84888A819A7.quest_desc: ["&bSpellcaster Bag&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5B33A84888A819A7.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.5B33A84888A819A7.title: "Spellcaster Bag"
+	quest.5BA02BB421F47073.quest_desc: ["&bFocus of Water&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5BA02BB421F47073.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.5BA02BB421F47073.title: "Focus of Water"
+	quest.5CF2E5109F07D10A.quest_desc: ["&bCharm of Snowstride&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5CF2E5109F07D10A.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.5CF2E5109F07D10A.title: "Charm of Snowstride"
+	quest.5D62A968608143DB.quest_desc: ["&bTempest Bangle&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5D62A968608143DB.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.5D62A968608143DB.title: "Tempest Bangle"
+	quest.5E5B10AD2164E7CB.quest_desc: ["&bHeavy Chain&r - part of the &eArcane Spellcasting&r progression track.\\n\\nRecipe ingredients include: &fMithril Scrap&r."]
+	quest.5E5B10AD2164E7CB.quest_subtitle: "Arcane Spellcasting"
+	quest.5E5B10AD2164E7CB.title: "Heavy Chain"
+	quest.5ED9F7D35006850C.quest_desc: ["&bLava Essence&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5ED9F7D35006850C.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.5ED9F7D35006850C.title: "Lava Essence"
+	quest.5F034EE4F162F5EC.quest_desc: ["&bWayward Compass&r - part of the &eArcane Spellcasting&r progression track.\\n\\nRecipe ingredients include: &fArcane Essence&r."]
+	quest.5F034EE4F162F5EC.quest_subtitle: "Arcane Spellcasting"
+	quest.5F034EE4F162F5EC.title: "Wayward Compass"
+	quest.5F90502D52F7FBCD.quest_desc: ["&bRing of Visibility&r - part of the &eArcane Spellcasting&r progression track.\\n\\nRecipe ingredients include: &fMithril Scrap&r."]
+	quest.5F90502D52F7FBCD.quest_subtitle: "Arcane Spellcasting"
+	quest.5F90502D52F7FBCD.title: "Ring of Visibility"
+	quest.6058508C4416997F.quest_desc: ["&bGolden Lantern&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6058508C4416997F.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.6058508C4416997F.title: "Golden Lantern"
+	quest.6062F721112C65B4.quest_desc: ["&bTimeless Slurry&r - part of the &eArcane Spellcasting&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6062F721112C65B4.quest_subtitle: "Arcane Spellcasting"
+	quest.6062F721112C65B4.title: "Timeless Slurry"
+	quest.6079347A0AEE20E5.quest_desc: ["&bSphinx's Pants&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6079347A0AEE20E5.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.6079347A0AEE20E5.title: "Sphinx's Pants"
+	quest.60B6F545E9237F76.quest_desc: ["&bNymph's Tunic&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.60B6F545E9237F76.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.60B6F545E9237F76.title: "Nymph's Tunic"
+	quest.60F17CEB48244B7F.quest_desc: ["&bThe Chronicle&r - part of the &eArcane Spellcasting&r progression track.\\n\\nRecipe ingredients include: &fArcane Ingot&r."]
+	quest.60F17CEB48244B7F.quest_subtitle: "Arcane Spellcasting"
+	quest.60F17CEB48244B7F.title: "The Chronicle"
+	quest.612D60BE2F08F5A5.quest_desc: ["&bFlashing Archwood Sapling&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nRecipe ingredients include: &fAir Essence&r, &fCascading Archwood Sapling&r, &fFlourishing Archwood Sapling&r, &fVexing Archwood Sapling&r, &fBlazing Archwood Sapling&r."]
+	quest.612D60BE2F08F5A5.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.612D60BE2F08F5A5.title: "Flashing Archwood Sapling"
+	quest.613C25F5A76D8F44.quest_desc: ["&bGiant Experience Gem&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fGreater Experience Gem&r, &fGargantuan Experience Gem&r."]
+	quest.613C25F5A76D8F44.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.613C25F5A76D8F44.title: "Giant Experience Gem"
+	quest.6163BDBE901EDE5D.quest_desc: ["&bEnchanter's Horn&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6163BDBE901EDE5D.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.6163BDBE901EDE5D.title: "Enchanter's Horn"
+	quest.619E36E4F7CEE9EF.quest_desc: ["&bFocus of Earth&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.619E36E4F7CEE9EF.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.619E36E4F7CEE9EF.title: "Focus of Earth"
+	quest.61B2D793E49BB0C2.quest_desc: ["&bHydra's Shoes&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.61B2D793E49BB0C2.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.61B2D793E49BB0C2.title: "Hydra's Shoes"
+	quest.61EFCD60EBAD3FBD.quest_desc: ["&bSummoning&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.61EFCD60EBAD3FBD.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.61EFCD60EBAD3FBD.title: "Summoning"
+	quest.61F1247F890F978E.quest_desc: ["&bPhoenix's Pants&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.61F1247F890F978E.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.61F1247F890F978E.title: "Phoenix's Pants"
+	quest.6230F046C5A4A835.quest_desc: ["&bElemancer Hat&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6230F046C5A4A835.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.6230F046C5A4A835.title: "Elemancer Hat"
+	quest.62FBC1D725437A7C.quest_desc: ["&bDeep Depositor Relay&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.62FBC1D725437A7C.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.62FBC1D725437A7C.title: "Deep Depositor Relay"
+	quest.630F61B010160FA8.quest_desc: ["&bNereid's Pants&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.630F61B010160FA8.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.630F61B010160FA8.title: "Nereid's Pants"
+	quest.63D33EF415906648.quest_desc: ["&bSoul Brazier&r - part of the &eArcane Spellcasting&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.63D33EF415906648.quest_subtitle: "Arcane Spellcasting"
+	quest.63D33EF415906648.title: "Soul Brazier"
+	quest.6439AFE6B098A9C0.quest_desc: ["&bLesser Focus of Water&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6439AFE6B098A9C0.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.6439AFE6B098A9C0.title: "Lesser Focus of Water"
+	quest.64E59468F7C67997.quest_desc: ["&bGreater Invisibility Elixir&r - part of the &eArcane Spellcasting&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.64E59468F7C67997.quest_subtitle: "Arcane Spellcasting"
+	quest.64E59468F7C67997.title: "Greater Invisibility Elixir"
+	quest.653C04512BCD7854.quest_desc: ["Ritual Braziers, Source Relays, Starbuncle logistics, and Ars Technica wrenches."]
+	quest.653C04512BCD7854.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.653C04512BCD7854.title: "&dI. Ars Nouveau, Additions, Technica \\& Starbuncles"
+	quest.6587B97032493F8A.quest_desc: ["&bGilded Sourcestone: Large Bricks&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fSourcestone&r."]
+	quest.6587B97032493F8A.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.6587B97032493F8A.title: "Gilded Sourcestone: Large Bricks"
+	quest.6679A58C5D1E14D1.quest_desc: ["&bConjuration Essence&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6679A58C5D1E14D1.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.6679A58C5D1E14D1.title: "Conjuration Essence"
+	quest.675EF57B17F5E4E0.quest_desc: ["&bCooked Ice Spider Egg&r - part of the &eArcane Spellcasting&r progression track.\\n\\nRecipe ingredients include: &fPrepared Ice Spider Egg&r."]
+	quest.675EF57B17F5E4E0.quest_subtitle: "Arcane Spellcasting"
+	quest.675EF57B17F5E4E0.title: "Cooked Ice Spider Egg"
+	quest.6780F9A604F1B733.quest_desc: ["&bSmooth Sourcestone: Basketweave&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fSourcestone&r."]
+	quest.6780F9A604F1B733.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.6780F9A604F1B733.title: "Smooth Sourcestone: Basketweave"
+	quest.67BE734E0DCDE224.quest_desc: ["&bScry Crystal&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.67BE734E0DCDE224.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.67BE734E0DCDE224.title: "Scry Crystal"
+	quest.680B9956260CE6E3.quest_desc: ["&bSummoner's Bangle&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.680B9956260CE6E3.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.680B9956260CE6E3.title: "Summoner's Bangle"
+	quest.686CA9A85C6552C5.quest_desc: ["&bFire Bangle&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.686CA9A85C6552C5.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.686CA9A85C6552C5.title: "Fire Bangle"
+	quest.6893DAA961225958.quest_desc: ["&bGreater Evasion Elixir&r - part of the &eArcane Spellcasting&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6893DAA961225958.quest_subtitle: "Arcane Spellcasting"
+	quest.6893DAA961225958.title: "Greater Evasion Elixir"
+	quest.6A0BBEE7BD8CCCB5.quest_desc: ["&bElemancer Robes&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6A0BBEE7BD8CCCB5.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.6A0BBEE7BD8CCCB5.title: "Elemancer Robes"
+	quest.6A375FE50CF3ABBE.quest_desc: ["&bAlakarkinos Charm&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6A375FE50CF3ABBE.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.6A375FE50CF3ABBE.title: "Alakarkinos Charm"
+	quest.6B41A6F4B107DA8C.quest_desc: ["&bTiamat's Pants&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6B41A6F4B107DA8C.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.6B41A6F4B107DA8C.title: "Tiamat's Pants"
+	quest.6BB8C0C3282E25B3.quest_desc: ["&bFocus of Necromancy&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6BB8C0C3282E25B3.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.6BB8C0C3282E25B3.title: "Focus of Necromancy"
+	quest.6C946361D0E9773C.quest_desc: ["&bDecor Blossom&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6C946361D0E9773C.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.6C946361D0E9773C.title: "Decor Blossom"
+	quest.6CB1CA134562AAFD.quest_desc: ["&bCharm of Unyielding Magic&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6CB1CA134562AAFD.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.6CB1CA134562AAFD.title: "Charm of Unyielding Magic"
+	quest.6D021C8976E097BF.quest_desc: ["&bAmulet of Concentration&r - part of the &eArcane Spellcasting&r progression track.\\n\\nRecipe ingredients include: &fMithril Ingot&r, &fMithril Scrap&r."]
+	quest.6D021C8976E097BF.quest_subtitle: "Arcane Spellcasting"
+	quest.6D021C8976E097BF.title: "Amulet of Concentration"
+	quest.6E27F86789105B35.quest_desc: ["&bGreen Magebloom Bed&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6E27F86789105B35.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.6E27F86789105B35.title: "Green Magebloom Bed"
+	quest.6E4F8AA0036205ED.quest_desc: ["&bFiery Collector Relay&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6E4F8AA0036205ED.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.6E4F8AA0036205ED.title: "Fiery Collector Relay"
+	quest.6E65056CDAC12C3B.quest_desc: ["&bFocus of Mire&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6E65056CDAC12C3B.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.6E65056CDAC12C3B.title: "Focus of Mire"
+	quest.6E760AD40C915535.quest_desc: ["&bFrosted Helve&r - part of the &eArcane Spellcasting&r progression track.\\n\\nRecipe ingredients include: &fArcane Ingot&r, &fFrozen Bone&r."]
+	quest.6E760AD40C915535.quest_subtitle: "Arcane Spellcasting"
+	quest.6E760AD40C915535.title: "Frosted Helve"
+	quest.6F0B8D91F834A0CC.quest_desc: ["&bAugment Arrow: Amplify&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6F0B8D91F834A0CC.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.6F0B8D91F834A0CC.title: "Augment Arrow: Amplify"
+	quest.6FD6278DF3D14E57.quest_desc: ["&bSphinx's Shoes&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6FD6278DF3D14E57.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.6FD6278DF3D14E57.title: "Sphinx's Shoes"
+	quest.7039BDC2289EF435.quest_desc: ["&bFlarecannon Charm&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7039BDC2289EF435.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.7039BDC2289EF435.title: "Flarecannon Charm"
+	quest.709A898ADED550B5.quest_desc: ["&bExperience Gem&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fGreater Experience Gem&r."]
+	quest.709A898ADED550B5.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.709A898ADED550B5.title: "Experience Gem"
+	quest.70D68F3F704F395F.quest_desc: ["&bSphinx's Tunic&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.70D68F3F704F395F.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.70D68F3F704F395F.title: "Sphinx's Tunic"
+	quest.71367D9CC2F05B77.quest_desc: ["&bMagmatic Current Elevator&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.71367D9CC2F05B77.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.71367D9CC2F05B77.title: "Magmatic Current Elevator"
+	quest.716EDD631D88A4BC.quest_desc: ["&bLegionnaire Flamberge&r - part of the &eArcane Spellcasting&r progression track.\\n\\nRecipe ingredients include: &fDecrepit Flamberge&r, &fTimeless Slurry&r."]
+	quest.716EDD631D88A4BC.quest_subtitle: "Arcane Spellcasting"
+	quest.716EDD631D88A4BC.title: "Legionnaire Flamberge"
+	quest.7171BB3E3BEA3B17.quest_desc: ["&bSiltmancer Robes&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7171BB3E3BEA3B17.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.7171BB3E3BEA3B17.title: "Siltmancer Robes"
+	quest.71DEB47C7B5E8EB8.quest_desc: ["&bPyromaniac's Pants&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.71DEB47C7B5E8EB8.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.71DEB47C7B5E8EB8.title: "Pyromaniac's Pants"
+	quest.71E0D7A30FAFECFA.quest_desc: ["&bKirin's Pants&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.71E0D7A30FAFECFA.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.71E0D7A30FAFECFA.title: "Kirin's Pants"
+	quest.71F9F1A9EEEC81C8.quest_desc: ["&bTyphon's Tunic&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.71F9F1A9EEEC81C8.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.71F9F1A9EEEC81C8.title: "Typhon's Tunic"
+	quest.72EAC254B930FC32.quest_desc: ["&bAmethyst Resonance Charm&r - part of the &eArcane Spellcasting&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.72EAC254B930FC32.quest_subtitle: "Arcane Spellcasting"
+	quest.72EAC254B930FC32.title: "Amethyst Resonance Charm"
+	quest.738D83A3119CD5A2.quest_desc: ["&bSmooth Sourcestone: Mosaic&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fSourcestone&r."]
+	quest.738D83A3119CD5A2.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.738D83A3119CD5A2.title: "Smooth Sourcestone: Mosaic"
+	quest.73AF50A95EA923DD.quest_desc: ["&bWater Bangle&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.73AF50A95EA923DD.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.73AF50A95EA923DD.title: "Water Bangle"
+	quest.7453F36B5E68B1C0.quest_desc: ["&bBasic Spell Turret&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fAdjustable Spell Turret&r."]
+	quest.7453F36B5E68B1C0.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.7453F36B5E68B1C0.title: "Basic Spell Turret"
+	quest.7526ED7934F4FB8E.quest_desc: ["&bRitual Brazier Relay&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7526ED7934F4FB8E.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.7526ED7934F4FB8E.title: "Ritual Brazier Relay"
+	quest.75976B05BAA175E0.quest_desc: ["&bGargantuan Experience Gem&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fGiant Experience Gem&r."]
+	quest.75976B05BAA175E0.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.75976B05BAA175E0.title: "Gargantuan Experience Gem"
+	quest.76888F1541489E65.quest_desc: ["&bNereid's Tunic&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.76888F1541489E65.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.76888F1541489E65.title: "Nereid's Tunic"
+	quest.77CB4F8160F53251.quest_desc: ["&bMiremancer Robes&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.77CB4F8160F53251.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.77CB4F8160F53251.title: "Miremancer Robes"
+	quest.78C31E73A78AE8AD.quest_desc: ["&bManipulation Infused Turret&r - part of the &eElemental Focuses \\& Armor&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.78C31E73A78AE8AD.quest_subtitle: "Elemental Focuses \\& Armor"
+	quest.78C31E73A78AE8AD.title: "Manipulation Infused Turret"
+	quest.78E044704AD72429.quest_desc: ["&bFirefly Jar&r - part of the &eArcane Spellcasting&r progression track.\\n\\nRecipe ingredients include: &fArcane Essence&r."]
+	quest.78E044704AD72429.quest_subtitle: "Arcane Spellcasting"
+	quest.78E044704AD72429.title: "Firefly Jar"
+	quest.79374340F3CC0FA2.quest_desc: ["&bSource Gem Block&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.79374340F3CC0FA2.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.79374340F3CC0FA2.title: "Source Gem Block"
+	quest.793C3CC5353DFF6F.quest_desc: ["&bVapormancer Hat&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.793C3CC5353DFF6F.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.793C3CC5353DFF6F.title: "Vapormancer Hat"
+	quest.798F0BF3D4348E3A.quest_desc: ["&bCharm of Emberward&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.798F0BF3D4348E3A.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.798F0BF3D4348E3A.title: "Charm of Emberward"
+	quest.7A4F32F8B4291220.quest_desc: ["&bSiltmancer Hat&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7A4F32F8B4291220.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.7A4F32F8B4291220.title: "Siltmancer Hat"
+	quest.7A64D8FCFF35FE64.quest_desc: ["Arcane Anvils, legendary spellbooks, Eldritch manuscripts, and School Upgrade Orbs."]
+	quest.7A64D8FCFF35FE64.quest_subtitle: "Arcane Spellcasting"
+	quest.7A64D8FCFF35FE64.title: "&4IV. Iron's Spells Arcane Ink, Upgrade Orbs \\& Tomes"
+	quest.7A9DF696B912477E.quest_desc: ["&bCracked Sourcestone: Small Bricks&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fSourcestone&r."]
+	quest.7A9DF696B912477E.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.7A9DF696B912477E.title: "Cracked Sourcestone: Small Bricks"
+	quest.7B15E0CED5B60A02.quest_desc: ["&bCharm of Gilded Friendship&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7B15E0CED5B60A02.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.7B15E0CED5B60A02.title: "Charm of Gilded Friendship"
+	quest.7D6A93DFC43F7FF5.quest_desc: ["&bSourcestone: Alternating&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fSourcestone&r."]
+	quest.7D6A93DFC43F7FF5.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.7D6A93DFC43F7FF5.title: "Sourcestone: Alternating"
+	quest.7D99252C6CC6FD18.quest_desc: ["&bMire Bangle&r - part of the &eElemancy Spellbooks \\& Focuses&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7D99252C6CC6FD18.quest_subtitle: "Elemancy Spellbooks \\& Focuses"
+	quest.7D99252C6CC6FD18.title: "Mire Bangle"
+	quest.7DA4C909BC94F442.quest_desc: ["&bBlue Magebloom Bed&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7DA4C909BC94F442.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.7DA4C909BC94F442.title: "Blue Magebloom Bed"
+	quest.7DFE79D2C8A297F2.quest_desc: ["&bGreater Experience Gem&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nRecipe ingredients include: &fExperience Gem&r, &fGiant Experience Gem&r."]
+	quest.7DFE79D2C8A297F2.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.7DFE79D2C8A297F2.title: "Greater Experience Gem"
+	quest.7E25E1899E0AE43D.quest_desc: ["&bHandy Haversack&r - part of the &eSource \\& Spell Infrastructure&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7E25E1899E0AE43D.quest_subtitle: "Source \\& Spell Infrastructure"
+	quest.7E25E1899E0AE43D.title: "Handy Haversack"
+	quest.7F73E0F46B58E848.quest_desc: ["&bBook Stack&r - part of the &eArcane Spellcasting&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7F73E0F46B58E848.quest_subtitle: "Arcane Spellcasting"
+	quest.7F73E0F46B58E848.title: "Book Stack"
+	quest.7FCBC4B5BBB21FE9.quest_desc: ["&bTwilight Gale&r - part of the &eArcane Spellcasting&r progression track.\\n\\nRecipe ingredients include: &fBottle o' Lightning&r, &fWeapon Parts&r."]
+	quest.7FCBC4B5BBB21FE9.quest_subtitle: "Arcane Spellcasting"
+	quest.7FCBC4B5BBB21FE9.title: "Twilight Gale"
+}

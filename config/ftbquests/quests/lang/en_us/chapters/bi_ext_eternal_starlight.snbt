@@ -1,0 +1,596 @@
+{
+	quest.0132DD4CD214F3F9.quest_desc: ["&bDead Crystallum Coral Fan&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0132DD4CD214F3F9.quest_subtitle: "Starlight Resources"
+	quest.0132DD4CD214F3F9.title: "Dead Crystallum Coral Fan"
+	quest.015D1330CAF14D01.quest_desc: ["&bPolished Grimstone Tiles&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fCobbled Grimstone&r, &fGrimstone&r, &fGrimstone Bricks&r, &fGrimstone Tiles&r, &fPolished Grimstone&r."]
+	quest.015D1330CAF14D01.quest_subtitle: "Starlight Exploration"
+	quest.015D1330CAF14D01.title: "Polished Grimstone Tiles"
+	quest.0174C39AD8140C96.quest_desc: ["&bBonemore&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0174C39AD8140C96.quest_subtitle: "Starlight Resources"
+	quest.0174C39AD8140C96.title: "Bonemore"
+	quest.01A1B36F28842609.quest_desc: ["&bGrimstone Redstone Ore&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.01A1B36F28842609.quest_subtitle: "Starlight Resources"
+	quest.01A1B36F28842609.title: "Grimstone Redstone Ore"
+	quest.01B762CD1BD76CEB.quest_desc: ["&bBlock of Raw Amaramber&r - part of the &eStarlight Resources&r progression track.\\n\\nRecipe ingredients include: &fRaw Amaramber&r."]
+	quest.01B762CD1BD76CEB.quest_subtitle: "Starlight Resources"
+	quest.01B762CD1BD76CEB.title: "Block of Raw Amaramber"
+	quest.0224BFE35BD56345.quest_desc: ["&bNightfall Mud Malarite Ore&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0224BFE35BD56345.quest_subtitle: "Starlight Resources"
+	quest.0224BFE35BD56345.title: "Nightfall Mud Malarite Ore"
+	quest.0268AAB8DD67BF3B.quest_desc: ["&bEclipse Core&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0268AAB8DD67BF3B.quest_subtitle: "Starlight Resources"
+	quest.0268AAB8DD67BF3B.title: "Eclipse Core"
+	quest.03354AE15EC0BB7E.quest_desc: ["&bPungency Fruit Axe&r - part of the &eStarlight Resources&r progression track.\\n\\nRecipe ingredients include: &fMalarite Axe&r, &fPungency Fruit&r, &fSmithing Template&r."]
+	quest.03354AE15EC0BB7E.quest_subtitle: "Starlight Resources"
+	quest.03354AE15EC0BB7E.title: "Pungency Fruit Axe"
+	quest.03580727B8143947.quest_desc: ["&bTorreya Planks&r - part of the &eStarlight Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.03580727B8143947.quest_subtitle: "Starlight Exploration"
+	quest.03580727B8143947.title: "Torreya Planks"
+	quest.0467DCA7ED8C2C0A.quest_desc: ["&bPungency Fruit Seeds&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0467DCA7ED8C2C0A.quest_subtitle: "Starlight Resources"
+	quest.0467DCA7ED8C2C0A.title: "Pungency Fruit Seeds"
+	quest.0573AD69364B19C5.quest_desc: ["&bWaxed Golem Steel Jet&r - part of the &eStarlight Arsenal&r progression track.\\n\\nRecipe ingredients include: &fGolem Steel Jet&r, &fRaw Amaramber&r."]
+	quest.0573AD69364B19C5.quest_subtitle: "Starlight Arsenal"
+	quest.0573AD69364B19C5.title: "Waxed Golem Steel Jet"
+	quest.05762ECB0E66D594.quest_desc: ["&bJinglestem Sandwich&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fJinglestem Crisp&r."]
+	quest.05762ECB0E66D594.quest_subtitle: "Starlight Exploration"
+	quest.05762ECB0E66D594.title: "Jinglestem Sandwich"
+	quest.068C64FE9C88DBD9.quest_desc: ["&bCrinoa Porridge&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fCrinoa&r."]
+	quest.068C64FE9C88DBD9.quest_subtitle: "Starlight Exploration"
+	quest.068C64FE9C88DBD9.title: "Crinoa Porridge"
+	quest.0713AADF295835DB.quest_desc: ["&bDeepsilver Bars&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fDeepsilver Ingot&r."]
+	quest.0713AADF295835DB.quest_subtitle: "Starlight Exploration"
+	quest.0713AADF295835DB.title: "Deepsilver Bars"
+	quest.0753B6E9A85668F3.quest_desc: ["&bGrimstone Deepsilver Ore&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0753B6E9A85668F3.quest_subtitle: "Starlight Resources"
+	quest.0753B6E9A85668F3.title: "Grimstone Deepsilver Ore"
+	quest.07F9B9AFA9B0908C.quest_desc: ["&bLunar Wood&r - part of the &eStarlight Resources&r progression track.\\n\\nRecipe ingredients include: &fLunar Log&r."]
+	quest.07F9B9AFA9B0908C.quest_subtitle: "Starlight Resources"
+	quest.07F9B9AFA9B0908C.title: "Lunar Wood"
+	quest.09690B50E3975340.quest_desc: ["&bAir Sac Arrow&r - part of the &eStarlight Arsenal&r progression track.\\n\\nRecipe ingredients include: &fDusted Shard&r, &fRookfish Air Sac&r."]
+	quest.09690B50E3975340.quest_subtitle: "Starlight Arsenal"
+	quest.09690B50E3975340.title: "Air Sac Arrow"
+	quest.09DF3983DFAAF410.quest_desc: ["&bBanyin Wood&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fBanyin Log&r."]
+	quest.09DF3983DFAAF410.quest_subtitle: "Starlight Exploration"
+	quest.09DF3983DFAAF410.title: "Banyin Wood"
+	quest.0A2A278431BD7FB4.quest_desc: ["&bCrystallized Sand&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0A2A278431BD7FB4.quest_subtitle: "Starlight Resources"
+	quest.0A2A278431BD7FB4.title: "Crystallized Sand"
+	quest.0C7BFF3BC6557734.quest_desc: ["&bCrystallized Lunar Grass&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0C7BFF3BC6557734.quest_subtitle: "Starlight Resources"
+	quest.0C7BFF3BC6557734.title: "Crystallized Lunar Grass"
+	quest.0D255BF7B25D4B24.quest_desc: ["&bVoidstone Deepsilver Ore&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0D255BF7B25D4B24.quest_subtitle: "Starlight Resources"
+	quest.0D255BF7B25D4B24.title: "Voidstone Deepsilver Ore"
+	quest.0F8560F7DD0BAF6B.quest_desc: ["&bBlock of Oxidized Golem Steel&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fOxidized Golem Steel Ingot&r."]
+	quest.0F8560F7DD0BAF6B.quest_subtitle: "Starlight Exploration"
+	quest.0F8560F7DD0BAF6B.title: "Block of Oxidized Golem Steel"
+	quest.0FE7F6BE25F4D1C6.quest_desc: ["&bHaze Ice Bricks&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fHaze Ice&r."]
+	quest.0FE7F6BE25F4D1C6.quest_subtitle: "Starlight Exploration"
+	quest.0FE7F6BE25F4D1C6.title: "Haze Ice Bricks"
+	quest.0FF73F6E62B28626.quest_desc: ["&bCrystalborn Catalyst&r - part of the &eStarlight Resources&r progression track.\\n\\nRecipe ingredients include: &fCinder Brick&r, &fTooth of Hunger&r."]
+	quest.0FF73F6E62B28626.quest_subtitle: "Starlight Resources"
+	quest.0FF73F6E62B28626.title: "Crystalborn Catalyst"
+	quest.109F00788299389A.quest_desc: ["&bRaw Flowglaze&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.109F00788299389A.quest_subtitle: "Starlight Resources"
+	quest.109F00788299389A.title: "Raw Flowglaze"
+	quest.10C491096423C6F8.quest_desc: ["&bUnrealium Hoe&r - part of the &eStarlight Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.10C491096423C6F8.quest_subtitle: "Starlight Arsenal"
+	quest.10C491096423C6F8.title: "Unrealium Hoe"
+	quest.116085D2A839772D.quest_desc: ["&bSpringstone&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.116085D2A839772D.quest_subtitle: "Starlight Resources"
+	quest.116085D2A839772D.title: "Springstone"
+	quest.11CF3B1B05132132.quest_desc: ["&bStarcore&r - part of the &eStarlight Resources&r progression track.\\n\\nRecipe ingredients include: &fEternal Ice Starcore Ore&r, &fGrimstone Starcore Ore&r, &fHaze Ice Starcore Ore&r, &fBlock of Starcore&r, &fVoidstone Starcore Ore&r."]
+	quest.11CF3B1B05132132.quest_subtitle: "Starlight Resources"
+	quest.11CF3B1B05132132.title: "Starcore"
+	quest.11E1F80D87BC43FE.quest_desc: ["&bGolem Steel Tiles&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fBlock of Golem Steel&r."]
+	quest.11E1F80D87BC43FE.quest_subtitle: "Starlight Exploration"
+	quest.11E1F80D87BC43FE.title: "Golem Steel Tiles"
+	quest.125E97A3042E982B.quest_desc: ["&bAmaramber Nugget&r - part of the &eStarlight Resources&r progression track.\\n\\nRecipe ingredients include: &fAmaramber Axe&r, &fAmaramber Chestplate&r, &fAmaramber Hoe&r, &fAmaramber Ingot&r, &fAmaramber Mask&r."]
+	quest.125E97A3042E982B.quest_subtitle: "Starlight Resources"
+	quest.125E97A3042E982B.title: "Amaramber Nugget"
+	quest.1279E523A66881BA.quest_desc: ["Enter the Eternal Starlight dimension, explore Abyssal \\& Crystal biomes, refine Aethersent, Thioquartz, and Amaramber, and conquer its bosses."]
+	quest.1279E523A66881BA.quest_subtitle: "Aethersent, Amaramber, Thermal Springstone \\& Bosses"
+	quest.1279E523A66881BA.title: "&3Eternal Starlight Dimension"
+	quest.13C321310FB77DAF.quest_desc: ["&bOxidized Golem Steel Grate&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fBlock of Oxidized Golem Steel&r."]
+	quest.13C321310FB77DAF.quest_subtitle: "Starlight Exploration"
+	quest.13C321310FB77DAF.title: "Oxidized Golem Steel Grate"
+	quest.14113A9C92B98A5E.quest_desc: ["&bChiseled Grimstone&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fCobbled Grimstone&r, &fGrimstone&r."]
+	quest.14113A9C92B98A5E.quest_subtitle: "Starlight Exploration"
+	quest.14113A9C92B98A5E.title: "Chiseled Grimstone"
+	quest.1440BAD1E35985E0.quest_desc: ["&bNebulaite Bricks&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fNebulaite&r."]
+	quest.1440BAD1E35985E0.quest_subtitle: "Starlight Exploration"
+	quest.1440BAD1E35985E0.title: "Nebulaite Bricks"
+	quest.15337CBDFCEDE93B.quest_desc: ["&bBlock of Glacite&r - part of the &eStarlight Resources&r progression track.\\n\\nRecipe ingredients include: &fGlacite Shard&r."]
+	quest.15337CBDFCEDE93B.quest_subtitle: "Starlight Resources"
+	quest.15337CBDFCEDE93B.title: "Block of Glacite"
+	quest.1553A83012FAF71A.quest_desc: ["&bAmaramber Arrow&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1553A83012FAF71A.quest_subtitle: "Starlight Resources"
+	quest.1553A83012FAF71A.title: "Amaramber Arrow"
+	quest.15C6E1DF08B54547.quest_desc: ["&bAethersent Nugget&r - part of the &eStarlight Resources&r progression track.\\n\\nRecipe ingredients include: &fAethersent Boots&r, &fAethersent Bottoms&r, &fAethersent Cape&r, &fAethersent Hood&r, &fAethersent Ingot&r."]
+	quest.15C6E1DF08B54547.quest_subtitle: "Starlight Resources"
+	quest.15C6E1DF08B54547.title: "Aethersent Nugget"
+	quest.168FFB03D707D454.quest_desc: ["&bAmaramber Bricks&r - part of the &eStarlight Resources&r progression track.\\n\\nRecipe ingredients include: &fAmaramber Ingot&r, &fBlock of Raw Amaramber&r."]
+	quest.168FFB03D707D454.quest_subtitle: "Starlight Resources"
+	quest.168FFB03D707D454.title: "Amaramber Bricks"
+	quest.16B03F3DB949C30F.quest_desc: ["&bDead Crystallum Coral&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.16B03F3DB949C30F.quest_subtitle: "Starlight Resources"
+	quest.16B03F3DB949C30F.title: "Dead Crystallum Coral"
+	quest.1754921C66D457A6.quest_desc: ["&bLunaris Cactus Gel&r - part of the &eStarlight Resources&r progression track.\\n\\nRecipe ingredients include: &fLunaris Cactus Fruit&r, &fLunaris Cactus Gel Block&r."]
+	quest.1754921C66D457A6.quest_subtitle: "Starlight Resources"
+	quest.1754921C66D457A6.title: "Lunaris Cactus Gel"
+	quest.17D8CDD6BE9C26A8.quest_desc: ["&bShivering Gel&r - part of the &eStarlight Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.17D8CDD6BE9C26A8.quest_subtitle: "Starlight Arsenal"
+	quest.17D8CDD6BE9C26A8.title: "Shivering Gel"
+	quest.184422D0CF6A61B9.quest_desc: ["&bBlue Crystal Moss Block&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.184422D0CF6A61B9.quest_subtitle: "Starlight Resources"
+	quest.184422D0CF6A61B9.title: "Blue Crystal Moss Block"
+	quest.189AFA443565BF2D.quest_desc: ["&bBlue Crystalfleur&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.189AFA443565BF2D.quest_subtitle: "Starlight Resources"
+	quest.189AFA443565BF2D.title: "Blue Crystalfleur"
+	quest.1A0B0B8B52BD4261.quest_desc: ["&bRed Crystal Roots&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1A0B0B8B52BD4261.quest_subtitle: "Starlight Resources"
+	quest.1A0B0B8B52BD4261.title: "Red Crystal Roots"
+	quest.1AA145D290B28402.quest_desc: ["&bVoidstone Malarite Ore&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1AA145D290B28402.quest_subtitle: "Starlight Resources"
+	quest.1AA145D290B28402.title: "Voidstone Malarite Ore"
+	quest.1AD2A42841A0CEB0.quest_desc: ["&bGolem Steel Crate&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fDeepsilver Ingot&r, &fOxidized Golem Steel Ingot&r."]
+	quest.1AD2A42841A0CEB0.quest_subtitle: "Starlight Exploration"
+	quest.1AD2A42841A0CEB0.title: "Golem Steel Crate"
+	quest.1B2118BDCA669129.quest_desc: ["&bCut Twilight Sandstone&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fTwilight Sandstone&r."]
+	quest.1B2118BDCA669129.quest_subtitle: "Starlight Exploration"
+	quest.1B2118BDCA669129.title: "Cut Twilight Sandstone"
+	quest.1B2D1AF67AA942CF.quest_desc: ["&bCracked Grimstone Tiles&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fGrimstone Tiles&r."]
+	quest.1B2D1AF67AA942CF.quest_subtitle: "Starlight Exploration"
+	quest.1B2D1AF67AA942CF.title: "Cracked Grimstone Tiles"
+	quest.1B5FDE157383A6A7.quest_desc: ["&bHaze Ice Saltpeter Ore&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1B5FDE157383A6A7.quest_subtitle: "Starlight Resources"
+	quest.1B5FDE157383A6A7.title: "Haze Ice Saltpeter Ore"
+	quest.1B7A8D0D67681F22.quest_desc: ["&bHaze Ice Deepsilver Ore&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1B7A8D0D67681F22.quest_subtitle: "Starlight Resources"
+	quest.1B7A8D0D67681F22.title: "Haze Ice Deepsilver Ore"
+	quest.1BF14500BE4D14F5.quest_desc: ["&bThermal Springstone&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1BF14500BE4D14F5.quest_subtitle: "Starlight Resources"
+	quest.1BF14500BE4D14F5.title: "Thermal Springstone"
+	quest.1BFC7BCF5EFC650F.quest_desc: ["&bRed Starlight Crystal Cluster&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1BFC7BCF5EFC650F.quest_subtitle: "Starlight Resources"
+	quest.1BFC7BCF5EFC650F.title: "Red Starlight Crystal Cluster"
+	quest.1C949941BAA053AC.quest_desc: ["&bSilver Pungency Fruit&r - part of the &eStarlight Resources&r progression track.\\n\\nRecipe ingredients include: &fDeepsilver Ingot&r, &fPungency Fruit&r."]
+	quest.1C949941BAA053AC.quest_subtitle: "Starlight Resources"
+	quest.1C949941BAA053AC.title: "Silver Pungency Fruit"
+	quest.1D667EA94C8AF5E4.quest_desc: ["&bUnrealium Shovel&r - part of the &eStarlight Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1D667EA94C8AF5E4.quest_subtitle: "Starlight Arsenal"
+	quest.1D667EA94C8AF5E4.title: "Unrealium Shovel"
+	quest.1D96D4045B03327B.quest_desc: ["&bUnrealium Axe&r - part of the &eStarlight Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1D96D4045B03327B.quest_subtitle: "Starlight Arsenal"
+	quest.1D96D4045B03327B.title: "Unrealium Axe"
+	quest.1DED062A30934AB7.quest_desc: ["&bGravity Pickaxe&r - part of the &eStarlight Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1DED062A30934AB7.quest_subtitle: "Starlight Arsenal"
+	quest.1DED062A30934AB7.title: "Gravity Pickaxe"
+	quest.1E6A03D50276A0F4.quest_desc: ["&bGlistering Sword&r - part of the &eStarlight Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1E6A03D50276A0F4.quest_subtitle: "Starlight Arsenal"
+	quest.1E6A03D50276A0F4.title: "Glistering Sword"
+	quest.1F2C7459911B2CE7.quest_desc: ["&bOxidized Golem Steel Nugget&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fOxidized Golem Steel Ingot&r."]
+	quest.1F2C7459911B2CE7.quest_subtitle: "Starlight Exploration"
+	quest.1F2C7459911B2CE7.title: "Oxidized Golem Steel Nugget"
+	quest.1F659B614C41EDAB.quest_desc: ["&bChiseled Radianite&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fRadianite&r."]
+	quest.1F659B614C41EDAB.quest_subtitle: "Starlight Exploration"
+	quest.1F659B614C41EDAB.title: "Chiseled Radianite"
+	quest.1F6E4032FACBC2D3.quest_desc: ["&bGolem Steel Nugget&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fGolem Steel Ingot&r, &fOxidized Golem Steel Nugget&r."]
+	quest.1F6E4032FACBC2D3.quest_subtitle: "Starlight Exploration"
+	quest.1F6E4032FACBC2D3.title: "Golem Steel Nugget"
+	quest.20463E83A55AA771.quest_desc: ["&bWaxed Golem Steel Pillar&r - part of the &eStarlight Arsenal&r progression track.\\n\\nRecipe ingredients include: &fGolem Steel Pillar&r, &fRaw Amaramber&r, &fWaxed Block of Golem Steel&r."]
+	quest.20463E83A55AA771.quest_subtitle: "Starlight Arsenal"
+	quest.20463E83A55AA771.title: "Waxed Golem Steel Pillar"
+	quest.206AB9B90FD422BF.quest_desc: ["&bUnrealium Chestplate&r - part of the &eStarlight Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.206AB9B90FD422BF.quest_subtitle: "Starlight Arsenal"
+	quest.206AB9B90FD422BF.title: "Unrealium Chestplate"
+	quest.225CB5F484D6B98E.quest_desc: ["&bChiseled Springstone&r - part of the &eStarlight Resources&r progression track.\\n\\nRecipe ingredients include: &fSpringstone&r."]
+	quest.225CB5F484D6B98E.quest_subtitle: "Starlight Resources"
+	quest.225CB5F484D6B98E.title: "Chiseled Springstone"
+	quest.22F25E43604B3788.quest_desc: ["&bSmithing Template&r - part of the &eStarlight Resources&r progression track.\\n\\nRecipe ingredients include: &fNightfall Mud Bricks&r."]
+	quest.22F25E43604B3788.quest_subtitle: "Starlight Resources"
+	quest.22F25E43604B3788.title: "Smithing Template"
+	quest.23D82FDF4D57D722.quest_desc: ["&bVoidstone&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fCobbled Voidstone&r, &fVoidstone Spike&r."]
+	quest.23D82FDF4D57D722.quest_subtitle: "Starlight Exploration"
+	quest.23D82FDF4D57D722.title: "Voidstone"
+	quest.23FE279AD0BD1080.quest_desc: ["&bCrinoa Seeds&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.23FE279AD0BD1080.quest_subtitle: "Starlight Resources"
+	quest.23FE279AD0BD1080.title: "Crinoa Seeds"
+	quest.248ED4C24FDFC108.quest_desc: ["&bHaze Ice Starcore Ore&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.248ED4C24FDFC108.quest_subtitle: "Starlight Resources"
+	quest.248ED4C24FDFC108.title: "Haze Ice Starcore Ore"
+	quest.252844B02B324FF7.quest_desc: ["&bVoidstone Tiles&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fCobbled Voidstone&r, &fPolished Voidstone&r, &fVoidstone&r, &fVoidstone Bricks&r."]
+	quest.252844B02B324FF7.quest_subtitle: "Starlight Exploration"
+	quest.252844B02B324FF7.title: "Voidstone Tiles"
+	quest.25E5AA8B82F22033.quest_desc: ["&bRaw Aethersent&r - part of the &eStarlight Resources&r progression track.\\n\\nRecipe ingredients include: &fBlock of Raw Aethersent&r."]
+	quest.25E5AA8B82F22033.quest_subtitle: "Starlight Resources"
+	quest.25E5AA8B82F22033.title: "Raw Aethersent"
+	quest.276345DACA0359CD.quest_desc: ["&bFlare Tiles&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fFlare Bricks&r."]
+	quest.276345DACA0359CD.quest_subtitle: "Starlight Exploration"
+	quest.276345DACA0359CD.title: "Flare Tiles"
+	quest.2936905BE1FFC028.quest_desc: ["&bCradlewood Wood&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fCradlewood Log&r."]
+	quest.2936905BE1FFC028.quest_subtitle: "Starlight Exploration"
+	quest.2936905BE1FFC028.title: "Cradlewood Wood"
+	quest.2981A79C0D7EF8AE.quest_desc: ["&bCracked Voidstone Tiles&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fVoidstone Tiles&r."]
+	quest.2981A79C0D7EF8AE.quest_subtitle: "Starlight Exploration"
+	quest.2981A79C0D7EF8AE.title: "Cracked Voidstone Tiles"
+	quest.2A351611A3B0923E.quest_desc: ["&bReinforced Ice&r - part of the &eStarlight Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2A351611A3B0923E.quest_subtitle: "Starlight Exploration"
+	quest.2A351611A3B0923E.title: "Reinforced Ice"
+	quest.2B0577A3F1D0E197.quest_desc: ["&bOxidized Golem Steel Bars&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fOxidized Golem Steel Ingot&r."]
+	quest.2B0577A3F1D0E197.quest_subtitle: "Starlight Exploration"
+	quest.2B0577A3F1D0E197.title: "Oxidized Golem Steel Bars"
+	quest.2BB91DA0C8E2E205.quest_desc: ["&bChiseled Golem Steel Block&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fBlock of Golem Steel&r."]
+	quest.2BB91DA0C8E2E205.quest_subtitle: "Starlight Exploration"
+	quest.2BB91DA0C8E2E205.title: "Chiseled Golem Steel Block"
+	quest.2BF9796236EDC4D6.quest_desc: ["&bHaze Ice Starlit Diamond Ore&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2BF9796236EDC4D6.quest_subtitle: "Starlight Resources"
+	quest.2BF9796236EDC4D6.title: "Haze Ice Starlit Diamond Ore"
+	quest.2C75DFF7249D2E72.quest_desc: ["&bCrinoa&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fCrinoa Bale&r."]
+	quest.2C75DFF7249D2E72.quest_subtitle: "Starlight Exploration"
+	quest.2C75DFF7249D2E72.title: "Crinoa"
+	quest.2CAFDA0066CEE588.quest_desc: ["&bHaze Ice Lantern&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fHaze Ice&r."]
+	quest.2CAFDA0066CEE588.quest_subtitle: "Starlight Exploration"
+	quest.2CAFDA0066CEE588.title: "Haze Ice Lantern"
+	quest.2D1A3801CFBC94D5.quest_desc: ["&bScarlet Planks&r - part of the &eStarlight Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2D1A3801CFBC94D5.quest_subtitle: "Starlight Exploration"
+	quest.2D1A3801CFBC94D5.title: "Scarlet Planks"
+	quest.2D4F291AE3106040.quest_desc: ["&bMalarite Arrow&r - part of the &eStarlight Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2D4F291AE3106040.quest_subtitle: "Starlight Arsenal"
+	quest.2D4F291AE3106040.title: "Malarite Arrow"
+	quest.2DE65AF16F660D76.quest_desc: ["&bGalactic Quiver&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fCreteor Hide&r."]
+	quest.2DE65AF16F660D76.quest_subtitle: "Starlight Exploration"
+	quest.2DE65AF16F660D76.title: "Galactic Quiver"
+	quest.2E0E4E0867CD0202.quest_desc: ["&bPolished Grimstone&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fCobbled Grimstone&r, &fGrimstone&r."]
+	quest.2E0E4E0867CD0202.quest_subtitle: "Starlight Exploration"
+	quest.2E0E4E0867CD0202.title: "Polished Grimstone"
+	quest.2E188F0A6E54DC81.quest_desc: ["&bGlistering Greatsword&r - part of the &eStarlight Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2E188F0A6E54DC81.quest_subtitle: "Starlight Arsenal"
+	quest.2E188F0A6E54DC81.title: "Glistering Greatsword"
+	quest.3069704B6033134F.quest_desc: ["&bCrystal Greatsword&r - part of the &eStarlight Resources&r progression track.\\n\\nRecipe ingredients include: &fBlue Starlight Crystal Shard&r, &fRed Starlight Crystal Shard&r, &fShivering Gel&r."]
+	quest.3069704B6033134F.quest_subtitle: "Starlight Resources"
+	quest.3069704B6033134F.title: "Crystal Greatsword"
+	quest.3089408001C07836.quest_desc: ["&bPungency Fruit Spear&r - part of the &eStarlight Resources&r progression track.\\n\\nRecipe ingredients include: &fMalarite Spear&r, &fPungency Fruit&r, &fSmithing Template&r."]
+	quest.3089408001C07836.quest_subtitle: "Starlight Resources"
+	quest.3089408001C07836.title: "Pungency Fruit Spear"
+	quest.30BF5591BDF7C152.quest_desc: ["&bCrystallum Coral&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.30BF5591BDF7C152.quest_subtitle: "Starlight Resources"
+	quest.30BF5591BDF7C152.title: "Crystallum Coral"
+	quest.31882E6715EF5AF1.quest_desc: ["&bBlooming Red Starlight Crystal Cluster&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.31882E6715EF5AF1.quest_subtitle: "Starlight Resources"
+	quest.31882E6715EF5AF1.title: "Blooming Red Starlight Crystal Cluster"
+	quest.322BC07E20A41E69.quest_desc: ["&bTorreya Tiles&r - part of the &eStarlight Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.322BC07E20A41E69.quest_subtitle: "Starlight Exploration"
+	quest.322BC07E20A41E69.title: "Torreya Tiles"
+	quest.32448F9650BA1445.quest_desc: ["&bAmaramber Candle&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.32448F9650BA1445.quest_subtitle: "Starlight Resources"
+	quest.32448F9650BA1445.title: "Amaramber Candle"
+	quest.33872D3640CD3D39.quest_desc: ["&bCrinoa Bale&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fCrinoa&r."]
+	quest.33872D3640CD3D39.quest_subtitle: "Starlight Exploration"
+	quest.33872D3640CD3D39.title: "Crinoa Bale"
+	quest.3432C034775D8ECA.quest_desc: ["&bBlooming Blue Starlight Crystal Cluster&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3432C034775D8ECA.quest_subtitle: "Starlight Resources"
+	quest.3432C034775D8ECA.title: "Blooming Blue Starlight Crystal Cluster"
+	quest.3482AEDF7D813498.quest_desc: ["&bPacked Nightfall Mud Malarite Ore&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3482AEDF7D813498.quest_subtitle: "Starlight Resources"
+	quest.3482AEDF7D813498.title: "Packed Nightfall Mud Malarite Ore"
+	quest.34AA97D56009E531.quest_desc: ["&bGrimstone Malarite Ore&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.34AA97D56009E531.quest_subtitle: "Starlight Resources"
+	quest.34AA97D56009E531.title: "Grimstone Malarite Ore"
+	quest.34B50B0FAC0FBCE7.quest_desc: ["&bPolished Springstone&r - part of the &eStarlight Resources&r progression track.\\n\\nRecipe ingredients include: &fSpringstone&r."]
+	quest.34B50B0FAC0FBCE7.quest_subtitle: "Starlight Resources"
+	quest.34B50B0FAC0FBCE7.title: "Polished Springstone"
+	quest.3943947CB7A1CFEF.quest_desc: ["&bGolem Steel Grate&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fBlock of Golem Steel&r."]
+	quest.3943947CB7A1CFEF.quest_subtitle: "Starlight Exploration"
+	quest.3943947CB7A1CFEF.title: "Golem Steel Grate"
+	quest.395E7304E686DFAE.quest_desc: ["&bVoidstone Starcore Ore&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.395E7304E686DFAE.quest_subtitle: "Starlight Resources"
+	quest.395E7304E686DFAE.title: "Voidstone Starcore Ore"
+	quest.39B7273D9F085918.quest_desc: ["&bRaw Deepsilver&r - part of the &eStarlight Resources&r progression track.\\n\\nRecipe ingredients include: &fBlock of Raw Deepsilver&r."]
+	quest.39B7273D9F085918.quest_subtitle: "Starlight Resources"
+	quest.39B7273D9F085918.title: "Raw Deepsilver"
+	quest.39B8529E0B81B8E8.quest_desc: ["&bBlock of Blazing Starcore&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.39B8529E0B81B8E8.quest_subtitle: "Starlight Resources"
+	quest.39B8529E0B81B8E8.title: "Block of Blazing Starcore"
+	quest.3A70069C1713C75A.quest_desc: ["&bBlock of Deepsilver&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fDeepsilver Ingot&r."]
+	quest.3A70069C1713C75A.quest_subtitle: "Starlight Exploration"
+	quest.3A70069C1713C75A.title: "Block of Deepsilver"
+	quest.3A90554D428D0549.quest_desc: ["&bGrimstone Starlit Diamond Ore&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3A90554D428D0549.quest_subtitle: "Starlight Resources"
+	quest.3A90554D428D0549.title: "Grimstone Starlit Diamond Ore"
+	quest.3ABC4BD2705E1C0A.quest_desc: ["&bCooked Shadow Snail Meat&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fShadow Snail Meat&r."]
+	quest.3ABC4BD2705E1C0A.quest_subtitle: "Starlight Exploration"
+	quest.3ABC4BD2705E1C0A.title: "Cooked Shadow Snail Meat"
+	quest.3BA69A4EF82AE5D7.quest_desc: ["&bRed Starlight Crystal Lantern&r - part of the &eStarlight Resources&r progression track.\\n\\nRecipe ingredients include: &fRed Starlight Crystal Shard&r."]
+	quest.3BA69A4EF82AE5D7.quest_subtitle: "Starlight Resources"
+	quest.3BA69A4EF82AE5D7.title: "Red Starlight Crystal Lantern"
+	quest.3CB95DE4D0C371BB.quest_desc: ["Raw ores, crystals, starfire resources, and dimensional alloys."]
+	quest.3CB95DE4D0C371BB.quest_subtitle: "Starlight Resources"
+	quest.3CB95DE4D0C371BB.title: "&bI. Aethersent, Amaramber, Thioquartz \\& Flora"
+	quest.3D26241AE4CCDBA6.quest_desc: ["&bBlue Crystalfleur Vine&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3D26241AE4CCDBA6.quest_subtitle: "Starlight Resources"
+	quest.3D26241AE4CCDBA6.title: "Blue Crystalfleur Vine"
+	quest.3D562E984A914955.quest_desc: ["&bLunar Starfire Bird Aviary&r - part of the &eStarlight Resources&r progression track.\\n\\nRecipe ingredients include: &fLunar Planks&r, &fStarfire&r."]
+	quest.3D562E984A914955.quest_subtitle: "Starlight Resources"
+	quest.3D562E984A914955.title: "Lunar Starfire Bird Aviary"
+	quest.3DB30EA90B066E62.quest_desc: ["&bWaxed Golem Steel Bars&r - part of the &eStarlight Arsenal&r progression track.\\n\\nRecipe ingredients include: &fGolem Steel Bars&r, &fRaw Amaramber&r."]
+	quest.3DB30EA90B066E62.quest_subtitle: "Starlight Arsenal"
+	quest.3DB30EA90B066E62.title: "Waxed Golem Steel Bars"
+	quest.3E15FC0D78415529.quest_desc: ["&bWaxed Alloy Furnace&r - part of the &eStarlight Arsenal&r progression track.\\n\\nRecipe ingredients include: &fAlloy Furnace&r, &fRaw Amaramber&r."]
+	quest.3E15FC0D78415529.quest_subtitle: "Starlight Arsenal"
+	quest.3E15FC0D78415529.title: "Waxed Alloy Furnace"
+	quest.3EDA4F47BB55A220.quest_desc: ["&bGrimstone Starcore Ore&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3EDA4F47BB55A220.quest_subtitle: "Starlight Resources"
+	quest.3EDA4F47BB55A220.title: "Grimstone Starcore Ore"
+	quest.40325D6028CD6C5B.quest_desc: ["&bUnrealium Boots&r - part of the &eStarlight Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.40325D6028CD6C5B.quest_subtitle: "Starlight Arsenal"
+	quest.40325D6028CD6C5B.title: "Unrealium Boots"
+	quest.41879BD519AABCC5.quest_desc: ["&bBlue Crystallized Lunar Log&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.41879BD519AABCC5.quest_subtitle: "Starlight Resources"
+	quest.41879BD519AABCC5.title: "Blue Crystallized Lunar Log"
+	quest.4256999133ADDA2E.quest_desc: ["&bVoidstone Redstone Ore&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4256999133ADDA2E.quest_subtitle: "Starlight Resources"
+	quest.4256999133ADDA2E.title: "Voidstone Redstone Ore"
+	quest.42627C49806EB92E.quest_desc: ["&bGolem Steel Pillar&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fBlock of Golem Steel&r."]
+	quest.42627C49806EB92E.quest_subtitle: "Starlight Exploration"
+	quest.42627C49806EB92E.title: "Golem Steel Pillar"
+	quest.438BA089269EFAFA.quest_desc: ["&bHaze Ice Redstone Ore&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.438BA089269EFAFA.quest_subtitle: "Starlight Resources"
+	quest.438BA089269EFAFA.title: "Haze Ice Redstone Ore"
+	quest.43A2D0E4CC16812E.quest_desc: ["&bRed Crystalfleur&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.43A2D0E4CC16812E.quest_subtitle: "Starlight Resources"
+	quest.43A2D0E4CC16812E.title: "Red Crystalfleur"
+	quest.43F3CAB245019816.quest_desc: ["&bJinglestem Crisp&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fJinglestem Sapling&r."]
+	quest.43F3CAB245019816.quest_subtitle: "Starlight Exploration"
+	quest.43F3CAB245019816.title: "Jinglestem Crisp"
+	quest.4423837ABA615A37.quest_desc: ["&bRotten Flesh Jerky&r - part of the &eStarlight Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4423837ABA615A37.quest_subtitle: "Starlight Exploration"
+	quest.4423837ABA615A37.title: "Rotten Flesh Jerky"
+	quest.442EEA397B58E11C.quest_desc: ["&bChiseled Tooth of Hunger Tiles&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fTooth of Hunger Tiles&r."]
+	quest.442EEA397B58E11C.quest_subtitle: "Starlight Exploration"
+	quest.442EEA397B58E11C.title: "Chiseled Tooth of Hunger Tiles"
+	quest.4458F56C63756518.quest_desc: ["&bBlock of Raw Aethersent&r - part of the &eStarlight Resources&r progression track.\\n\\nRecipe ingredients include: &fRaw Aethersent&r."]
+	quest.4458F56C63756518.quest_subtitle: "Starlight Resources"
+	quest.4458F56C63756518.title: "Block of Raw Aethersent"
+	quest.4551D5FA39AC21BF.quest_desc: ["&bJinglestem Wood&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fJinglestem Log&r."]
+	quest.4551D5FA39AC21BF.quest_subtitle: "Starlight Exploration"
+	quest.4551D5FA39AC21BF.title: "Jinglestem Wood"
+	quest.456155FBC2A73E6E.quest_desc: ["&bPolished Voidstone&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fCobbled Voidstone&r, &fVoidstone&r."]
+	quest.456155FBC2A73E6E.quest_subtitle: "Starlight Exploration"
+	quest.456155FBC2A73E6E.title: "Polished Voidstone"
+	quest.459C29CC78C6F02C.quest_desc: ["&bGlistering Morning Star&r - part of the &eStarlight Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.459C29CC78C6F02C.quest_subtitle: "Starlight Arsenal"
+	quest.459C29CC78C6F02C.title: "Glistering Morning Star"
+	quest.460E5F494F14795E.quest_desc: ["&bVoidstone Saltpeter Ore&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.460E5F494F14795E.quest_subtitle: "Starlight Resources"
+	quest.460E5F494F14795E.title: "Voidstone Saltpeter Ore"
+	quest.46AD9C79F364C95F.quest_desc: ["&bVoidstone Bricks&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fCobbled Voidstone&r, &fPolished Voidstone&r, &fVoidstone&r."]
+	quest.46AD9C79F364C95F.quest_subtitle: "Starlight Exploration"
+	quest.46AD9C79F364C95F.title: "Voidstone Bricks"
+	quest.46C9FCA0E4DB682F.quest_desc: ["&bCooked Aurora Deer Steak&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fAurora Deer Steak&r."]
+	quest.46C9FCA0E4DB682F.quest_subtitle: "Starlight Exploration"
+	quest.46C9FCA0E4DB682F.title: "Cooked Aurora Deer Steak"
+	quest.476E9308A5BC49F3.quest_desc: ["&bBlue Starlight Crystal Lantern&r - part of the &eStarlight Resources&r progression track.\\n\\nRecipe ingredients include: &fBlue Starlight Crystal Shard&r."]
+	quest.476E9308A5BC49F3.quest_subtitle: "Starlight Resources"
+	quest.476E9308A5BC49F3.title: "Blue Starlight Crystal Lantern"
+	quest.48CFDEC33749FF4A.quest_desc: ["&bChiseled Twilight Sandstone&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fTwilight Sandstone&r."]
+	quest.48CFDEC33749FF4A.quest_subtitle: "Starlight Exploration"
+	quest.48CFDEC33749FF4A.title: "Chiseled Twilight Sandstone"
+	quest.49D67697DC3C2075.quest_desc: ["&bWarhammer Pendant&r - part of the &eStarlight Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.49D67697DC3C2075.quest_subtitle: "Starlight Arsenal"
+	quest.49D67697DC3C2075.title: "Warhammer Pendant"
+	quest.4A244B076EBC2042.quest_desc: ["&bJinglestem Raft&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fJinglestem Planks&r."]
+	quest.4A244B076EBC2042.quest_subtitle: "Starlight Exploration"
+	quest.4A244B076EBC2042.title: "Jinglestem Raft"
+	quest.4A4C1719FA8B299A.quest_desc: ["&bCrystallum Coral Fan&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4A4C1719FA8B299A.quest_subtitle: "Starlight Resources"
+	quest.4A4C1719FA8B299A.title: "Crystallum Coral Fan"
+	quest.4C24BAA91B7480FA.quest_desc: ["&bAethersent Arrow&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4C24BAA91B7480FA.quest_subtitle: "Starlight Resources"
+	quest.4C24BAA91B7480FA.title: "Aethersent Arrow"
+	quest.4D2AB743ABF9630F.quest_desc: ["Gatekeeper relics, Starlight Golem parts, and abyssal dungeon utilities."]
+	quest.4D2AB743ABF9630F.quest_subtitle: "Starlight Exploration"
+	quest.4D2AB743ABF9630F.title: "&3III. Biomes, Totems \\& Dungeon Relics"
+	quest.4E662CA5E23DC590.quest_desc: ["&bCooked Rookfish&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fRookfish&r."]
+	quest.4E662CA5E23DC590.quest_subtitle: "Starlight Exploration"
+	quest.4E662CA5E23DC590.title: "Cooked Rookfish"
+	quest.4EC03A60787F92C8.quest_desc: ["&bGlistering Bow&r - part of the &eStarlight Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4EC03A60787F92C8.quest_subtitle: "Starlight Arsenal"
+	quest.4EC03A60787F92C8.title: "Glistering Bow"
+	quest.4F7093AD2C7420FD.quest_desc: ["&bNocturnal Millet Seeds&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4F7093AD2C7420FD.quest_subtitle: "Starlight Resources"
+	quest.4F7093AD2C7420FD.title: "Nocturnal Millet Seeds"
+	quest.506BC329D21E69A9.quest_desc: ["&bRed Crystallized Lunar Log&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.506BC329D21E69A9.quest_subtitle: "Starlight Resources"
+	quest.506BC329D21E69A9.title: "Red Crystallized Lunar Log"
+	quest.51569DDA3853BD0F.quest_desc: ["&bChiseled Toxite&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fToxite&r."]
+	quest.51569DDA3853BD0F.quest_subtitle: "Starlight Exploration"
+	quest.51569DDA3853BD0F.title: "Chiseled Toxite"
+	quest.51B1A920C342ED2B.quest_desc: ["&bThioquartz Arrow&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.51B1A920C342ED2B.quest_subtitle: "Starlight Resources"
+	quest.51B1A920C342ED2B.title: "Thioquartz Arrow"
+	quest.5220391D2ACD0EFA.quest_desc: ["&bFrozen Bomb&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fAshen Snowball&r."]
+	quest.5220391D2ACD0EFA.quest_subtitle: "Starlight Exploration"
+	quest.5220391D2ACD0EFA.title: "Frozen Bomb"
+	quest.52AF9237001A94D5.quest_desc: ["&bNorthland Planks&r - part of the &eStarlight Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.52AF9237001A94D5.quest_subtitle: "Starlight Exploration"
+	quest.52AF9237001A94D5.title: "Northland Planks"
+	quest.52E44AB73355A315.quest_desc: ["&bBlock of Raw Deepsilver&r - part of the &eStarlight Resources&r progression track.\\n\\nRecipe ingredients include: &fRaw Deepsilver&r."]
+	quest.52E44AB73355A315.quest_subtitle: "Starlight Resources"
+	quest.52E44AB73355A315.title: "Block of Raw Deepsilver"
+	quest.537DC78316F2B27C.quest_desc: ["&bBow of Blood&r - part of the &eStarlight Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.537DC78316F2B27C.quest_subtitle: "Starlight Arsenal"
+	quest.537DC78316F2B27C.title: "Bow of Blood"
+	quest.540659A1C3FD9987.quest_desc: ["&bCinder Brick&r - part of the &eStarlight Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.540659A1C3FD9987.quest_subtitle: "Starlight Exploration"
+	quest.540659A1C3FD9987.title: "Cinder Brick"
+	quest.54D2FCBB1C171C5C.quest_desc: ["&bSeeds Launcher&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.54D2FCBB1C171C5C.quest_subtitle: "Starlight Resources"
+	quest.54D2FCBB1C171C5C.title: "Seeds Launcher"
+	quest.565EAD751B596F6C.quest_desc: ["&bCandlash&r - part of the &eStarlight Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.565EAD751B596F6C.quest_subtitle: "Starlight Exploration"
+	quest.565EAD751B596F6C.title: "Candlash"
+	quest.56B6F874D7DBD654.quest_desc: ["&bBanyin Planks&r - part of the &eStarlight Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.56B6F874D7DBD654.quest_subtitle: "Starlight Exploration"
+	quest.56B6F874D7DBD654.title: "Banyin Planks"
+	quest.56DB97B4A086DFFF.quest_desc: ["&bThermal Springstone Bricks&r - part of the &eStarlight Resources&r progression track.\\n\\nRecipe ingredients include: &fThermal Springstone&r."]
+	quest.56DB97B4A086DFFF.quest_subtitle: "Starlight Resources"
+	quest.56DB97B4A086DFFF.title: "Thermal Springstone Bricks"
+	quest.580662197ACFD3A7.quest_desc: ["&bUnrealium Leggings&r - part of the &eStarlight Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.580662197ACFD3A7.quest_subtitle: "Starlight Arsenal"
+	quest.580662197ACFD3A7.title: "Unrealium Leggings"
+	quest.599FF68E91A567A4.quest_desc: ["&bUnrealium Helmet&r - part of the &eStarlight Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.599FF68E91A567A4.quest_subtitle: "Starlight Arsenal"
+	quest.599FF68E91A567A4.title: "Unrealium Helmet"
+	quest.5AC79B6F28BFC76B.quest_desc: ["&bRed Crystal Moss Block&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5AC79B6F28BFC76B.quest_subtitle: "Starlight Resources"
+	quest.5AC79B6F28BFC76B.title: "Red Crystal Moss Block"
+	quest.5B91C8F493A08C5D.quest_desc: ["&bLunar Mosaic&r - part of the &eStarlight Resources&r progression track.\\n\\nRecipe ingredients include: &fTenacious Petal&r."]
+	quest.5B91C8F493A08C5D.quest_subtitle: "Starlight Resources"
+	quest.5B91C8F493A08C5D.title: "Lunar Mosaic"
+	quest.5B9C6C1CB553AA11.quest_desc: ["&bAccumulator&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fGolem Steel Nugget&r."]
+	quest.5B9C6C1CB553AA11.quest_subtitle: "Starlight Exploration"
+	quest.5B9C6C1CB553AA11.title: "Accumulator"
+	quest.5CA474F3D5DEC1C9.quest_desc: ["&bDusted Bricks&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fDusted Shard&r."]
+	quest.5CA474F3D5DEC1C9.quest_subtitle: "Starlight Exploration"
+	quest.5CA474F3D5DEC1C9.title: "Dusted Bricks"
+	quest.5D91BC6547FD2B5B.quest_desc: ["&bJinglestem Planks&r - part of the &eStarlight Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5D91BC6547FD2B5B.quest_subtitle: "Starlight Exploration"
+	quest.5D91BC6547FD2B5B.title: "Jinglestem Planks"
+	quest.5E4350D88840E7B6.quest_desc: ["&bRed Crystalfleur Vine&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5E4350D88840E7B6.quest_subtitle: "Starlight Resources"
+	quest.5E4350D88840E7B6.title: "Red Crystalfleur Vine"
+	quest.5EA522D97FBB04B6.quest_desc: ["&bCooked Ratlin Meat&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fRatlin Meat&r."]
+	quest.5EA522D97FBB04B6.quest_subtitle: "Starlight Exploration"
+	quest.5EA522D97FBB04B6.title: "Cooked Ratlin Meat"
+	quest.5FECA79EDC17044D.quest_desc: ["&bBlock of Malarite&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fMalarite&r."]
+	quest.5FECA79EDC17044D.quest_subtitle: "Starlight Exploration"
+	quest.5FECA79EDC17044D.title: "Block of Malarite"
+	quest.60419A486CAD2D58.quest_desc: ["&bLunaris Cactus Gel Block&r - part of the &eStarlight Resources&r progression track.\\n\\nRecipe ingredients include: &fLunaris Cactus Gel&r."]
+	quest.60419A486CAD2D58.quest_subtitle: "Starlight Resources"
+	quest.60419A486CAD2D58.title: "Lunaris Cactus Gel Block"
+	quest.60C3DEDCCE06F5CA.quest_desc: ["&bCut Flare Bricks&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fFlare Bricks&r."]
+	quest.60C3DEDCCE06F5CA.quest_subtitle: "Starlight Exploration"
+	quest.60C3DEDCCE06F5CA.title: "Cut Flare Bricks"
+	quest.61DFA759999CD6BC.quest_desc: ["&bVoidstone Starlit Diamond Ore&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.61DFA759999CD6BC.quest_subtitle: "Starlight Resources"
+	quest.61DFA759999CD6BC.title: "Voidstone Starlit Diamond Ore"
+	quest.626A0B3A592B5C0B.quest_desc: ["&bGolem Steel Bars&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fGolem Steel Ingot&r."]
+	quest.626A0B3A592B5C0B.quest_subtitle: "Starlight Exploration"
+	quest.626A0B3A592B5C0B.title: "Golem Steel Bars"
+	quest.62A6BB3532546D2D.quest_desc: ["&bAmaramber Lantern&r - part of the &eStarlight Resources&r progression track.\\n\\nRecipe ingredients include: &fAmaramber Candle&r."]
+	quest.62A6BB3532546D2D.quest_subtitle: "Starlight Resources"
+	quest.62A6BB3532546D2D.title: "Amaramber Lantern"
+	quest.62CD17E07729A76C.quest_desc: ["&bFlare Bricks&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fFlare Brick&r."]
+	quest.62CD17E07729A76C.quest_subtitle: "Starlight Exploration"
+	quest.62CD17E07729A76C.title: "Flare Bricks"
+	quest.632237B9D15A775E.quest_desc: ["&bLunaris Cactus Fruit Lantern&r - part of the &eStarlight Resources&r progression track.\\n\\nRecipe ingredients include: &fAmaramber Candle&r, &fCarved Lunaris Cactus Fruit&r."]
+	quest.632237B9D15A775E.quest_subtitle: "Starlight Resources"
+	quest.632237B9D15A775E.title: "Lunaris Cactus Fruit Lantern"
+	quest.6390B8A2654D3BC2.quest_desc: ["&bOxidized Golem Steel Pillar&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fBlock of Oxidized Golem Steel&r."]
+	quest.6390B8A2654D3BC2.quest_subtitle: "Starlight Exploration"
+	quest.6390B8A2654D3BC2.title: "Oxidized Golem Steel Pillar"
+	quest.6391F88DC1115267.quest_desc: ["&bEtheric Eye&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fSeeking Eye&r."]
+	quest.6391F88DC1115267.quest_subtitle: "Starlight Exploration"
+	quest.6391F88DC1115267.title: "Etheric Eye"
+	quest.6620875BB89ACBD4.quest_desc: ["&bUnrealium Crossbow&r - part of the &eStarlight Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6620875BB89ACBD4.quest_subtitle: "Starlight Arsenal"
+	quest.6620875BB89ACBD4.title: "Unrealium Crossbow"
+	quest.671275BDB8905FC7.quest_desc: ["&bCooked Luminofish&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fLuminofish&r."]
+	quest.671275BDB8905FC7.quest_subtitle: "Starlight Exploration"
+	quest.671275BDB8905FC7.title: "Cooked Luminofish"
+	quest.68F6FABF4315C1CD.quest_desc: ["&bWaxed Block of Golem Steel&r - part of the &eStarlight Arsenal&r progression track.\\n\\nRecipe ingredients include: &fBlock of Golem Steel&r, &fRaw Amaramber&r."]
+	quest.68F6FABF4315C1CD.quest_subtitle: "Starlight Arsenal"
+	quest.68F6FABF4315C1CD.title: "Waxed Block of Golem Steel"
+	quest.695F07656F436BAD.quest_desc: ["&bDeepsilver Nugget&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fDeepsilver Axe&r, &fDeepsilver Boots&r, &fDeepsilver Brush&r, &fDeepsilver Chestplate&r, &fDeepsilver Helmet&r."]
+	quest.695F07656F436BAD.quest_subtitle: "Starlight Exploration"
+	quest.695F07656F436BAD.title: "Deepsilver Nugget"
+	quest.69DA413A9A4DAE03.quest_desc: ["&bJinglestem Raft with Chest&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fJinglestem Raft&r."]
+	quest.69DA413A9A4DAE03.quest_subtitle: "Starlight Exploration"
+	quest.69DA413A9A4DAE03.title: "Jinglestem Raft with Chest"
+	quest.69E800A86F038786.quest_desc: ["Shattered blades, Starlight bows, boomerangs, spell scrolls, and dimensional armor."]
+	quest.69E800A86F038786.quest_subtitle: "Starlight Arsenal"
+	quest.69E800A86F038786.title: "&5II. Starlight Weapons, Spells \\& Armor"
+	quest.6A8892BECF31C8F3.quest_desc: ["&bDeepsilver Grate&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fBlock of Deepsilver&r."]
+	quest.6A8892BECF31C8F3.quest_subtitle: "Starlight Exploration"
+	quest.6A8892BECF31C8F3.title: "Deepsilver Grate"
+	quest.6A8E63C8E511EA92.quest_desc: ["&bLunar Mat&r - part of the &eStarlight Resources&r progression track.\\n\\nRecipe ingredients include: &fLunar Mosaic&r."]
+	quest.6A8E63C8E511EA92.quest_subtitle: "Starlight Resources"
+	quest.6A8E63C8E511EA92.title: "Lunar Mat"
+	quest.6ACD8E1CF714DF63.quest_desc: ["&bBlock of Starcore&r - part of the &eStarlight Resources&r progression track.\\n\\nRecipe ingredients include: &fStarcore&r."]
+	quest.6ACD8E1CF714DF63.quest_subtitle: "Starlight Resources"
+	quest.6ACD8E1CF714DF63.title: "Block of Starcore"
+	quest.6B430E973D8A52F0.quest_desc: ["&bBlue Starlight Crystal Cluster&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6B430E973D8A52F0.quest_subtitle: "Starlight Resources"
+	quest.6B430E973D8A52F0.title: "Blue Starlight Crystal Cluster"
+	quest.6B82D61B3E435053.quest_desc: ["&bUnrealium Ingot&r - part of the &eStarlight Resources&r progression track.\\n\\nRecipe ingredients include: &fBlock of Unrealium&r, &fUnrealium Nugget&r."]
+	quest.6B82D61B3E435053.quest_subtitle: "Starlight Resources"
+	quest.6B82D61B3E435053.title: "Unrealium Ingot"
+	quest.6BCDB5E3EA6D3B3D.quest_desc: ["&bWaxed Golem Steel Tiles&r - part of the &eStarlight Arsenal&r progression track.\\n\\nRecipe ingredients include: &fGolem Steel Tiles&r, &fRaw Amaramber&r, &fWaxed Block of Golem Steel&r."]
+	quest.6BCDB5E3EA6D3B3D.quest_subtitle: "Starlight Arsenal"
+	quest.6BCDB5E3EA6D3B3D.title: "Waxed Golem Steel Tiles"
+	quest.6C6BBB3364B61DFB.quest_desc: ["&bChiseled Voidstone&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fCobbled Voidstone&r, &fVoidstone&r."]
+	quest.6C6BBB3364B61DFB.quest_subtitle: "Starlight Exploration"
+	quest.6C6BBB3364B61DFB.title: "Chiseled Voidstone"
+	quest.6DDB1DC57D4C8F67.quest_desc: ["&bUnrealium Pickaxe&r - part of the &eStarlight Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6DDB1DC57D4C8F67.quest_subtitle: "Starlight Arsenal"
+	quest.6DDB1DC57D4C8F67.title: "Unrealium Pickaxe"
+	quest.6E503459AF617237.quest_desc: ["&bCradlewood Planks&r - part of the &eStarlight Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6E503459AF617237.quest_subtitle: "Starlight Exploration"
+	quest.6E503459AF617237.title: "Cradlewood Planks"
+	quest.6EA703E37BD5DD1B.quest_desc: ["&bUnrealium Sickle&r - part of the &eStarlight Exploration&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6EA703E37BD5DD1B.quest_subtitle: "Starlight Exploration"
+	quest.6EA703E37BD5DD1B.title: "Unrealium Sickle"
+	quest.6EAC40469DA1380B.quest_desc: ["&bGloreed&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6EAC40469DA1380B.quest_subtitle: "Starlight Resources"
+	quest.6EAC40469DA1380B.title: "Gloreed"
+	quest.6FBD98E627CDA9E3.quest_desc: ["&bCracked Voidstone Bricks&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fVoidstone Bricks&r."]
+	quest.6FBD98E627CDA9E3.quest_subtitle: "Starlight Exploration"
+	quest.6FBD98E627CDA9E3.title: "Cracked Voidstone Bricks"
+	quest.75DDCC004CA9BE0D.quest_desc: ["&bBattleaxe Pendant&r - part of the &eStarlight Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.75DDCC004CA9BE0D.quest_subtitle: "Starlight Arsenal"
+	quest.75DDCC004CA9BE0D.title: "Battleaxe Pendant"
+	quest.76363361540C3C68.quest_desc: ["&bBlock of Golem Steel&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fGolem Steel Ingot&r."]
+	quest.76363361540C3C68.quest_subtitle: "Starlight Exploration"
+	quest.76363361540C3C68.title: "Block of Golem Steel"
+	quest.76608A6D0C8AA31D.quest_desc: ["&bPacked Nightfall Mud Deepsilver Ore&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.76608A6D0C8AA31D.quest_subtitle: "Starlight Resources"
+	quest.76608A6D0C8AA31D.title: "Packed Nightfall Mud Deepsilver Ore"
+	quest.78FAEFC503E75936.quest_desc: ["&bWaxed Golem Steel Grate&r - part of the &eStarlight Arsenal&r progression track.\\n\\nRecipe ingredients include: &fGolem Steel Grate&r, &fRaw Amaramber&r, &fWaxed Block of Golem Steel&r."]
+	quest.78FAEFC503E75936.quest_subtitle: "Starlight Arsenal"
+	quest.78FAEFC503E75936.title: "Waxed Golem Steel Grate"
+	quest.79BB6C99F74B9E27.quest_desc: ["&bCracked Grimstone Bricks&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fGrimstone Bricks&r."]
+	quest.79BB6C99F74B9E27.quest_subtitle: "Starlight Exploration"
+	quest.79BB6C99F74B9E27.title: "Cracked Grimstone Bricks"
+	quest.79C00B6A0FF59C54.quest_desc: ["&bBlue Crystal Roots&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.79C00B6A0FF59C54.quest_subtitle: "Starlight Resources"
+	quest.79C00B6A0FF59C54.title: "Blue Crystal Roots"
+	quest.79E8F2101D924219.quest_desc: ["&bVoracious Arrow&r - part of the &eStarlight Arsenal&r progression track.\\n\\nRecipe ingredients include: &fTooth of Hunger&r."]
+	quest.79E8F2101D924219.quest_subtitle: "Starlight Arsenal"
+	quest.79E8F2101D924219.title: "Voracious Arrow"
+	quest.7AAC1608D36EAF44.quest_desc: ["&bGlacite Arrow&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7AAC1608D36EAF44.quest_subtitle: "Starlight Resources"
+	quest.7AAC1608D36EAF44.title: "Glacite Arrow"
+	quest.7ACE501C48ACD2D8.quest_desc: ["&bNightfall Mud Deepsilver Ore&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7ACE501C48ACD2D8.quest_subtitle: "Starlight Resources"
+	quest.7ACE501C48ACD2D8.title: "Nightfall Mud Deepsilver Ore"
+	quest.7AE2C0D3A788B937.quest_desc: ["&bUnrealium Sword&r - part of the &eStarlight Arsenal&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7AE2C0D3A788B937.quest_subtitle: "Starlight Arsenal"
+	quest.7AE2C0D3A788B937.title: "Unrealium Sword"
+	quest.7D0E134B6D957521.quest_desc: ["&bLunar Planks&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7D0E134B6D957521.quest_subtitle: "Starlight Resources"
+	quest.7D0E134B6D957521.title: "Lunar Planks"
+	quest.7D92EDE6DAE7689E.quest_desc: ["&bSpringstone Bricks&r - part of the &eStarlight Resources&r progression track.\\n\\nRecipe ingredients include: &fPolished Springstone&r, &fSpringstone&r."]
+	quest.7D92EDE6DAE7689E.quest_subtitle: "Starlight Resources"
+	quest.7D92EDE6DAE7689E.title: "Springstone Bricks"
+	quest.7DD4F690B57F9010.quest_desc: ["&bCooked Luminaris&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fLuminaris&r."]
+	quest.7DD4F690B57F9010.quest_subtitle: "Starlight Exploration"
+	quest.7DD4F690B57F9010.title: "Cooked Luminaris"
+	quest.7E87CCF96406709B.quest_desc: ["&bOxidized Golem Steel Tiles&r - part of the &eStarlight Exploration&r progression track.\\n\\nRecipe ingredients include: &fBlock of Oxidized Golem Steel&r."]
+	quest.7E87CCF96406709B.quest_subtitle: "Starlight Exploration"
+	quest.7E87CCF96406709B.title: "Oxidized Golem Steel Tiles"
+	quest.7E8D9233023C7E7D.quest_desc: ["&bStarcore Light&r - part of the &eStarlight Resources&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7E8D9233023C7E7D.quest_subtitle: "Starlight Resources"
+	quest.7E8D9233023C7E7D.title: "Starcore Light"
+}

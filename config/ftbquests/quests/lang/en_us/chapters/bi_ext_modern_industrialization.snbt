@@ -1,0 +1,854 @@
+{
+	quest.0041010AFAB2081A.quest_desc: ["&bStainless Steel Double Ingot&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fPacker Double Ingot Template&r."]
+	quest.0041010AFAB2081A.quest_subtitle: "Industrial Multiblocks"
+	quest.0041010AFAB2081A.title: "Stainless Steel Double Ingot"
+	quest.006796537934A3F7.quest_desc: ["&bBlastproof Alloy Large Plate&r - part of the &eMI Intermediate Components&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.006796537934A3F7.quest_subtitle: "MI Intermediate Components"
+	quest.006796537934A3F7.title: "Blastproof Alloy Large Plate"
+	quest.007A92E6235687D9.quest_desc: ["&bBattery Alloy Curved Plate&r - part of the &eMI Intermediate Components&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.007A92E6235687D9.quest_subtitle: "MI Intermediate Components"
+	quest.007A92E6235687D9.title: "Battery Alloy Curved Plate"
+	quest.00A2A2BB559BB0D4.quest_desc: ["&bSalt Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fSalt Dust&r."]
+	quest.00A2A2BB559BB0D4.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.00A2A2BB559BB0D4.title: "Salt Tiny Dust"
+	quest.017B5207A663A8CB.quest_desc: ["&bInvar Bolt&r - part of the &eMI Intermediate Components&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.017B5207A663A8CB.quest_subtitle: "MI Intermediate Components"
+	quest.017B5207A663A8CB.title: "Invar Bolt"
+	quest.0221BA8E94DE595D.quest_desc: ["&bSteel Nugget&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fSteel Ingot&r, &fSteel Tiny Dust&r."]
+	quest.0221BA8E94DE595D.quest_subtitle: "Industrial Multiblocks"
+	quest.0221BA8E94DE595D.title: "Steel Nugget"
+	quest.0262E6D8990AEF46.quest_desc: ["&bSilver Wire&r - part of the &eMI Intermediate Components&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0262E6D8990AEF46.quest_subtitle: "MI Intermediate Components"
+	quest.0262E6D8990AEF46.title: "Silver Wire"
+	quest.02B82EBD0C622AC4.quest_desc: ["&bMonazite Ore&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fDeepslate Monazite Ore&r."]
+	quest.02B82EBD0C622AC4.quest_subtitle: "Industrial Multiblocks"
+	quest.02B82EBD0C622AC4.title: "Monazite Ore"
+	quest.0313FAC59B586287.quest_desc: ["&bSalt Dust&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fBlock of Salt&r, &fSalt Crushed Dust&r, &fSalt Tiny Dust&r."]
+	quest.0313FAC59B586287.quest_subtitle: "Industrial Multiblocks"
+	quest.0313FAC59B586287.title: "Salt Dust"
+	quest.03E28353C3794B58.quest_desc: ["&bRaw Silver&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fBlock of Raw Silver&r."]
+	quest.03E28353C3794B58.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.03E28353C3794B58.title: "Raw Silver"
+	quest.043DFDA86D05CB12.quest_desc: ["&bBronze Double Ingot&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fPacker Double Ingot Template&r."]
+	quest.043DFDA86D05CB12.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.043DFDA86D05CB12.title: "Bronze Double Ingot"
+	quest.04CC4D616D7185AA.quest_desc: ["&bBlock of Raw Iridium&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fRaw Iridium&r."]
+	quest.04CC4D616D7185AA.quest_subtitle: "Industrial Multiblocks"
+	quest.04CC4D616D7185AA.title: "Block of Raw Iridium"
+	quest.05503C39DF8E9B2F.quest_desc: ["&bLapis Lazuli Dust&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fLapis Lazuli Crushed Dust&r, &fLapis Lazuli Tiny Dust&r."]
+	quest.05503C39DF8E9B2F.quest_subtitle: "Industrial Multiblocks"
+	quest.05503C39DF8E9B2F.title: "Lapis Lazuli Dust"
+	quest.0639E589A1B427ED.quest_desc: ["&bTin Ingot&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fDeepslate Tin Ore&r, &fRaw Tin&r, &fBlock of Tin&r, &fTin Dust&r, &fTin Nugget&r."]
+	quest.0639E589A1B427ED.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.0639E589A1B427ED.title: "Tin Ingot"
+	quest.072661FA63526185.quest_desc: ["&bYttrium Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fYttrium Dust&r."]
+	quest.072661FA63526185.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.072661FA63526185.title: "Yttrium Tiny Dust"
+	quest.080E8A372B21C66B.quest_desc: ["&bStainless Steel Large Plate&r - part of the &eMI Intermediate Components&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.080E8A372B21C66B.quest_subtitle: "MI Intermediate Components"
+	quest.080E8A372B21C66B.title: "Stainless Steel Large Plate"
+	quest.0873423C461FE21C.quest_desc: ["&bSteel Macerator&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fBronze Macerator&r, &fSteel Upgrade&r."]
+	quest.0873423C461FE21C.quest_subtitle: "Industrial Multiblocks"
+	quest.0873423C461FE21C.title: "Steel Macerator"
+	quest.08BCBFE64A83233D.quest_desc: ["&bBronze Plate&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fBronze Double Ingot&r."]
+	quest.08BCBFE64A83233D.quest_subtitle: "MI Intermediate Components"
+	quest.08BCBFE64A83233D.title: "Bronze Plate"
+	quest.09D9443C6A58C8C1.quest_desc: ["&bTin Bolt&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fTin Double Ingot&r."]
+	quest.09D9443C6A58C8C1.quest_subtitle: "MI Intermediate Components"
+	quest.09D9443C6A58C8C1.title: "Tin Bolt"
+	quest.0A26D79FFC90B12D.quest_desc: ["&bBronze Blade&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fBronze Curved Plate&r."]
+	quest.0A26D79FFC90B12D.quest_subtitle: "MI Intermediate Components"
+	quest.0A26D79FFC90B12D.title: "Bronze Blade"
+	quest.0A49F7555E60A170.quest_desc: ["&bLignite Coal Crushed Dust&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0A49F7555E60A170.quest_subtitle: "Industrial Multiblocks"
+	quest.0A49F7555E60A170.title: "Lignite Coal Crushed Dust"
+	quest.0A94AD15B3388904.quest_desc: ["&bSteel Large Plate&r - part of the &eMI Intermediate Components&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0A94AD15B3388904.quest_subtitle: "MI Intermediate Components"
+	quest.0A94AD15B3388904.title: "Steel Large Plate"
+	quest.0C33733A86951D0F.quest_desc: ["&bStainless Steel Rotor&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fStainless Steel Blade&r, &fStainless Steel Bolt&r, &fStainless Steel Ring&r."]
+	quest.0C33733A86951D0F.quest_subtitle: "MI Intermediate Components"
+	quest.0C33733A86951D0F.title: "Stainless Steel Rotor"
+	quest.0C537B53D54A2863.quest_desc: ["&bElectrum Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fElectrum Dust&r, &fElectrum Wire&r."]
+	quest.0C537B53D54A2863.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.0C537B53D54A2863.title: "Electrum Tiny Dust"
+	quest.0CA45D2E615D4A44.quest_desc: ["&bCoal Dust&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fCoal Crushed Dust&r, &fCoal Tiny Dust&r."]
+	quest.0CA45D2E615D4A44.quest_subtitle: "Industrial Multiblocks"
+	quest.0CA45D2E615D4A44.title: "Coal Dust"
+	quest.0CE25B3FC4228B30.quest_desc: ["&bBronze Water Pump&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fBronze Machine Casing&r, &fBronze Tank&r, &fCopper Rotor&r, &fSteel Water Pump&r."]
+	quest.0CE25B3FC4228B30.quest_subtitle: "MI Intermediate Components"
+	quest.0CE25B3FC4228B30.title: "Bronze Water Pump"
+	quest.0D0F5823C2B4355E.quest_desc: ["&bSteel Hammer&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fSteel Large Plate&r."]
+	quest.0D0F5823C2B4355E.quest_subtitle: "Industrial Multiblocks"
+	quest.0D0F5823C2B4355E.title: "Steel Hammer"
+	quest.0D2DA598974A49EA.quest_desc: ["&bIron Double Ingot&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fPacker Double Ingot Template&r."]
+	quest.0D2DA598974A49EA.quest_subtitle: "Industrial Multiblocks"
+	quest.0D2DA598974A49EA.title: "Iron Double Ingot"
+	quest.0D9164D0AE0D9335.quest_desc: ["&bTitanium Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fTitanium Blade&r, &fTitanium Bolt&r, &fTitanium Drill Head&r, &fTitanium Dust&r, &fTitanium Ring&r."]
+	quest.0D9164D0AE0D9335.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.0D9164D0AE0D9335.title: "Titanium Tiny Dust"
+	quest.0D9BA254A0576372.quest_desc: ["&bGold Curved Plate&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fGold Double Ingot&r."]
+	quest.0D9BA254A0576372.quest_subtitle: "MI Intermediate Components"
+	quest.0D9BA254A0576372.title: "Gold Curved Plate"
+	quest.0E32CD826632BFC4.quest_desc: ["&bCopper Curved Plate&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fCopper Double Ingot&r."]
+	quest.0E32CD826632BFC4.quest_subtitle: "MI Intermediate Components"
+	quest.0E32CD826632BFC4.title: "Copper Curved Plate"
+	quest.0E3EC4FF3F73246D.quest_desc: ["&bUranium Ore&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fDeepslate Uranium Ore&r, &fTitanium Drill&r."]
+	quest.0E3EC4FF3F73246D.quest_subtitle: "Industrial Multiblocks"
+	quest.0E3EC4FF3F73246D.title: "Uranium Ore"
+	quest.0E6D764B2335397D.quest_desc: ["&bGold Plate&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fGold Double Ingot&r."]
+	quest.0E6D764B2335397D.quest_subtitle: "MI Intermediate Components"
+	quest.0E6D764B2335397D.title: "Gold Plate"
+	quest.0EC472BE922567AC.quest_desc: ["&bBlock of Raw Silver&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fRaw Silver&r."]
+	quest.0EC472BE922567AC.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.0EC472BE922567AC.title: "Block of Raw Silver"
+	quest.0FA9DAAAC1300F97.quest_desc: ["&bAnnealed Copper Cable&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fAnnealed Copper Wire&r, &fRubber Sheet&r, &fEV EU Cable&r."]
+	quest.0FA9DAAAC1300F97.quest_subtitle: "MI Intermediate Components"
+	quest.0FA9DAAAC1300F97.title: "Annealed Copper Cable"
+	quest.10C30CDA22468916.quest_desc: ["&bUranium 235 Dust&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fUranium 235 Tiny Dust&r."]
+	quest.10C30CDA22468916.quest_subtitle: "Industrial Multiblocks"
+	quest.10C30CDA22468916.title: "Uranium 235 Dust"
+	quest.119B7D5B447A0F11.quest_desc: ["&bAluminum Ring&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fAluminum Bolt&r."]
+	quest.119B7D5B447A0F11.quest_subtitle: "MI Intermediate Components"
+	quest.119B7D5B447A0F11.title: "Aluminum Ring"
+	quest.1297ABA3CC4D0C4D.quest_desc: ["&bBronze Bolt&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fBronze Double Ingot&r."]
+	quest.1297ABA3CC4D0C4D.quest_subtitle: "MI Intermediate Components"
+	quest.1297ABA3CC4D0C4D.title: "Bronze Bolt"
+	quest.141D0E273DB18629.quest_desc: ["&bMonazite Crushed Dust&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.141D0E273DB18629.quest_subtitle: "Industrial Multiblocks"
+	quest.141D0E273DB18629.title: "Monazite Crushed Dust"
+	quest.144CF215DDF36554.quest_desc: ["&bHE Uranium Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fHE Uranium Dust&r."]
+	quest.144CF215DDF36554.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.144CF215DDF36554.title: "HE Uranium Tiny Dust"
+	quest.14DF6EBD2B46CD1E.quest_desc: ["&bCarbon Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fCarbon Dust&r."]
+	quest.14DF6EBD2B46CD1E.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.14DF6EBD2B46CD1E.title: "Carbon Tiny Dust"
+	quest.153AE1A7C98492F3.quest_desc: ["&bCopper Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fCopper Curved Plate&r, &fCopper Double Ingot&r, &fCopper Rotor&r, &fCopper Tiny Dust&r."]
+	quest.153AE1A7C98492F3.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.153AE1A7C98492F3.title: "Copper Dust"
+	quest.158DD4B4805D2A12.quest_desc: ["&bSteel Bolt&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fSteel Double Ingot&r."]
+	quest.158DD4B4805D2A12.quest_subtitle: "MI Intermediate Components"
+	quest.158DD4B4805D2A12.title: "Steel Bolt"
+	quest.15AB366DA2001FAC.quest_desc: ["&bInvar Dust&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fInvar Double Ingot&r, &fInvar Large Plate&r, &fInvar Tiny Dust&r."]
+	quest.15AB366DA2001FAC.quest_subtitle: "Industrial Multiblocks"
+	quest.15AB366DA2001FAC.title: "Invar Dust"
+	quest.15B51E73601158CE.quest_desc: ["&bRaw Titanium&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fBlock of Raw Titanium&r."]
+	quest.15B51E73601158CE.quest_subtitle: "Industrial Multiblocks"
+	quest.15B51E73601158CE.title: "Raw Titanium"
+	quest.16C58647AA944009.quest_desc: ["&bUranium Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fUranium Dust&r."]
+	quest.16C58647AA944009.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.16C58647AA944009.title: "Uranium Tiny Dust"
+	quest.17525D82FC9EAFC3.quest_desc: ["&bCadmium Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fCadmium Dust&r."]
+	quest.17525D82FC9EAFC3.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.17525D82FC9EAFC3.title: "Cadmium Tiny Dust"
+	quest.177450DCB7463F8D.quest_desc: ["&bCoal Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fCoal Dust&r."]
+	quest.177450DCB7463F8D.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.177450DCB7463F8D.title: "Coal Tiny Dust"
+	quest.17A419BE94B05A70.quest_desc: ["&bBronze Curved Plate&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fBronze Double Ingot&r."]
+	quest.17A419BE94B05A70.quest_subtitle: "MI Intermediate Components"
+	quest.17A419BE94B05A70.title: "Bronze Curved Plate"
+	quest.17A815345F49A233.quest_desc: ["&bBlock of Raw Antimony&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fRaw Antimony&r."]
+	quest.17A815345F49A233.quest_subtitle: "Industrial Multiblocks"
+	quest.17A815345F49A233.title: "Block of Raw Antimony"
+	quest.17EAE1AFE5B365FA.quest_desc: ["&bCopper Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fCopper Blade&r, &fCopper Bolt&r, &fCopper Drill Head&r, &fCopper Dust&r, &fCopper Ring&r."]
+	quest.17EAE1AFE5B365FA.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.17EAE1AFE5B365FA.title: "Copper Tiny Dust"
+	quest.17FF4726781A33C6.quest_desc: ["&bTin Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fTin Blade&r, &fTin Bolt&r, &fTin Dust&r, &fTin Ring&r, &fTin Wire&r."]
+	quest.17FF4726781A33C6.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.17FF4726781A33C6.title: "Tin Tiny Dust"
+	quest.196DBADC9CD77357.quest_desc: ["&bAnnealed Copper Plate&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fAnnealed Copper Double Ingot&r."]
+	quest.196DBADC9CD77357.quest_subtitle: "MI Intermediate Components"
+	quest.196DBADC9CD77357.title: "Annealed Copper Plate"
+	quest.1AD3E303BFF028F2.quest_desc: ["&bGold Dust&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fGold Curved Plate&r, &fGold Double Ingot&r, &fGold Tiny Dust&r."]
+	quest.1AD3E303BFF028F2.quest_subtitle: "Industrial Multiblocks"
+	quest.1AD3E303BFF028F2.title: "Gold Dust"
+	quest.1AE2F37901F1C741.quest_desc: ["&bAnnealed Copper Nugget&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fAnnealed Copper Ingot&r."]
+	quest.1AE2F37901F1C741.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.1AE2F37901F1C741.title: "Annealed Copper Nugget"
+	quest.1B5AA326CDDA4EF4.quest_desc: ["&bCoke Dust&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fCoke&r."]
+	quest.1B5AA326CDDA4EF4.quest_subtitle: "Industrial Multiblocks"
+	quest.1B5AA326CDDA4EF4.title: "Coke Dust"
+	quest.1B8964A6E2C21BFC.quest_desc: ["&bAluminum Bolt&r - part of the &eMI Intermediate Components&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1B8964A6E2C21BFC.quest_subtitle: "MI Intermediate Components"
+	quest.1B8964A6E2C21BFC.title: "Aluminum Bolt"
+	quest.1C37435EC87454D0.quest_desc: ["&bAluminum Double Ingot&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fPacker Double Ingot Template&r."]
+	quest.1C37435EC87454D0.quest_subtitle: "Industrial Multiblocks"
+	quest.1C37435EC87454D0.title: "Aluminum Double Ingot"
+	quest.1C5B4A5161219ECA.quest_desc: ["&bStainless Steel Curved Plate&r - part of the &eMI Intermediate Components&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1C5B4A5161219ECA.quest_subtitle: "MI Intermediate Components"
+	quest.1C5B4A5161219ECA.title: "Stainless Steel Curved Plate"
+	quest.1C606FB52BCCAF23.quest_desc: ["&bBeryllium Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fBeryllium Dust&r."]
+	quest.1C606FB52BCCAF23.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.1C606FB52BCCAF23.title: "Beryllium Tiny Dust"
+	quest.1D5DEB3ABCE498F5.quest_desc: ["&bBlock of Steel&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fPacker Block Template&r, &fSteel Ingot&r."]
+	quest.1D5DEB3ABCE498F5.quest_subtitle: "Industrial Multiblocks"
+	quest.1D5DEB3ABCE498F5.title: "Block of Steel"
+	quest.1D820AF8ED793680.quest_desc: ["&bSteel Curved Plate&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fSteel Double Ingot&r."]
+	quest.1D820AF8ED793680.quest_subtitle: "MI Intermediate Components"
+	quest.1D820AF8ED793680.title: "Steel Curved Plate"
+	quest.1D9A6E52A417C103.quest_desc: ["&bSteel Mixer&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fBronze Mixer&r, &fSteel Upgrade&r."]
+	quest.1D9A6E52A417C103.quest_subtitle: "Industrial Multiblocks"
+	quest.1D9A6E52A417C103.title: "Steel Mixer"
+	quest.1DB8F08A8F5AB5F4.quest_desc: ["&bBronze Tank&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1DB8F08A8F5AB5F4.quest_subtitle: "Industrial Multiblocks"
+	quest.1DB8F08A8F5AB5F4.title: "Bronze Tank"
+	quest.1DBAF00DD2DCCFB3.quest_desc: ["&bSteel Water Pump&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fBronze Water Pump&r, &fSteel Upgrade&r."]
+	quest.1DBAF00DD2DCCFB3.quest_subtitle: "MI Intermediate Components"
+	quest.1DBAF00DD2DCCFB3.title: "Steel Water Pump"
+	quest.1DBAFAC03712E6E5.quest_desc: ["&bBlock of Stainless Steel&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fPacker Block Template&r, &fStainless Steel Ingot&r."]
+	quest.1DBAFAC03712E6E5.quest_subtitle: "Industrial Multiblocks"
+	quest.1DBAFAC03712E6E5.title: "Block of Stainless Steel"
+	quest.1E6C403249EB828A.quest_desc: ["&bLead Plate&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fLead Double Ingot&r."]
+	quest.1E6C403249EB828A.quest_subtitle: "MI Intermediate Components"
+	quest.1E6C403249EB828A.title: "Lead Plate"
+	quest.1E82F90D392704DC.quest_desc: ["&bIron Gear&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fIron Bolt&r, &fIron Ring&r."]
+	quest.1E82F90D392704DC.quest_subtitle: "MI Intermediate Components"
+	quest.1E82F90D392704DC.title: "Iron Gear"
+	quest.1EA6A1E1C484CD48.quest_desc: ["&bCopper Rod&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fCopper Double Ingot&r."]
+	quest.1EA6A1E1C484CD48.quest_subtitle: "MI Intermediate Components"
+	quest.1EA6A1E1C484CD48.title: "Copper Rod"
+	quest.1EC30323774FC809.quest_desc: ["&bBauxite Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fBauxite Dust&r."]
+	quest.1EC30323774FC809.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.1EC30323774FC809.title: "Bauxite Tiny Dust"
+	quest.1EF2608032ACEB0F.quest_desc: ["&bBrick Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fBrick Dust&r."]
+	quest.1EF2608032ACEB0F.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.1EF2608032ACEB0F.title: "Brick Tiny Dust"
+	quest.1F546B0472B33869.quest_desc: ["&bSilicon Dust&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fSilicon Double Ingot&r, &fSilicon Tiny Dust&r."]
+	quest.1F546B0472B33869.quest_subtitle: "Industrial Multiblocks"
+	quest.1F546B0472B33869.title: "Silicon Dust"
+	quest.1F94A629C6118EC6.quest_desc: ["&bLignite Coal Ore&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fDeepslate Lignite Coal Ore&r."]
+	quest.1F94A629C6118EC6.quest_subtitle: "Industrial Multiblocks"
+	quest.1F94A629C6118EC6.title: "Lignite Coal Ore"
+	quest.20381C0F08460A43.quest_desc: ["&bQuartz Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fQuartz Dust&r."]
+	quest.20381C0F08460A43.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.20381C0F08460A43.title: "Quartz Tiny Dust"
+	quest.209D73205DED7816.quest_desc: ["&bCopper Cable&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fCopper Wire&r, &fRubber Sheet&r."]
+	quest.209D73205DED7816.quest_subtitle: "MI Intermediate Components"
+	quest.209D73205DED7816.title: "Copper Cable"
+	quest.20D2E1F48A5AC4CA.quest_desc: ["&bCopper Rotor&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fCopper Blade&r, &fCopper Bolt&r, &fCopper Ring&r."]
+	quest.20D2E1F48A5AC4CA.quest_subtitle: "MI Intermediate Components"
+	quest.20D2E1F48A5AC4CA.title: "Copper Rotor"
+	quest.2153E65CA71AEECB.quest_desc: ["&bGold Gear&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fGold Bolt&r, &fGold Ring&r."]
+	quest.2153E65CA71AEECB.quest_subtitle: "MI Intermediate Components"
+	quest.2153E65CA71AEECB.title: "Gold Gear"
+	quest.21E5C71983B420FF.quest_desc: ["&bStainless Steel Drill Head&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fStainless Steel Bolt&r, &fStainless Steel Curved Plate&r."]
+	quest.21E5C71983B420FF.quest_subtitle: "Industrial Multiblocks"
+	quest.21E5C71983B420FF.title: "Stainless Steel Drill Head"
+	quest.22D334AE0858110B.quest_desc: ["&bAluminum Blade&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fAluminum Curved Plate&r."]
+	quest.22D334AE0858110B.quest_subtitle: "MI Intermediate Components"
+	quest.22D334AE0858110B.title: "Aluminum Blade"
+	quest.23206BCE8738F163.quest_desc: ["&bAntimony Dust&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fAntimony Tiny Dust&r."]
+	quest.23206BCE8738F163.quest_subtitle: "Industrial Multiblocks"
+	quest.23206BCE8738F163.title: "Antimony Dust"
+	quest.233D95B6C8A375E2.quest_desc: ["&bPlatinum Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fPlatinum Double Ingot&r, &fPlatinum Tiny Dust&r."]
+	quest.233D95B6C8A375E2.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.233D95B6C8A375E2.title: "Platinum Dust"
+	quest.2407684E90FB69C1.quest_desc: ["&bTin Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fTin Curved Plate&r, &fTin Double Ingot&r, &fTin Rotor&r, &fTin Tiny Dust&r."]
+	quest.2407684E90FB69C1.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.2407684E90FB69C1.title: "Tin Dust"
+	quest.24CFF40A33BB429F.quest_desc: ["&bGold Rod&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fGold Double Ingot&r."]
+	quest.24CFF40A33BB429F.quest_subtitle: "MI Intermediate Components"
+	quest.24CFF40A33BB429F.title: "Gold Rod"
+	quest.24E52156E6F23D38.quest_desc: ["&bCoal Crushed Dust&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.24E52156E6F23D38.quest_subtitle: "Industrial Multiblocks"
+	quest.24E52156E6F23D38.title: "Coal Crushed Dust"
+	quest.25976DBD9626E9DF.quest_desc: ["&bAluminum Rod&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fAluminum Double Ingot&r."]
+	quest.25976DBD9626E9DF.quest_subtitle: "MI Intermediate Components"
+	quest.25976DBD9626E9DF.title: "Aluminum Rod"
+	quest.25EB518DCD175544.quest_desc: ["&bPlatinum Fine Wire&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fPlatinum Wire&r."]
+	quest.25EB518DCD175544.quest_subtitle: "MI Intermediate Components"
+	quest.25EB518DCD175544.title: "Platinum Fine Wire"
+	quest.260B110B684FFFF9.quest_desc: ["&bSteel Combine&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fSteel Bolt&r, &fSteel Curved Plate&r."]
+	quest.260B110B684FFFF9.quest_subtitle: "Industrial Multiblocks"
+	quest.260B110B684FFFF9.title: "Steel Combine"
+	quest.266B844322C893CD.quest_desc: ["&bLE Mox Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fLE Mox Dust&r."]
+	quest.266B844322C893CD.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.266B844322C893CD.title: "LE Mox Tiny Dust"
+	quest.26D668F7542E1556.quest_desc: ["&bAnnealed Copper Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fAnnealed Copper Double Ingot&r, &fAnnealed Copper Tiny Dust&r."]
+	quest.26D668F7542E1556.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.26D668F7542E1556.title: "Annealed Copper Dust"
+	quest.26F01478600EA4DF.quest_desc: ["&bAluminum Large Plate&r - part of the &eMI Intermediate Components&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.26F01478600EA4DF.quest_subtitle: "MI Intermediate Components"
+	quest.26F01478600EA4DF.title: "Aluminum Large Plate"
+	quest.27525AC0FD416906.quest_desc: ["&bSilver Cable&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fRubber Sheet&r, &fSilver Wire&r."]
+	quest.27525AC0FD416906.quest_subtitle: "MI Intermediate Components"
+	quest.27525AC0FD416906.title: "Silver Cable"
+	quest.275CD667B68B5835.quest_desc: ["&bRedstone Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.275CD667B68B5835.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.275CD667B68B5835.title: "Redstone Tiny Dust"
+	quest.27828C7B500CFBF5.quest_desc: ["&bCopper Tesla Winding&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fCopper Cable&r."]
+	quest.27828C7B500CFBF5.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.27828C7B500CFBF5.title: "Copper Tesla Winding"
+	quest.27C0DE188F66E76C.quest_desc: ["&bCupronickel Dust&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fCupronickel Double Ingot&r, &fCupronickel Tiny Dust&r."]
+	quest.27C0DE188F66E76C.quest_subtitle: "Industrial Multiblocks"
+	quest.27C0DE188F66E76C.title: "Cupronickel Dust"
+	quest.27D077DEE4ED0F56.quest_desc: ["&bBronze Composter&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fSteel Composter&r, &fBronze Barrel&r, &fBronze Machine Casing&r, &fCopper Gear&r, &fCopper Rotor&r."]
+	quest.27D077DEE4ED0F56.quest_subtitle: "Industrial Multiblocks"
+	quest.27D077DEE4ED0F56.title: "Bronze Composter"
+	quest.2843BF3D6785B3CE.quest_desc: ["&bBlock of Raw Tin&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fRaw Tin&r."]
+	quest.2843BF3D6785B3CE.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.2843BF3D6785B3CE.title: "Block of Raw Tin"
+	quest.28DCF052DF4665BD.quest_desc: ["&bBronze Drill Head&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fBronze Bolt&r, &fBronze Curved Plate&r."]
+	quest.28DCF052DF4665BD.quest_subtitle: "Industrial Multiblocks"
+	quest.28DCF052DF4665BD.title: "Bronze Drill Head"
+	quest.29A0A1C82B6D2632.quest_desc: ["&bBronze Rotor&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fBronze Blade&r, &fBronze Bolt&r, &fBronze Ring&r."]
+	quest.29A0A1C82B6D2632.quest_subtitle: "MI Intermediate Components"
+	quest.29A0A1C82B6D2632.title: "Bronze Rotor"
+	quest.2A8106B317752538.quest_desc: ["&bBlock of Platinum&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fPacker Block Template&r, &fPlatinum Ingot&r."]
+	quest.2A8106B317752538.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.2A8106B317752538.title: "Block of Platinum"
+	quest.2ABA1655EBEEBD07.quest_desc: ["&bNuclear Alloy Large Plate&r - part of the &eMI Intermediate Components&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2ABA1655EBEEBD07.quest_subtitle: "MI Intermediate Components"
+	quest.2ABA1655EBEEBD07.title: "Nuclear Alloy Large Plate"
+	quest.2CCA3313F1B4F817.quest_desc: ["&bBlock of Silver&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fPacker Block Template&r, &fSilver Ingot&r."]
+	quest.2CCA3313F1B4F817.quest_subtitle: "Industrial Multiblocks"
+	quest.2CCA3313F1B4F817.title: "Block of Silver"
+	quest.2D94E405F991C59D.quest_desc: ["&bRuby Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fRuby Dust&r."]
+	quest.2D94E405F991C59D.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.2D94E405F991C59D.title: "Ruby Tiny Dust"
+	quest.2E1E0375225C22EB.quest_desc: ["&bSilicon Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fSilicon Dust&r."]
+	quest.2E1E0375225C22EB.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.2E1E0375225C22EB.title: "Silicon Tiny Dust"
+	quest.2E2C01B9EE9782A7.quest_desc: ["&bBronze Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fBronze Curved Plate&r, &fBronze Double Ingot&r, &fBronze Rotor&r, &fBronze Tiny Dust&r."]
+	quest.2E2C01B9EE9782A7.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.2E2C01B9EE9782A7.title: "Bronze Dust"
+	quest.2EA752E0E928306C.quest_desc: ["&bLead Ore&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fDeepslate Lead Ore&r."]
+	quest.2EA752E0E928306C.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.2EA752E0E928306C.title: "Lead Ore"
+	quest.2ECDFFC64A2DB731.quest_desc: ["&bPlatinum Ingot&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fBlock of Platinum&r, &fPlatinum Hot Ingot&r, &fPlatinum Nugget&r."]
+	quest.2ECDFFC64A2DB731.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.2ECDFFC64A2DB731.title: "Platinum Ingot"
+	quest.2EE3078B4BD1799E.quest_desc: ["&bSteel Composter&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fBronze Composter&r, &fSteel Upgrade&r."]
+	quest.2EE3078B4BD1799E.quest_subtitle: "Industrial Multiblocks"
+	quest.2EE3078B4BD1799E.title: "Steel Composter"
+	quest.2EE68F474CCDA848.quest_desc: ["&bAluminum Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fAluminum Blade&r, &fAluminum Bolt&r, &fAluminum Drill Head&r, &fAluminum Dust&r, &fAluminum Ring&r."]
+	quest.2EE68F474CCDA848.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.2EE68F474CCDA848.title: "Aluminum Tiny Dust"
+	quest.2F403C1BE677D60E.quest_desc: ["&bSteel Barrel&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2F403C1BE677D60E.quest_subtitle: "Industrial Multiblocks"
+	quest.2F403C1BE677D60E.title: "Steel Barrel"
+	quest.2F47BB2911B28E7B.quest_desc: ["&bLooting Module&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fNetherite Rotary Blade&r, &fRobot Arm&r."]
+	quest.2F47BB2911B28E7B.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.2F47BB2911B28E7B.title: "Looting Module"
+	quest.2F588F5A85874DF4.quest_desc: ["&bSoldering Alloy Tiny Dust&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fSoldering Alloy Dust&r."]
+	quest.2F588F5A85874DF4.quest_subtitle: "MI Intermediate Components"
+	quest.2F588F5A85874DF4.title: "Soldering Alloy Tiny Dust"
+	quest.305EDFE5479AD66E.quest_desc: ["&bIridium Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fIridium Dust&r."]
+	quest.305EDFE5479AD66E.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.305EDFE5479AD66E.title: "Iridium Tiny Dust"
+	quest.30B5A78CAAEE5C70.quest_desc: ["&bTungsten Ore&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fDeepslate Tungsten Ore&r."]
+	quest.30B5A78CAAEE5C70.quest_subtitle: "Industrial Multiblocks"
+	quest.30B5A78CAAEE5C70.title: "Tungsten Ore"
+	quest.314EE2E9813B27DD.quest_desc: ["&bBlock of Raw Platinum&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fRaw Platinum&r."]
+	quest.314EE2E9813B27DD.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.314EE2E9813B27DD.title: "Block of Raw Platinum"
+	quest.315DBAC1824ADA87.quest_desc: ["&bBlastproof Alloy Curved Plate&r - part of the &eMI Intermediate Components&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.315DBAC1824ADA87.quest_subtitle: "MI Intermediate Components"
+	quest.315DBAC1824ADA87.title: "Blastproof Alloy Curved Plate"
+	quest.316DEE7D6077492F.quest_desc: ["&bStainless Steel Gear&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fStainless Steel Bolt&r, &fStainless Steel Ring&r."]
+	quest.316DEE7D6077492F.quest_subtitle: "MI Intermediate Components"
+	quest.316DEE7D6077492F.title: "Stainless Steel Gear"
+	quest.31FFB114698BC895.quest_desc: ["&bPlatinum Nugget&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fPlatinum Ingot&r."]
+	quest.31FFB114698BC895.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.31FFB114698BC895.title: "Platinum Nugget"
+	quest.320DA02C9CE17CB2.quest_desc: ["&bBlock of Raw Tungsten&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fRaw Tungsten&r."]
+	quest.320DA02C9CE17CB2.quest_subtitle: "Industrial Multiblocks"
+	quest.320DA02C9CE17CB2.title: "Block of Raw Tungsten"
+	quest.33BC995F1091D595.quest_desc: ["&bBronze Pipe Machine Casing&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fBronze Curved Plate&r, &fBronze Machine Casing&r."]
+	quest.33BC995F1091D595.quest_subtitle: "Industrial Multiblocks"
+	quest.33BC995F1091D595.title: "Bronze Pipe Machine Casing"
+	quest.35B64AF9E109C351.quest_desc: ["&bTin Ore&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fDeepslate Tin Ore&r."]
+	quest.35B64AF9E109C351.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.35B64AF9E109C351.title: "Tin Ore"
+	quest.3641BB9B4DB83861.quest_desc: ["&bNickel Ore&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fDeepslate Nickel Ore&r."]
+	quest.3641BB9B4DB83861.quest_subtitle: "Industrial Multiblocks"
+	quest.3641BB9B4DB83861.title: "Nickel Ore"
+	quest.371B88A981206697.quest_desc: ["&bAluminum Curved Plate&r - part of the &eMI Intermediate Components&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.371B88A981206697.quest_subtitle: "MI Intermediate Components"
+	quest.371B88A981206697.title: "Aluminum Curved Plate"
+	quest.37AE50C0B0E391C9.quest_desc: ["&bBronze Waste Collector&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fSteel Waste Collector&r, &fBronze Machine Casing&r, &fCopper Rotor&r."]
+	quest.37AE50C0B0E391C9.quest_subtitle: "Industrial Multiblocks"
+	quest.37AE50C0B0E391C9.title: "Bronze Waste Collector"
+	quest.37E4771DF6522AED.quest_desc: ["&bBlock of Lead&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fLead Ingot&r, &fPacker Block Template&r."]
+	quest.37E4771DF6522AED.quest_subtitle: "Industrial Multiblocks"
+	quest.37E4771DF6522AED.title: "Block of Lead"
+	quest.382259B6391B2B2E.quest_desc: ["&bTin Can&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fTin Curved Plate&r."]
+	quest.382259B6391B2B2E.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.382259B6391B2B2E.title: "Tin Can"
+	quest.384B08108DC2A588.quest_desc: ["&bNickel Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fNickel Dust&r."]
+	quest.384B08108DC2A588.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.384B08108DC2A588.title: "Nickel Tiny Dust"
+	quest.387ABB7B173C7481.quest_desc: ["&bBauxite Dust&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fBlock of Bauxite&r, &fBauxite Crushed Dust&r, &fBauxite Tiny Dust&r."]
+	quest.387ABB7B173C7481.quest_subtitle: "Industrial Multiblocks"
+	quest.387ABB7B173C7481.title: "Bauxite Dust"
+	quest.387FE7BFD435D3F3.quest_desc: ["&bSteel Plated Bricks&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fFire Clay Bricks&r, &fSteel Plate&r."]
+	quest.387FE7BFD435D3F3.quest_subtitle: "MI Intermediate Components"
+	quest.387FE7BFD435D3F3.title: "Steel Plated Bricks"
+	quest.38F6426EBC030B98.quest_desc: ["&bStainless Steel Blade&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fStainless Steel Curved Plate&r."]
+	quest.38F6426EBC030B98.quest_subtitle: "MI Intermediate Components"
+	quest.38F6426EBC030B98.title: "Stainless Steel Blade"
+	quest.38FAE1C16F1010B9.quest_desc: ["&bMagnetic Steel Rod&r - part of the &eMI Intermediate Components&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.38FAE1C16F1010B9.quest_subtitle: "MI Intermediate Components"
+	quest.38FAE1C16F1010B9.title: "Magnetic Steel Rod"
+	quest.3900C14789E24B79.quest_desc: ["&bSilver Tesla Top Load&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fSilver Curved Plate&r."]
+	quest.3900C14789E24B79.quest_subtitle: "Industrial Multiblocks"
+	quest.3900C14789E24B79.title: "Silver Tesla Top Load"
+	quest.395FB2FF5043DD58.quest_desc: ["&bBeryllium Dust&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fBeryllium Double Ingot&r, &fBeryllium Tiny Dust&r."]
+	quest.395FB2FF5043DD58.quest_subtitle: "Industrial Multiblocks"
+	quest.395FB2FF5043DD58.title: "Beryllium Dust"
+	quest.3972FA1A38D5438E.quest_desc: ["&bSteel Ring&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fSteel Bolt&r, &fSteel Double Ingot&r."]
+	quest.3972FA1A38D5438E.quest_subtitle: "MI Intermediate Components"
+	quest.3972FA1A38D5438E.title: "Steel Ring"
+	quest.399D0A99406727F4.quest_desc: ["&bBauxite Ore&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fDeepslate Bauxite Ore&r."]
+	quest.399D0A99406727F4.quest_subtitle: "Industrial Multiblocks"
+	quest.399D0A99406727F4.title: "Bauxite Ore"
+	quest.3AAC94FF3AE00242.quest_desc: ["&bLead Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fLead Dust&r."]
+	quest.3AAC94FF3AE00242.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.3AAC94FF3AE00242.title: "Lead Tiny Dust"
+	quest.3B949494C1485EA9.quest_desc: ["&bLead Ingot&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fDeepslate Lead Ore&r, &fBlock of Lead&r, &fLead Dust&r, &fLead Nugget&r, &fLead Ore&r."]
+	quest.3B949494C1485EA9.quest_subtitle: "Industrial Multiblocks"
+	quest.3B949494C1485EA9.title: "Lead Ingot"
+	quest.3BB044B4A0A8D078.quest_desc: ["&bRuby Dust&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fRuby Tiny Dust&r."]
+	quest.3BB044B4A0A8D078.quest_subtitle: "Industrial Multiblocks"
+	quest.3BB044B4A0A8D078.title: "Ruby Dust"
+	quest.3C1B3778031BA948.quest_desc: ["&bBrick Dust&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fBrick Tiny Dust&r."]
+	quest.3C1B3778031BA948.quest_subtitle: "Industrial Multiblocks"
+	quest.3C1B3778031BA948.title: "Brick Dust"
+	quest.3CA37CDDB386E547.quest_desc: ["&bChromium Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fChromium Dust&r."]
+	quest.3CA37CDDB386E547.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.3CA37CDDB386E547.title: "Chromium Tiny Dust"
+	quest.3CBA66E210EE4173.quest_desc: ["&bPlatinum Double Ingot&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fPacker Double Ingot Template&r."]
+	quest.3CBA66E210EE4173.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.3CBA66E210EE4173.title: "Platinum Double Ingot"
+	quest.3DA22D4327F48F19.quest_desc: ["&bAluminum Dust&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fAluminum Curved Plate&r, &fAluminum Double Ingot&r, &fAluminum Large Plate&r, &fAluminum Rotor&r, &fAluminum Tiny Dust&r."]
+	quest.3DA22D4327F48F19.quest_subtitle: "Industrial Multiblocks"
+	quest.3DA22D4327F48F19.title: "Aluminum Dust"
+	quest.3DCF6A9FD55A370B.quest_desc: ["&bAluminum Ingot&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fBlock of Aluminum&r, &fAluminum Nugget&r."]
+	quest.3DCF6A9FD55A370B.quest_subtitle: "Industrial Multiblocks"
+	quest.3DCF6A9FD55A370B.title: "Aluminum Ingot"
+	quest.3EC2350B66D075BB.quest_desc: ["&bSodium Dust&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fBlock of Sodium&r, &fSodium Tiny Dust&r."]
+	quest.3EC2350B66D075BB.quest_subtitle: "Industrial Multiblocks"
+	quest.3EC2350B66D075BB.title: "Sodium Dust"
+	quest.3FE18DE49A01B371.quest_desc: ["&bIron Large Plate&r - part of the &eMI Intermediate Components&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3FE18DE49A01B371.quest_subtitle: "MI Intermediate Components"
+	quest.3FE18DE49A01B371.title: "Iron Large Plate"
+	quest.3FE95A36DEA61874.quest_desc: ["&bCopper Gear&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fCopper Bolt&r, &fCopper Ring&r."]
+	quest.3FE95A36DEA61874.quest_subtitle: "MI Intermediate Components"
+	quest.3FE95A36DEA61874.title: "Copper Gear"
+	quest.4149C9DC3F10CAC3.quest_desc: ["Construct Electric Blast Furnaces, Distillation Towers, Implosion Compressors, and Extended MI machines."]
+	quest.4149C9DC3F10CAC3.quest_subtitle: "Industrial Multiblocks"
+	quest.4149C9DC3F10CAC3.title: "&bIII. MI Multiblocks, Hatches \\& Extended Machines"
+	quest.420F8BD74787BD60.quest_desc: ["&bTin Cable&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fRubber Sheet&r, &fTin Wire&r, &fLV EU Cable&r."]
+	quest.420F8BD74787BD60.quest_subtitle: "MI Intermediate Components"
+	quest.420F8BD74787BD60.title: "Tin Cable"
+	quest.42491374BA265584.quest_desc: ["&bSilver Double Ingot&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fPacker Double Ingot Template&r."]
+	quest.42491374BA265584.quest_subtitle: "Industrial Multiblocks"
+	quest.42491374BA265584.title: "Silver Double Ingot"
+	quest.42F363A5D82F977B.quest_desc: ["&bPlatinum Plate&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fPlatinum Double Ingot&r."]
+	quest.42F363A5D82F977B.quest_subtitle: "MI Intermediate Components"
+	quest.42F363A5D82F977B.title: "Platinum Plate"
+	quest.437FEF3FA62524BD.quest_desc: ["&bSteel Waste Collector&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fBronze Waste Collector&r, &fSteel Upgrade&r."]
+	quest.437FEF3FA62524BD.quest_subtitle: "Industrial Multiblocks"
+	quest.437FEF3FA62524BD.title: "Steel Waste Collector"
+	quest.439DA29765DA77CE.quest_desc: ["&bCopper Blade&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fCopper Curved Plate&r."]
+	quest.439DA29765DA77CE.quest_subtitle: "MI Intermediate Components"
+	quest.439DA29765DA77CE.title: "Copper Blade"
+	quest.43DC789F3FB5CF94.quest_desc: ["&bSalt Ore&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fDeepslate Salt Ore&r."]
+	quest.43DC789F3FB5CF94.quest_subtitle: "Industrial Multiblocks"
+	quest.43DC789F3FB5CF94.title: "Salt Ore"
+	quest.444461BD648A983C.quest_desc: ["&bCopper Double Ingot&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fPacker Double Ingot Template&r."]
+	quest.444461BD648A983C.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.444461BD648A983C.title: "Copper Double Ingot"
+	quest.445138CC6B2A9A8B.quest_desc: ["&bTitanium Ore&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fStainless Steel Drill&r."]
+	quest.445138CC6B2A9A8B.quest_subtitle: "Industrial Multiblocks"
+	quest.445138CC6B2A9A8B.title: "Titanium Ore"
+	quest.44B82A2CEE1996CE.quest_desc: ["&bBronze Ring&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fBronze Bolt&r, &fBronze Double Ingot&r."]
+	quest.44B82A2CEE1996CE.quest_subtitle: "MI Intermediate Components"
+	quest.44B82A2CEE1996CE.title: "Bronze Ring"
+	quest.45053A5FF43AA88F.quest_desc: ["&bInvar Ring&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fInvar Bolt&r."]
+	quest.45053A5FF43AA88F.quest_subtitle: "MI Intermediate Components"
+	quest.45053A5FF43AA88F.title: "Invar Ring"
+	quest.4545DE50FD03B8B2.quest_desc: ["&bSilver Plate&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fSilver Double Ingot&r."]
+	quest.4545DE50FD03B8B2.quest_subtitle: "MI Intermediate Components"
+	quest.4545DE50FD03B8B2.title: "Silver Plate"
+	quest.455FD861584FA749.quest_desc: ["&bLead Double Ingot&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fPacker Double Ingot Template&r."]
+	quest.455FD861584FA749.quest_subtitle: "Industrial Multiblocks"
+	quest.455FD861584FA749.title: "Lead Double Ingot"
+	quest.45787719564B591D.quest_desc: ["&bNeodymium Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fNeodymium Dust&r."]
+	quest.45787719564B591D.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.45787719564B591D.title: "Neodymium Tiny Dust"
+	quest.45A4BBA673637BE1.quest_desc: ["&bSteel Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fSteel Curved Plate&r, &fSteel Double Ingot&r, &fSteel Large Plate&r, &fSteel Tiny Dust&r."]
+	quest.45A4BBA673637BE1.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.45A4BBA673637BE1.title: "Steel Dust"
+	quest.45EC3BD98F8FBFC5.quest_desc: ["&bLignite Coal Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fLignite Coal Dust&r."]
+	quest.45EC3BD98F8FBFC5.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.45EC3BD98F8FBFC5.title: "Lignite Coal Tiny Dust"
+	quest.45EECC857465254B.quest_desc: ["&bSilver Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fSilver Curved Plate&r, &fSilver Double Ingot&r, &fSilver Tiny Dust&r."]
+	quest.45EECC857465254B.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.45EECC857465254B.title: "Silver Dust"
+	quest.46F0DADE58C6AEA8.quest_desc: ["&bSteel Tank&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.46F0DADE58C6AEA8.quest_subtitle: "Industrial Multiblocks"
+	quest.46F0DADE58C6AEA8.title: "Steel Tank"
+	quest.4725855D4786387F.quest_desc: ["&bSuperconductor Dust&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fSuperconductor Double Ingot&r, &fSuperconductor Tiny Dust&r."]
+	quest.4725855D4786387F.quest_subtitle: "Industrial Multiblocks"
+	quest.4725855D4786387F.title: "Superconductor Dust"
+	quest.47315C79F770A52C.quest_desc: ["&bRaw Uranium&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fBlock of Raw Uranium&r."]
+	quest.47315C79F770A52C.quest_subtitle: "Industrial Multiblocks"
+	quest.47315C79F770A52C.title: "Raw Uranium"
+	quest.4785961223B54F95.quest_desc: ["&bTin Blade&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fTin Curved Plate&r."]
+	quest.4785961223B54F95.quest_subtitle: "MI Intermediate Components"
+	quest.4785961223B54F95.title: "Tin Blade"
+	quest.47DF4F674BFA0147.quest_desc: ["&bStainless Steel Bolt&r - part of the &eMI Intermediate Components&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.47DF4F674BFA0147.quest_subtitle: "MI Intermediate Components"
+	quest.47DF4F674BFA0147.title: "Stainless Steel Bolt"
+	quest.47F3CFE41BF43A2B.quest_desc: ["&bElectrum Dust&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fElectrum Double Ingot&r, &fElectrum Tiny Dust&r."]
+	quest.47F3CFE41BF43A2B.quest_subtitle: "Industrial Multiblocks"
+	quest.47F3CFE41BF43A2B.title: "Electrum Dust"
+	quest.480F949469E19E8D.quest_desc: ["&bPlatinum Hot Ingot&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.480F949469E19E8D.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.480F949469E19E8D.title: "Platinum Hot Ingot"
+	quest.4817AFC0E2D1F1AE.quest_desc: ["&bBattery Alloy Plate&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fBattery Alloy Double Ingot&r."]
+	quest.4817AFC0E2D1F1AE.quest_subtitle: "MI Intermediate Components"
+	quest.4817AFC0E2D1F1AE.title: "Battery Alloy Plate"
+	quest.4837776D120DBF1F.quest_desc: ["&bIron Rod&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fIron Double Ingot&r."]
+	quest.4837776D120DBF1F.quest_subtitle: "MI Intermediate Components"
+	quest.4837776D120DBF1F.title: "Iron Rod"
+	quest.498EC3233B44D941.quest_desc: ["&bQuartz Dust&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fQuartz Crushed Dust&r, &fQuartz Tiny Dust&r."]
+	quest.498EC3233B44D941.quest_subtitle: "Industrial Multiblocks"
+	quest.498EC3233B44D941.title: "Quartz Dust"
+	quest.49B9CDF21CE2AC24.quest_desc: ["&bTin Wire&r - part of the &eMI Intermediate Components&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.49B9CDF21CE2AC24.quest_subtitle: "MI Intermediate Components"
+	quest.49B9CDF21CE2AC24.title: "Tin Wire"
+	quest.49D9219056204BB5.quest_desc: ["&bRaw Nickel&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fBlock of Raw Nickel&r."]
+	quest.49D9219056204BB5.quest_subtitle: "Industrial Multiblocks"
+	quest.49D9219056204BB5.title: "Raw Nickel"
+	quest.4A0CA47D5BAA104A.quest_desc: ["&bSulfur Dust&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fBlock of Sulfur&r, &fSulfur Tiny Dust&r."]
+	quest.4A0CA47D5BAA104A.quest_subtitle: "Industrial Multiblocks"
+	quest.4A0CA47D5BAA104A.title: "Sulfur Dust"
+	quest.4AC3CE2A056CA84A.quest_desc: ["&bTin Double Ingot&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fPacker Double Ingot Template&r."]
+	quest.4AC3CE2A056CA84A.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.4AC3CE2A056CA84A.title: "Tin Double Ingot"
+	quest.4B0971F4F0BDFEDA.quest_desc: ["&bUranium Dust&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fUranium Tiny Dust&r."]
+	quest.4B0971F4F0BDFEDA.quest_subtitle: "Industrial Multiblocks"
+	quest.4B0971F4F0BDFEDA.title: "Uranium Dust"
+	quest.4B73195B558EDAE9.quest_desc: ["&bMonazite Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fMonazite Dust&r."]
+	quest.4B73195B558EDAE9.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.4B73195B558EDAE9.title: "Monazite Tiny Dust"
+	quest.4BC6AA85F8285381.quest_desc: ["&bFire Clay Dust&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fBrick Dust&r."]
+	quest.4BC6AA85F8285381.quest_subtitle: "Industrial Multiblocks"
+	quest.4BC6AA85F8285381.title: "Fire Clay Dust"
+	quest.4BFB9BD568FD58A3.quest_desc: ["&bBronze Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fBronze Blade&r, &fBronze Bolt&r, &fBronze Drill Head&r, &fBronze Dust&r, &fBronze Ring&r."]
+	quest.4BFB9BD568FD58A3.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.4BFB9BD568FD58A3.title: "Bronze Tiny Dust"
+	quest.4C9584E115B85C84.quest_desc: ["&bTin Ring&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fTin Bolt&r, &fTin Double Ingot&r."]
+	quest.4C9584E115B85C84.quest_subtitle: "MI Intermediate Components"
+	quest.4C9584E115B85C84.title: "Tin Ring"
+	quest.4D86E49D6C33D8DC.quest_desc: ["&bCrystallized Honey&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4D86E49D6C33D8DC.quest_subtitle: "Industrial Multiblocks"
+	quest.4D86E49D6C33D8DC.title: "Crystallized Honey"
+	quest.4D8B0D4F57582003.quest_desc: ["&bSulfur Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fSulfur Dust&r."]
+	quest.4D8B0D4F57582003.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.4D8B0D4F57582003.title: "Sulfur Tiny Dust"
+	quest.4DE8A81F09F52BFC.quest_desc: ["&bTin Nugget&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fTin Ingot&r, &fTin Tiny Dust&r."]
+	quest.4DE8A81F09F52BFC.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.4DE8A81F09F52BFC.title: "Tin Nugget"
+	quest.4E78E51ED75B05D5.quest_desc: ["&bBronze Barrel&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4E78E51ED75B05D5.quest_subtitle: "Industrial Multiblocks"
+	quest.4E78E51ED75B05D5.title: "Bronze Barrel"
+	quest.4F0A04A9ACF4D039.quest_desc: ["&bAluminum Wire&r - part of the &eMI Intermediate Components&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4F0A04A9ACF4D039.quest_subtitle: "MI Intermediate Components"
+	quest.4F0A04A9ACF4D039.title: "Aluminum Wire"
+	quest.4F54B42DF880D6DD.quest_desc: ["&bAluminum Rotor&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fAluminum Blade&r, &fAluminum Bolt&r, &fAluminum Ring&r."]
+	quest.4F54B42DF880D6DD.quest_subtitle: "MI Intermediate Components"
+	quest.4F54B42DF880D6DD.title: "Aluminum Rotor"
+	quest.4F86D05019A18EE4.quest_desc: ["&bTin Rod&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fTin Double Ingot&r."]
+	quest.4F86D05019A18EE4.quest_subtitle: "MI Intermediate Components"
+	quest.4F86D05019A18EE4.title: "Tin Rod"
+	quest.506CCB457AC5BDC9.quest_desc: ["&bIron Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fIron Double Ingot&r, &fIron Large Plate&r, &fIron Tiny Dust&r."]
+	quest.506CCB457AC5BDC9.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.506CCB457AC5BDC9.title: "Iron Dust"
+	quest.50A52C752CAC4CDE.quest_desc: ["&bCopper Drill&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fCopper Drill Head&r."]
+	quest.50A52C752CAC4CDE.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.50A52C752CAC4CDE.title: "Copper Drill"
+	quest.510079434F6C5EFC.quest_desc: ["&bSalt Crushed Dust&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.510079434F6C5EFC.quest_subtitle: "Industrial Multiblocks"
+	quest.510079434F6C5EFC.title: "Salt Crushed Dust"
+	quest.51778471197574E6.quest_desc: ["&bRaw Antimony&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fBlock of Raw Antimony&r."]
+	quest.51778471197574E6.quest_subtitle: "Industrial Multiblocks"
+	quest.51778471197574E6.title: "Raw Antimony"
+	quest.51A240F67BDBA331.quest_desc: ["&bSilver Ingot&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fRaw Silver&r, &fBlock of Silver&r, &fSilver Dust&r, &fSilver Nugget&r."]
+	quest.51A240F67BDBA331.quest_subtitle: "Industrial Multiblocks"
+	quest.51A240F67BDBA331.title: "Silver Ingot"
+	quest.5260AC4FEA3A6258.quest_desc: ["&bKanthal Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fKanthal Dust&r, &fKanthal Wire&r."]
+	quest.5260AC4FEA3A6258.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.5260AC4FEA3A6258.title: "Kanthal Tiny Dust"
+	quest.5278A75C08912BC0.quest_desc: ["&bAluminum Plate&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fAluminum Double Ingot&r."]
+	quest.5278A75C08912BC0.quest_subtitle: "MI Intermediate Components"
+	quest.5278A75C08912BC0.title: "Aluminum Plate"
+	quest.5293FE8152E96061.quest_desc: ["&bSuperconductor Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fSuperconductor Dust&r, &fSuperconductor Wire&r."]
+	quest.5293FE8152E96061.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.5293FE8152E96061.title: "Superconductor Tiny Dust"
+	quest.531CF6B1F7F5EF11.quest_desc: ["&bGold Double Ingot&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fPacker Double Ingot Template&r."]
+	quest.531CF6B1F7F5EF11.quest_subtitle: "Industrial Multiblocks"
+	quest.531CF6B1F7F5EF11.title: "Gold Double Ingot"
+	quest.53672C8B831203F5.quest_desc: ["&bBlock of Bronze&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fBronze Ingot&r, &fPacker Block Template&r."]
+	quest.53672C8B831203F5.quest_subtitle: "Industrial Multiblocks"
+	quest.53672C8B831203F5.title: "Block of Bronze"
+	quest.538E9C0618B02A3C.quest_desc: ["&bIridium Dust&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fIridium Curved Plate&r, &fIridium Tiny Dust&r."]
+	quest.538E9C0618B02A3C.quest_subtitle: "Industrial Multiblocks"
+	quest.538E9C0618B02A3C.title: "Iridium Dust"
+	quest.547948C20821C9D3.quest_desc: ["&bInvar Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fInvar Bolt&r, &fInvar Dust&r, &fInvar Ring&r."]
+	quest.547948C20821C9D3.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.547948C20821C9D3.title: "Invar Tiny Dust"
+	quest.56F30804BB68F26A.quest_desc: ["&bPlatinum Wire&r - part of the &eMI Intermediate Components&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.56F30804BB68F26A.quest_subtitle: "MI Intermediate Components"
+	quest.56F30804BB68F26A.title: "Platinum Wire"
+	quest.57047465E5C8A41B.quest_desc: ["&bTin Gear&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fTin Bolt&r, &fTin Ring&r."]
+	quest.57047465E5C8A41B.quest_subtitle: "MI Intermediate Components"
+	quest.57047465E5C8A41B.title: "Tin Gear"
+	quest.5750E609B3737299.quest_desc: ["&bUranium 238 Dust&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fUranium 238 Tiny Dust&r."]
+	quest.5750E609B3737299.quest_subtitle: "Industrial Multiblocks"
+	quest.5750E609B3737299.title: "Uranium 238 Dust"
+	quest.57786EC488346D3F.quest_desc: ["&bBlock of Raw Titanium&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fRaw Titanium&r."]
+	quest.57786EC488346D3F.quest_subtitle: "Industrial Multiblocks"
+	quest.57786EC488346D3F.title: "Block of Raw Titanium"
+	quest.5883C10B1774CA60.quest_desc: ["&bBlock of Raw Nickel&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fRaw Nickel&r."]
+	quest.5883C10B1774CA60.quest_subtitle: "Industrial Multiblocks"
+	quest.5883C10B1774CA60.title: "Block of Raw Nickel"
+	quest.5890CBBAD36ECCEC.quest_desc: ["&bRaw Lead&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fBlock of Raw Lead&r."]
+	quest.5890CBBAD36ECCEC.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.5890CBBAD36ECCEC.title: "Raw Lead"
+	quest.58BC861CEADC5CED.quest_desc: ["&bCopper Drill Head&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fCopper Bolt&r, &fCopper Curved Plate&r."]
+	quest.58BC861CEADC5CED.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.58BC861CEADC5CED.title: "Copper Drill Head"
+	quest.598FCBA45036DD7A.quest_desc: ["&bBronze Rod&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fBronze Double Ingot&r."]
+	quest.598FCBA45036DD7A.quest_subtitle: "MI Intermediate Components"
+	quest.598FCBA45036DD7A.title: "Bronze Rod"
+	quest.5A90889E254E8DFC.quest_desc: ["&bGold Ring&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fGold Bolt&r, &fGold Double Ingot&r."]
+	quest.5A90889E254E8DFC.quest_subtitle: "MI Intermediate Components"
+	quest.5A90889E254E8DFC.title: "Gold Ring"
+	quest.5BA54187372510FE.quest_desc: ["&bIron Tank&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5BA54187372510FE.quest_subtitle: "Industrial Multiblocks"
+	quest.5BA54187372510FE.title: "Iron Tank"
+	quest.5BBD9DF09F75EE3A.quest_desc: ["&bLE Uranium Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fLE Uranium Dust&r."]
+	quest.5BBD9DF09F75EE3A.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.5BBD9DF09F75EE3A.title: "LE Uranium Tiny Dust"
+	quest.5C5B91E386C4BC3D.quest_desc: ["&bGold Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fGold Bolt&r, &fGold Drill Head&r, &fGold Dust&r, &fGold Ring&r."]
+	quest.5C5B91E386C4BC3D.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.5C5B91E386C4BC3D.title: "Gold Tiny Dust"
+	quest.5D06EA3DCB863E82.quest_desc: ["&bIron Hammer&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fIron Large Plate&r."]
+	quest.5D06EA3DCB863E82.quest_subtitle: "Industrial Multiblocks"
+	quest.5D06EA3DCB863E82.title: "Iron Hammer"
+	quest.5F6017064E8B5E3F.quest_desc: ["&bPacker Double Ingot Template&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fIron Double Ingot&r."]
+	quest.5F6017064E8B5E3F.quest_subtitle: "MI Intermediate Components"
+	quest.5F6017064E8B5E3F.title: "Packer Double Ingot Template"
+	quest.5FF781223683CCC6.quest_desc: ["&bBronze Solar Boiler&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fSteel Solar Boiler&r, &fBronze Boiler&r, &fFire Clay Bricks&r."]
+	quest.5FF781223683CCC6.quest_subtitle: "Industrial Multiblocks"
+	quest.5FF781223683CCC6.title: "Bronze Solar Boiler"
+	quest.6002D1AFE3D9A00F.quest_desc: ["&bSteel Drill Head&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fSteel Bolt&r, &fSteel Curved Plate&r."]
+	quest.6002D1AFE3D9A00F.quest_subtitle: "Industrial Multiblocks"
+	quest.6002D1AFE3D9A00F.title: "Steel Drill Head"
+	quest.6027FED47BB9C1D7.quest_desc: ["&bSteel Plate&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fSteel Double Ingot&r."]
+	quest.6027FED47BB9C1D7.quest_subtitle: "MI Intermediate Components"
+	quest.6027FED47BB9C1D7.title: "Steel Plate"
+	quest.609B1CE446DAF9BA.quest_desc: ["&bStainless Steel Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fStainless Steel Blade&r, &fStainless Steel Bolt&r, &fStainless Steel Drill Head&r, &fStainless Steel Dust&r, &fStainless Steel Ring&r."]
+	quest.609B1CE446DAF9BA.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.609B1CE446DAF9BA.title: "Stainless Steel Tiny Dust"
+	quest.62440753A7A8B648.quest_desc: ["&bSilver Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fSilver Dust&r, &fSilver Wire&r."]
+	quest.62440753A7A8B648.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.62440753A7A8B648.title: "Silver Tiny Dust"
+	quest.625B310DEB864B07.quest_desc: ["&bBronze Ingot&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fBlock of Bronze&r, &fBronze Dust&r, &fBronze Nugget&r."]
+	quest.625B310DEB864B07.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.625B310DEB864B07.title: "Bronze Ingot"
+	quest.62BB1906F0332EF5.quest_desc: ["&bRaw Platinum&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fBlock of Raw Platinum&r."]
+	quest.62BB1906F0332EF5.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.62BB1906F0332EF5.title: "Raw Platinum"
+	quest.630DE8EF859994C1.quest_desc: ["&bTin Rotor&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fTin Blade&r, &fTin Bolt&r, &fTin Ring&r."]
+	quest.630DE8EF859994C1.quest_subtitle: "MI Intermediate Components"
+	quest.630DE8EF859994C1.title: "Tin Rotor"
+	quest.6329D2DC27130783.quest_desc: ["&bAntimony Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fAntimony Dust&r."]
+	quest.6329D2DC27130783.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.6329D2DC27130783.title: "Antimony Tiny Dust"
+	quest.634F41CE98F4C917.quest_desc: ["&bLead Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fLead Double Ingot&r, &fLead Tiny Dust&r."]
+	quest.634F41CE98F4C917.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.634F41CE98F4C917.title: "Lead Dust"
+	quest.63ED2A1EBFE0A572.quest_desc: ["&bGranite Dust&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.63ED2A1EBFE0A572.quest_subtitle: "Industrial Multiblocks"
+	quest.63ED2A1EBFE0A572.title: "Granite Dust"
+	quest.675E0FD350BEA1DD.quest_desc: ["&bRaw Tin&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fBlock of Raw Tin&r."]
+	quest.675E0FD350BEA1DD.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.675E0FD350BEA1DD.title: "Raw Tin"
+	quest.67EFCB528EFEFBB6.quest_desc: ["&bSteel Ingot&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fBlock of Steel&r, &fSteel Dust&r, &fSteel Nugget&r."]
+	quest.67EFCB528EFEFBB6.quest_subtitle: "Industrial Multiblocks"
+	quest.67EFCB528EFEFBB6.title: "Steel Ingot"
+	quest.6820E62C51A5D8E7.quest_desc: ["&bAnnealed Copper Tesla Winding&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fAnnealed Copper Cable&r."]
+	quest.6820E62C51A5D8E7.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.6820E62C51A5D8E7.title: "Annealed Copper Tesla Winding"
+	quest.686AB5627DAD8697.quest_desc: ["&bSteel Honey Extractor&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fBronze Rotor&r, &fSteel Machine Casing&r, &fSteel Tank&r."]
+	quest.686AB5627DAD8697.quest_subtitle: "Industrial Multiblocks"
+	quest.686AB5627DAD8697.title: "Steel Honey Extractor"
+	quest.688B8433B05227EF.quest_desc: ["&bStainless Steel Barrel&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.688B8433B05227EF.quest_subtitle: "Industrial Multiblocks"
+	quest.688B8433B05227EF.title: "Stainless Steel Barrel"
+	quest.6988D20B4280783A.quest_desc: ["&bSilver Nugget&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fSilver Ingot&r, &fSilver Tiny Dust&r."]
+	quest.6988D20B4280783A.quest_subtitle: "Industrial Multiblocks"
+	quest.6988D20B4280783A.title: "Silver Nugget"
+	quest.69B53EF048BB665A.quest_desc: ["&bStainless Steel Rod&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fStainless Steel Double Ingot&r, &fMagnetic Stainless Steel Rod&r."]
+	quest.69B53EF048BB665A.quest_subtitle: "MI Intermediate Components"
+	quest.69B53EF048BB665A.title: "Stainless Steel Rod"
+	quest.6B1025EAD6A8B116.quest_desc: ["&bBronze Gear&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fBronze Bolt&r, &fBronze Ring&r."]
+	quest.6B1025EAD6A8B116.quest_subtitle: "MI Intermediate Components"
+	quest.6B1025EAD6A8B116.title: "Bronze Gear"
+	quest.6BD3ACBC65717196.quest_desc: ["&bLead Nugget&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fLead Ingot&r, &fLead Tiny Dust&r."]
+	quest.6BD3ACBC65717196.quest_subtitle: "Industrial Multiblocks"
+	quest.6BD3ACBC65717196.title: "Lead Nugget"
+	quest.6CC129B98BE57567.quest_desc: ["&bNickel Dust&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fNickel Double Ingot&r, &fNickel Tiny Dust&r."]
+	quest.6CC129B98BE57567.quest_subtitle: "Industrial Multiblocks"
+	quest.6CC129B98BE57567.title: "Nickel Dust"
+	quest.6D35BFC67A080506.quest_desc: ["&bIron Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fIron Bolt&r, &fIron Dust&r, &fIron Ring&r."]
+	quest.6D35BFC67A080506.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.6D35BFC67A080506.title: "Iron Tiny Dust"
+	quest.6D913CE7FD4C4DCC.quest_desc: ["&bStainless Steel Nugget&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fStainless Steel Ingot&r."]
+	quest.6D913CE7FD4C4DCC.quest_subtitle: "Industrial Multiblocks"
+	quest.6D913CE7FD4C4DCC.title: "Stainless Steel Nugget"
+	quest.6E01FA66872923B0.quest_desc: ["&bLignite Coal Dust&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fLignite Coal&r, &fLignite Coal Crushed Dust&r, &fLignite Coal Tiny Dust&r."]
+	quest.6E01FA66872923B0.quest_subtitle: "Industrial Multiblocks"
+	quest.6E01FA66872923B0.title: "Lignite Coal Dust"
+	quest.6EE140E399E48047.quest_desc: ["&bBlock of Raw Uranium&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fRaw Uranium&r."]
+	quest.6EE140E399E48047.quest_subtitle: "Industrial Multiblocks"
+	quest.6EE140E399E48047.title: "Block of Raw Uranium"
+	quest.6F8E764C9E429BDB.quest_desc: ["&bTin Curved Plate&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fTin Double Ingot&r."]
+	quest.6F8E764C9E429BDB.quest_subtitle: "MI Intermediate Components"
+	quest.6F8E764C9E429BDB.title: "Tin Curved Plate"
+	quest.6F93DD75C2350BA6.quest_desc: ["&bBronze Nugget&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fBronze Ingot&r, &fBronze Tiny Dust&r."]
+	quest.6F93DD75C2350BA6.quest_subtitle: "Industrial Multiblocks"
+	quest.6F93DD75C2350BA6.title: "Bronze Nugget"
+	quest.6FC4689D443A1D92.quest_desc: ["&bRedstone Control Module&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fAnalog Circuit Board&r, &fCapacitor&r, &fInductor&r, &fResistor&r."]
+	quest.6FC4689D443A1D92.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.6FC4689D443A1D92.title: "Redstone Control Module"
+	quest.7129B0C0699D063F.quest_desc: ["&bBattery Alloy Dust&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fBattery Alloy Curved Plate&r, &fBattery Alloy Double Ingot&r, &fBattery Alloy Tiny Dust&r."]
+	quest.7129B0C0699D063F.quest_subtitle: "Industrial Multiblocks"
+	quest.7129B0C0699D063F.title: "Battery Alloy Dust"
+	quest.7144B9D42CE3B8F4.quest_desc: ["&bCopper Nugget&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fCopper Tiny Dust&r."]
+	quest.7144B9D42CE3B8F4.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.7144B9D42CE3B8F4.title: "Copper Nugget"
+	quest.715A50840BA1C1FF.quest_desc: ["&bRaw Iridium&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fBlock of Raw Iridium&r."]
+	quest.715A50840BA1C1FF.quest_subtitle: "Industrial Multiblocks"
+	quest.715A50840BA1C1FF.title: "Raw Iridium"
+	quest.71DD332DEC49C570.quest_desc: ["&bSilver Curved Plate&r - part of the &eMI Intermediate Components&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.71DD332DEC49C570.quest_subtitle: "MI Intermediate Components"
+	quest.71DD332DEC49C570.title: "Silver Curved Plate"
+	quest.724309434675B66E.quest_desc: ["&bBauxite Crushed Dust&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.724309434675B66E.quest_subtitle: "Industrial Multiblocks"
+	quest.724309434675B66E.title: "Bauxite Crushed Dust"
+	quest.728DB11E022FF1BF.quest_desc: ["&bBlock of Raw Lead&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fRaw Lead&r."]
+	quest.728DB11E022FF1BF.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.728DB11E022FF1BF.title: "Block of Raw Lead"
+	quest.72DA42E5CDF5A267.quest_desc: ["&bIron Ring&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fIron Bolt&r, &fIron Double Ingot&r."]
+	quest.72DA42E5CDF5A267.quest_subtitle: "MI Intermediate Components"
+	quest.72DA42E5CDF5A267.title: "Iron Ring"
+	quest.72F00F843B8D2E4C.quest_desc: ["&bSteel Double Ingot&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fPacker Double Ingot Template&r."]
+	quest.72F00F843B8D2E4C.quest_subtitle: "Industrial Multiblocks"
+	quest.72F00F843B8D2E4C.title: "Steel Double Ingot"
+	quest.73482D6C2C661D59.quest_desc: ["&bPlatinum Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fPlatinum Dust&r, &fPlatinum Wire&r."]
+	quest.73482D6C2C661D59.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.73482D6C2C661D59.title: "Platinum Tiny Dust"
+	quest.73C984A6DC020B81.quest_desc: ["&bHE Mox Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fHE Mox Dust&r."]
+	quest.73C984A6DC020B81.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.73C984A6DC020B81.title: "HE Mox Tiny Dust"
+	quest.74456C6EB32BF514.quest_desc: ["&bBlock of Tin&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fPacker Block Template&r, &fTin Ingot&r."]
+	quest.74456C6EB32BF514.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.74456C6EB32BF514.title: "Block of Tin"
+	quest.7476AAC8F08CF46A.quest_desc: ["Smelt titanium, tungsten, stainless steel, iridium, blastproof alloys, and nuclear pellets."]
+	quest.7476AAC8F08CF46A.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.7476AAC8F08CF46A.title: "&7II. MI Metallurgy, Alloys \\& Fuels"
+	quest.749AD9C8DC585B66.quest_desc: ["&bSteel Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fSteel Bolt&r, &fSteel Drill Head&r, &fSteel Dust&r, &fSteel Ring&r."]
+	quest.749AD9C8DC585B66.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.749AD9C8DC585B66.title: "Steel Tiny Dust"
+	quest.74F186980EDC9EBB.quest_desc: ["&bSteel Brewery&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fBronze Rotor&r, &fSteel Machine Casing&r, &fSteel Tank&r."]
+	quest.74F186980EDC9EBB.quest_subtitle: "Industrial Multiblocks"
+	quest.74F186980EDC9EBB.title: "Steel Brewery"
+	quest.751FD5764C9EBAEE.quest_desc: ["&bRedstone Battery&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fBattery Alloy Curved Plate&r, &fTin Cable&r."]
+	quest.751FD5764C9EBAEE.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.751FD5764C9EBAEE.title: "Redstone Battery"
+	quest.76251FCCDBB707FE.quest_desc: ["&bTin Plate&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fTin Double Ingot&r."]
+	quest.76251FCCDBB707FE.quest_subtitle: "MI Intermediate Components"
+	quest.76251FCCDBB707FE.title: "Tin Plate"
+	quest.76404C79B5808695.quest_desc: ["&bCupronickel Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fCupronickel Dust&r, &fCupronickel Wire&r."]
+	quest.76404C79B5808695.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.76404C79B5808695.title: "Cupronickel Tiny Dust"
+	quest.76678E6BA382E50D.quest_desc: ["&bBlock of Annealed Copper&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fAnnealed Copper Ingot&r, &fPacker Block Template&r."]
+	quest.76678E6BA382E50D.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.76678E6BA382E50D.title: "Block of Annealed Copper"
+	quest.767F6738E8AB408B.quest_desc: ["&bManganese Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fManganese Dust&r."]
+	quest.767F6738E8AB408B.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.767F6738E8AB408B.title: "Manganese Tiny Dust"
+	quest.773E8DC327005161.quest_desc: ["&bIron Barrel&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.773E8DC327005161.quest_subtitle: "Industrial Multiblocks"
+	quest.773E8DC327005161.title: "Iron Barrel"
+	quest.77A86CB68FAA08E6.quest_desc: ["&bIron Bolt&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fIron Double Ingot&r."]
+	quest.77A86CB68FAA08E6.quest_subtitle: "MI Intermediate Components"
+	quest.77A86CB68FAA08E6.title: "Iron Bolt"
+	quest.77F54F27A8093814.quest_desc: ["&bBronze Plated Bricks&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fFire Clay Bricks&r."]
+	quest.77F54F27A8093814.quest_subtitle: "MI Intermediate Components"
+	quest.77F54F27A8093814.title: "Bronze Plated Bricks"
+	quest.782D1E3B2CB04BFE.quest_desc: ["&bAnnealed Copper Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fAnnealed Copper Dust&r, &fAnnealed Copper Wire&r."]
+	quest.782D1E3B2CB04BFE.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.782D1E3B2CB04BFE.title: "Annealed Copper Tiny Dust"
+	quest.78AF515316F3AAEE.quest_desc: ["&bSteel Rod&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fSteel Double Ingot&r, &fMagnetic Steel Rod&r."]
+	quest.78AF515316F3AAEE.quest_subtitle: "MI Intermediate Components"
+	quest.78AF515316F3AAEE.title: "Steel Rod"
+	quest.78E13493D8608F98.quest_desc: ["&bAnnealed Copper Double Ingot&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fPacker Double Ingot Template&r."]
+	quest.78E13493D8608F98.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.78E13493D8608F98.title: "Annealed Copper Double Ingot"
+	quest.7913099FAC8025ED.quest_desc: ["Complete the remaining Modern Industrialization and Extended Industrialization components, machines, HV/EV/Superconductor tiers, and Hydroponic Soul Output Surges."]
+	quest.7913099FAC8025ED.quest_subtitle: "Electric, Nuclear, Quantum \\& Soul Output Surges"
+	quest.7913099FAC8025ED.title: "&6Modern \\& Extended Industrialization"
+	quest.7A10E84A2D5539C7.quest_desc: ["&bCopper Plate&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fCopper Double Ingot&r."]
+	quest.7A10E84A2D5539C7.quest_subtitle: "MI Intermediate Components"
+	quest.7A10E84A2D5539C7.title: "Copper Plate"
+	quest.7A601E408CB8B5B4.quest_desc: ["&bPlatinum Cable&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fPlatinum Wire&r, &fRubber Sheet&r."]
+	quest.7A601E408CB8B5B4.quest_subtitle: "MI Intermediate Components"
+	quest.7A601E408CB8B5B4.title: "Platinum Cable"
+	quest.7B5AB94112478B9D.quest_desc: ["&bAntimony Ore&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nRecipe ingredients include: &fDeepslate Antimony Ore&r, &fSteel Drill&r."]
+	quest.7B5AB94112478B9D.quest_subtitle: "Industrial Multiblocks"
+	quest.7B5AB94112478B9D.title: "Antimony Ore"
+	quest.7B7578CCA6F37BED.quest_desc: ["&bCopper Bolt&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fCopper Double Ingot&r."]
+	quest.7B7578CCA6F37BED.quest_subtitle: "MI Intermediate Components"
+	quest.7B7578CCA6F37BED.title: "Copper Bolt"
+	quest.7B89DB4FF5B4ADC7.quest_desc: ["&bInvar Rotary Blade&r - part of the &eMI Intermediate Components&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7B89DB4FF5B4ADC7.quest_subtitle: "MI Intermediate Components"
+	quest.7B89DB4FF5B4ADC7.title: "Invar Rotary Blade"
+	quest.7B9728E32FA34971.quest_desc: ["&bStainless Steel Plate&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fStainless Steel Double Ingot&r."]
+	quest.7B9728E32FA34971.quest_subtitle: "MI Intermediate Components"
+	quest.7B9728E32FA34971.title: "Stainless Steel Plate"
+	quest.7BBFBF9C5CDF601D.quest_desc: ["&bIron Plate&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fIron Double Ingot&r."]
+	quest.7BBFBF9C5CDF601D.quest_subtitle: "MI Intermediate Components"
+	quest.7BBFBF9C5CDF601D.title: "Iron Plate"
+	quest.7BC11FD1B1F3E2E5.quest_desc: ["&bLapis Lazuli Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fLapis Lazuli Dust&r."]
+	quest.7BC11FD1B1F3E2E5.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.7BC11FD1B1F3E2E5.title: "Lapis Lazuli Tiny Dust"
+	quest.7C05D9A3DE84E2C8.quest_desc: ["&bAnnealed Copper Wire&r - part of the &eMI Intermediate Components&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7C05D9A3DE84E2C8.quest_subtitle: "MI Intermediate Components"
+	quest.7C05D9A3DE84E2C8.title: "Annealed Copper Wire"
+	quest.7C6F8F8AB6FDE4AC.quest_desc: ["&bStainless Steel Tank&r - part of the &eIndustrial Multiblocks&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7C6F8F8AB6FDE4AC.quest_subtitle: "Industrial Multiblocks"
+	quest.7C6F8F8AB6FDE4AC.title: "Stainless Steel Tank"
+	quest.7D4296E37D477C60.quest_desc: ["LV through Quantum motors, pumps, robots, circuits, and blades."]
+	quest.7D4296E37D477C60.quest_subtitle: "MI Intermediate Components"
+	quest.7D4296E37D477C60.title: "&eI. MI Motors, Pistons, Circuits \\& Parts"
+	quest.7D7FC5C3C3A29736.quest_desc: ["&bBattery Alloy Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fBattery Alloy Dust&r."]
+	quest.7D7FC5C3C3A29736.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.7D7FC5C3C3A29736.title: "Battery Alloy Tiny Dust"
+	quest.7DE0066AEAFFD1AE.quest_desc: ["&bSteel Gear&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fSteel Bolt&r, &fSteel Ring&r."]
+	quest.7DE0066AEAFFD1AE.quest_subtitle: "MI Intermediate Components"
+	quest.7DE0066AEAFFD1AE.title: "Steel Gear"
+	quest.7DE4447A8B0B1837.quest_desc: ["&bGold Bolt&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fGold Double Ingot&r."]
+	quest.7DE4447A8B0B1837.quest_subtitle: "MI Intermediate Components"
+	quest.7DE4447A8B0B1837.title: "Gold Bolt"
+	quest.7E1AE7E31CF58358.quest_desc: ["&bSodium Tiny Dust&r - part of the &eMI Metals \\& Chemistry&r progression track.\\n\\nRecipe ingredients include: &fSodium Dust&r."]
+	quest.7E1AE7E31CF58358.quest_subtitle: "MI Metals \\& Chemistry"
+	quest.7E1AE7E31CF58358.title: "Sodium Tiny Dust"
+	quest.7FB46DFB6C32AD35.quest_desc: ["&bStainless Steel Ring&r - part of the &eMI Intermediate Components&r progression track.\\n\\nRecipe ingredients include: &fStainless Steel Bolt&r."]
+	quest.7FB46DFB6C32AD35.quest_subtitle: "MI Intermediate Components"
+	quest.7FB46DFB6C32AD35.title: "Stainless Steel Ring"
+}

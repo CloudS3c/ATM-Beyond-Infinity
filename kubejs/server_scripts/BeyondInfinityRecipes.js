@@ -79,6 +79,103 @@ ServerEvents.recipes(event => {
   event.remove({ mod: 'mysticalagradditions', input: '#c:ingots/neutronium' })
   event.remove({ mod: 'mysticalagriculture', input: '#c:ingots/neutronium' })
 
+  // 2a. Assemble each of the 5 Boss Cores from ALL unique boss Shards in its pantheon
+  event.shaped(
+    'beyond_infinity:withered_sovereign_core',
+    [
+      'A B',
+      ' N ',
+      'C D',
+    ],
+    {
+      A: 'beyond_infinity:wither_shard',
+      B: 'beyond_infinity:stalker_shard',
+      C: 'beyond_infinity:dead_king_shard',
+      D: 'beyond_infinity:flamebearer_shard',
+      N: 'minecraft:nether_star',
+    }
+  ).id('beyond_infinity:core/withered_sovereign_core')
+
+  event.shaped(
+    'beyond_infinity:twilight_crown_shard',
+    [
+      'ABC',
+      'DFE',
+      'GHI',
+    ],
+    {
+      A: 'beyond_infinity:naga_shard',
+      B: 'beyond_infinity:lich_shard',
+      C: 'beyond_infinity:minoshroom_shard',
+      D: 'beyond_infinity:hydra_shard',
+      E: 'beyond_infinity:knight_phantom_shard',
+      F: 'twilightforest:fiery_ingot',
+      G: 'beyond_infinity:ur_ghast_shard',
+      H: 'beyond_infinity:alpha_yeti_shard',
+      I: 'beyond_infinity:snow_queen_shard',
+    }
+  ).id('beyond_infinity:core/twilight_crown_core')
+
+  event.shaped(
+    'beyond_infinity:cataclysmic_ember',
+    [
+      'ABC',
+      'DNE',
+      'FGH',
+    ],
+    {
+      A: 'beyond_infinity:ender_guardian_shard',
+      B: 'beyond_infinity:netherite_monstrosity_shard',
+      C: 'beyond_infinity:ignis_shard',
+      D: 'beyond_infinity:harbinger_shard',
+      E: 'beyond_infinity:leviathan_shard',
+      F: 'beyond_infinity:ancient_remnant_shard',
+      G: 'beyond_infinity:maledictus_shard',
+      H: 'beyond_infinity:scylla_shard',
+      N: 'minecraft:netherite_ingot',
+    }
+  ).id('beyond_infinity:core/cataclysmic_ember')
+
+  event.shaped(
+    'beyond_infinity:celestial_aegis_shard',
+    [
+      'ABC',
+      'DEF',
+      'GHI',
+    ],
+    {
+      A: 'beyond_infinity:ender_dragon_shard',
+      B: 'beyond_infinity:slider_shard',
+      C: 'beyond_infinity:valkyrie_queen_shard',
+      D: 'beyond_infinity:sun_spirit_shard',
+      E: 'beyond_infinity:forgotten_guardian_shard',
+      F: 'beyond_infinity:wilden_chimera_shard',
+      G: 'beyond_infinity:gatekeeper_shard',
+      H: 'beyond_infinity:starlight_golem_shard',
+      I: 'beyond_infinity:lunar_monstrosity_shard',
+    }
+  ).id('beyond_infinity:core/celestial_aegis_core')
+
+  event.shaped(
+    'beyond_infinity:chaos_heart_remnant',
+    [
+      'ABC',
+      'DKE',
+      'FGH',
+    ],
+    {
+      A: 'beyond_infinity:chaos_guardian_shard',
+      B: 'beyond_infinity:captain_cornelia_shard',
+      C: 'beyond_infinity:lord_pumpkinhead_shard',
+      D: 'beyond_infinity:sir_pumpkinhead_shard',
+      E: 'beyond_infinity:krampus_shard',
+      F: 'beyond_infinity:prosector_shard',
+      G: 'beyond_infinity:spectrum_monstrosity_shard',
+      H: 'beyond_infinity:feral_ghoul_shard',
+      K: 'draconicevolution:awakened_draconium_ingot',
+    }
+  ).id('beyond_infinity:core/chaos_heart_core')
+
   // 2b. Awakened Boss Pantheon Totem & Cross-Mod Endgame Ingots
   event.recipes.modern_industrialization.star_altar(2048, 300)
     .itemIn('2x beyond_infinity:withered_sovereign_core')
@@ -332,6 +429,43 @@ ServerEvents.tags('item', event => {
     'beyond_infinity:infinity_star',
     'beyond_infinity:omniversal_star',
     'beyond_infinity:omniversal_star_block',
+    'beyond_infinity:wither_shard',
+    'beyond_infinity:stalker_shard',
+    'beyond_infinity:dead_king_shard',
+    'beyond_infinity:flamebearer_shard',
+    'beyond_infinity:naga_shard',
+    'beyond_infinity:lich_shard',
+    'beyond_infinity:minoshroom_shard',
+    'beyond_infinity:hydra_shard',
+    'beyond_infinity:knight_phantom_shard',
+    'beyond_infinity:ur_ghast_shard',
+    'beyond_infinity:alpha_yeti_shard',
+    'beyond_infinity:snow_queen_shard',
+    'beyond_infinity:ender_guardian_shard',
+    'beyond_infinity:netherite_monstrosity_shard',
+    'beyond_infinity:ignis_shard',
+    'beyond_infinity:harbinger_shard',
+    'beyond_infinity:leviathan_shard',
+    'beyond_infinity:ancient_remnant_shard',
+    'beyond_infinity:maledictus_shard',
+    'beyond_infinity:scylla_shard',
+    'beyond_infinity:ender_dragon_shard',
+    'beyond_infinity:slider_shard',
+    'beyond_infinity:valkyrie_queen_shard',
+    'beyond_infinity:sun_spirit_shard',
+    'beyond_infinity:forgotten_guardian_shard',
+    'beyond_infinity:wilden_chimera_shard',
+    'beyond_infinity:gatekeeper_shard',
+    'beyond_infinity:starlight_golem_shard',
+    'beyond_infinity:lunar_monstrosity_shard',
+    'beyond_infinity:chaos_guardian_shard',
+    'beyond_infinity:captain_cornelia_shard',
+    'beyond_infinity:lord_pumpkinhead_shard',
+    'beyond_infinity:sir_pumpkinhead_shard',
+    'beyond_infinity:krampus_shard',
+    'beyond_infinity:prosector_shard',
+    'beyond_infinity:spectrum_monstrosity_shard',
+    'beyond_infinity:feral_ghoul_shard',
   ].forEach(id => {
     event.add('modern_industrialization:replicator_blacklist', id)
   })
@@ -379,4 +513,102 @@ ServerEvents.generateData('after_mods', event => {
       ],
     }
   )
+
+  // 6. Cross-mod Re-Avaritia Table & Neutron Collector progression gates (prevents skipping Magic/Tech/Bosses)
+  event.json('avaritia:recipe/nether_crafting_table', {
+    type: 'avaritia:shaped_table',
+    tier: 1,
+    key: {
+      a: { item: 'avaritia:sculk_crafting_table' },
+      b: { item: 'minecraft:respawn_anchor' },
+      c: { item: 'beyond_infinity:withered_sovereign_core' },
+      d: { item: 'born_in_chaos_v1:dark_metal_ingot' },
+      e: { item: 'malum:soul_stained_steel_ingot' },
+      f: { item: 'minecraft:nether_star' },
+    },
+    pattern: [
+      'cbc',
+      'dad',
+      'efe',
+    ],
+    result: { count: 1, id: 'avaritia:nether_crafting_table' },
+  })
+
+  event.json('avaritia:recipe/end_crafting_table', {
+    type: 'avaritia:shaped_table',
+    tier: 2,
+    key: {
+      a: { item: 'avaritia:nether_crafting_table' },
+      b: { item: 'minecraft:end_crystal' },
+      c: { item: 'beyond_infinity:twilight_crown_shard' },
+      d: { item: 'minecraft:obsidian' },
+      e: { item: 'beyond_infinity:celestial_aegis_shard' },
+      f: { item: 'adastraplanets:cordium_ingot' },
+      g: { item: 'minecraft:end_stone_bricks' },
+      h: { item: 'evolvedmekanism:ingot_plaslitherite' },
+      i: { item: 'minecraft:ender_eye' },
+      j: { item: 'minecraft:ender_chest' },
+    },
+    pattern: [
+      'bcccb',
+      'dfifd',
+      'dgagd',
+      'dhjhd',
+      'beeeb',
+    ],
+    result: { count: 1, id: 'avaritia:end_crafting_table' },
+  })
+
+  event.json('avaritia:recipe/extreme_crafting_table', {
+    type: 'avaritia:shaped_table',
+    tier: 3,
+    key: {
+      a: { item: 'avaritia:end_crafting_table' },
+      b: { item: 'beyond_infinity:cataclysmic_ember' },
+      c: { item: 'avaritia:diamond_lattice' },
+      d: { item: 'avaritia:crystal_matrix_ingot' },
+      e: { item: 'avaritia:crystal_matrix' },
+      f: { item: 'beyond_infinity:chaos_heart_remnant' },
+      g: { item: 'minecraft:dragon_egg' },
+      h: { item: 'beyond_infinity:astral_neutron_ingot' },
+      i: { item: 'minecraft:reinforced_deepslate' },
+      j: { item: 'beyond_infinity:eldritch_void_ingot' },
+      k: { item: 'minecraft:heart_of_the_sea' },
+    },
+    pattern: [
+      'bccfccb',
+      'cddgddc',
+      'cdihidc',
+      'cdiaidc',
+      'cdjkjdc',
+      'cdddddc',
+      'beeeeeb',
+    ],
+    result: { count: 1, id: 'avaritia:extreme_crafting_table' },
+  })
+
+  event.json('avaritia:recipe/neutron_collector', {
+    type: 'avaritia:shaped_table',
+    tier: 4,
+    key: {
+      C: { item: 'avaritia:crystal_matrix_ingot' },
+      I: { item: 'nuclearcraft:neutronium_ingot' },
+      Q: { item: 'mekanism_extras:ingot_naquadah' },
+      R: { item: 'evolvedmekanism:alloy_exoversal' },
+      S: { item: 'spectrum:bedrock_dust' },
+      H: { item: 'hextale:radiant_alloy_ingot' },
+    },
+    pattern: [
+      'IIQQQQQII',
+      'I QQQQQ I',
+      'I  RRR  I',
+      'C RSHSR C',
+      'I RHCHR I',
+      'C RSHSR C',
+      'I  RRR  I',
+      'I       I',
+      'IIICICIII',
+    ],
+    result: { count: 1, id: 'avaritia:neutron_collector' },
+  })
 })

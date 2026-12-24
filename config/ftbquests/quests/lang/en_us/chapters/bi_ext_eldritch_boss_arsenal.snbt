@@ -1,0 +1,797 @@
+{
+	quest.002488E57CECC852.quest_desc: ["&bCurved Azure Seastone(Hippocamtus 1)&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fAzure Seastone&r."]
+	quest.002488E57CECC852.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.002488E57CECC852.title: "Curved Azure Seastone(Hippocamtus 1)"
+	quest.004E8976D8EE6E13.quest_desc: ["&bOrange Fabric&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nRecipe ingredients include: &fWorld Thread&r."]
+	quest.004E8976D8EE6E13.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.004E8976D8EE6E13.title: "Orange Fabric"
+	quest.005252E1E167F0F5.quest_desc: ["&bSticky Gloves&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.005252E1E167F0F5.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.005252E1E167F0F5.title: "Sticky Gloves"
+	quest.02351DC8A1EC142F.quest_desc: ["&bCanister&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.02351DC8A1EC142F.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.02351DC8A1EC142F.title: "Canister"
+	quest.034118C2729A0615.quest_desc: ["&bSpiritual Dust&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fEthereal Spirit&r."]
+	quest.034118C2729A0615.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.034118C2729A0615.title: "Spiritual Dust"
+	quest.03C93F00DB12140E.quest_desc: ["&bPurpur Tile Pillar&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fPurpur Tiles&r."]
+	quest.03C93F00DB12140E.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.03C93F00DB12140E.title: "Purpur Tile Pillar"
+	quest.03D75A967B6F0385.quest_desc: ["&bSmoked Monster Flesh&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fMonster Flesh&r."]
+	quest.03D75A967B6F0385.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.03D75A967B6F0385.title: "Smoked Monster Flesh"
+	quest.0463F1FEA0C7E86E.quest_desc: ["&b&aFel Soil&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &f&aSmoldering Infernal Ember&r."]
+	quest.0463F1FEA0C7E86E.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.0463F1FEA0C7E86E.title: "\\&aFel Soil"
+	quest.0465604824D47526.quest_desc: ["&bCurved Azure Seastone(Hippocamtus 3)&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fAzure Seastone&r."]
+	quest.0465604824D47526.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.0465604824D47526.title: "Curved Azure Seastone(Hippocamtus 3)"
+	quest.04700B9264E46CBD.quest_desc: ["&bAbyssal Heaume&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fAbyssal Amethyst&r, &fSmithing Template&r."]
+	quest.04700B9264E46CBD.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.04700B9264E46CBD.title: "Abyssal Heaume"
+	quest.051A593F1A3D6212.quest_desc: ["&bLegendary Dragon Seeker&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.051A593F1A3D6212.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.051A593F1A3D6212.title: "Legendary Dragon Seeker"
+	quest.057912B8B8CDAC5A.quest_desc: ["&bSmoked Fish&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fRotten Fish&r."]
+	quest.057912B8B8CDAC5A.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.057912B8B8CDAC5A.title: "Smoked Fish"
+	quest.07667446D79B75A3.quest_desc: ["&bBlock of Lightning Dragonsteel&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fLightning Dragonsteel Ingot&r."]
+	quest.07667446D79B75A3.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.07667446D79B75A3.title: "Block of Lightning Dragonsteel"
+	quest.07831D1A9BD2E4AE.quest_desc: ["&bLight Gray Fabric&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nRecipe ingredients include: &fWorld Thread&r."]
+	quest.07831D1A9BD2E4AE.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.07831D1A9BD2E4AE.title: "Light Gray Fabric"
+	quest.07A6EA54D345C39C.quest_desc: ["&bBlack Argillite Column&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fFired Black Argillite&r."]
+	quest.07A6EA54D345C39C.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.07A6EA54D345C39C.title: "Black Argillite Column"
+	quest.0806F247A003E24B.quest_desc: ["&bEnd Stone Pillar&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0806F247A003E24B.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.0806F247A003E24B.title: "End Stone Pillar"
+	quest.084F6554D708C740.quest_desc: ["&bEnduring Fibers&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nRecipe ingredients include: &fInfrangible Fiber&r."]
+	quest.084F6554D708C740.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.084F6554D708C740.title: "Enduring Fibers"
+	quest.084FE9C337682F72.quest_desc: ["&bSilver Chestplate&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.084FE9C337682F72.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.084FE9C337682F72.title: "Silver Chestplate"
+	quest.087CF70C7FB6BA75.quest_desc: ["&bAmbrosia&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fPixie Dust&r."]
+	quest.087CF70C7FB6BA75.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.087CF70C7FB6BA75.title: "Ambrosia"
+	quest.08B6809007B8DCD2.quest_desc: ["&bGreen Fabric&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nRecipe ingredients include: &fWorld Thread&r."]
+	quest.08B6809007B8DCD2.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.08B6809007B8DCD2.title: "Green Fabric"
+	quest.08E41A5E9B813345.quest_desc: ["&bBlack Fabric&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nRecipe ingredients include: &fStable Fabric&r, &fWorld Thread&r."]
+	quest.08E41A5E9B813345.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.08E41A5E9B813345.title: "Black Fabric"
+	quest.0973B03A0F4118AC.quest_desc: ["&bCopper Pickaxe&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0973B03A0F4118AC.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.0973B03A0F4118AC.title: "Copper Pickaxe"
+	quest.098508E96F4BAF5D.quest_desc: ["&bVoid Purpur Tiles&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fPurpur Tiles&r, &fVoid Stone&r."]
+	quest.098508E96F4BAF5D.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.098508E96F4BAF5D.title: "Void Purpur Tiles"
+	quest.09905C22DEB6F23A.quest_desc: ["&bDreadstone Tile&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fDreadstone&r, &fDreadstone Bricks&r."]
+	quest.09905C22DEB6F23A.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.09905C22DEB6F23A.title: "Dreadstone Tile"
+	quest.0A1E79554C08D1DA.quest_desc: ["&bDislocation Normalization Field Projector&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fItem Dislocator&r."]
+	quest.0A1E79554C08D1DA.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.0A1E79554C08D1DA.title: "Dislocation Normalization Field Projector"
+	quest.0A86767C8D1173D4.quest_desc: ["&bMagenta Fabric&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nRecipe ingredients include: &fWorld Thread&r."]
+	quest.0A86767C8D1173D4.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.0A86767C8D1173D4.title: "Magenta Fabric"
+	quest.0AE9C37D62BC0FF3.quest_desc: ["&bRotten Infernal Pumpkin&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fInfernal Evil Pumpkin&r."]
+	quest.0AE9C37D62BC0FF3.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.0AE9C37D62BC0FF3.title: "Rotten Infernal Pumpkin"
+	quest.0BC30F65B66C548C.quest_desc: ["&bDark Sand&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0BC30F65B66C548C.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.0BC30F65B66C548C.title: "Dark Sand"
+	quest.0C5875B3EA77BB25.quest_desc: ["&bIce Dragonsteel Chestplate&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fIce Dragonsteel Ingot&r."]
+	quest.0C5875B3EA77BB25.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.0C5875B3EA77BB25.title: "Ice Dragonsteel Chestplate"
+	quest.0CE78413BFD41E88.quest_desc: ["&b&6Spiny Shell Trap&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fSpiny Shell&r."]
+	quest.0CE78413BFD41E88.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.0CE78413BFD41E88.title: "\\&6Spiny Shell Trap"
+	quest.0D0DF4392F4FD34D.quest_desc: ["&bPink Fabric&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nRecipe ingredients include: &fWorld Thread&r."]
+	quest.0D0DF4392F4FD34D.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.0D0DF4392F4FD34D.title: "Pink Fabric"
+	quest.0E499FAF65023B0D.quest_desc: ["&bStained Black Argillite Brick&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fBlack Argillite Brick&r."]
+	quest.0E499FAF65023B0D.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.0E499FAF65023B0D.title: "Stained Black Argillite Brick"
+	quest.0E6D58C287F60D75.quest_desc: ["&bAdvanced Entity Detector&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fEntity Detector&r."]
+	quest.0E6D58C287F60D75.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.0E6D58C287F60D75.title: "Advanced Entity Detector"
+	quest.0E88990FB4C2F5B1.quest_desc: ["&bOak Podium&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0E88990FB4C2F5B1.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.0E88990FB4C2F5B1.title: "Oak Podium"
+	quest.0EBC2C75D3B262D7.quest_desc: ["&bCopper Boots&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.0EBC2C75D3B262D7.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.0EBC2C75D3B262D7.title: "Copper Boots"
+	quest.0F5A6EFEAD6D04CE.quest_desc: ["&bAzure Seastone Tiles&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fAzure Seastone&r, &fAzure Seastone Bricks&r."]
+	quest.0F5A6EFEAD6D04CE.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.0F5A6EFEAD6D04CE.title: "Azure Seastone Tiles"
+	quest.0FC1805BA04916E5.quest_desc: ["&bFire Dragonsteel Shovel&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fFire Dragonsteel Ingot&r."]
+	quest.0FC1805BA04916E5.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.0FC1805BA04916E5.title: "Fire Dragonsteel Shovel"
+	quest.0FC43578FFBF97C2.quest_desc: ["&bBanner Pattern&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fEye of Cyclops&r."]
+	quest.0FC43578FFBF97C2.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.0FC43578FFBF97C2.title: "Banner Pattern"
+	quest.10394C0E8D99ECFF.quest_desc: ["&bCreepy Cookies With Milk&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.10394C0E8D99ECFF.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.10394C0E8D99ECFF.title: "Creepy Cookies With Milk"
+	quest.111692C65BADE310.quest_desc: ["&bForest Troll Leather Boots&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fForest Troll Leather&r."]
+	quest.111692C65BADE310.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.111692C65BADE310.title: "Forest Troll Leather Boots"
+	quest.11BE9EEC7428883D.quest_desc: ["&bEntity Detector&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fDraconium Core&r."]
+	quest.11BE9EEC7428883D.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.11BE9EEC7428883D.title: "Entity Detector"
+	quest.121CF32F6D4784E7.quest_desc: ["&bCobweb Cover&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.121CF32F6D4784E7.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.121CF32F6D4784E7.title: "Cobweb Cover"
+	quest.13FC5086FEACA417.quest_desc: ["&bWoven World Thread Leggings&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nRecipe ingredients include: &fWorld Thread&r."]
+	quest.13FC5086FEACA417.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.13FC5086FEACA417.title: "Woven World Thread Leggings"
+	quest.145655162D430D23.quest_desc: ["&bSalvager Waders&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fShip Graveyard Echo&r."]
+	quest.145655162D430D23.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.145655162D430D23.title: "Salvager Waders"
+	quest.14768307BF8A4693.quest_desc: ["&bRaw Silver Block&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fRaw Silver&r."]
+	quest.14768307BF8A4693.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.14768307BF8A4693.title: "Raw Silver Block"
+	quest.1527D08CB57D66F5.quest_desc: ["&bDriftwood Sapling&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1527D08CB57D66F5.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.1527D08CB57D66F5.title: "Driftwood Sapling"
+	quest.152CC2852A4FBF71.quest_desc: ["&bGold Hippogryph Armor&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.152CC2852A4FBF71.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.152CC2852A4FBF71.title: "Gold Hippogryph Armor"
+	quest.162EB21A0FF2DF90.quest_desc: ["&bRift Pearl&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nRecipe ingredients include: &fStable Fabric&r."]
+	quest.162EB21A0FF2DF90.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.162EB21A0FF2DF90.title: "Rift Pearl"
+	quest.1773207F0751D178.quest_desc: ["Fire/Ice/Lightning Dragonsteel, Myrmex gear, Hippogryph, and Prehistoric fossils."]
+	quest.1773207F0751D178.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.1773207F0751D178.title: "&6II. Ice \\& Fire Dragons \\& Unusual Prehistory"
+	quest.1811FA0A82FB91BC.quest_desc: ["&bItem Dislocator&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fDislocator&r."]
+	quest.1811FA0A82FB91BC.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.1811FA0A82FB91BC.title: "Item Dislocator"
+	quest.1863CC7BE6FFE6A5.quest_desc: ["&bSilver Block&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fSilver Ingot&r."]
+	quest.1863CC7BE6FFE6A5.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.1863CC7BE6FFE6A5.title: "Silver Block"
+	quest.19835503E4C6C0D5.quest_desc: ["&bBlue Ancient Fabric&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.19835503E4C6C0D5.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.19835503E4C6C0D5.title: "Blue Ancient Fabric"
+	quest.19B4C0B7DE5A9360.quest_desc: ["&bCopper Leggings&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.19B4C0B7DE5A9360.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.19B4C0B7DE5A9360.title: "Copper Leggings"
+	quest.1A4B21D9DD8E69C9.quest_desc: ["&b&6Pumpkin Bullet&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fCultivated Pumpkin&r."]
+	quest.1A4B21D9DD8E69C9.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.1A4B21D9DD8E69C9.title: "\\&6Pumpkin Bullet"
+	quest.1A518E7CCB80BEFC.quest_desc: ["&bCurved Azure Seastone(Scylla 2)&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fAzure Seastone&r."]
+	quest.1A518E7CCB80BEFC.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.1A518E7CCB80BEFC.title: "Curved Azure Seastone(Scylla 2)"
+	quest.1AA738AA95167A2F.quest_desc: ["&bScarlet Ornate Glass&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fFired Black Argillite&r."]
+	quest.1AA738AA95167A2F.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.1AA738AA95167A2F.title: "Scarlet Ornate Glass"
+	quest.1AB40940AA657F73.quest_desc: ["&bBlack Argillite Brick&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fFired Black Argillite&r."]
+	quest.1AB40940AA657F73.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.1AB40940AA657F73.title: "Black Argillite Brick"
+	quest.1AE3D4954B8DB55E.quest_desc: ["The Incinerator, Soul Render, Abyssal Sacrifice, and remaining Draconic modules."]
+	quest.1AE3D4954B8DB55E.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.1AE3D4954B8DB55E.title: "&cI. Cataclysm Boss Weapons \\& Draconic Evolution"
+	quest.1B1FDCF415DD8E5B.quest_desc: ["&bPurple Ornate Glass Pane&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fPurple Ornate Glass&r."]
+	quest.1B1FDCF415DD8E5B.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.1B1FDCF415DD8E5B.title: "Purple Ornate Glass Pane"
+	quest.1B462785209E3D41.quest_desc: ["&bAzure Seastone Pillar&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fAzure Seastone&r."]
+	quest.1B462785209E3D41.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.1B462785209E3D41.title: "Azure Seastone Pillar"
+	quest.1BB7858F3D58E954.quest_desc: ["&bCurved Azure Seastone(Cindaria 1)&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fAzure Seastone&r."]
+	quest.1BB7858F3D58E954.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.1BB7858F3D58E954.title: "Curved Azure Seastone(Cindaria 1)"
+	quest.1C00D869BFBEACDE.quest_desc: ["&bCopper Sword&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1C00D869BFBEACDE.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.1C00D869BFBEACDE.title: "Copper Sword"
+	quest.1C8ABA2B645FE659.quest_desc: ["&bRift Signature&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1C8ABA2B645FE659.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.1C8ABA2B645FE659.title: "Rift Signature"
+	quest.1CD19227090DBC79.quest_desc: ["&bCurved Azure Seastone(Scylla 8)&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fAzure Seastone&r."]
+	quest.1CD19227090DBC79.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.1CD19227090DBC79.title: "Curved Azure Seastone(Scylla 8)"
+	quest.1CE1AB53D5031E81.quest_desc: ["&b&dIntoxicating Bomb&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fFire Light Dust&r, &fIntoxicating Decoction&r."]
+	quest.1CE1AB53D5031E81.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.1CE1AB53D5031E81.title: "\\&dIntoxicating Bomb"
+	quest.1D18AF47BF1A1C89.quest_desc: ["&bDriftwood Planks&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1D18AF47BF1A1C89.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.1D18AF47BF1A1C89.title: "Driftwood Planks"
+	quest.1D93FB21EDF09316.quest_desc: ["&bStone Pillar&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1D93FB21EDF09316.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.1D93FB21EDF09316.title: "Stone Pillar"
+	quest.1F0213E52711A08B.quest_desc: ["&bBanner Pattern&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.1F0213E52711A08B.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.1F0213E52711A08B.title: "Banner Pattern"
+	quest.1F5E055AD129F1B0.quest_desc: ["&bCreepy Snowman Head&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fPermafrost Shard&r."]
+	quest.1F5E055AD129F1B0.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.1F5E055AD129F1B0.title: "Creepy Snowman Head"
+	quest.1F70FA81C920AC5D.quest_desc: ["&bCreepy Nutcracker&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fPermafrost Shard&r."]
+	quest.1F70FA81C920AC5D.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.1F70FA81C920AC5D.title: "Creepy Nutcracker"
+	quest.20C300C12A7A526D.quest_desc: ["&bLight Blue Fabric&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nRecipe ingredients include: &fWorld Thread&r."]
+	quest.20C300C12A7A526D.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.20C300C12A7A526D.title: "Light Blue Fabric"
+	quest.21025E31784C2441.quest_desc: ["&bWither Bone&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.21025E31784C2441.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.21025E31784C2441.title: "Wither Bone"
+	quest.215A8CA1F12C63F5.quest_desc: ["&bBlock of Ancient Metal&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fAncient Metal Ingot&r."]
+	quest.215A8CA1F12C63F5.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.215A8CA1F12C63F5.title: "Block of Ancient Metal"
+	quest.217DF7EE46C225AF.quest_desc: ["&bAbyssal Tiara&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fAbyssal Amethyst&r."]
+	quest.217DF7EE46C225AF.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.217DF7EE46C225AF.title: "Abyssal Tiara"
+	quest.22E641ADCEF76462.quest_desc: ["&bScorched Log&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fFire Light Dust&r."]
+	quest.22E641ADCEF76462.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.22E641ADCEF76462.title: "Scorched Log"
+	quest.2319B95292122503.quest_desc: ["&bGray Fabric&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nRecipe ingredients include: &fWorld Thread&r."]
+	quest.2319B95292122503.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.2319B95292122503.title: "Gray Fabric"
+	quest.23BB51A76E3E213E.quest_desc: ["&bChorus Stem&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.23BB51A76E3E213E.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.23BB51A76E3E213E.title: "Chorus Stem"
+	quest.23F9FB2B8467843A.quest_desc: ["&bPiece of Dark Metal&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fPile of Dark Metal&r."]
+	quest.23F9FB2B8467843A.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.23F9FB2B8467843A.title: "Piece of Dark Metal"
+	quest.25719ABA48D1366E.quest_desc: ["&bCyan Fabric&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nRecipe ingredients include: &fWorld Thread&r."]
+	quest.25719ABA48D1366E.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.25719ABA48D1366E.title: "Cyan Fabric"
+	quest.25C54EE9BFAC10BA.quest_desc: ["&bFuzzy Fireball&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nRecipe ingredients include: &fLiminal Lint&r."]
+	quest.25C54EE9BFAC10BA.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.25C54EE9BFAC10BA.title: "Fuzzy Fireball"
+	quest.261F1B88933D426D.quest_desc: ["&bGarment of Reality Boots&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nRecipe ingredients include: &fInfrangible Fiber&r, &fStable Fabric&r."]
+	quest.261F1B88933D426D.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.261F1B88933D426D.title: "Garment of Reality Boots"
+	quest.2883815636225970.quest_desc: ["&bRed Fabric&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nRecipe ingredients include: &fWorld Thread&r."]
+	quest.2883815636225970.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.2883815636225970.title: "Red Fabric"
+	quest.299A093A37667C32.quest_desc: ["&bTesselating Loom&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nRecipe ingredients include: &fBlack Fabric&r, &fWorld Thread&r."]
+	quest.299A093A37667C32.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.299A093A37667C32.title: "Tesselating Loom"
+	quest.29AC1ABBD5B569CB.quest_desc: ["&bOrnate Glass&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fFired Black Argillite&r."]
+	quest.29AC1ABBD5B569CB.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.29AC1ABBD5B569CB.title: "Ornate Glass"
+	quest.29E8BD36D6B786AD.quest_desc: ["&bDislocator Receptacle&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fDraconium Core&r, &fDraconium Infused Obsidian&r."]
+	quest.29E8BD36D6B786AD.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.29E8BD36D6B786AD.title: "Dislocator Receptacle"
+	quest.2A391E0BBC784AC3.quest_desc: ["&bGritty Stone&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2A391E0BBC784AC3.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.2A391E0BBC784AC3.title: "Gritty Stone"
+	quest.2A7996E1720BA679.quest_desc: ["&bBlock of Cursium&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fCursium Ingot&r."]
+	quest.2A7996E1720BA679.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.2A7996E1720BA679.title: "Block of Cursium"
+	quest.2A80559448DC5707.quest_desc: ["&bStabilized Rift Signature&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nRecipe ingredients include: &fRift Signature&r."]
+	quest.2A80559448DC5707.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.2A80559448DC5707.title: "Stabilized Rift Signature"
+	quest.2AA27466CA0CE49B.quest_desc: ["&bAwakened Item Dislocator&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fItem Dislocator&r."]
+	quest.2AA27466CA0CE49B.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.2AA27466CA0CE49B.title: "Awakened Item Dislocator"
+	quest.2ABE9854236C6995.quest_desc: ["&bDreadstone Chiseled Skull&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fDreadstone Bricks&r."]
+	quest.2ABE9854236C6995.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.2ABE9854236C6995.title: "Dreadstone Chiseled Skull"
+	quest.2BC5EDBC5E2796E5.quest_desc: ["&b&bTransmuting Easter Cake&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &f&bTransmuting Elixir&r."]
+	quest.2BC5EDBC5E2796E5.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.2BC5EDBC5E2796E5.title: "\\&bTransmuting Easter Cake"
+	quest.2C35E6D44BB92CDA.quest_desc: ["&bIron Hippogryph Armor&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2C35E6D44BB92CDA.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.2C35E6D44BB92CDA.title: "Iron Hippogryph Armor"
+	quest.2C5B407F02D9D55A.quest_desc: ["&bBlack Ancient Fabric&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2C5B407F02D9D55A.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.2C5B407F02D9D55A.title: "Black Ancient Fabric"
+	quest.2C5C224FC3A05380.quest_desc: ["&bDragon Ice&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2C5C224FC3A05380.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.2C5C224FC3A05380.title: "Dragon Ice"
+	quest.2CF8EA1E86F56407.quest_desc: ["&bCurved Azure Seastone(Cindaria 2)&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fAzure Seastone&r."]
+	quest.2CF8EA1E86F56407.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.2CF8EA1E86F56407.title: "Curved Azure Seastone(Cindaria 2)"
+	quest.2CFF7112ED4A1E55.quest_desc: ["&bForest Troll Leather Helmet&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fForest Troll Leather&r, &fTroll Tusk&r."]
+	quest.2CFF7112ED4A1E55.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.2CFF7112ED4A1E55.title: "Forest Troll Leather Helmet"
+	quest.2D5418AC4337AECF.quest_desc: ["&bLuminescent Bubble&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fEsca&r, &fOxyhelium&r."]
+	quest.2D5418AC4337AECF.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.2D5418AC4337AECF.title: "Luminescent Bubble"
+	quest.2DFAC91A3A3FC776.quest_desc: ["&bPurpur Tiles&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2DFAC91A3A3FC776.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.2DFAC91A3A3FC776.title: "Purpur Tiles"
+	quest.2E2D3FDDD5D9801A.quest_desc: ["&bChiseled Stone Brick Pillar&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.2E2D3FDDD5D9801A.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.2E2D3FDDD5D9801A.title: "Chiseled Stone Brick Pillar"
+	quest.2E54C7A9E5C9E96C.quest_desc: ["&bBlock of Ignitium&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fIgnitium Ingot&r."]
+	quest.2E54C7A9E5C9E96C.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.2E54C7A9E5C9E96C.title: "Block of Ignitium"
+	quest.2E7AA2C8BE50DD80.quest_desc: ["&bOrnate Glass Pane&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fOrnate Glass&r."]
+	quest.2E7AA2C8BE50DD80.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.2E7AA2C8BE50DD80.title: "Ornate Glass Pane"
+	quest.2F921171F9EC80A0.quest_desc: ["&bScarlet Ornate Glass Pane&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fScarlet Ornate Glass&r."]
+	quest.2F921171F9EC80A0.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.2F921171F9EC80A0.title: "Scarlet Ornate Glass Pane"
+	quest.304BA48A46FDA4EB.quest_desc: ["&bCurved Azure Seastone(Scylla 5)&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fAzure Seastone&r."]
+	quest.304BA48A46FDA4EB.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.304BA48A46FDA4EB.title: "Curved Azure Seastone(Scylla 5)"
+	quest.308441FCF8196ED4.quest_desc: ["&bWoven World Thread Helmet&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nRecipe ingredients include: &fWorld Thread&r."]
+	quest.308441FCF8196ED4.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.308441FCF8196ED4.title: "Woven World Thread Helmet"
+	quest.30B443B7B8505F17.quest_desc: ["&bPile of Gold&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.30B443B7B8505F17.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.30B443B7B8505F17.title: "Pile of Gold"
+	quest.315D8E386B30A9E5.quest_desc: ["&bAmmonite Eggs&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.315D8E386B30A9E5.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.315D8E386B30A9E5.title: "Ammonite Eggs"
+	quest.31A39BA9AA107FA6.quest_desc: ["&bMask Shard&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.31A39BA9AA107FA6.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.31A39BA9AA107FA6.title: "Mask Shard"
+	quest.32010DEB1DC8185C.quest_desc: ["&bBiosteel Tiles&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fBiosteel Block&r."]
+	quest.32010DEB1DC8185C.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.32010DEB1DC8185C.title: "Biosteel Tiles"
+	quest.326F3A457CFEDA00.quest_desc: ["&bSilver Shovel&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.326F3A457CFEDA00.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.326F3A457CFEDA00.title: "Silver Shovel"
+	quest.32BF427C543257D8.quest_desc: ["&bMint Candy&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fRiver Mint&r."]
+	quest.32BF427C543257D8.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.32BF427C543257D8.title: "Mint Candy"
+	quest.332D08BDA349ED66.quest_desc: ["&bPurpur Trap Block&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fVoid Stone&r."]
+	quest.332D08BDA349ED66.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.332D08BDA349ED66.title: "Purpur Trap Block"
+	quest.3334B04FC24C5862.quest_desc: ["&bDreadstone Bricks&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fDreadstone&r."]
+	quest.3334B04FC24C5862.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.3334B04FC24C5862.title: "Dreadstone Bricks"
+	quest.33642F8ADCF3A714.quest_desc: ["&bClod&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.33642F8ADCF3A714.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.33642F8ADCF3A714.title: "Clod"
+	quest.336554E69C2678CB.quest_desc: ["&bBlock of Sea Serpent Scales&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fSea Serpent Scales&r."]
+	quest.336554E69C2678CB.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.336554E69C2678CB.title: "Block of Sea Serpent Scales"
+	quest.337E69EE96F5E727.quest_desc: ["&bBundle of Bones&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.337E69EE96F5E727.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.337E69EE96F5E727.title: "Bundle of Bones"
+	quest.33BE667607AE741C.quest_desc: ["&bPotentiometer&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.33BE667607AE741C.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.33BE667607AE741C.title: "Potentiometer"
+	quest.340C823AB80CBD5A.quest_desc: ["&bBlack Steel Hoe&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fBlack Steel Ingot&r."]
+	quest.340C823AB80CBD5A.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.340C823AB80CBD5A.title: "Black Steel Hoe"
+	quest.34BD569E6411784A.quest_desc: ["&bBanner Pattern&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fAmphithere Feather&r."]
+	quest.34BD569E6411784A.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.34BD569E6411784A.title: "Banner Pattern"
+	quest.34E1059D99462427.quest_desc: ["&bUnravelled Fabric&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.34E1059D99462427.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.34E1059D99462427.title: "Unravelled Fabric"
+	quest.34EAA210F6D5B142.quest_desc: ["&bBiosteel Lattice&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fBiosteel Tiles&r."]
+	quest.34EAA210F6D5B142.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.34EAA210F6D5B142.title: "Biosteel Lattice"
+	quest.35618CAD6B02157E.quest_desc: ["&bPile of Dark Metal&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fPiece of Dark Metal&r."]
+	quest.35618CAD6B02157E.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.35618CAD6B02157E.title: "Pile of Dark Metal"
+	quest.36469DBFC788309A.quest_desc: ["&bEcho Compass&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fShip Graveyard Echo&r."]
+	quest.36469DBFC788309A.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.36469DBFC788309A.title: "Echo Compass"
+	quest.37A74C83A1EF5C6F.quest_desc: ["&bFire Dragonsteel Chestplate&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fFire Dragonsteel Ingot&r."]
+	quest.37A74C83A1EF5C6F.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.37A74C83A1EF5C6F.title: "Fire Dragonsteel Chestplate"
+	quest.37AA19123183303D.quest_desc: ["&bSilver Ingot&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fCrushed Raw Silver&r, &fDeepslate Silver Ore&r, &fRaw Silver&r, &fSilver Block&r, &fSilver Nugget&r."]
+	quest.37AA19123183303D.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.37AA19123183303D.title: "Silver Ingot"
+	quest.38C65368F91B08E6.quest_desc: ["&bSilver Nugget&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fSilver Boots&r, &fSilver Chestplate&r, &fSilver Helmet&r, &fSilver Leggings&r, &fSilver Axe&r."]
+	quest.38C65368F91B08E6.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.38C65368F91B08E6.title: "Silver Nugget"
+	quest.38DEA00A6EE4A54F.quest_desc: ["&bDreadstone&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fDread Shard&r."]
+	quest.38DEA00A6EE4A54F.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.38DEA00A6EE4A54F.title: "Dreadstone"
+	quest.391DDF5F5DAC3095.quest_desc: ["&bBanner Pattern&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fFire Dragon Heart&r."]
+	quest.391DDF5F5DAC3095.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.391DDF5F5DAC3095.title: "Banner Pattern"
+	quest.3954456096DE4E59.quest_desc: ["&bCooked Spinefish&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fRaw Spinefish&r."]
+	quest.3954456096DE4E59.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.3954456096DE4E59.title: "Cooked Spinefish"
+	quest.3ADE39AC3BD53B85.quest_desc: ["&bChiseled Purpur Block&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3ADE39AC3BD53B85.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.3ADE39AC3BD53B85.title: "Chiseled Purpur Block"
+	quest.3BBA35167FEB4C0E.quest_desc: ["World Thread, Stable Fabric, Rift Blades, Pocket Dimensions, and Garments of Reality."]
+	quest.3BBA35167FEB4C0E.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.3BBA35167FEB4C0E.title: "&7IV. Dimensional Doors \\& Rift Reality"
+	quest.3C6AFCBEB48F9885.quest_desc: ["&bRelic Apple&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3C6AFCBEB48F9885.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.3C6AFCBEB48F9885.title: "Relic Apple"
+	quest.3D36D48A480B375B.quest_desc: ["&bRotten Soil&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fCorpse Maggot&r."]
+	quest.3D36D48A480B375B.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.3D36D48A480B375B.title: "Rotten Soil"
+	quest.3D49381C923DD61A.quest_desc: ["&bWoven World Thread Chestplate&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nRecipe ingredients include: &fWorld Thread&r."]
+	quest.3D49381C923DD61A.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.3D49381C923DD61A.title: "Woven World Thread Chestplate"
+	quest.3DA343848716CD79.quest_desc: ["&bCurved Azure Seastone(Scylla 4)&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fAzure Seastone&r."]
+	quest.3DA343848716CD79.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.3DA343848716CD79.title: "Curved Azure Seastone(Scylla 4)"
+	quest.3DBF53FCE856DEDD.quest_desc: ["&b&bTransmuting Elixir&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &f&cChaos Component&r, &fHoliday Candy&r, &fIntoxicating Decoction&r."]
+	quest.3DBF53FCE856DEDD.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.3DBF53FCE856DEDD.title: "\\&bTransmuting Elixir"
+	quest.3DDE0F57F91ECA4C.quest_desc: ["&bMossy Black Argillite Brick&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fBlack Argillite Brick&r."]
+	quest.3DDE0F57F91ECA4C.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.3DDE0F57F91ECA4C.title: "Mossy Black Argillite Brick"
+	quest.3E8FD614C63BE739.quest_desc: ["&bAzure Seastone&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fLacrima&r."]
+	quest.3E8FD614C63BE739.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.3E8FD614C63BE739.title: "Azure Seastone"
+	quest.3F801A4A57D08041.quest_desc: ["&bAmalgam Lump&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3F801A4A57D08041.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.3F801A4A57D08041.title: "Amalgam Lump"
+	quest.3FDBF6A32CCDD98E.quest_desc: ["&b&6Nut Hammer&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fDark Metal Nugget&r."]
+	quest.3FDBF6A32CCDD98E.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.3FDBF6A32CCDD98E.title: "\\&6Nut Hammer"
+	quest.3FE9F3308A711BA2.quest_desc: ["&bCurved Azure Seastone(Urchinkin)&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fAzure Seastone&r."]
+	quest.3FE9F3308A711BA2.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.3FE9F3308A711BA2.title: "Curved Azure Seastone(Urchinkin)"
+	quest.3FF33FDDD1E3CCE3.quest_desc: ["&bJungle Podium&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.3FF33FDDD1E3CCE3.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.3FF33FDDD1E3CCE3.title: "Jungle Podium"
+	quest.4052FD910377F57F.quest_desc: ["&bBlack Steel Shovel&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fBlack Steel Ingot&r."]
+	quest.4052FD910377F57F.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.4052FD910377F57F.title: "Black Steel Shovel"
+	quest.41813F143CF27D86.quest_desc: ["&bCopper Shovel&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.41813F143CF27D86.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.41813F143CF27D86.title: "Copper Shovel"
+	quest.418946FC76D35DE7.quest_desc: ["&bAmalgam Ore&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.418946FC76D35DE7.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.418946FC76D35DE7.title: "Amalgam Ore"
+	quest.424935D3B6015917.quest_desc: ["&bPolished Azure Seastone&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fAzure Seastone&r."]
+	quest.424935D3B6015917.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.424935D3B6015917.title: "Polished Azure Seastone"
+	quest.42D701BA4744EEDB.quest_desc: ["&bCopper Nugget&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fCopper Boots&r, &fCopper Chestplate&r, &fCopper Helmet&r, &fCopper Leggings&r, &fCopper Axe&r."]
+	quest.42D701BA4744EEDB.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.42D701BA4744EEDB.title: "Copper Nugget"
+	quest.4373E92132001658.quest_desc: ["&bBlack Steel Nugget&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fBlack Steel Axe&r, &fBlack Steel Hoe&r, &fBlack Steel Ingot&r, &fBlack Steel Pickaxe&r, &fBlack Steel Shovel&r."]
+	quest.4373E92132001658.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.4373E92132001658.title: "Black Steel Nugget"
+	quest.438D0ABEFA54CF77.quest_desc: ["&bBasic Wireless Energy Crystal&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fBasic Energy Relay Crystal&r, &fParticle Generator&r."]
+	quest.438D0ABEFA54CF77.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.438D0ABEFA54CF77.title: "Basic Wireless Energy Crystal"
+	quest.4430A77C34A7820B.quest_desc: ["&bBrown Ancient Fabric&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4430A77C34A7820B.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.4430A77C34A7820B.title: "Brown Ancient Fabric"
+	quest.454BFAE62360C77F.quest_desc: ["&bRaw Silver&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fRaw Silver Block&r."]
+	quest.454BFAE62360C77F.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.454BFAE62360C77F.title: "Raw Silver"
+	quest.45944192135BF658.quest_desc: ["&bShattered Skull&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fPile of Skulls&r."]
+	quest.45944192135BF658.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.45944192135BF658.title: "Shattered Skull"
+	quest.45E7D541638D2DF7.quest_desc: ["&bCopper Axe&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.45E7D541638D2DF7.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.45E7D541638D2DF7.title: "Copper Axe"
+	quest.45FDEAE4FA779E64.quest_desc: ["&bCurved Azure Seastone(Scylla 1)&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fAzure Seastone&r."]
+	quest.45FDEAE4FA779E64.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.45FDEAE4FA779E64.title: "Curved Azure Seastone(Scylla 1)"
+	quest.47AC4708F8D2F8F7.quest_desc: ["&bBanner Pattern&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fStymphalian Bird Feather&r."]
+	quest.47AC4708F8D2F8F7.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.47AC4708F8D2F8F7.title: "Banner Pattern"
+	quest.47E7B31F1EEE8FBB.quest_desc: ["&bAsh&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.47E7B31F1EEE8FBB.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.47E7B31F1EEE8FBB.title: "Ash"
+	quest.48E573C745BEED1F.quest_desc: ["&bCurved Azure Seastone(Scylla 9)&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fAzure Seastone&r."]
+	quest.48E573C745BEED1F.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.48E573C745BEED1F.title: "Curved Azure Seastone(Scylla 9)"
+	quest.49238E8C0FFF5C29.quest_desc: ["&bClod Block&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nRecipe ingredients include: &fClod&r."]
+	quest.49238E8C0FFF5C29.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.49238E8C0FFF5C29.title: "Clod Block"
+	quest.4940D5E0853996C5.quest_desc: ["&bMob Grinder&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fWyvern Energy Controller&r."]
+	quest.4940D5E0853996C5.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.4940D5E0853996C5.title: "Mob Grinder"
+	quest.4A252EB9E27EF64C.quest_desc: ["&bBirch Podium&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4A252EB9E27EF64C.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.4A252EB9E27EF64C.title: "Birch Podium"
+	quest.4A5DCC90B443B684.quest_desc: ["&bSmoldering Scorched Wood&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fSmoldering Scorched Log&r."]
+	quest.4A5DCC90B443B684.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.4A5DCC90B443B684.title: "Smoldering Scorched Wood"
+	quest.4A819ABC33C5165B.quest_desc: ["&bDark Metal Block&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fDark Metal Ingot&r."]
+	quest.4A819ABC33C5165B.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.4A819ABC33C5165B.title: "Dark Metal Block"
+	quest.4B66D478459135FE.quest_desc: ["&bBanner Pattern&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fPixie Wings&r."]
+	quest.4B66D478459135FE.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.4B66D478459135FE.title: "Banner Pattern"
+	quest.4C3BE0F310C45387.quest_desc: ["&bOrange Ornate Glass Pane&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fOrange Ornate Glass&r."]
+	quest.4C3BE0F310C45387.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.4C3BE0F310C45387.title: "Orange Ornate Glass Pane"
+	quest.4C7841A53F9883A6.quest_desc: ["&bClod Ore&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.4C7841A53F9883A6.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.4C7841A53F9883A6.title: "Clod Ore"
+	quest.4CB6CCBB6758EDEF.quest_desc: ["&bCarved Black Argillite&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fFired Black Argillite&r."]
+	quest.4CB6CCBB6758EDEF.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.4CB6CCBB6758EDEF.title: "Carved Black Argillite"
+	quest.4E0503CCB6A24E04.quest_desc: ["&bBanner Pattern&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fDread Shard&r."]
+	quest.4E0503CCB6A24E04.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.4E0503CCB6A24E04.title: "Banner Pattern"
+	quest.4E1990DF02ACCA41.quest_desc: ["&bBlessed Amethyst Crab Meat&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fAmethyst Crab Meat&r."]
+	quest.4E1990DF02ACCA41.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.4E1990DF02ACCA41.title: "Blessed Amethyst Crab Meat"
+	quest.4E5E0CB9870CC12E.quest_desc: ["&bForest Troll Leather Leggings&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fForest Troll Leather&r."]
+	quest.4E5E0CB9870CC12E.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.4E5E0CB9870CC12E.title: "Forest Troll Leather Leggings"
+	quest.4E76129007FDF005.quest_desc: ["&bMossy Dreadstone Bricks&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fDreadstone Bricks&r."]
+	quest.4E76129007FDF005.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.4E76129007FDF005.title: "Mossy Dreadstone Bricks"
+	quest.500A01CB278C1EB9.quest_desc: ["&bSapphire&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fSapphire Block&r, &fSapphire Ore&r."]
+	quest.500A01CB278C1EB9.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.500A01CB278C1EB9.title: "Sapphire"
+	quest.50DA24042B8D107E.quest_desc: ["&bWoven World Thread Boots&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nRecipe ingredients include: &fWorld Thread&r."]
+	quest.50DA24042B8D107E.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.50DA24042B8D107E.title: "Woven World Thread Boots"
+	quest.51506C3555214066.quest_desc: ["&bCopper Hoe&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.51506C3555214066.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.51506C3555214066.title: "Copper Hoe"
+	quest.5152E9C4C3059EAD.quest_desc: ["&bCopper Chestplate&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5152E9C4C3059EAD.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.5152E9C4C3059EAD.title: "Copper Chestplate"
+	quest.51FE82897EF3F0C7.quest_desc: ["&bCurved Azure Seastone(Scylla 3)&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fAzure Seastone&r."]
+	quest.51FE82897EF3F0C7.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.51FE82897EF3F0C7.title: "Curved Azure Seastone(Scylla 3)"
+	quest.522FD9EAEDF0CC43.quest_desc: ["&bRift Remover&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.522FD9EAEDF0CC43.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.522FD9EAEDF0CC43.title: "Rift Remover"
+	quest.52DF5E1C1EFC3736.quest_desc: ["&bSalvager Suit&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fShip Graveyard Echo&r."]
+	quest.52DF5E1C1EFC3736.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.52DF5E1C1EFC3736.title: "Salvager Suit"
+	quest.530E4B52B2EFC660.quest_desc: ["&bScorched Planks&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.530E4B52B2EFC660.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.530E4B52B2EFC660.title: "Scorched Planks"
+	quest.53866616BD9B1799.quest_desc: ["&bMint Ice Cream&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fRiver Mint&r."]
+	quest.53866616BD9B1799.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.53866616BD9B1799.title: "Mint Ice Cream"
+	quest.53DEC6FEFE01AEA0.quest_desc: ["&bSpiritual Gingerbread&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fSpiritual Dust&r."]
+	quest.53DEC6FEFE01AEA0.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.53DEC6FEFE01AEA0.title: "Spiritual Gingerbread"
+	quest.53F3FC7B30D045E1.quest_desc: ["&bBloom Stone Pauldrons&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fAmethyst Crab Shell&r."]
+	quest.53F3FC7B30D045E1.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.53F3FC7B30D045E1.title: "Bloom Stone Pauldrons"
+	quest.54149286E8CD9035.quest_desc: ["&bChiseled Azure Seastone&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fAzure Seastone&r."]
+	quest.54149286E8CD9035.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.54149286E8CD9035.title: "Chiseled Azure Seastone"
+	quest.5501B4774D5444E9.quest_desc: ["&bFabric of Finality&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nRecipe ingredients include: &fEnduring Fibers&r."]
+	quest.5501B4774D5444E9.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.5501B4774D5444E9.title: "Fabric of Finality"
+	quest.559AFB15C2991506.quest_desc: ["&bCelestial Manipulator&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fWyvern Core&r."]
+	quest.559AFB15C2991506.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.559AFB15C2991506.title: "Celestial Manipulator"
+	quest.55BD05888AD19643.quest_desc: ["&bSoul Heart Crystal&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fMiniature Blue Heart&r, &fMiniature Green Heart&r, &fMiniature Red Heart&r, &fMiniature Yellow Heart&r."]
+	quest.55BD05888AD19643.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.55BD05888AD19643.title: "Soul Heart Crystal"
+	quest.55E1257D95D207A6.quest_desc: ["&bAbyssal Brigandine&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fAbyssal Amethyst&r, &fSmithing Template&r."]
+	quest.55E1257D95D207A6.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.55E1257D95D207A6.title: "Abyssal Brigandine"
+	quest.5604D2D9EC2A92B6.quest_desc: ["&bLiminal Lint&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nRecipe ingredients include: &fFrayed Filament&r."]
+	quest.5604D2D9EC2A92B6.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.5604D2D9EC2A92B6.title: "Liminal Lint"
+	quest.56AED6879093043D.quest_desc: ["&bRain Sensor&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.56AED6879093043D.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.56AED6879093043D.title: "Rain Sensor"
+	quest.56C17D43B3B2ECD6.quest_desc: ["Hunt apex monsters, resurrect Ice \\& Fire dragons, raid Aquamirae \\& Born in Chaos bosses, stabilize Dimensional Doors, and unlock Draconic Chaotic tiers."]
+	quest.56C17D43B3B2ECD6.quest_subtitle: "Cataclysm, Ice \\& Fire, Aquamirae, Born in Chaos, DimDoors \\& Draconic"
+	quest.56C17D43B3B2ECD6.title: "&4Eldritch Horrors, Dragons \\& Chaos Arsenal"
+	quest.57435FB98A137418.quest_desc: ["&bCopper Helmet&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.57435FB98A137418.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.57435FB98A137418.title: "Copper Helmet"
+	quest.574F138142057EBE.quest_desc: ["&bWhite Fabric&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nRecipe ingredients include: &fWorld Thread&r."]
+	quest.574F138142057EBE.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.574F138142057EBE.title: "White Fabric"
+	quest.57D4E0160DE8D339.quest_desc: ["&bCurved Azure Seastone(Cindaria 3)&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fAzure Seastone&r."]
+	quest.57D4E0160DE8D339.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.57D4E0160DE8D339.title: "Curved Azure Seastone(Cindaria 3)"
+	quest.57EAE0BAA22FACC4.quest_desc: ["&bDisenchanter&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fDraconium Core&r."]
+	quest.57EAE0BAA22FACC4.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.57EAE0BAA22FACC4.title: "Disenchanter"
+	quest.58A3128921548A47.quest_desc: ["&bBlock of Fire Dragonsteel&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fFire Dragonsteel Ingot&r."]
+	quest.58A3128921548A47.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.58A3128921548A47.title: "Block of Fire Dragonsteel"
+	quest.58AE048B5DDEAEFA.quest_desc: ["&b&6Intoxicating Dagger&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fBone Handle&r, &fDark Metal Ingot&r, &fIntoxicating Decoction&r."]
+	quest.58AE048B5DDEAEFA.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.58AE048B5DDEAEFA.title: "\\&6Intoxicating Dagger"
+	quest.591E82C5EB49FAE8.quest_desc: ["&bReality Sponge&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nRecipe ingredients include: &fInfrangible Fiber&r, &fStable Fabric&r."]
+	quest.591E82C5EB49FAE8.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.591E82C5EB49FAE8.title: "Reality Sponge"
+	quest.592C90381191A1C8.quest_desc: ["&bMusic Disc&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.592C90381191A1C8.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.592C90381191A1C8.title: "Music Disc"
+	quest.5A013679336C281F.quest_desc: ["&bDraconium Nugget&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5A013679336C281F.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.5A013679336C281F.title: "Draconium Nugget"
+	quest.5B2FD82C529A4A8D.quest_desc: ["&bPile of Copper&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5B2FD82C529A4A8D.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.5B2FD82C529A4A8D.title: "Pile of Copper"
+	quest.5C0C09AD897D3E0D.quest_desc: ["&bFlaming Evil Pumpkin&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fEvil Carved Pumpkin&r."]
+	quest.5C0C09AD897D3E0D.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.5C0C09AD897D3E0D.title: "Flaming Evil Pumpkin"
+	quest.5C765C932054B509.quest_desc: ["&bAzure Sea Shield&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fLacrima&r."]
+	quest.5C765C932054B509.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.5C765C932054B509.title: "Azure Sea Shield"
+	quest.5D263EBC4ABDE624.quest_desc: ["&bFried Maggot&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fCorpse Maggot&r."]
+	quest.5D263EBC4ABDE624.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.5D263EBC4ABDE624.title: "Fried Maggot"
+	quest.5E35CD278E84DFA7.quest_desc: ["&bSea Serpent Scales&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fBlock of Sea Serpent Scales&r."]
+	quest.5E35CD278E84DFA7.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.5E35CD278E84DFA7.title: "Sea Serpent Scales"
+	quest.5E9A75D98A75A116.quest_desc: ["&bBlackstone Pillar&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.5E9A75D98A75A116.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.5E9A75D98A75A116.title: "Blackstone Pillar"
+	quest.614AAD5D2DA5A949.quest_desc: ["&bBlue Fabric&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nRecipe ingredients include: &fWorld Thread&r."]
+	quest.614AAD5D2DA5A949.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.614AAD5D2DA5A949.title: "Blue Fabric"
+	quest.6154621890E93895.quest_desc: ["&bGreen Ornate Glass Pane&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fGreen Ornate Glass&r."]
+	quest.6154621890E93895.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.6154621890E93895.title: "Green Ornate Glass Pane"
+	quest.616B286B20BF6C00.quest_desc: ["&bCracked Dreadstone Bricks&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fDreadstone Bricks&r."]
+	quest.616B286B20BF6C00.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.616B286B20BF6C00.title: "Cracked Dreadstone Bricks"
+	quest.616FAEB7B9AA4AD1.quest_desc: ["&bGarment of Reality Leggings&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nRecipe ingredients include: &fInfrangible Fiber&r, &fStable Fabric&r."]
+	quest.616FAEB7B9AA4AD1.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.616FAEB7B9AA4AD1.title: "Garment of Reality Leggings"
+	quest.6322F56737E50417.quest_desc: ["&bLightning Dragonsteel Shovel&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fLightning Dragonsteel Ingot&r."]
+	quest.6322F56737E50417.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.6322F56737E50417.title: "Lightning Dragonsteel Shovel"
+	quest.6374F838E2711F5B.quest_desc: ["&bDragon Seeker&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6374F838E2711F5B.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.6374F838E2711F5B.title: "Dragon Seeker"
+	quest.63A2541255DD8203.quest_desc: ["&bDislocator&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.63A2541255DD8203.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.63A2541255DD8203.title: "Dislocator"
+	quest.645FC8A368A285D4.quest_desc: ["&bPurple Ornate Glass&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fFired Black Argillite&r."]
+	quest.645FC8A368A285D4.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.645FC8A368A285D4.title: "Purple Ornate Glass"
+	quest.6525DF0003747383.quest_desc: ["&bOrange Ornate Glass&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fFired Black Argillite&r."]
+	quest.6525DF0003747383.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.6525DF0003747383.title: "Orange Ornate Glass"
+	quest.65CE115017B6B77F.quest_desc: ["&bCrystallized Coral&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fCrystallized Coral Fragments&r."]
+	quest.65CE115017B6B77F.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.65CE115017B6B77F.title: "Crystallized Coral"
+	quest.6ACFB43E1D59CDB7.quest_desc: ["&bBlock of Witherite&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fWitherite Ingot&r."]
+	quest.6ACFB43E1D59CDB7.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.6ACFB43E1D59CDB7.title: "Block of Witherite"
+	quest.6B05EB4E9FAD7C57.quest_desc: ["&bPurple Fabric&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nRecipe ingredients include: &fWorld Thread&r."]
+	quest.6B05EB4E9FAD7C57.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.6B05EB4E9FAD7C57.title: "Purple Fabric"
+	quest.6B6570E36B46FDB8.quest_desc: ["&bSilver Hoe&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6B6570E36B46FDB8.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.6B6570E36B46FDB8.title: "Silver Hoe"
+	quest.6CCDC0811383FAEE.quest_desc: ["&bRift Stabilizer&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.6CCDC0811383FAEE.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.6CCDC0811383FAEE.title: "Rift Stabilizer"
+	quest.6CD4B3C32D67ABFF.quest_desc: ["&bChiseled Azure Seastone Pillar&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fAzure Seastone&r, &fAzure Seastone Bricks&r, &fPolished Azure Seastone&r."]
+	quest.6CD4B3C32D67ABFF.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.6CD4B3C32D67ABFF.title: "Chiseled Azure Seastone Pillar"
+	quest.6DDEA558902B5B01.quest_desc: ["&bIce Dragonsteel Shovel&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fIce Dragonsteel Ingot&r."]
+	quest.6DDEA558902B5B01.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.6DDEA558902B5B01.title: "Ice Dragonsteel Shovel"
+	quest.6E10E3A93297C547.quest_desc: ["&bArgillite Lamp&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fFired Black Argillite&r."]
+	quest.6E10E3A93297C547.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.6E10E3A93297C547.title: "Argillite Lamp"
+	quest.6E340FF5E8F5BADD.quest_desc: ["&bRemnant Saber&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fSharp Bones&r."]
+	quest.6E340FF5E8F5BADD.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.6E340FF5E8F5BADD.title: "Remnant Saber"
+	quest.6E989F6AE8C763DD.quest_desc: ["&bGreen Ornate Glass&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fFired Black Argillite&r."]
+	quest.6E989F6AE8C763DD.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.6E989F6AE8C763DD.title: "Green Ornate Glass"
+	quest.6F1F71C8E3A4F7F7.quest_desc: ["&bBlock of Ice Dragonsteel&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fIce Dragonsteel Ingot&r."]
+	quest.6F1F71C8E3A4F7F7.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.6F1F71C8E3A4F7F7.title: "Block of Ice Dragonsteel"
+	quest.6FB3A10713854C5D.quest_desc: ["&bCurved Azure Seastone(Clawdian 4)&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fAzure Seastone&r."]
+	quest.6FB3A10713854C5D.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.6FB3A10713854C5D.title: "Curved Azure Seastone(Clawdian 4)"
+	quest.7001F39D107E15C7.quest_desc: ["&bPixie Dust Milky Tea&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fPixie Dust&r."]
+	quest.7001F39D107E15C7.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.7001F39D107E15C7.title: "Pixie Dust Milky Tea"
+	quest.7025CEF987A7F2E9.quest_desc: ["&bCultivated Pumpkin&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7025CEF987A7F2E9.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.7025CEF987A7F2E9.title: "Cultivated Pumpkin"
+	quest.70BE7495E0FF6CB8.quest_desc: ["&bBrown Fabric&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nRecipe ingredients include: &fWorld Thread&r."]
+	quest.70BE7495E0FF6CB8.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.70BE7495E0FF6CB8.title: "Brown Fabric"
+	quest.71350B8623F9EC1E.quest_desc: ["&bPile of Silver&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.71350B8623F9EC1E.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.71350B8623F9EC1E.title: "Pile of Silver"
+	quest.719E308E2DFAAE61.quest_desc: ["&bBiosteel Block&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.719E308E2DFAAE61.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.719E308E2DFAAE61.title: "Biosteel Block"
+	quest.72B7EA09A8587869.quest_desc: ["&bPile of Skulls&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fShattered Skull&r."]
+	quest.72B7EA09A8587869.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.72B7EA09A8587869.title: "Pile of Skulls"
+	quest.7389B5ACC69DA807.quest_desc: ["&bChiseled End Stone Bricks&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7389B5ACC69DA807.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.7389B5ACC69DA807.title: "Chiseled End Stone Bricks"
+	quest.745F618BF747EDBD.quest_desc: ["&bWebbed Stone&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fCobweb Cover&r."]
+	quest.745F618BF747EDBD.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.745F618BF747EDBD.title: "Webbed Stone"
+	quest.74C69BAB13FAB805.quest_desc: ["&bDark Charge&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fDark Rod&r."]
+	quest.74C69BAB13FAB805.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.74C69BAB13FAB805.title: "Dark Charge"
+	quest.7523BEA2564C5445.quest_desc: ["&bLime Fabric&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nRecipe ingredients include: &fWorld Thread&r."]
+	quest.7523BEA2564C5445.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.7523BEA2564C5445.title: "Lime Fabric"
+	quest.75A0C89B3EB0DB4C.quest_desc: ["&bScorched Wood&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fScorched Log&r."]
+	quest.75A0C89B3EB0DB4C.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.75A0C89B3EB0DB4C.title: "Scorched Wood"
+	quest.7673D9EE00CC9634.quest_desc: ["&bLeedsichthys Roe&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7673D9EE00CC9634.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.7673D9EE00CC9634.title: "Leedsichthys Roe"
+	quest.76828E646DC05AFF.quest_desc: ["&bBlack Argillite&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.76828E646DC05AFF.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.76828E646DC05AFF.title: "Black Argillite"
+	quest.76B912C307219363.quest_desc: ["&bYellow Fabric&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nRecipe ingredients include: &fWorld Thread&r."]
+	quest.76B912C307219363.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.76B912C307219363.title: "Yellow Fabric"
+	quest.7752913CF7F3AABA.quest_desc: ["&bFired Black Argillite&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fBlack Argillite&r."]
+	quest.7752913CF7F3AABA.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.7752913CF7F3AABA.title: "Fired Black Argillite"
+	quest.77715DA38036014B.quest_desc: ["&bIce Dragonsteel Hoe&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fIce Dragonsteel Ingot&r."]
+	quest.77715DA38036014B.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.77715DA38036014B.title: "Ice Dragonsteel Hoe"
+	quest.7785D2149ABE006E.quest_desc: ["&bAmalgam Block&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nRecipe ingredients include: &fAmalgam Lump&r."]
+	quest.7785D2149ABE006E.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.7785D2149ABE006E.title: "Amalgam Block"
+	quest.77A62E975D233FFD.quest_desc: ["&bLightning Dragonsteel Chestplate&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fLightning Dragonsteel Ingot&r."]
+	quest.77A62E975D233FFD.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.77A62E975D233FFD.title: "Lightning Dragonsteel Chestplate"
+	quest.78B88BD7DF76F260.quest_desc: ["&bCurved Azure Seastone(Hippocamtus 4)&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fAzure Seastone&r."]
+	quest.78B88BD7DF76F260.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.78B88BD7DF76F260.title: "Curved Azure Seastone(Hippocamtus 4)"
+	quest.7913C0BB63B5D8BD.quest_desc: ["&bEnd Stone Trap Block&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fVoid Stone&r."]
+	quest.7913C0BB63B5D8BD.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.7913C0BB63B5D8BD.title: "End Stone Trap Block"
+	quest.79697AC313B2038F.quest_desc: ["&bPolished End Stone&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.79697AC313B2038F.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.79697AC313B2038F.title: "Polished End Stone"
+	quest.79BD258CCB5DE7E5.quest_desc: ["&bCurved Azure Seastone(Clawdian 2)&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fAzure Seastone&r."]
+	quest.79BD258CCB5DE7E5.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.79BD258CCB5DE7E5.title: "Curved Azure Seastone(Clawdian 2)"
+	quest.79CA48CC4FAF3EC7.quest_desc: ["&bDark Grid&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fDark Metal Ingot&r."]
+	quest.79CA48CC4FAF3EC7.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.79CA48CC4FAF3EC7.title: "Dark Grid"
+	quest.79CE94A7829AC2EC.quest_desc: ["&bSmoked Flesh&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.79CE94A7829AC2EC.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.79CE94A7829AC2EC.title: "Smoked Flesh"
+	quest.7A2217161DC5A05F.quest_desc: ["&bCurved Azure Seastone(Scylla 7)&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fAzure Seastone&r."]
+	quest.7A2217161DC5A05F.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.7A2217161DC5A05F.title: "Curved Azure Seastone(Scylla 7)"
+	quest.7BC45FE308C8E5E9.quest_desc: ["&bCurved Azure Seastone(Clawdian 1)&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fAzure Seastone&r."]
+	quest.7BC45FE308C8E5E9.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.7BC45FE308C8E5E9.title: "Curved Azure Seastone(Clawdian 1)"
+	quest.7C55894AF0D241F1.quest_desc: ["&bChorus Planks&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fChorus Stem&r."]
+	quest.7C55894AF0D241F1.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.7C55894AF0D241F1.title: "Chorus Planks"
+	quest.7C60594F2ED9E823.quest_desc: ["&bFire Dragonsteel Hoe&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fFire Dragonsteel Ingot&r."]
+	quest.7C60594F2ED9E823.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.7C60594F2ED9E823.title: "Fire Dragonsteel Hoe"
+	quest.7C6D9B1861F9E300.quest_desc: ["&b&6Hound Trap&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fFang of the Hound Leader&r."]
+	quest.7C6D9B1861F9E300.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.7C6D9B1861F9E300.title: "\\&6Hound Trap"
+	quest.7C7623A56CD7E863.quest_desc: ["&bDriftwood Wood&r - part of the &eLimbo \\& Stable Fabric&r progression track.\\n\\nRecipe ingredients include: &fDriftwood Log&r."]
+	quest.7C7623A56CD7E863.quest_subtitle: "Limbo \\& Stable Fabric"
+	quest.7C7623A56CD7E863.title: "Driftwood Wood"
+	quest.7CED89C02F099985.quest_desc: ["&bDark Oak Podium&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nCheck JEI/EMI for world drop, mining dimension, ritual, or processing recipe details."]
+	quest.7CED89C02F099985.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.7CED89C02F099985.title: "Dark Oak Podium"
+	quest.7D75E8722EDE2C18.quest_desc: ["&bCurved Azure Seastone(Cindaria 4)&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fAzure Seastone&r."]
+	quest.7D75E8722EDE2C18.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.7D75E8722EDE2C18.title: "Curved Azure Seastone(Cindaria 4)"
+	quest.7D7C505B5A70E735.quest_desc: ["&bLightning Dragonsteel Hoe&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fLightning Dragonsteel Ingot&r."]
+	quest.7D7C505B5A70E735.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.7D7C505B5A70E735.title: "Lightning Dragonsteel Hoe"
+	quest.7D925C3763530745.quest_desc: ["&bForest Troll Leather Chestplate&r - part of the &eDragonsteel \\& Fossils&r progression track.\\n\\nRecipe ingredients include: &fForest Troll Leather&r."]
+	quest.7D925C3763530745.quest_subtitle: "Dragonsteel \\& Fossils"
+	quest.7D925C3763530745.title: "Forest Troll Leather Chestplate"
+	quest.7E26EB8F0905A443.quest_desc: ["&bAdvanced Dislocator&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fWyvern Core&r."]
+	quest.7E26EB8F0905A443.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.7E26EB8F0905A443.title: "Advanced Dislocator"
+	quest.7E6B4DF91EE8CA23.quest_desc: ["&bCurved Azure Seastone(Clawdian 3)&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fAzure Seastone&r."]
+	quest.7E6B4DF91EE8CA23.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.7E6B4DF91EE8CA23.title: "Curved Azure Seastone(Clawdian 3)"
+	quest.7EF46642D1E1A852.quest_desc: ["&bBasic Energy I/O Crystal&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fBasic Energy Relay Crystal&r."]
+	quest.7EF46642D1E1A852.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.7EF46642D1E1A852.title: "Basic Energy I/O Crystal"
+	quest.7F333724550F3D55.quest_desc: ["&bCurved Azure Seastone(Hippocamtus 2)&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fAzure Seastone&r."]
+	quest.7F333724550F3D55.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.7F333724550F3D55.title: "Curved Azure Seastone(Hippocamtus 2)"
+	quest.7F59A9CB1F986AB2.quest_desc: ["Dark Metal sets, Nightmare Scythe, Abyssal Amethyst, Shell Horns, and BHC Canisters."]
+	quest.7F59A9CB1F986AB2.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.7F59A9CB1F986AB2.title: "&3III. Born in Chaos, Aquamirae \\& Heart Canisters"
+	quest.7F73866C8EDA40B3.quest_desc: ["&b&6Stimulating Bomb&r - part of the &eAbyss \\& Nightmare Loot&r progression track.\\n\\nRecipe ingredients include: &fFire Light Dust&r, &fStimulating Decoction&r."]
+	quest.7F73866C8EDA40B3.quest_subtitle: "Abyss \\& Nightmare Loot"
+	quest.7F73866C8EDA40B3.title: "\\&6Stimulating Bomb"
+	quest.7F9AF7F8CA11A467.quest_desc: ["&bCurved Azure Seastone(Scylla 6)&r - part of the &eTitan Arsenal \\& Chaotic Tier&r progression track.\\n\\nRecipe ingredients include: &fAzure Seastone&r."]
+	quest.7F9AF7F8CA11A467.quest_subtitle: "Titan Arsenal \\& Chaotic Tier"
+	quest.7F9AF7F8CA11A467.title: "Curved Azure Seastone(Scylla 6)"
+}
