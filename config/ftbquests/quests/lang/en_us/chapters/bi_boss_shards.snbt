@@ -2,7 +2,7 @@
 	quest.00215DFFAD353E4F.quest_desc: ["&eSource Boss&r: Sun Spirit (aether:sun_spirit)\\n\\nDefeat the Gold Dungeon Sun Spirit.\\n\\n100% immune to Replicator UU-Matter cloning."]
 	quest.00215DFFAD353E4F.quest_subtitle: "9 Shards -> Celestial Aegis Core"
 	quest.00215DFFAD353E4F.title: "Sun Spirit Shard"
-	quest.0815918A7F681B2B.quest_desc: ["Every one of the &e37 Awakened Bosses&r drops its own &bunique Boss Shard&r on direct player kills (blacklisted from MI Replicator).\\n\\nBosses dynamically scale +75% HP \\& +25% DMG per extra combat player nearby, enforce per-hit %HP caps, shred stacked Resistance, and pierce passive armor."]
+	quest.0815918A7F681B2B.quest_desc: ["Every one of the &e37 Awakened Bosses&r drops its own &bunique Boss Shard&r on direct player kills (blacklisted from MI Replicator).\\n\\nAwakened bosses scale around &e~100x HP&r solo plus &b+100% HP \\& +35% DMG per extra combat player&r nearby, enforce per-hit %HP and 1-second DPS window caps against bow/axe swap bursts, shred stacked Resistance, and pierce passive armor."]
 	quest.0815918A7F681B2B.quest_subtitle: "37 Shards -> 5 Cores -> Sovereign Totem"
 	quest.0815918A7F681B2B.title: "&cAwakened Boss Shards \\& Cores"
 	quest.08DE8371AB051DD6.quest_desc: ["&eSource Boss&r: Lunar Monstrosity (eternal_starlight:lunar_monstrosity)\\n\\nDefeat the Lunar Monstrosity.\\n\\n100% immune to Replicator UU-Matter cloning."]

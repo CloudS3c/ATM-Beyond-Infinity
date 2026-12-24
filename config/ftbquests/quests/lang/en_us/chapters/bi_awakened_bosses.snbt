@@ -1,23 +1,23 @@
 {
-	quest.00F2B3B462BC3AC6.quest_desc: ["Draconic Evolution's &5Chaos Guardian&r has buffed crystals (1024 shield) and &e3.0x HP&r on top of &e2500 base HP&r (plus &b+75% HP per extra nearby player&r), &e32,000 Shield&r, and &c2.5x Damage&r.\\n\\nDrops the unique &dChaos Guardian Shard&r required for the &dChaotic Heart Core&r."]
+	quest.00F2B3B462BC3AC6.quest_desc: ["Draconic Evolution's &5Chaos Guardian&r has buffed crystals (1024 shield) and &e30.0x HP&r on top of &e2500 base HP&r (~75,000 HP solo; +100% per extra nearby player), &e32,000 Shield&r, and &c3.0x Damage&r.\\n\\nDrops the unique &dChaos Guardian Shard&r required for the &dChaotic Heart Core&r."]
 	quest.00F2B3B462BC3AC6.quest_subtitle: "Ultimate Chaos Island Encounter"
 	quest.00F2B3B462BC3AC6.title: "&5The Chaos Guardian"
-	quest.075FEC0FAEFB3A06.quest_desc: ["Scaled to &e8.0x HP&r and &c1.9x Damage&r (plus party scaling) with strict per-hit caps. Drops the &3Wither Sovereign Shard&r for the &3Withered Sovereign Core&r."]
+	quest.075FEC0FAEFB3A06.quest_desc: ["Scaled to &e100.0x HP&r (30,000 HP solo; 90,000 HP for 3 players) and &c2.5x Damage&r with strict per-hit and 1-second DPS caps. Drops the &3Wither Sovereign Shard&r for the &3Withered Sovereign Core&r."]
 	quest.075FEC0FAEFB3A06.quest_subtitle: "Overworld / Nether Classic"
 	quest.075FEC0FAEFB3A06.title: "&7Awakened Wither"
-	quest.084E504A9C68D4D0.quest_desc: ["The Aurora Palace ruler at &e9.0x HP&r and &c2.0x Damage&r. Yields the &aSnow Queen Shard&r! Collect all 8 Twilight Boss Shards to craft the &aTwilight Crown Core&r."]
+	quest.084E504A9C68D4D0.quest_desc: ["The Aurora Palace ruler at &e120.0x HP&r (24,000 HP solo) and &c2.6x Damage&r. Yields the &aSnow Queen Shard&r! Collect all 8 Twilight Boss Shards to craft the &aTwilight Crown Core&r."]
 	quest.084E504A9C68D4D0.quest_subtitle: "Aurora Palace Summit"
 	quest.084E504A9C68D4D0.title: "&bAwakened Snow Queen"
-	quest.0EE002378F89523A.quest_desc: ["Both awakened at &e8.5x HP&r with armor-scaled fire/explosion damage. Each yields its unique shard (&2Hydra Flame Shard&r \\& &cUr-Ghast Carminite Shard&r) — defeat all 8 Twilight bosses (including &aMinoshroom&r, &aKnight Phantom&r \\& &aAlpha Yeti&r) for the Core."]
+	quest.0EE002378F89523A.quest_desc: ["Both awakened at &e100.0x HP&r with armor-scaled fire/explosion damage. Each yields its unique shard (&2Hydra Flame Shard&r \\& &cUr-Ghast Carminite Shard&r) - defeat all 8 Twilight bosses (including &aMinoshroom&r, &aKnight Phantom&r \\& &aAlpha Yeti&r) for the Core."]
 	quest.0EE002378F89523A.quest_subtitle: "Swamp \\& Dark Tower"
 	quest.0EE002378F89523A.title: "&2Hydra \\& Ur-Ghast"
 	quest.1D1728BABDC26DFE.quest_desc: ["Defeat all &e37 unique Awakened Bosses&r to collect their Shards and craft all &e5 Boss Cores&r, then bring &e2x of each Boss Core&r (alongside &6Unobtainium-Allthemodium Alloy&r and a &2Dragon Star&r) to the &5Runic Star Altar&r to forge the &6Totem of the Awakened Pantheon&r!"]
 	quest.1D1728BABDC26DFE.quest_subtitle: "All Bosses Vanquished -> Chapter 5"
 	quest.1D1728BABDC26DFE.title: "&6Totem of the Awakened Pantheon"
-	quest.2A3543669F9A0FFF.quest_desc: ["Slay &3Minecraft's Warden&r (&e6.5x HP&r) and &3Deeper \\& Darker's Stalker&r (&e7.0x HP&r) in the Otherside — Stalker drops the unique &3Deep Stalker Shard&r required for the &3Withered Sovereign Core&r."]
+	quest.2A3543669F9A0FFF.quest_desc: ["Slay &3Minecraft's Warden&r (&e70.0x HP&r) and &3Deeper \\& Darker's Stalker&r (&e100.0x HP&r) in the Otherside - Stalker drops the unique &3Deep Stalker Shard&r required for the &3Withered Sovereign Core&r."]
 	quest.2A3543669F9A0FFF.quest_subtitle: "Deep Dark \\& Otherside"
 	quest.2A3543669F9A0FFF.title: "&3Warden \\& Deep Stalker"
-	quest.2C405542933A4FE9.quest_desc: ["Resummon the &5Ender Dragon&r (&e9.0x HP&r) and &3Wilden Chimera&r (&e7.5x HP&r) - each drops its own unique shard toward the &bCelestial Aegis Core&r (also requires all 3 Aether bosses: &bSlider&r, &bValkyrie Queen&r \\& &bSun Spirit&r!)."]
+	quest.2C405542933A4FE9.quest_desc: ["Resummon the &5Ender Dragon&r (&e125.0x HP&r) and &3Wilden Chimera&r (&e45.0x HP&r) - each drops its own unique shard toward the &bCelestial Aegis Core&r (also requires all 3 Aether bosses: &bSlider&r, &bValkyrie Queen&r \\& &bSun Spirit&r!)."]
 	quest.2C405542933A4FE9.quest_subtitle: "End \\& Ars Wilden Ritual"
 	quest.2C405542933A4FE9.title: "&5Awakened Ender Dragon \\& Wilden"
 	quest.2DBB19EA0762A3E7.quest_desc: ["Conquer the &dRuined Citadel&r, &3Frosted Prison&r, and &9Acropolis&r to claim their unique Cataclysm Shards — all 8 Cataclysm Shards are required to craft the &cCataclysmic Ember Core&r."]
@@ -26,22 +26,22 @@
 	quest.31DFDACD54470411.quest_desc: ["Defeat the &4Ancient Factory Harbinger&r, &5Sunken Leviathan&r, and &eCursed Pyramid Remnant&r."]
 	quest.31DFDACD54470411.quest_subtitle: "Tech, Abyss \\& Desert Titans"
 	quest.31DFDACD54470411.title: "&5Harbinger, Leviathan \\& Remnant"
-	quest.3DBB7F960524BFFA.quest_desc: ["Scaled to &e9.5x HP&r. Drops the &3Dead King Shard&r (alongside &cEcho of Tyros Shard&r from the Flamebearer) for the &3Withered Sovereign Core&r."]
+	quest.3DBB7F960524BFFA.quest_desc: ["Scaled to &e75.0x HP&r (~75,000 HP solo). Drops the &3Dead King Shard&r (alongside &cEcho of Tyros Shard&r from the Flamebearer) for the &3Withered Sovereign Core&r."]
 	quest.3DBB7F960524BFFA.quest_subtitle: "Ancient Catacombs Archlich"
 	quest.3DBB7F960524BFFA.title: "&5Dead King (Iron's Spellbooks)"
-	quest.404BF94D88E4FBC4.quest_desc: ["Revisit the Twilight Forest at &e6.0x-7.5x HP&r! Every single Twilight boss (Naga, Lich, Minoshroom, Hydra, Knight Phantom, Ur-Ghast, Alpha Yeti, Snow Queen) drops its own unique Shard."]
+	quest.404BF94D88E4FBC4.quest_desc: ["Revisit the Twilight Forest at &e100.0x-120.0x HP&r! Every single Twilight boss (Naga, Lich, Minoshroom, Hydra, Knight Phantom, Ur-Ghast, Alpha Yeti, Snow Queen) drops its own unique Shard."]
 	quest.404BF94D88E4FBC4.quest_subtitle: "Twilight Gatekeepers"
 	quest.404BF94D88E4FBC4.title: "&aAwakened Naga \\& Lich"
-	quest.50A02F76784D208A.quest_desc: ["Slay &dThe Gatekeeper&r, &bStarlight Golem&r, and &5Lunar Monstrosity&r (&e9.0x HP&r) for each boss's unique Starlight Shard toward the &bCelestial Aegis Core&r."]
+	quest.50A02F76784D208A.quest_desc: ["Slay &dThe Gatekeeper&r, &bStarlight Golem&r, and &5Lunar Monstrosity&r (&e100.0x HP&r) for each boss's unique Starlight Shard toward the &bCelestial Aegis Core&r."]
 	quest.50A02F76784D208A.quest_subtitle: "Starlight Dimensions"
 	quest.50A02F76784D208A.title: "&dEternal Starlight Trio"
-	quest.5BCD978385366FE3.quest_desc: ["Cataclysm's awakened Titans pack &e2.5x HP&r, flat anti-one-shot damage caps, and suit bleed-through. Each boss drops its own unique &cCataclysm Shard&r."]
+	quest.5BCD978385366FE3.quest_desc: ["Cataclysm's awakened Titans pack &e6.0x-12.0x HP&r on top of their Cataclysm config scaling (~28,000-57,000 HP solo), per-hit \\& 1s DPS caps, and suit bleed-through. Each boss drops its own unique &cCataclysm Shard&r."]
 	quest.5BCD978385366FE3.quest_subtitle: "Burning Arena \\& Soul Blacksmith"
 	quest.5BCD978385366FE3.title: "&cIgnis \\& Netherite Monstrosity"
-	quest.64A87C6569D24B74.quest_desc: ["Hunt down Beyond Infinity's terrifying world bosses: &3Captain Cornelia&r (&e9.0x HP&r), &6Lord Pumpkinhead&r (&e8.0x HP&r), &6Sir Pumpkinhead&r (&e7.0x HP&r), and &cKrampus&r (&e7.5x HP&r) — each yields its own Shard for the &dChaotic Heart Core&r."]
+	quest.64A87C6569D24B74.quest_desc: ["Hunt down Beyond Infinity's terrifying world bosses: &3Captain Cornelia&r (&e120.0x HP&r), &6Lord Pumpkinhead&r (&e100.0x-120.0x HP&r), &6Sir Pumpkinhead&r (&e150.0x-180.0x HP&r), and &cKrampus&r (&e120.0x HP&r) - each yields its own Shard for the &dChaotic Heart Core&r."]
 	quest.64A87C6569D24B74.quest_subtitle: "Frozen Sea \\& Chaos Nights"
 	quest.64A87C6569D24B74.title: "&3Cornelia, Pumpkinhead \\& Krampus"
-	quest.65E2DFA1A9DDE31F.quest_desc: ["Reaching ATM endgame no longer lets you one-tap bosses:\\n\\n- &cGlobal \\& Multiplayer Scaling&r: Bosses scale &e3.0x–9.5x HP&r plus &b+75% HP / +25% dmg per extra nearby player&r!\\n- &cSoft Diminishing Returns \\& Per-Hit Caps&r against 7k+ bursts, Oritech lasers/maces \\& PvP bursts\\n- &4Armor, Pylon \\& Suit Bleed-Through&r (Draconic, MekaSuit, Quantum \\& Infinity suits + Resistance II+ potions still take pressure; DE chestplates only reflect 10% of projectiles)\\n- &6Totem of Undying&r 2-minute cooldown; &cChorus Totem&r \\& &cTotem of Death Recall&r disabled\\n- &e37 Unique Boss Shards&r drop &lonly on direct player kills&r — craft every Boss Core by defeating EVERY boss in its pantheon!"]
+	quest.65E2DFA1A9DDE31F.quest_desc: ["Reaching ATM endgame no longer lets you one-tap bosses:\\n\\n- &cGlobal \\& Multiplayer Scaling&r: Bosses scale &e~100x HP&r (45x-180x per tier) plus &b+100% HP / +35% dmg per extra nearby player&r!\\n- &cPer-Hit \\& 1s Sliding DPS Caps&r against Chaotic Bows, Unobtainium/Allthemodium swaps, Apotheosis Cold/Fire/Current-HP aux ticks \\& PvP bursts\\n- &4Armor, Pylon \\& Suit Bleed-Through&r (Draconic, MekaSuit, Quantum \\& Infinity suits + Resistance II+ potions still take pressure; DE chestplates only reflect 10% of projectiles)\\n- &6Totem of Undying&r 2-minute cooldown; &cChorus Totem&r \\& &cTotem of Death Recall&r disabled\\n- &e37 Unique Boss Shards&r drop &lonly on direct player kills&r - craft every Boss Core by defeating EVERY boss in its pantheon!"]
 	quest.65E2DFA1A9DDE31F.quest_subtitle: "Why every old boss must be fought again"
 	quest.65E2DFA1A9DDE31F.title: "&cAwakened Bosses: Rebalance Rules"
 	quest.73EAE534BD1C3172.quest_desc: ["Re-challenge the &bSlider, Valkyrie Queen, and Sun Spirit&r in The Aether alongside the &2Forgotten Guardian&r in The Undergarden."]

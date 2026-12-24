@@ -86,45 +86,51 @@ const CATACLYSM_MAIN_BOSSES = {
   'cataclysm:scylla': true,
 }
 
-const BOSS_TIER_OVERRIDES = {
-  // Tier 3 — Endgame & Beyond Infinity Apex bosses
-  'draconicevolution:draconic_guardian': { hpMult: 3.0, dmgMult: 2.5, meleeCapPct: 0.022, rangedCapPct: 0.011 },
-  'eternal_starlight:the_gatekeeper': { hpMult: 9.0, dmgMult: 2.1, meleeCapPct: 0.032, rangedCapPct: 0.016 },
-  'eternal_starlight:starlight_golem': { hpMult: 9.0, dmgMult: 2.0, meleeCapPct: 0.032, rangedCapPct: 0.016 },
-  'eternal_starlight:lunar_monstrosity': { hpMult: 9.0, dmgMult: 2.0, meleeCapPct: 0.032, rangedCapPct: 0.016 },
-  'irons_spellbooks:dead_king': { hpMult: 9.5, dmgMult: 2.1, meleeCapPct: 0.032, rangedCapPct: 0.016 },
-  'irons_spellbooks:fire_boss': { hpMult: 9.5, dmgMult: 2.2, meleeCapPct: 0.032, rangedCapPct: 0.016 },
-  'aquamirae:captain_cornelia': { hpMult: 9.0, dmgMult: 2.05, meleeCapPct: 0.032, rangedCapPct: 0.016 },
-  'spectrum:monstrosity': { hpMult: 7.5, dmgMult: 1.95, meleeCapPct: 0.035, rangedCapPct: 0.018 },
-  'hextale:prosector': { hpMult: 7.5, dmgMult: 1.95, meleeCapPct: 0.035, rangedCapPct: 0.018 },
-  'nuclearcraft:feral_ghoul_boss': { hpMult: 7.5, dmgMult: 1.95, meleeCapPct: 0.035, rangedCapPct: 0.018 },
-  'born_in_chaos_v1:lord_pumpkinhead': { hpMult: 8.0, dmgMult: 1.9, meleeCapPct: 0.035, rangedCapPct: 0.018 },
-  'born_in_chaos_v1:lord_pumpkinhead_withouta_horse': { hpMult: 8.0, dmgMult: 1.9, meleeCapPct: 0.035, rangedCapPct: 0.018 },
-  'born_in_chaos_v1:sir_pumpkinhead': { hpMult: 7.0, dmgMult: 1.85, meleeCapPct: 0.04, rangedCapPct: 0.02 },
-  'born_in_chaos_v1:krampus': { hpMult: 7.5, dmgMult: 1.9, meleeCapPct: 0.035, rangedCapPct: 0.018 },
+const BOSS_PARTY_RADIUS = 128
+const BOSS_WINDOW_TICKS = 20
 
-  // Tier 2 — Awakened Vanilla, Twilight Forest, Aether & Dimension Bosses
-  'minecraft:wither': { hpMult: 8.0, dmgMult: 1.9, meleeCapPct: 0.035, rangedCapPct: 0.018 },
-  'minecraft:ender_dragon': { hpMult: 9.0, dmgMult: 2.0, meleeCapPct: 0.035, rangedCapPct: 0.018 },
-  'minecraft:warden': { hpMult: 6.5, dmgMult: 1.85, meleeCapPct: 0.038, rangedCapPct: 0.019 },
-  'ars_nouveau:wilden_boss': { hpMult: 7.5, dmgMult: 1.85, meleeCapPct: 0.038, rangedCapPct: 0.019 },
-  'deeperdarker:stalker': { hpMult: 7.0, dmgMult: 1.85, meleeCapPct: 0.038, rangedCapPct: 0.019 },
-  'undergarden:forgotten_guardian': { hpMult: 7.0, dmgMult: 1.8, meleeCapPct: 0.04, rangedCapPct: 0.02 },
-  'twilightforest:naga': { hpMult: 6.0, dmgMult: 1.75, meleeCapPct: 0.042, rangedCapPct: 0.021 },
-  'twilightforest:lich': { hpMult: 7.5, dmgMult: 1.9, meleeCapPct: 0.038, rangedCapPct: 0.019 },
-  'twilightforest:minoshroom': { hpMult: 6.0, dmgMult: 1.8, meleeCapPct: 0.042, rangedCapPct: 0.021 },
-  'twilightforest:hydra': { hpMult: 8.5, dmgMult: 1.95, meleeCapPct: 0.035, rangedCapPct: 0.018 },
-  'twilightforest:knight_phantom': { hpMult: 6.5, dmgMult: 1.8, meleeCapPct: 0.042, rangedCapPct: 0.021 },
-  'twilightforest:ur_ghast': { hpMult: 8.5, dmgMult: 1.95, meleeCapPct: 0.035, rangedCapPct: 0.018 },
-  'twilightforest:alpha_yeti': { hpMult: 7.0, dmgMult: 1.85, meleeCapPct: 0.04, rangedCapPct: 0.02 },
-  'twilightforest:snow_queen': { hpMult: 9.0, dmgMult: 2.0, meleeCapPct: 0.035, rangedCapPct: 0.018 },
-  'aether:slider': { hpMult: 6.5, dmgMult: 1.8, meleeCapPct: 0.042, rangedCapPct: 0.021 },
-  'aether:valkyrie_queen': { hpMult: 7.5, dmgMult: 1.9, meleeCapPct: 0.038, rangedCapPct: 0.019 },
-  'aether:sun_spirit': { hpMult: 8.5, dmgMult: 2.0, meleeCapPct: 0.035, rangedCapPct: 0.018 },
+const BOSS_TIER_OVERRIDES = {
+  // Tier 3 — Endgame & Beyond Infinity Apex bosses (~75x–180x solo HP; Chaos Guardian already has 2,500 HP + 32,000 Shield)
+  'draconicevolution:draconic_guardian': { hpMult: 30.0, dmgMult: 3.0, meleeCapPct: 0.016, rangedCapPct: 0.010, dpsCapPct: 0.028 },
+  'eternal_starlight:the_gatekeeper': { hpMult: 100.0, dmgMult: 2.75, meleeCapPct: 0.018, rangedCapPct: 0.011, dpsCapPct: 0.030 },
+  'eternal_starlight:starlight_golem': { hpMult: 100.0, dmgMult: 2.6, meleeCapPct: 0.018, rangedCapPct: 0.011, dpsCapPct: 0.030 },
+  'eternal_starlight:lunar_monstrosity': { hpMult: 100.0, dmgMult: 2.6, meleeCapPct: 0.018, rangedCapPct: 0.011, dpsCapPct: 0.030 },
+  'irons_spellbooks:dead_king': { hpMult: 75.0, dmgMult: 2.75, meleeCapPct: 0.018, rangedCapPct: 0.011, dpsCapPct: 0.030 },
+  'irons_spellbooks:fire_boss': { hpMult: 85.0, dmgMult: 2.9, meleeCapPct: 0.018, rangedCapPct: 0.011, dpsCapPct: 0.030 },
+  'aquamirae:captain_cornelia': { hpMult: 120.0, dmgMult: 2.75, meleeCapPct: 0.018, rangedCapPct: 0.011, dpsCapPct: 0.030 },
+  'spectrum:monstrosity': { hpMult: 100.0, dmgMult: 2.6, meleeCapPct: 0.018, rangedCapPct: 0.011, dpsCapPct: 0.030 },
+  'hextale:prosector': { hpMult: 75.0, dmgMult: 2.6, meleeCapPct: 0.018, rangedCapPct: 0.011, dpsCapPct: 0.030 },
+  'nuclearcraft:feral_ghoul_boss': { hpMult: 100.0, dmgMult: 2.6, meleeCapPct: 0.018, rangedCapPct: 0.011, dpsCapPct: 0.030 },
+  'born_in_chaos_v1:lord_pumpkinhead': { hpMult: 100.0, dmgMult: 2.6, meleeCapPct: 0.018, rangedCapPct: 0.011, dpsCapPct: 0.030 },
+  'born_in_chaos_v1:lord_pumpkinhead_withouta_horse': { hpMult: 120.0, dmgMult: 2.6, meleeCapPct: 0.018, rangedCapPct: 0.011, dpsCapPct: 0.030 },
+  'born_in_chaos_v1:sir_pumpkinhead': { hpMult: 150.0, dmgMult: 2.4, meleeCapPct: 0.020, rangedCapPct: 0.012, dpsCapPct: 0.032 },
+  'born_in_chaos_v1:sir_pumpkinhead_without_horse': { hpMult: 180.0, dmgMult: 2.4, meleeCapPct: 0.020, rangedCapPct: 0.012, dpsCapPct: 0.032 },
+  'born_in_chaos_v1:krampus': { hpMult: 120.0, dmgMult: 2.5, meleeCapPct: 0.018, rangedCapPct: 0.011, dpsCapPct: 0.030 },
+  'cataclysm:ancient_remnant': { hpMult: 12.0, dmgMult: 2.75, meleeCapPct: 0.020, rangedCapPct: 0.012, dpsCapPct: 0.032 },
+
+  // Tier 2 — Awakened Vanilla, Twilight Forest, Aether & Dimension Bosses (~100x+ normalized endgame pools)
+  'minecraft:wither': { hpMult: 100.0, dmgMult: 2.5, meleeCapPct: 0.020, rangedCapPct: 0.012, dpsCapPct: 0.032 },
+  'minecraft:ender_dragon': { hpMult: 125.0, dmgMult: 2.6, meleeCapPct: 0.020, rangedCapPct: 0.012, dpsCapPct: 0.032 },
+  'minecraft:warden': { hpMult: 70.0, dmgMult: 2.4, meleeCapPct: 0.020, rangedCapPct: 0.012, dpsCapPct: 0.032 },
+  'ars_nouveau:wilden_boss': { hpMult: 45.0, dmgMult: 2.5, meleeCapPct: 0.020, rangedCapPct: 0.012, dpsCapPct: 0.032 },
+  'deeperdarker:stalker': { hpMult: 100.0, dmgMult: 2.4, meleeCapPct: 0.020, rangedCapPct: 0.012, dpsCapPct: 0.032 },
+  'undergarden:forgotten_guardian': { hpMult: 150.0, dmgMult: 2.35, meleeCapPct: 0.020, rangedCapPct: 0.012, dpsCapPct: 0.032 },
+  'twilightforest:naga': { hpMult: 100.0, dmgMult: 2.25, meleeCapPct: 0.022, rangedCapPct: 0.013, dpsCapPct: 0.035 },
+  'twilightforest:lich': { hpMult: 120.0, dmgMult: 2.4, meleeCapPct: 0.020, rangedCapPct: 0.012, dpsCapPct: 0.032 },
+  'twilightforest:minoshroom': { hpMult: 100.0, dmgMult: 2.3, meleeCapPct: 0.022, rangedCapPct: 0.013, dpsCapPct: 0.035 },
+  'twilightforest:hydra': { hpMult: 100.0, dmgMult: 2.6, meleeCapPct: 0.020, rangedCapPct: 0.012, dpsCapPct: 0.032 },
+  'twilightforest:knight_phantom': { hpMult: 150.0, dmgMult: 2.25, meleeCapPct: 0.025, rangedCapPct: 0.015, dpsCapPct: 0.040 },
+  'twilightforest:ur_ghast': { hpMult: 100.0, dmgMult: 2.55, meleeCapPct: 0.020, rangedCapPct: 0.012, dpsCapPct: 0.032 },
+  'twilightforest:alpha_yeti': { hpMult: 100.0, dmgMult: 2.4, meleeCapPct: 0.020, rangedCapPct: 0.012, dpsCapPct: 0.032 },
+  'twilightforest:snow_queen': { hpMult: 120.0, dmgMult: 2.6, meleeCapPct: 0.020, rangedCapPct: 0.012, dpsCapPct: 0.032 },
+  'aether:slider': { hpMult: 75.0, dmgMult: 2.35, meleeCapPct: 0.020, rangedCapPct: 0.012, dpsCapPct: 0.032 },
+  'aether:valkyrie_queen': { hpMult: 80.0, dmgMult: 2.45, meleeCapPct: 0.020, rangedCapPct: 0.012, dpsCapPct: 0.032 },
+  'aether:sun_spirit': { hpMult: 90.0, dmgMult: 2.6, meleeCapPct: 0.020, rangedCapPct: 0.012, dpsCapPct: 0.032 },
 }
 
-const DEFAULT_BOSS_PROFILE = { hpMult: 6.0, dmgMult: 1.75, meleeCapPct: 0.038, rangedCapPct: 0.019 }
-const CATACLYSM_MAIN_PROFILE = { hpMult: 2.5, dmgMult: 2.25, flatMeleeCap: 25.0, flatRangedCap: 8.0 }
+const DEFAULT_BOSS_PROFILE = { hpMult: 80.0, dmgMult: 2.35, meleeCapPct: 0.020, rangedCapPct: 0.012, dpsCapPct: 0.032 }
+// Cataclysm Titans already receive 6x–22.2x HP in cataclysm-common.toml (~4.6k–9.6k HP base), so 6.0x pushes them to 28k–57k solo (84k–172k for 3p)
+const CATACLYSM_MAIN_PROFILE = { hpMult: 6.0, dmgMult: 2.75, meleeCapPct: 0.020, rangedCapPct: 0.012, dpsCapPct: 0.032 }
 
 // Deterministic per-boss Shard drops (player-slain only; players must slay all bosses in each group to craft its Core)
 const BOSS_REMNANT_DROPS = {
@@ -201,8 +207,8 @@ function isBossEntity(entity) {
 
 function getBossProfile(entity) {
   let typeId = String(entity.type)
-  if (CATACLYSM_MAIN_BOSSES[typeId]) return CATACLYSM_MAIN_PROFILE
   if (BOSS_TIER_OVERRIDES[typeId]) return BOSS_TIER_OVERRIDES[typeId]
+  if (CATACLYSM_MAIN_BOSSES[typeId]) return CATACLYSM_MAIN_PROFILE
   return DEFAULT_BOSS_PROFILE
 }
 
@@ -236,6 +242,25 @@ let deProjCheckMap = {}
 let oritechLightningCooldowns = {}
 let oritechMaceSwings = {}
 let bossPartyPeakPlayers = {}
+let bossDamageWindowMap = {}
+
+function isAdminVoidKill(source) {
+  return source['is(net.minecraft.tags.TagKey)']($DamageTypeTags.BYPASSES_INVULNERABILITY) && source.entity == null && source.actual == null
+}
+
+function getBossWindowState(boss, profile) {
+  let uuid = String(boss.uuid)
+  let now = boss.level.gameTime
+  let state = bossDamageWindowMap[uuid]
+  if (!state || (now - state.startTick) >= BOSS_WINDOW_TICKS) {
+    pruneMapIfLarge(bossDamageWindowMap, 512)
+    state = { startTick: now, spent: 0.0 }
+    bossDamageWindowMap[uuid] = state
+  }
+  let dpsPct = profile.dpsCapPct || 0.032
+  let maxWindow = Math.max(40.0, boss.maxHealth * dpsPct)
+  return { state: state, maxWindow: maxWindow, remaining: Math.max(0.0, maxWindow - state.spent) }
+}
 
 function countNearbyCombatPlayers(boss, radius) {
   let players = boss.level.players
@@ -257,7 +282,7 @@ function countNearbyCombatPlayers(boss, radius) {
 
 function getBossPartyPlayers(boss) {
   let id = String(boss.uuid)
-  let nearby = countNearbyCombatPlayers(boss, 96)
+  let nearby = countNearbyCombatPlayers(boss, BOSS_PARTY_RADIUS)
   let prev = bossPartyPeakPlayers[id] || 1
   if (nearby > prev) {
     pruneMapIfLarge(bossPartyPeakPlayers, 512)
@@ -277,8 +302,13 @@ function syncBossHpScaling(boss) {
   let pctHealth = Math.min(1.0, boss.health / prevMax)
   let changed = false
 
-  if (profile.hpMult > 1.0) {
-    let targetBaseBonus = profile.hpMult - 1.0
+  // Keep final scaled Max HP comfortably under AttributeFix's 1,000,000.0 limit
+  let baseHp = Math.max(1.0, hpAttr.baseValue)
+  let maxAllowedMult = Math.max(1.0, 900000.0 / baseHp)
+  let targetBaseMult = Math.min(profile.hpMult, maxAllowedMult)
+
+  if (targetBaseMult > 1.0) {
+    let targetBaseBonus = targetBaseMult - 1.0
     let existingBase = hpAttr.getModifier(BOSS_HP_MODIFIER_ID)
     if (existingBase == null || Math.abs(existingBase.amount() - targetBaseBonus) >= 0.001) {
       hpAttr.addOrReplacePermanentModifier(
@@ -288,10 +318,12 @@ function syncBossHpScaling(boss) {
     }
   }
 
-  // Multiplayer scaling: +75% Max HP per extra nearby player (3 players = 2.5x party HP on top of base)
+  // Multiplayer scaling: +100% Max HP per extra nearby player (2p = 2.0x, 3p = 3.0x on top of base)
   let partyPlayers = getBossPartyPlayers(boss)
   let extraPlayers = Math.max(0, Math.min(8, partyPlayers - 1))
-  let targetPartyBonus = extraPlayers * 0.75
+  let targetPartyMult = 1.0 + extraPlayers * 1.0
+  let cappedPartyMult = Math.max(1.0, Math.min(targetPartyMult, maxAllowedMult / Math.max(1.0, targetBaseMult)))
+  let targetPartyBonus = cappedPartyMult - 1.0
   let existingParty = hpAttr.getModifier(BOSS_PARTY_HP_MODIFIER_ID)
   let curPartyBonus = existingParty != null ? existingParty.amount() : 0.0
   if (targetPartyBonus > 0.0 && Math.abs(curPartyBonus - targetPartyBonus) >= 0.001) {
@@ -449,7 +481,7 @@ NativeEvents.onEvent($EventPriority.HIGH, $LivingIncomingDamageEvent, event => {
   }
 })
 
-// 4. Soft diminishing returns on extreme hit spikes (+ Oritech clamps) + Global boss per-hit damage caps + DE shield projectile tracking
+// 4. Soft diminishing returns on extreme hit spikes (+ Oritech clamps) & DE shield tracking
 NativeEvents.onEvent($EventPriority.NORMAL, $LivingDamagePre, event => {
   let entity = event.entity
   if (!entity || entity.level.clientSide) return
@@ -502,27 +534,6 @@ NativeEvents.onEvent($EventPriority.NORMAL, $LivingDamagePre, event => {
     }
   }
 
-  if (isBossEntity(entity)) {
-    syncBossHpScaling(entity)
-    // Allow /kill and non-player void/admin damage, while still capping player endless/bypass weapons
-    if (!(source['is(net.minecraft.tags.TagKey)']($DamageTypeTags.BYPASSES_INVULNERABILITY) && source.entity == null)) {
-      let profile = getBossProfile(entity)
-      let isRanged = source['is(net.minecraft.tags.TagKey)']($DamageTypeTags.IS_PROJECTILE) || !source.isDirect()
-
-      let cap
-      if (profile.flatMeleeCap != null) {
-        cap = isRanged ? profile.flatRangedCap : profile.flatMeleeCap
-      } else {
-        let pct = isRanged ? profile.rangedCapPct : profile.meleeCapPct
-        cap = Math.max(isRanged ? 8.0 : 18.0, entity.maxHealth * pct)
-      }
-
-      if (event.newDamage > cap) {
-        event.setNewDamage(cap)
-      }
-    }
-  }
-
   // Snapshot post-armor/post-enchant damage before DE's LOW ShieldControlEntity.tryBlockDamage(Pre) zeroes it
   if (entity.isPlayer()) {
     let targetId = String(entity.uuid)
@@ -533,10 +544,29 @@ NativeEvents.onEvent($EventPriority.NORMAL, $LivingDamagePre, event => {
   }
 })
 
-// 4a. Draconic Evolution chestplate projectile rebalance: allow 60% of post-armor damage through when reflection fails (90%)
+// 4a. Boss Per-Hit + 1-Second Sliding DPS Budget (LOWEST runs after enchant/Apotheosis/DE modifiers) + DE chestplate bleed-through
 NativeEvents.onEvent($EventPriority.LOWEST, $LivingDamagePre, event => {
   let entity = event.entity
-  if (!entity || !entity.isPlayer() || entity.level.clientSide) return
+  if (!entity || entity.level.clientSide) return
+
+  if (isBossEntity(entity)) {
+    syncBossHpScaling(entity)
+    let source = event.source
+    if (!isAdminVoidKill(source)) {
+      let profile = getBossProfile(entity)
+      let isRanged = source['is(net.minecraft.tags.TagKey)']($DamageTypeTags.IS_PROJECTILE) || !source.isDirect()
+      let pct = isRanged ? (profile.rangedCapPct || 0.012) : (profile.meleeCapPct || 0.020)
+      let hitCap = Math.max(isRanged ? 12.0 : 20.0, entity.maxHealth * pct)
+      let win = getBossWindowState(entity, profile)
+      let finalCap = Math.min(hitCap, win.remaining)
+      if (event.newDamage > finalCap) {
+        event.setNewDamage(finalCap)
+      }
+    }
+    return
+  }
+
+  if (!entity.isPlayer()) return
 
   let targetId = String(entity.uuid)
   let entry = deProjCheckMap[targetId]
@@ -551,14 +581,38 @@ NativeEvents.onEvent($EventPriority.LOWEST, $LivingDamagePre, event => {
   }
 })
 
-// 4c. Enforce minimum boss i-frame window against rapid multi-hit / Feral Claws / 3-player burst attacks
-NativeEvents.onEvent($EventPriority.LOWEST, $LivingDamagePost, event => {
+// 4b. Sync HP on incoming hit & cancel overflow multi-hit ticks (stops Apotheosis AuxDmgTracker + Chaotic Bow swaps)
+NativeEvents.onEvent($EventPriority.HIGHEST, $LivingIncomingDamageEvent, event => {
+  let entity = event.entity
+  if (!entity || entity.level.clientSide || entity.isPlayer()) return
+  if (isBossEntity(entity)) {
+    syncBossHpScaling(entity)
+  }
+})
+
+NativeEvents.onEvent($EventPriority.LOWEST, $LivingIncomingDamageEvent, event => {
+  let entity = event.entity
+  if (!entity || entity.level.clientSide || event.isCanceled() || entity.isPlayer()) return
+  if (!isBossEntity(entity)) return
+  if (isAdminVoidKill(event.source)) return
+
+  let win = getBossWindowState(entity, getBossProfile(entity))
+  if (win.remaining <= 0.01) {
+    event.setCanceled(true)
+  }
+})
+
+// 4c. Record actual damage against 20-tick DPS budget & enforce minimum boss i-frame window
+NativeEvents.onEvent($EventPriority.HIGHEST, $LivingDamagePost, event => {
   let entity = event.entity
   if (!entity || entity.level.clientSide || !isBossEntity(entity)) return
   let source = event.source
+  if (source && !isAdminVoidKill(source)) {
+    let win = getBossWindowState(entity, getBossProfile(entity))
+    win.state.spent += Math.max(0.0, event.newDamage)
+  }
   let attacker = source ? (source.entity || source.actual) : null
-  if (!attacker || !attacker.isPlayer()) return
-  if (entity.invulnerableTime < 10) {
+  if (attacker && attacker.isPlayer() && entity.invulnerableTime < 10) {
     entity.invulnerableTime = 10
   }
 })
@@ -592,6 +646,7 @@ NativeEvents.onEvent($EventPriority.HIGHEST, $LivingIncomingDamageEvent, event =
   let attacker = source.entity || source.actual
   if (!isBossEntity(attacker)) return
 
+  syncBossHpScaling(attacker)
   let profile = getBossProfile(attacker)
   let armor = Math.max(0.0, target.getAttributeValue($Attributes.ARMOR))
   let toughness = Math.max(0.0, target.getAttributeValue($Attributes.ARMOR_TOUGHNESS))
@@ -601,9 +656,9 @@ NativeEvents.onEvent($EventPriority.HIGHEST, $LivingIncomingDamageEvent, event =
   let armorScale = 1.0 + Math.min(105.0, Math.max(0.0, armor - 15.0)) * 0.025 + Math.max(0.0, armor - 120.0) * 0.006 + Math.min(100.0, toughness) * 0.02
   let suitScale = 1.0 + opPieces * 0.45
 
-  // Multiplayer boss scaling: +25% outgoing boss damage per extra nearby combat player (3 players = 1.5x)
+  // Multiplayer boss scaling: +35% outgoing boss damage per extra nearby combat player (3 players = 1.7x)
   let partyPlayers = getBossPartyPlayers(attacker)
-  let partyDmgMult = 1.0 + Math.max(0, Math.min(8, partyPlayers - 1)) * 0.25
+  let partyDmgMult = 1.0 + Math.max(0, Math.min(8, partyPlayers - 1)) * 0.35
 
   // Counter Pylon / Potion Resistance II+ stacking (each Resistance tier above I shreds less against Awakened Bosses)
   let resistEff = target.getEffect($MobEffects.DAMAGE_RESISTANCE)

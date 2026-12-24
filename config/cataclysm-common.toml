@@ -422,11 +422,11 @@
 			#Damage Cap
 			# Default: 22.0
 			# Range: 0.0 ~ 1000000.0
-			damage_cap = 70.0
+			damage_cap = 2500.0
 			#Dps Cap
 			# Default: 13.0
 			# Range: 1.0 ~ 1000000.0
-			dps_cap = 41.4
+			dps_cap = 4500.0
 			#DPS Limit Time
 			# Default: 20
 			# Range: 1 ~ 100
@@ -434,7 +434,7 @@
 			#Range Cap
 			# Default: 12.0
 			# Range: 1.0 ~ 1000000.0
-			range_cap = 12.0
+			range_cap = 1500.0
 
 		[mobs.ender_guardian.nature_heal_config]
 			#Nature Heal
@@ -540,11 +540,11 @@
 			#Damage Cap
 			# Default: 25.0
 			# Range: 0.0 ~ 1000000.0
-			damage_cap = 180.0
+			damage_cap = 2500.0
 			#Dps Cap
 			# Default: 20.0
 			# Range: 1.0 ~ 1000000.0
-			dps_cap = 144.0
+			dps_cap = 4500.0
 			#DPS Limit Time
 			# Default: 20
 			# Range: 1 ~ 100
@@ -552,7 +552,7 @@
 			#Range Cap
 			# Default: 18.0
 			# Range: 1.0 ~ 1000000.0
-			range_cap = 32.0
+			range_cap = 1500.0
 
 		[mobs.netherite_monstrosity.nature_heal_config]
 			#Nature Heal
@@ -600,11 +600,11 @@
 			#Damage Cap
 			# Default: 20.0
 			# Range: 0.0 ~ 1000000.0
-			damage_cap = 40.0
+			damage_cap = 2500.0
 			#Dps Cap
 			# Default: 14.0
 			# Range: 1.0 ~ 1000000.0
-			dps_cap = 28.0
+			dps_cap = 4500.0
 			#DPS Limit Time
 			# Default: 20
 			# Range: 1 ~ 100
@@ -612,7 +612,7 @@
 			#Range Cap
 			# Default: 15.0
 			# Range: 1.0 ~ 1000000.0
-			range_cap = 28.0
+			range_cap = 1500.0
 
 		[mobs.ignis.nature_heal_config]
 			#Nature Heal
@@ -688,11 +688,11 @@
 			#Damage Cap
 			# Default: 22.0
 			# Range: 0.0 ~ 1000000.0
-			damage_cap = 50.0
+			damage_cap = 2500.0
 			#Dps Cap
 			# Default: 14.0
 			# Range: 1.0 ~ 1000000.0
-			dps_cap = 45.0
+			dps_cap = 4500.0
 			#DPS Limit Time
 			# Default: 20
 			# Range: 1 ~ 100
@@ -700,7 +700,7 @@
 			#Range Cap
 			# Default: 35.0
 			# Range: 1.0 ~ 1000000.0
-			range_cap = 64.0
+			range_cap = 1500.0
 
 		[mobs.harbinger.nature_heal_config]
 			#Nature Heal
@@ -820,11 +820,11 @@
 			#Damage Cap
 			# Default: 20.0
 			# Range: 0.0 ~ 1000000.0
-			damage_cap = 80.0
+			damage_cap = 2500.0
 			#Dps Cap
 			# Default: 15.0
 			# Range: 1.0 ~ 1000000.0
-			dps_cap = 60.0
+			dps_cap = 4500.0
 			#DPS Limit Time
 			# Default: 20
 			# Range: 1 ~ 100
@@ -832,7 +832,7 @@
 			#Range Cap
 			# Default: 38.0
 			# Range: 1.0 ~ 1000000.0
-			range_cap = 72.0
+			range_cap = 1500.0
 
 		[mobs.leviathan.nature_heal_config]
 			#Nature Heal
@@ -886,11 +886,11 @@
 			#Damage Cap
 			# Default: 21.0
 			# Range: 0.0 ~ 1000000.0
-			damage_cap = 21.0
+			damage_cap = 2500.0
 			#Dps Cap
 			# Default: 14.0
 			# Range: 1.0 ~ 1000000.0
-			dps_cap = 14.0
+			dps_cap = 4500.0
 			#DPS Limit Time
 			# Default: 20
 			# Range: 1 ~ 100
@@ -898,7 +898,7 @@
 			#Range Cap
 			# Default: 14.0
 			# Range: 1.0 ~ 1000000.0
-			range_cap = 28.0
+			range_cap = 1500.0
 
 		[mobs.ancient_remnant.nature_heal_config]
 			#Nature Heal
@@ -1008,11 +1008,11 @@
 			#Damage Cap
 			# Default: 20.0
 			# Range: 0.0 ~ 1000000.0
-			damage_cap = 120.0
+			damage_cap = 2500.0
 			#Dps Cap
 			# Default: 13.0
 			# Range: 1.0 ~ 1000000.0
-			dps_cap = 78.0
+			dps_cap = 4500.0
 			#DPS Limit Time
 			# Default: 20
 			# Range: 1 ~ 100
@@ -1020,7 +1020,7 @@
 			#Range Cap
 			# Default: 14.0
 			# Range: 1.0 ~ 1000000.0
-			range_cap = 32.0
+			range_cap = 1500.0
 
 		[mobs.maledictus.nature_heal_config]
 			#Nature Heal
@@ -1104,11 +1104,11 @@
 			#Damage Cap
 			# Default: 21.0
 			# Range: 0.0 ~ 1000000.0
-			damage_cap = 210.0
+			damage_cap = 2500.0
 			#Dps Cap
 			# Default: 13.0
 			# Range: 1.0 ~ 1000000.0
-			dps_cap = 130.0
+			dps_cap = 4500.0
 			#DPS Limit Time
 			# Default: 20
 			# Range: 1 ~ 100
@@ -1116,7 +1116,7 @@
 			#Range Cap
 			# Default: 12.0
 			# Range: 1.0 ~ 1000000.0
-			range_cap = 32.0
+			range_cap = 1500.0
 
 		[mobs.scylla.respawner_config]
 			#Respawner
