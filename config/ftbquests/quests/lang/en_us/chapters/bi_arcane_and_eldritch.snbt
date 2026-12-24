@@ -6,39 +6,39 @@
 	quest.0DE073A7BEAB1904.quest_subtitle: "Drops Chaotic Heart Remnant"
 	quest.0DE073A7BEAB1904.title: "&5Slay Spectrum's Monstrosity"
 	quest.14CFB8EB57523521.quest_desc: ["Descend to the &5Weeping Well Void Conduit&r, smelt &5Soulstained Steel&r and &8Malignant Pewter&r, construct the &6Spirit Crucible&r, and craft the &dNecklace of the Narrow Edge&r."]
-	quest.14CFB8EB57523521.quest_subtitle: "Feeds Voidsteel & Arcane Star"
-	quest.14CFB8EB57523521.title: "&8Malignant Pewter & Spirit Crucible"
+	quest.14CFB8EB57523521.quest_subtitle: "Feeds Voidsteel \\& Arcane Star"
+	quest.14CFB8EB57523521.title: "&8Malignant Pewter \\& Spirit Crucible"
 	quest.4016DE18CC7BF3B3.quest_desc: ["Breach &5HexTale's Void&r dimension and defeat &dThe Prosector&r in melee/ranged combat to harvest &dChaotic Heart Remnants&r."]
 	quest.4016DE18CC7BF3B3.quest_subtitle: "Drops Chaotic Heart Remnant"
-	quest.4016DE18CC7BF3B3.title: "&dThe Void & The Prosector"
+	quest.4016DE18CC7BF3B3.title: "&dThe Void \\& The Prosector"
 	quest.43F7FBBCFEAC9A40.quest_desc: ["Discover Topaz, Amethyst, and Citrine geodes, craft your &dSpectrum Pedestal&r, and infuse chromatic energy via the &eFusion Shrine&r and &cCinderhearth&r."]
 	quest.43F7FBBCFEAC9A40.quest_subtitle: "Chromatic Magic Tier I-II"
-	quest.43F7FBBCFEAC9A40.title: "&dSpectrum: Pedestals & Pigments"
+	quest.43F7FBBCFEAC9A40.title: "&dSpectrum: Pedestals \\& Pigments"
 	quest.46EDEB9BCFF7513D.quest_desc: ["Unite &5Malignant Pewter&r, &bRadiant Alloy&r, &8Dark Metal&r, &3Abyssal Amethyst&r, &7Stable Fabric&r, &0Bedrock Dust&r, and Boss Remnants in the &5Runic Star Altar&r."]
 	quest.46EDEB9BCFF7513D.quest_subtitle: "Cross-Mod Arcane Alloy"
 	quest.46EDEB9BCFF7513D.title: "&5Eldritch Voidsteel Ingot"
 	quest.4DBBB61757801A50.quest_desc: ["Carry your &5Eldritch Voidsteel&r, &dSpectrum&r, &5Malum&r, &bHexTale&r, &3Aquamirae&r, &8Born in Chaos&r, &7DimDoors&r, and &2Transmogrifier&r back to &aChapter 5&r to claim the &5Arcane Star&r and &4Eldritch Star&r."]
 	quest.4DBBB61757801A50.quest_subtitle: "Into Chapter 5 Stars"
-	quest.4DBBB61757801A50.title: "&5Arcane & &4Eldritch Stars"
+	quest.4DBBB61757801A50.title: "&5Arcane \\& &4Eldritch Stars"
 	quest.548DBBB0CE823C0F.quest_desc: ["Uncover chromatic alchemy in &5Spectrum&r, spirit reaping in &dMalum&r, hexsteel crafting in &bHexTale&r, abyssal horrors in &3Aquamirae&r, dark rituals in &8Born in Chaos&r, &7Dimensional Doors&r, and &2Unusual Prehistory 2&r."]
-	quest.548DBBB0CE823C0F.quest_subtitle: "Path to Eldritch Voidsteel, Arcane & Eldritch Stars"
-	quest.548DBBB0CE823C0F.title: "&5Occult, Chromatic & Eldritch"
-	quest.5ACEA93926BDC5A8.quest_desc: ["Begin at the &bResearch Table&r and &3Crucible&r, alloy &bHexsteel&r & &eChem-Steel&r, and construct the &dHexcore&r & &6Radiant Alloy&r."]
+	quest.548DBBB0CE823C0F.quest_subtitle: "Path to Eldritch Voidsteel, Arcane \\& Eldritch Stars"
+	quest.548DBBB0CE823C0F.title: "&5Occult, Chromatic \\& Eldritch"
+	quest.5ACEA93926BDC5A8.quest_desc: ["Begin at the &bResearch Table&r and &3Crucible&r, alloy &bHexsteel&r \\& &eChem-Steel&r, and construct the &dHexcore&r \\& &6Radiant Alloy&r."]
 	quest.5ACEA93926BDC5A8.quest_subtitle: "Arcane-Tech Hybridization"
-	quest.5ACEA93926BDC5A8.title: "&bHexTale: Hexsteel & Research"
+	quest.5ACEA93926BDC5A8.title: "&bHexTale: Hexsteel \\& Research"
 	quest.609DA8CC52E93CFB.quest_desc: ["Weave &7World Thread&r into &bStable Fabric&r, open Dimensional Doors, escape &8Limbo&r, and craft the &dRift Blade&r and &fGarment of Reality&r."]
 	quest.609DA8CC52E93CFB.quest_subtitle: "Unraveling Reality"
-	quest.609DA8CC52E93CFB.title: "&7Dimensional Doors & Limbo"
+	quest.609DA8CC52E93CFB.title: "&7Dimensional Doors \\& Limbo"
 	quest.7676378EBC7B4E03.quest_desc: ["Process prehistoric &eFossil Beds&r and &6Matrices&r through the &bTransmogrifier&r to revive ancient &3Organic Ooze&r and prehistoric creatures."]
 	quest.7676378EBC7B4E03.quest_subtitle: "Ancient Revival -> Eldritch Star"
 	quest.7676378EBC7B4E03.title: "&2Unusual Prehistory 2"
 	quest.77DA2826E3BBC916.quest_desc: ["Track the Ice Maze with an &bEcho Compass&r, blow the &3Shell Horn&r to summon &3Captain Cornelia&r, and claim &5Abyssal Amethyst&r, &bAbyssal Smithing Template&r, and &eRune of the Storm&r."]
 	quest.77DA2826E3BBC916.quest_subtitle: "Frozen Abyssal Boss"
 	quest.77DA2826E3BBC916.title: "&3Aquamirae: Captain Cornelia"
-	quest.7A7E5BDC8AB37E7F.quest_desc: ["Study the &5Encyclopedia Arcana&r, harvest mob spirits with a &dCrude Scythe&r, and build the &5Spirit Altar&r & &eRunic Workbench&r."]
-	quest.7A7E5BDC8AB37E7F.quest_subtitle: "Soul Magic & Runeworking"
+	quest.7A7E5BDC8AB37E7F.quest_desc: ["Study the &5Encyclopedia Arcana&r, harvest mob spirits with a &dCrude Scythe&r, and build the &5Spirit Altar&r \\& &eRunic Workbench&r."]
+	quest.7A7E5BDC8AB37E7F.quest_subtitle: "Soul Magic \\& Runeworking"
 	quest.7A7E5BDC8AB37E7F.title: "&dMalum: Spirit Altar"
 	quest.7ADACC170046C53E.quest_desc: ["Master the &bSpirit Instiller&r, enter the &5Deeper Down&r dimension, harvest &0Shattered Bedrock&r, and forge the &dBedrock Anvil&r."]
-	quest.7ADACC170046C53E.quest_subtitle: "Feeds Eldritch Voidsteel & Arcane Star"
-	quest.7ADACC170046C53E.title: "&5Deeper Down & Moonstone"
+	quest.7ADACC170046C53E.quest_subtitle: "Feeds Eldritch Voidsteel \\& Arcane Star"
+	quest.7ADACC170046C53E.title: "&5Deeper Down \\& Moonstone"
 }

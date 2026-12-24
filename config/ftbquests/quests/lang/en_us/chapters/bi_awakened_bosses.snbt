@@ -9,45 +9,45 @@
 	quest.084E504A9C68D4D0.quest_subtitle: "Aurora Palace Summit"
 	quest.084E504A9C68D4D0.title: "&bAwakened Snow Queen"
 	quest.0EE002378F89523A.quest_desc: ["Both awakened at &e5.5x HP&r with armor-scaled fire/explosion damage. Each yields &a2x Twilight Crown Shards&r."]
-	quest.0EE002378F89523A.quest_subtitle: "Swamp & Dark Tower"
-	quest.0EE002378F89523A.title: "&2Hydra & Ur-Ghast"
+	quest.0EE002378F89523A.quest_subtitle: "Swamp \\& Dark Tower"
+	quest.0EE002378F89523A.title: "&2Hydra \\& Ur-Ghast"
 	quest.1D1728BABDC26DFE.quest_desc: ["Bring &e2x of each Boss Remnant&r (alongside &6Unobtainium-Allthemodium Alloy&r and a &2Dragon Star&r) to the &5Runic Star Altar&r to forge the &6Totem of the Awakened Pantheon&r, required for the &dOmniversal Star&r!"]
 	quest.1D1728BABDC26DFE.quest_subtitle: "All Bosses Vanquished -> Chapter 5"
 	quest.1D1728BABDC26DFE.title: "&6Totem of the Awakened Pantheon"
-	quest.2A3543669F9A0FFF.quest_desc: ["Slay &3Minecraft's Warden&r and &3Deeper & Darker's Stalker&r in the Otherside (each drops a &3Withered Sovereign Core&r from Stalker / heightened combat on Warden)."]
-	quest.2A3543669F9A0FFF.quest_subtitle: "Deep Dark & Otherside"
-	quest.2A3543669F9A0FFF.title: "&3Warden & Deep Stalker"
+	quest.2A3543669F9A0FFF.quest_desc: ["Slay &3Minecraft's Warden&r and &3Deeper \\& Darker's Stalker&r in the Otherside (each drops a &3Withered Sovereign Core&r from Stalker / heightened combat on Warden)."]
+	quest.2A3543669F9A0FFF.quest_subtitle: "Deep Dark \\& Otherside"
+	quest.2A3543669F9A0FFF.title: "&3Warden \\& Deep Stalker"
 	quest.2C405542933A4FE9.quest_desc: ["Resummon the &5Ender Dragon&r (&e6x HP&r) and &3Wilden Chimera&r (&e5x HP&r) - both drop &bCelestial Aegis Shards&r."]
-	quest.2C405542933A4FE9.quest_subtitle: "End & Ars Wilden Ritual"
-	quest.2C405542933A4FE9.title: "&5Awakened Ender Dragon & Wilden"
+	quest.2C405542933A4FE9.quest_subtitle: "End \\& Ars Wilden Ritual"
+	quest.2C405542933A4FE9.title: "&5Awakened Ender Dragon \\& Wilden"
 	quest.2DBB19EA0762A3E7.quest_desc: ["Conquer the &dRuined Citadel&r, &3Frosted Prison&r, and &9Acropolis&r to finish Cataclysm's awakened pantheon."]
 	quest.2DBB19EA0762A3E7.quest_subtitle: "Cataclysm Summit"
-	quest.2DBB19EA0762A3E7.title: "&dEnder Guardian, Maledictus & Scylla"
+	quest.2DBB19EA0762A3E7.title: "&dEnder Guardian, Maledictus \\& Scylla"
 	quest.31DFDACD54470411.quest_desc: ["Defeat the &4Ancient Factory Harbinger&r, &5Sunken Leviathan&r, and &eCursed Pyramid Remnant&r."]
-	quest.31DFDACD54470411.quest_subtitle: "Tech, Abyss & Desert Titans"
-	quest.31DFDACD54470411.title: "&5Harbinger, Leviathan & Remnant"
+	quest.31DFDACD54470411.quest_subtitle: "Tech, Abyss \\& Desert Titans"
+	quest.31DFDACD54470411.title: "&5Harbinger, Leviathan \\& Remnant"
 	quest.3DBB7F960524BFFA.quest_desc: ["Scaled to &e6x HP&r. Drops &32x Withered Sovereign Cores&r on player kill."]
 	quest.3DBB7F960524BFFA.quest_subtitle: "Ancient Catacombs Archlich"
 	quest.3DBB7F960524BFFA.title: "&5Dead King (Iron's Spellbooks)"
-	quest.404BF94D88E4FBC4.quest_desc: ["Revisit the Twilight Forest at &e4x-5x HP&r! Naga & Lich each drop a &aTwilight Crown Shard&r."]
+	quest.404BF94D88E4FBC4.quest_desc: ["Revisit the Twilight Forest at &e4x-5x HP&r! Naga \\& Lich each drop a &aTwilight Crown Shard&r."]
 	quest.404BF94D88E4FBC4.quest_subtitle: "Twilight Gatekeepers"
-	quest.404BF94D88E4FBC4.title: "&aAwakened Naga & Lich"
+	quest.404BF94D88E4FBC4.title: "&aAwakened Naga \\& Lich"
 	quest.50A02F76784D208A.quest_desc: ["Slay &dThe Gatekeeper&r, &bStarlight Golem&r, and &5Lunar Monstrosity&r (&e6x HP&r) for &b2x Celestial Aegis Shards&r each."]
 	quest.50A02F76784D208A.quest_subtitle: "Starlight Dimensions"
 	quest.50A02F76784D208A.title: "&dEternal Starlight Trio"
 	quest.5BCD978385366FE3.quest_desc: ["Cataclysm's infernal bosses pack flat anti-one-shot damage caps and suit bleed-through. Each drops &cCataclysmic Embers&r."]
-	quest.5BCD978385366FE3.quest_subtitle: "Burning Arena & Soul Blacksmith"
-	quest.5BCD978385366FE3.title: "&cIgnis & Netherite Monstrosity"
+	quest.5BCD978385366FE3.quest_subtitle: "Burning Arena \\& Soul Blacksmith"
+	quest.5BCD978385366FE3.title: "&cIgnis \\& Netherite Monstrosity"
 	quest.64A87C6569D24B74.quest_desc: ["Hunt down Beyond Infinity's terrifying world bosses: &3Captain Cornelia&r, &6Lord Pumpkinhead&r, and &cKrampus&r."]
-	quest.64A87C6569D24B74.quest_subtitle: "Frozen Sea & Chaos Nights"
-	quest.64A87C6569D24B74.title: "&3Cornelia, Pumpkinhead & Krampus"
-	quest.65E2DFA1A9DDE31F.quest_desc: ["Reaching ATM endgame no longer lets you one-tap bosses:\\n\\n- &cGlobal HP Scaling&r & &e% Max-Health Per-Hit Caps&r across all bosses\\n- &cSoft Diminishing Returns&r on giant single-hit bursts & Electric Mace slams\\n- &4Armor & Suit Bleed-Through&r (Draconic, MekaSuit, Quantum & Infinity suits still take % HP damage & Wither)\\n- &6Totem of Undying&r 2-minute cooldown; &cChorus Totem&r & &cTotem of Death Recall&r disabled\\n- Boss Remnants drop &lonly on direct player kills&r (no FakePlayers or mob farms!)."]
+	quest.64A87C6569D24B74.quest_subtitle: "Frozen Sea \\& Chaos Nights"
+	quest.64A87C6569D24B74.title: "&3Cornelia, Pumpkinhead \\& Krampus"
+	quest.65E2DFA1A9DDE31F.quest_desc: ["Reaching ATM endgame no longer lets you one-tap bosses:\\n\\n- &cGlobal HP Scaling&r \\& &e% Max-Health Per-Hit Caps&r across all bosses\\n- &cSoft Diminishing Returns&r on giant single-hit bursts \\& Electric Mace slams\\n- &4Armor \\& Suit Bleed-Through&r (Draconic, MekaSuit, Quantum \\& Infinity suits still take % HP damage \\& Wither)\\n- &6Totem of Undying&r 2-minute cooldown; &cChorus Totem&r \\& &cTotem of Death Recall&r disabled\\n- Boss Remnants drop &lonly on direct player kills&r (no FakePlayers or mob farms!)."]
 	quest.65E2DFA1A9DDE31F.quest_subtitle: "Why every old boss must be fought again"
 	quest.65E2DFA1A9DDE31F.title: "&cAwakened Bosses: Rebalance Rules"
 	quest.73EAE534BD1C3172.quest_desc: ["Re-challenge the &bSlider, Valkyrie Queen, and Sun Spirit&r in The Aether alongside the &2Forgotten Guardian&r in The Undergarden."]
-	quest.73EAE534BD1C3172.quest_subtitle: "Heaven & Undergarden Dungeons"
-	quest.73EAE534BD1C3172.title: "&bAether Trio & Forgotten Guardian"
+	quest.73EAE534BD1C3172.quest_subtitle: "Heaven \\& Undergarden Dungeons"
+	quest.73EAE534BD1C3172.title: "&bAether Trio \\& Forgotten Guardian"
 	quest.7D01B6B495AECAA0.quest_desc: ["Defeat &bHexTale's Prosector&r, &5Spectrum's Monstrosity&r, and &2NuclearCraft's Feral Ghoul Boss&r."]
-	quest.7D01B6B495AECAA0.quest_subtitle: "Void, Chromatic & Wasteland Apex"
-	quest.7D01B6B495AECAA0.title: "&dProsector, Monstrosity & Ghoul Boss"
+	quest.7D01B6B495AECAA0.quest_subtitle: "Void, Chromatic \\& Wasteland Apex"
+	quest.7D01B6B495AECAA0.title: "&dProsector, Monstrosity \\& Ghoul Boss"
 }

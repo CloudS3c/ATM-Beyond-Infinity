@@ -1,8 +1,8 @@
 {
 	quest.02A1217F533FD0C3.quest_desc: ["Masterwork of &6Create Addons (Diesel, Ore Excavation, Electro Energetics, New Age, Optical, Big Cannons, Companions, Teleporters)&r unified with &dEternal Singularities&r and &5Infinity Catalysts&r.\\n\\nAlso gates &bModern Industrialization's Quantum Upgrade&r!"]
-	quest.02A1217F533FD0C3.quest_subtitle: "Pillar V - Kinetics & Singularity"
+	quest.02A1217F533FD0C3.quest_subtitle: "Pillar V - Kinetics \\& Singularity"
 	quest.02A1217F533FD0C3.title: "&dSingularity Star"
-	quest.043E851F6E78B9BB.quest_desc: ["Masterwork of &dAd Astra: Planets, Create Aeronautics/Propulsion & Lunar Mekanism&r.\\n\\nRequires conquering the outer gas giants and dwarf planets up to Tier 10 Rocketry & Ancient Ships."]
+	quest.043E851F6E78B9BB.quest_desc: ["Masterwork of &dAd Astra: Planets, Create Aeronautics/Propulsion \\& Lunar Mekanism&r.\\n\\nRequires conquering the outer gas giants and dwarf planets up to Tier 10 Rocketry \\& Ancient Ships."]
 	quest.043E851F6E78B9BB.quest_subtitle: "Pillar III - Deep Space"
 	quest.043E851F6E78B9BB.title: "&bGalactic Star"
 	quest.0766030DFC8CE192.quest_desc: ["Surround a &7Double Compressed Crafting Table&r and Sculk components with &e4x Condensed Star Cores&r (&680x ATM Star Blocks&r).\\n\\nNote: &dNeutronium&r, &bCrystal Matrix&r, and &dInfinity&r are excluded from Mystical Agriculture and Productive Bees - only Re-Avaritia progression yields them."]
@@ -42,15 +42,15 @@
 	quest.43D0E90ACD5AA9B7.quest_subtitle: "Awakened Twilight Gauntlet"
 	quest.43D0E90ACD5AA9B7.title: "&aTwilight Crown Shard"
 	quest.45669AF3BB13C6FD.quest_desc: ["Fuses &5Malum Malignant Pewter&r, &bHexTale Radiant Alloy&r, &8Born in Chaos Dark Metal&r, &3Abyssal Amethyst&r, &7DimDoors Stable Fabric&r, &0Spectrum Shattered Bedrock&r, and Boss Remnants."]
-	quest.45669AF3BB13C6FD.quest_subtitle: "Arcane & Eldritch catalyst ingot"
+	quest.45669AF3BB13C6FD.quest_subtitle: "Arcane \\& Eldritch catalyst ingot"
 	quest.45669AF3BB13C6FD.title: "&5Eldritch Voidsteel Ingot"
-	quest.48DCF6F81ABE9844.quest_desc: ["Masterwork of &5Spectrum, Malum, HexTale & Ars Elemancy&r.\\n\\nSee the &5Arcane Mysteries & Eldritch Horrors&r chapter for all altar & spirit steps."]
-	quest.48DCF6F81ABE9844.quest_subtitle: "Pillar II - Occult & Light"
+	quest.48DCF6F81ABE9844.quest_desc: ["Masterwork of &5Spectrum, Malum, HexTale \\& Ars Elemancy&r.\\n\\nSee the &5Arcane Mysteries \\& Eldritch Horrors&r chapter for all altar \\& spirit steps."]
+	quest.48DCF6F81ABE9844.quest_subtitle: "Pillar II - Occult \\& Light"
 	quest.48DCF6F81ABE9844.title: "&5Arcane Star"
 	quest.4ED805FB1CC64ECB.quest_desc: ["Re-Avaritia no longer opens with cheap Echo Shards.\\n\\nCompress &620x ATM Star Blocks&r per core in the &5Runic Star Altar&r. Craft &e4 Cores&r (&680x ATM Star Blocks&r total) to unlock the &3Sculk Crafting Table&r."]
 	quest.4ED805FB1CC64ECB.quest_subtitle: "20 ATM Star Blocks each"
 	quest.4ED805FB1CC64ECB.title: "&eCondensed Star Core"
-	quest.4F1C95886E73A8AA.quest_desc: ["Masterwork of &6Hyper-Mekanism, BFR Fusion, NuclearCraft, Alchemistry, Advanced Solar & MekaWeapons&r.\\n\\nSee the &bNuclear, Chemistry & Hyper-Mekanism&r chapter for the full progression tree."]
+	quest.4F1C95886E73A8AA.quest_desc: ["Masterwork of &6Hyper-Mekanism, BFR Fusion, NuclearCraft, Alchemistry, Advanced Solar \\& MekaWeapons&r.\\n\\nSee the &bNuclear, Chemistry \\& Hyper-Mekanism&r chapter for the full progression tree."]
 	quest.4F1C95886E73A8AA.quest_subtitle: "Pillar I - Heavy Industry"
 	quest.4F1C95886E73A8AA.title: "&eIndustrial Star"
 	quest.502D56B93FABF154.quest_desc: ["Second tier of the &cSoul Output Surge&r for Simulated Hydroponic Beds. Place adjacent facing the bed (blue/green active ring confirms lock-on) with zero soul pipe upkeep needed."]
@@ -59,13 +59,13 @@
 	quest.52B5072DA3B9357E.quest_desc: ["Slay &5Draconic Evolution's Chaos Guardian&r or the apex bosses of Beyond Infinity (&3Captain Cornelia&r, &6Lord Pumpkinhead&r, &5Krampus&r, &dHexTale Prosector&r, &bSpectrum Monstrosity&r, &aFeral Ghoul Boss&r)."]
 	quest.52B5072DA3B9357E.quest_subtitle: "Apex Beyond Infinity Bosses"
 	quest.52B5072DA3B9357E.title: "&dChaotic Heart Remnant"
-	quest.5F1318658F9D8EA6.quest_desc: ["Dropped only by player-slain &7The Wither&r, &3Deeper and Darker's Stalker&r, or &5Iron's Spellbooks' Dead King & Fire Boss&r.\\n\\nAll bosses feature scaled health, % max-health damage caps, and armor/shield bleed-through."]
-	quest.5F1318658F9D8EA6.quest_subtitle: "Overworld & Undead Pantheon"
+	quest.5F1318658F9D8EA6.quest_desc: ["Dropped only by player-slain &7The Wither&r, &3Deeper and Darker's Stalker&r, or &5Iron's Spellbooks' Dead King \\& Fire Boss&r.\\n\\nAll bosses feature scaled health, % max-health damage caps, and armor/shield bleed-through."]
+	quest.5F1318658F9D8EA6.quest_subtitle: "Overworld \\& Undead Pantheon"
 	quest.5F1318658F9D8EA6.title: "&3Withered Sovereign Core"
-	quest.5FCC11049EB7789F.quest_desc: ["Masterwork of &3Aquamirae, Born in Chaos, Dimensional Doors, Unusual Prehistory 2, Gobber, Scorched Guns, Oritech & Draconic Evolution&r."]
-	quest.5FCC11049EB7789F.quest_subtitle: "Pillar IV - Abyss & Ars Mortis"
+	quest.5FCC11049EB7789F.quest_desc: ["Masterwork of &3Aquamirae, Born in Chaos, Dimensional Doors, Unusual Prehistory 2, Gobber, Scorched Guns, Oritech \\& Draconic Evolution&r."]
+	quest.5FCC11049EB7789F.quest_subtitle: "Pillar IV - Abyss \\& Ars Mortis"
 	quest.5FCC11049EB7789F.title: "&4Eldritch Star"
-	quest.6554F412AC0AE20C.quest_desc: ["Apex &bSoul Output Surge&r built for ATM Star Block & Re-Avaritia Singularity mass production on Simulated Hydroponic Beds."]
+	quest.6554F412AC0AE20C.quest_desc: ["Apex &bSoul Output Surge&r built for ATM Star Block \\& Re-Avaritia Singularity mass production on Simulated Hydroponic Beds."]
 	quest.6554F412AC0AE20C.quest_subtitle: "Soulless Hydroponic Output Surge IV"
 	quest.6554F412AC0AE20C.title: "&bGlitched Soul Surge"
 	quest.68162630629162BB.quest_desc: ["Dropped by the &5Ender Dragon&r, &bAether&r guardians (&eValkyrie Queen&r, &6Sun Spirit&r, &7Slider&r), &2Forgotten Guardian&r, &3Wilden Chimera&r, and &dEternal Starlight&r bosses."]
@@ -74,10 +74,10 @@
 	quest.712A98186B27DFEA.quest_desc: ["Third tier of the &8Soul Output Surge&r, sustaining massive Simulated Hydroponic Bed crop throughput cleanly without TPS overhead."]
 	quest.712A98186B27DFEA.quest_subtitle: "Soulless Hydroponic Output Surge III"
 	quest.712A98186B27DFEA.title: "&8Umbral Soul Surge"
-	quest.75B587801C39DD39.quest_desc: ["Masterwork of &eXenorium-298 & Californium-249&r fuels, &6Paulius Duhas&r, &bAstral Neutronium&r, &5Black Hole QIO&r, and &fRe-Avaritia Infinity&r."]
+	quest.75B587801C39DD39.quest_desc: ["Masterwork of &eXenorium-298 \\& Californium-249&r fuels, &6Paulius Duhas&r, &bAstral Neutronium&r, &5Black Hole QIO&r, and &fRe-Avaritia Infinity&r."]
 	quest.75B587801C39DD39.quest_subtitle: "Pillar VI - Absolute Matter"
 	quest.75B587801C39DD39.title: "&fInfinity Star"
 	quest.7AA3350EDE12DEBE.quest_desc: ["Fuses &7Avaritia Neutronium&r with &dAd Astra Cordium&r, &aMekanism Extras Naquadah&r, &eEvolved Mekanism Plaslitherite&r, &cNuclearCraft Californium-249&r, and Boss Remnants."]
-	quest.7AA3350EDE12DEBE.quest_subtitle: "Cosmic & Nuclear catalyst ingot"
+	quest.7AA3350EDE12DEBE.quest_subtitle: "Cosmic \\& Nuclear catalyst ingot"
 	quest.7AA3350EDE12DEBE.title: "&bAstral Neutronium Ingot"
 }
