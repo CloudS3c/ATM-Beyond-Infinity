@@ -91,46 +91,46 @@ const BOSS_WINDOW_TICKS = 20
 
 const BOSS_TIER_OVERRIDES = {
   // Tier 3 — Endgame & Beyond Infinity Apex bosses (~75x–180x solo HP; Chaos Guardian already has 2,500 HP + 32,000 Shield)
-  'draconicevolution:draconic_guardian': { hpMult: 30.0, dmgMult: 3.0, meleeCapPct: 0.016, rangedCapPct: 0.010, dpsCapPct: 0.028 },
-  'eternal_starlight:the_gatekeeper': { hpMult: 100.0, dmgMult: 2.75, meleeCapPct: 0.018, rangedCapPct: 0.011, dpsCapPct: 0.030 },
-  'eternal_starlight:starlight_golem': { hpMult: 100.0, dmgMult: 2.6, meleeCapPct: 0.018, rangedCapPct: 0.011, dpsCapPct: 0.030 },
-  'eternal_starlight:lunar_monstrosity': { hpMult: 100.0, dmgMult: 2.6, meleeCapPct: 0.018, rangedCapPct: 0.011, dpsCapPct: 0.030 },
-  'irons_spellbooks:dead_king': { hpMult: 75.0, dmgMult: 2.75, meleeCapPct: 0.018, rangedCapPct: 0.011, dpsCapPct: 0.030 },
-  'irons_spellbooks:fire_boss': { hpMult: 85.0, dmgMult: 2.9, meleeCapPct: 0.018, rangedCapPct: 0.011, dpsCapPct: 0.030 },
-  'aquamirae:captain_cornelia': { hpMult: 120.0, dmgMult: 2.75, meleeCapPct: 0.018, rangedCapPct: 0.011, dpsCapPct: 0.030 },
-  'spectrum:monstrosity': { hpMult: 100.0, dmgMult: 2.6, meleeCapPct: 0.018, rangedCapPct: 0.011, dpsCapPct: 0.030 },
-  'hextale:prosector': { hpMult: 75.0, dmgMult: 2.6, meleeCapPct: 0.018, rangedCapPct: 0.011, dpsCapPct: 0.030 },
-  'nuclearcraft:feral_ghoul_boss': { hpMult: 100.0, dmgMult: 2.6, meleeCapPct: 0.018, rangedCapPct: 0.011, dpsCapPct: 0.030 },
-  'born_in_chaos_v1:lord_pumpkinhead': { hpMult: 100.0, dmgMult: 2.6, meleeCapPct: 0.018, rangedCapPct: 0.011, dpsCapPct: 0.030 },
-  'born_in_chaos_v1:lord_pumpkinhead_withouta_horse': { hpMult: 120.0, dmgMult: 2.6, meleeCapPct: 0.018, rangedCapPct: 0.011, dpsCapPct: 0.030 },
-  'born_in_chaos_v1:sir_pumpkinhead': { hpMult: 150.0, dmgMult: 2.4, meleeCapPct: 0.020, rangedCapPct: 0.012, dpsCapPct: 0.032 },
-  'born_in_chaos_v1:sir_pumpkinhead_without_horse': { hpMult: 180.0, dmgMult: 2.4, meleeCapPct: 0.020, rangedCapPct: 0.012, dpsCapPct: 0.032 },
-  'born_in_chaos_v1:krampus': { hpMult: 120.0, dmgMult: 2.5, meleeCapPct: 0.018, rangedCapPct: 0.011, dpsCapPct: 0.030 },
-  'cataclysm:ancient_remnant': { hpMult: 12.0, dmgMult: 2.75, meleeCapPct: 0.020, rangedCapPct: 0.012, dpsCapPct: 0.032 },
+  'draconicevolution:draconic_guardian': { hpMult: 30.0, dmgMult: 3.0, meleeCapPct: 0.020, rangedCapPct: 0.012, dpsCapPct: 0.032 },
+  'eternal_starlight:the_gatekeeper': { hpMult: 100.0, dmgMult: 2.75, meleeCapPct: 0.022, rangedCapPct: 0.014, dpsCapPct: 0.035 },
+  'eternal_starlight:starlight_golem': { hpMult: 100.0, dmgMult: 2.6, meleeCapPct: 0.022, rangedCapPct: 0.014, dpsCapPct: 0.035 },
+  'eternal_starlight:lunar_monstrosity': { hpMult: 100.0, dmgMult: 2.6, meleeCapPct: 0.022, rangedCapPct: 0.014, dpsCapPct: 0.035 },
+  'irons_spellbooks:dead_king': { hpMult: 75.0, dmgMult: 2.75, meleeCapPct: 0.022, rangedCapPct: 0.014, dpsCapPct: 0.035 },
+  'irons_spellbooks:fire_boss': { hpMult: 85.0, dmgMult: 2.9, meleeCapPct: 0.022, rangedCapPct: 0.014, dpsCapPct: 0.035 },
+  'aquamirae:captain_cornelia': { hpMult: 120.0, dmgMult: 2.75, meleeCapPct: 0.022, rangedCapPct: 0.014, dpsCapPct: 0.035 },
+  'spectrum:monstrosity': { hpMult: 100.0, dmgMult: 2.6, meleeCapPct: 0.022, rangedCapPct: 0.014, dpsCapPct: 0.035 },
+  'hextale:prosector': { hpMult: 75.0, dmgMult: 2.6, meleeCapPct: 0.022, rangedCapPct: 0.014, dpsCapPct: 0.035 },
+  'nuclearcraft:feral_ghoul_boss': { hpMult: 100.0, dmgMult: 2.6, meleeCapPct: 0.022, rangedCapPct: 0.014, dpsCapPct: 0.035 },
+  'born_in_chaos_v1:lord_pumpkinhead': { hpMult: 100.0, dmgMult: 2.6, meleeCapPct: 0.022, rangedCapPct: 0.014, dpsCapPct: 0.035 },
+  'born_in_chaos_v1:lord_pumpkinhead_withouta_horse': { hpMult: 120.0, dmgMult: 2.6, meleeCapPct: 0.022, rangedCapPct: 0.014, dpsCapPct: 0.035 },
+  'born_in_chaos_v1:sir_pumpkinhead': { hpMult: 150.0, dmgMult: 2.4, meleeCapPct: 0.025, rangedCapPct: 0.015, dpsCapPct: 0.040 },
+  'born_in_chaos_v1:sir_pumpkinhead_without_horse': { hpMult: 180.0, dmgMult: 2.4, meleeCapPct: 0.025, rangedCapPct: 0.015, dpsCapPct: 0.040 },
+  'born_in_chaos_v1:krampus': { hpMult: 120.0, dmgMult: 2.5, meleeCapPct: 0.022, rangedCapPct: 0.014, dpsCapPct: 0.035 },
+  'cataclysm:ancient_remnant': { hpMult: 12.0, dmgMult: 2.75, meleeCapPct: 0.025, rangedCapPct: 0.015, dpsCapPct: 0.040 },
 
   // Tier 2 — Awakened Vanilla, Twilight Forest, Aether & Dimension Bosses (~100x+ normalized endgame pools)
-  'minecraft:wither': { hpMult: 100.0, dmgMult: 2.5, meleeCapPct: 0.020, rangedCapPct: 0.012, dpsCapPct: 0.032 },
-  'minecraft:ender_dragon': { hpMult: 125.0, dmgMult: 2.6, meleeCapPct: 0.020, rangedCapPct: 0.012, dpsCapPct: 0.032 },
-  'minecraft:warden': { hpMult: 70.0, dmgMult: 2.4, meleeCapPct: 0.020, rangedCapPct: 0.012, dpsCapPct: 0.032 },
-  'ars_nouveau:wilden_boss': { hpMult: 45.0, dmgMult: 2.5, meleeCapPct: 0.020, rangedCapPct: 0.012, dpsCapPct: 0.032 },
-  'deeperdarker:stalker': { hpMult: 100.0, dmgMult: 2.4, meleeCapPct: 0.020, rangedCapPct: 0.012, dpsCapPct: 0.032 },
-  'undergarden:forgotten_guardian': { hpMult: 150.0, dmgMult: 2.35, meleeCapPct: 0.020, rangedCapPct: 0.012, dpsCapPct: 0.032 },
-  'twilightforest:naga': { hpMult: 100.0, dmgMult: 2.25, meleeCapPct: 0.022, rangedCapPct: 0.013, dpsCapPct: 0.035 },
-  'twilightforest:lich': { hpMult: 120.0, dmgMult: 2.4, meleeCapPct: 0.020, rangedCapPct: 0.012, dpsCapPct: 0.032 },
-  'twilightforest:minoshroom': { hpMult: 100.0, dmgMult: 2.3, meleeCapPct: 0.022, rangedCapPct: 0.013, dpsCapPct: 0.035 },
-  'twilightforest:hydra': { hpMult: 100.0, dmgMult: 2.6, meleeCapPct: 0.020, rangedCapPct: 0.012, dpsCapPct: 0.032 },
-  'twilightforest:knight_phantom': { hpMult: 150.0, dmgMult: 2.25, meleeCapPct: 0.025, rangedCapPct: 0.015, dpsCapPct: 0.040 },
-  'twilightforest:ur_ghast': { hpMult: 100.0, dmgMult: 2.55, meleeCapPct: 0.020, rangedCapPct: 0.012, dpsCapPct: 0.032 },
-  'twilightforest:alpha_yeti': { hpMult: 100.0, dmgMult: 2.4, meleeCapPct: 0.020, rangedCapPct: 0.012, dpsCapPct: 0.032 },
-  'twilightforest:snow_queen': { hpMult: 120.0, dmgMult: 2.6, meleeCapPct: 0.020, rangedCapPct: 0.012, dpsCapPct: 0.032 },
-  'aether:slider': { hpMult: 75.0, dmgMult: 2.35, meleeCapPct: 0.020, rangedCapPct: 0.012, dpsCapPct: 0.032 },
-  'aether:valkyrie_queen': { hpMult: 80.0, dmgMult: 2.45, meleeCapPct: 0.020, rangedCapPct: 0.012, dpsCapPct: 0.032 },
-  'aether:sun_spirit': { hpMult: 90.0, dmgMult: 2.6, meleeCapPct: 0.020, rangedCapPct: 0.012, dpsCapPct: 0.032 },
+  'minecraft:wither': { hpMult: 100.0, dmgMult: 2.5, meleeCapPct: 0.025, rangedCapPct: 0.015, dpsCapPct: 0.040 },
+  'minecraft:ender_dragon': { hpMult: 125.0, dmgMult: 2.6, meleeCapPct: 0.025, rangedCapPct: 0.015, dpsCapPct: 0.040 },
+  'minecraft:warden': { hpMult: 70.0, dmgMult: 2.4, meleeCapPct: 0.025, rangedCapPct: 0.015, dpsCapPct: 0.040 },
+  'ars_nouveau:wilden_boss': { hpMult: 45.0, dmgMult: 2.5, meleeCapPct: 0.025, rangedCapPct: 0.015, dpsCapPct: 0.040 },
+  'deeperdarker:stalker': { hpMult: 100.0, dmgMult: 2.4, meleeCapPct: 0.025, rangedCapPct: 0.015, dpsCapPct: 0.040 },
+  'undergarden:forgotten_guardian': { hpMult: 150.0, dmgMult: 2.35, meleeCapPct: 0.025, rangedCapPct: 0.015, dpsCapPct: 0.040 },
+  'twilightforest:naga': { hpMult: 100.0, dmgMult: 2.25, meleeCapPct: 0.025, rangedCapPct: 0.015, dpsCapPct: 0.040 },
+  'twilightforest:lich': { hpMult: 120.0, dmgMult: 2.4, meleeCapPct: 0.025, rangedCapPct: 0.015, dpsCapPct: 0.040 },
+  'twilightforest:minoshroom': { hpMult: 100.0, dmgMult: 2.3, meleeCapPct: 0.025, rangedCapPct: 0.015, dpsCapPct: 0.040 },
+  'twilightforest:hydra': { hpMult: 100.0, dmgMult: 2.6, meleeCapPct: 0.025, rangedCapPct: 0.015, dpsCapPct: 0.040 },
+  'twilightforest:knight_phantom': { hpMult: 150.0, dmgMult: 2.25, meleeCapPct: 0.030, rangedCapPct: 0.018, dpsCapPct: 0.045 },
+  'twilightforest:ur_ghast': { hpMult: 100.0, dmgMult: 2.55, meleeCapPct: 0.025, rangedCapPct: 0.015, dpsCapPct: 0.040 },
+  'twilightforest:alpha_yeti': { hpMult: 100.0, dmgMult: 2.4, meleeCapPct: 0.025, rangedCapPct: 0.015, dpsCapPct: 0.040 },
+  'twilightforest:snow_queen': { hpMult: 120.0, dmgMult: 2.6, meleeCapPct: 0.025, rangedCapPct: 0.015, dpsCapPct: 0.040 },
+  'aether:slider': { hpMult: 75.0, dmgMult: 2.35, meleeCapPct: 0.025, rangedCapPct: 0.015, dpsCapPct: 0.040 },
+  'aether:valkyrie_queen': { hpMult: 80.0, dmgMult: 2.45, meleeCapPct: 0.025, rangedCapPct: 0.015, dpsCapPct: 0.040 },
+  'aether:sun_spirit': { hpMult: 90.0, dmgMult: 2.6, meleeCapPct: 0.025, rangedCapPct: 0.015, dpsCapPct: 0.040 },
 }
 
-const DEFAULT_BOSS_PROFILE = { hpMult: 80.0, dmgMult: 2.35, meleeCapPct: 0.020, rangedCapPct: 0.012, dpsCapPct: 0.032 }
+const DEFAULT_BOSS_PROFILE = { hpMult: 80.0, dmgMult: 2.35, meleeCapPct: 0.025, rangedCapPct: 0.015, dpsCapPct: 0.040 }
 // Cataclysm Titans already receive 6x–22.2x HP in cataclysm-common.toml (~4.6k–9.6k HP base), so 6.0x pushes them to 28k–57k solo (84k–172k for 3p)
-const CATACLYSM_MAIN_PROFILE = { hpMult: 6.0, dmgMult: 2.75, meleeCapPct: 0.020, rangedCapPct: 0.012, dpsCapPct: 0.032 }
+const CATACLYSM_MAIN_PROFILE = { hpMult: 6.0, dmgMult: 2.75, meleeCapPct: 0.025, rangedCapPct: 0.015, dpsCapPct: 0.040 }
 
 // Deterministic per-boss Shard drops (player-slain only; players must slay all bosses in each group to craft its Core)
 const BOSS_REMNANT_DROPS = {
@@ -244,21 +244,31 @@ let oritechMaceSwings = {}
 let bossPartyPeakPlayers = {}
 let bossDamageWindowMap = {}
 
+function getEntityKey(entity) {
+  if (!entity) return 'null'
+  return String(entity.getStringUUID())
+}
+
+function getLevelTime(entity) {
+  return entity && entity.level ? Number(entity.level.getGameTime()) : 0
+}
+
 function isAdminVoidKill(source) {
   return source['is(net.minecraft.tags.TagKey)']($DamageTypeTags.BYPASSES_INVULNERABILITY) && source.entity == null && source.actual == null
 }
 
 function getBossWindowState(boss, profile) {
-  let uuid = String(boss.uuid)
-  let now = boss.level.gameTime
+  let uuid = getEntityKey(boss)
+  let now = getLevelTime(boss)
   let state = bossDamageWindowMap[uuid]
   if (!state || (now - state.startTick) >= BOSS_WINDOW_TICKS) {
     pruneMapIfLarge(bossDamageWindowMap, 512)
     state = { startTick: now, spent: 0.0 }
     bossDamageWindowMap[uuid] = state
   }
-  let dpsPct = profile.dpsCapPct || 0.032
-  let maxWindow = Math.max(40.0, boss.maxHealth * dpsPct)
+  let maxHp = Math.max(1.0, Number(boss.getMaxHealth()))
+  let dpsPct = profile.dpsCapPct || 0.040
+  let maxWindow = Math.max(40.0, maxHp * dpsPct)
   return { state: state, maxWindow: maxWindow, remaining: Math.max(0.0, maxWindow - state.spent) }
 }
 
@@ -281,7 +291,7 @@ function countNearbyCombatPlayers(boss, radius) {
 }
 
 function getBossPartyPlayers(boss) {
-  let id = String(boss.uuid)
+  let id = getEntityKey(boss)
   let nearby = countNearbyCombatPlayers(boss, BOSS_PARTY_RADIUS)
   let prev = bossPartyPeakPlayers[id] || 1
   if (nearby > prev) {
@@ -297,13 +307,14 @@ function syncBossHpScaling(boss) {
   let hpAttr = boss.getAttribute($Attributes.MAX_HEALTH)
   if (!hpAttr) return
 
-  let wasFull = boss.health >= boss.maxHealth - 0.5
-  let prevMax = Math.max(1.0, boss.maxHealth)
-  let pctHealth = Math.min(1.0, boss.health / prevMax)
+  let prevMax = Math.max(1.0, Number(boss.getMaxHealth()))
+  let curHp = Number(boss.getHealth())
+  let wasFull = curHp >= prevMax - 0.5
+  let pctHealth = Math.min(1.0, curHp / prevMax)
   let changed = false
 
   // Keep final scaled Max HP comfortably under AttributeFix's 1,000,000.0 limit
-  let baseHp = Math.max(1.0, hpAttr.baseValue)
+  let baseHp = Math.max(1.0, Number(hpAttr.getBaseValue()))
   let maxAllowedMult = Math.max(1.0, 900000.0 / baseHp)
   let targetBaseMult = Math.min(profile.hpMult, maxAllowedMult)
 
@@ -334,10 +345,11 @@ function syncBossHpScaling(boss) {
   }
 
   if (changed) {
+    let newMax = Math.max(1.0, Number(boss.getMaxHealth()))
     if (wasFull) {
-      boss.setHealth(boss.maxHealth)
+      boss.setHealth(newMax)
     } else {
-      boss.setHealth(Math.max(1.0, boss.maxHealth * pctHealth))
+      boss.setHealth(Math.max(1.0, newMax * pctHealth))
     }
   }
 }
@@ -440,8 +452,8 @@ NativeEvents.onEvent($EventPriority.HIGH, $LivingIncomingDamageEvent, event => {
   let attacker = source.entity || source.actual
   if (!attacker || !attacker.isPlayer()) return
 
-  let now = entity.level.gameTime
-  let attackerId = String(attacker.uuid)
+  let now = getLevelTime(entity)
+  let attackerId = getEntityKey(attacker)
   let isLightningBolt = source['is(net.minecraft.resources.ResourceKey)']($DamageTypes.LIGHTNING_BOLT)
   let isExplosion = source['is(net.minecraft.tags.TagKey)']($DamageTypeTags.IS_EXPLOSION)
 
@@ -460,7 +472,7 @@ NativeEvents.onEvent($EventPriority.HIGH, $LivingIncomingDamageEvent, event => {
   if (holdingLaser && (isLightningBolt || isExplosion)) {
     pruneMapIfLarge(oritechLightningCooldowns, 1024)
     let suffix = isExplosion ? 'laser_boom' : 'laser'
-    let key = `${attackerId}|${entity.uuid}|${suffix}`
+    let key = `${attackerId}|${getEntityKey(entity)}|${suffix}`
     let interval = isBossEntity(entity) ? 18 : 14
     let lastTick = oritechLightningCooldowns[key]
     if (lastTick != null && (now - lastTick) < interval) {
@@ -470,7 +482,7 @@ NativeEvents.onEvent($EventPriority.HIGH, $LivingIncomingDamageEvent, event => {
     oritechLightningCooldowns[key] = now
   } else if (isLightningBolt && (holdingMace || recentMaceSwing)) {
     pruneMapIfLarge(oritechLightningCooldowns, 1024)
-    let key = `${attackerId}|${entity.uuid}|mace`
+    let key = `${attackerId}|${getEntityKey(entity)}|mace`
     let interval = isBossEntity(entity) ? 15 : 10
     let lastTick = oritechLightningCooldowns[key]
     if (lastTick != null && (now - lastTick) < interval) {
@@ -503,8 +515,8 @@ NativeEvents.onEvent($EventPriority.NORMAL, $LivingDamagePre, event => {
     } else {
       let isElectricMace = playerHoldsItem(attacker, 'oritech:electric_mace')
       let isPortableLaser = playerHoldsItem(attacker, 'oritech:portable_laser')
-      let attackerId = String(attacker.uuid)
-      let recentMaceSwing = oritechMaceSwings[attackerId] != null && (entity.level.gameTime - oritechMaceSwings[attackerId]) <= 65
+      let attackerId = getEntityKey(attacker)
+      let recentMaceSwing = oritechMaceSwings[attackerId] != null && (getLevelTime(entity) - oritechMaceSwings[attackerId]) <= 65
       let isLightning = source['is(net.minecraft.resources.ResourceKey)']($DamageTypes.LIGHTNING_BOLT)
       if (isLightning && (isPortableLaser || isElectricMace || recentMaceSwing)) {
         let maxLightningCap = isPortableLaser ? 55.0 : 35.0
@@ -536,15 +548,15 @@ NativeEvents.onEvent($EventPriority.NORMAL, $LivingDamagePre, event => {
 
   // Snapshot post-armor/post-enchant damage before DE's LOW ShieldControlEntity.tryBlockDamage(Pre) zeroes it
   if (entity.isPlayer()) {
-    let targetId = String(entity.uuid)
+    let targetId = getEntityKey(entity)
     let entry = deProjCheckMap[targetId]
-    if (entry && entry.pierce && entry.tick == entity.level.gameTime) {
+    if (entry && entry.pierce && entry.tick == getLevelTime(entity)) {
       entry.postArmorDmg = event.newDamage
     }
   }
 })
 
-// 4a. Boss Per-Hit + 1-Second Sliding DPS Budget (LOWEST runs after enchant/Apotheosis/DE modifiers) + DE chestplate bleed-through
+// 4a. Boss Per-Hit + Soft 1-Second Sliding DPS Budget (never cancels LivingIncomingDamage so projectiles don't bounce) + DE chestplate bleed-through
 NativeEvents.onEvent($EventPriority.LOWEST, $LivingDamagePre, event => {
   let entity = event.entity
   if (!entity || entity.level.clientSide) return
@@ -555,10 +567,13 @@ NativeEvents.onEvent($EventPriority.LOWEST, $LivingDamagePre, event => {
     if (!isAdminVoidKill(source)) {
       let profile = getBossProfile(entity)
       let isRanged = source['is(net.minecraft.tags.TagKey)']($DamageTypeTags.IS_PROJECTILE) || !source.isDirect()
-      let pct = isRanged ? (profile.rangedCapPct || 0.012) : (profile.meleeCapPct || 0.020)
-      let hitCap = Math.max(isRanged ? 12.0 : 20.0, entity.maxHealth * pct)
+      let maxHp = Math.max(1.0, Number(entity.getMaxHealth()))
+      let pct = isRanged ? (profile.rangedCapPct || 0.015) : (profile.meleeCapPct || 0.025)
+      let hitCap = Math.max(isRanged ? 12.0 : 20.0, maxHp * pct)
       let win = getBossWindowState(entity, profile)
-      let finalCap = Math.min(hitCap, win.remaining)
+      // Once the 1s budget is spent, clamp extra rapid hits/aux procs to soft chip damage instead of 0
+      let overflowFloor = Math.min(hitCap * 0.12, Math.max(2.0, maxHp * 0.0015))
+      let finalCap = win.remaining > 0.0 ? Math.min(hitCap, Math.max(overflowFloor, win.remaining)) : overflowFloor
       if (event.newDamage > finalCap) {
         event.setNewDamage(finalCap)
       }
@@ -568,12 +583,12 @@ NativeEvents.onEvent($EventPriority.LOWEST, $LivingDamagePre, event => {
 
   if (!entity.isPlayer()) return
 
-  let targetId = String(entity.uuid)
+  let targetId = getEntityKey(entity)
   let entry = deProjCheckMap[targetId]
   if (!entry) return
   delete deProjCheckMap[targetId]
 
-  if (!entry.pierce || entry.tick != entity.level.gameTime || entry.postArmorDmg <= 0) return
+  if (!entry.pierce || entry.tick != getLevelTime(entity) || entry.postArmorDmg <= 0) return
 
   let minPierceDmg = entry.postArmorDmg * 0.6
   if (event.newDamage < minPierceDmg) {
@@ -581,24 +596,12 @@ NativeEvents.onEvent($EventPriority.LOWEST, $LivingDamagePre, event => {
   }
 })
 
-// 4b. Sync HP on incoming hit & cancel overflow multi-hit ticks (stops Apotheosis AuxDmgTracker + Chaotic Bow swaps)
+// 4b. Sync HP on incoming hit (never cancel boss hits here — canceling bounces projectiles!)
 NativeEvents.onEvent($EventPriority.HIGHEST, $LivingIncomingDamageEvent, event => {
   let entity = event.entity
   if (!entity || entity.level.clientSide || entity.isPlayer()) return
   if (isBossEntity(entity)) {
     syncBossHpScaling(entity)
-  }
-})
-
-NativeEvents.onEvent($EventPriority.LOWEST, $LivingIncomingDamageEvent, event => {
-  let entity = event.entity
-  if (!entity || entity.level.clientSide || event.isCanceled() || entity.isPlayer()) return
-  if (!isBossEntity(entity)) return
-  if (isAdminVoidKill(event.source)) return
-
-  let win = getBossWindowState(entity, getBossProfile(entity))
-  if (win.remaining <= 0.01) {
-    event.setCanceled(true)
   }
 })
 
@@ -609,7 +612,7 @@ NativeEvents.onEvent($EventPriority.HIGHEST, $LivingDamagePost, event => {
   let source = event.source
   if (source && !isAdminVoidKill(source)) {
     let win = getBossWindowState(entity, getBossProfile(entity))
-    win.state.spent += Math.max(0.0, event.newDamage)
+    win.state.spent += Math.max(0.0, Number(event.newDamage))
   }
   let attacker = source ? (source.entity || source.actual) : null
   if (attacker && attacker.isPlayer() && entity.invulnerableTime < 10) {
@@ -691,8 +694,8 @@ NativeEvents.onEvent($EventPriority.NORMAL, $LivingIncomingDamageEvent, event =>
   let beforeShield = getDeShieldPoints(target)
   if (beforeShield > 0) {
     pruneMapIfLarge(deProjCheckMap, 256)
-    deProjCheckMap[String(target.uuid)] = {
-      tick: target.level.gameTime,
+    deProjCheckMap[getEntityKey(target)] = {
+      tick: getLevelTime(target),
       shieldBefore: beforeShield,
       pierce: false,
       postArmorDmg: 0,
@@ -705,9 +708,9 @@ NativeEvents.onEvent($EventPriority.LOWEST, $LivingIncomingDamageEvent, event =>
   let target = event.entity
   if (!target || !target.isPlayer() || target.level.clientSide) return
 
-  let targetId = String(target.uuid)
+  let targetId = getEntityKey(target)
   let entry = deProjCheckMap[targetId]
-  if (!entry || entry.tick != target.level.gameTime) {
+  if (!entry || entry.tick != getLevelTime(target)) {
     if (entry) delete deProjCheckMap[targetId]
     return
   }
