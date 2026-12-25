@@ -32,6 +32,7 @@ const $IModularArmor = Java.loadClass('com.brandon3055.draconicevolution.items.e
 const $DECapabilities = Java.loadClass('com.brandon3055.draconicevolution.api.capability.DECapabilities')
 const $DEModuleTypes = Java.loadClass('com.brandon3055.draconicevolution.api.modules.ModuleTypes')
 const $DEDamage = Java.loadClass('com.brandon3055.draconicevolution.init.DEDamage')
+const $ServerTickEventPost = Java.loadClass('net.neoforged.neoforge.event.tick.ServerTickEvent$Post')
 
 const TOTEM_COOLDOWN_TICKS = 2400 // 2 minutes (120s * 20 ticks)
 const BOSS_HP_MODIFIER_ID = $ResourceLocation.parse('beyond_infinity:boss_hp_scale')
@@ -88,6 +89,10 @@ const CATACLYSM_MAIN_BOSSES = {
 
 const BOSS_PARTY_RADIUS = 128
 const BOSS_WINDOW_TICKS = 20
+const BOSS_REGEN_RADIUS = 128
+const BOSS_REGEN_IDLE_TICKS = 120 // 6 seconds with no combat players nearby before regenerating
+const BOSS_REGEN_INTERVAL_TICKS = 40 // Run regen check every 2 seconds for negligible TPS cost
+const BOSS_REGEN_PCT_PER_STEP = 0.25 // +25% max HP per 2s step (~8s to full)
 
 const BOSS_TIER_OVERRIDES = {
   // Tier 3 — Endgame & Beyond Infinity Apex bosses (~75x–180x solo HP; Chaos Guardian already has 2,500 HP + 32,000 Shield)
@@ -110,7 +115,7 @@ const BOSS_TIER_OVERRIDES = {
 
   // Tier 2 — Awakened Vanilla, Twilight Forest, Aether & Dimension Bosses (~100x+ normalized endgame pools)
   'minecraft:wither': { hpMult: 100.0, dmgMult: 2.5, meleeCapPct: 0.025, rangedCapPct: 0.015, dpsCapPct: 0.040 },
-  'minecraft:ender_dragon': { hpMult: 125.0, dmgMult: 2.6, meleeCapPct: 0.025, rangedCapPct: 0.015, dpsCapPct: 0.040 },
+  'minecraft:ender_dragon': { hpMult: 125.0, dmgMult: 3.2, meleeCapPct: 0.025, rangedCapPct: 0.015, dpsCapPct: 0.040 },
   'minecraft:warden': { hpMult: 70.0, dmgMult: 2.4, meleeCapPct: 0.025, rangedCapPct: 0.015, dpsCapPct: 0.040 },
   'ars_nouveau:wilden_boss': { hpMult: 45.0, dmgMult: 2.5, meleeCapPct: 0.025, rangedCapPct: 0.015, dpsCapPct: 0.040 },
   'deeperdarker:stalker': { hpMult: 100.0, dmgMult: 2.4, meleeCapPct: 0.025, rangedCapPct: 0.015, dpsCapPct: 0.040 },
@@ -246,6 +251,10 @@ let oritechLightningCooldowns = {}
 let oritechMaceSwings = {}
 let bossPartyPeakPlayers = {}
 let bossDamageWindowMap = {}
+let trackedBosses = {}
+let dragonBreathTickMap = {}
+let opBleedCooldownMap = {}
+let bossRegenTickCounter = 0
 
 function getEntityKey(entity) {
   if (!entity) return 'null'
@@ -271,6 +280,49 @@ function isAdminVoidKill(source) {
   return source['is(net.minecraft.tags.TagKey)']($DamageTypeTags.BYPASSES_INVULNERABILITY) && source.actual == null && source.immediate == null && source.entity == null
 }
 
+function resolveBossAttacker(source) {
+  if (!source) return null
+  let attacker = source.actual || source.entity
+  if (isBossEntity(attacker)) return attacker
+  let imm = source.immediate
+  if (imm && typeof imm.getOwner === 'function') {
+    let owner = imm.getOwner()
+    if (isBossEntity(owner)) return owner
+  }
+  return null
+}
+
+function isDragonBreathOrFireballSource(source, attacker) {
+  if (!source || !attacker || String(attacker.type) != 'minecraft:ender_dragon') return false
+  if (
+    source['is(net.minecraft.resources.ResourceKey)']($DamageTypes.DRAGON_BREATH) ||
+    source['is(net.minecraft.resources.ResourceKey)']($DamageTypes.INDIRECT_MAGIC) ||
+    source['is(net.minecraft.resources.ResourceKey)']($DamageTypes.MAGIC)
+  ) {
+    return true
+  }
+  let imm = source.immediate
+  if (!imm) return false
+  let immType = String(imm.type)
+  return immType == 'minecraft:area_effect_cloud' || immType == 'minecraft:dragon_fireball'
+}
+
+function markBossActive(boss, refreshCombatTime) {
+  if (!boss || !boss.level || boss.level.clientSide || !isBossEntity(boss)) return
+  let id = getEntityKey(boss)
+  let now = getLevelTime(boss)
+  let entry = trackedBosses[id]
+  if (!entry) {
+    pruneMapIfLarge(trackedBosses, 256)
+    trackedBosses[id] = { entity: boss, lastCombatTick: now }
+  } else {
+    entry.entity = boss
+    if (refreshCombatTime) {
+      entry.lastCombatTick = now
+    }
+  }
+}
+
 function getBossWindowState(boss, profile) {
   let uuid = getEntityKey(boss)
   let now = getLevelTime(boss)
@@ -286,9 +338,9 @@ function getBossWindowState(boss, profile) {
   return { state: state, maxWindow: maxWindow, remaining: Math.max(0.0, maxWindow - state.spent) }
 }
 
-function countNearbyCombatPlayers(boss, radius) {
+function countRawNearbyCombatPlayers(boss, radius) {
   let players = boss.level.players
-  if (!players) return 1
+  if (!players) return 0
   let r2 = radius * radius
   let count = 0
   for (let i = 0; i < players.size(); i++) {
@@ -301,7 +353,11 @@ function countNearbyCombatPlayers(boss, radius) {
       count++
     }
   }
-  return Math.max(1, count)
+  return count
+}
+
+function countNearbyCombatPlayers(boss, radius) {
+  return Math.max(1, countRawNearbyCombatPlayers(boss, radius))
 }
 
 function getBossPartyPlayers(boss) {
@@ -317,6 +373,7 @@ function getBossPartyPlayers(boss) {
 }
 
 function syncBossHpScaling(boss) {
+  markBossActive(boss, countRawNearbyCombatPlayers(boss, BOSS_REGEN_RADIUS) > 0)
   let profile = getBossProfile(boss)
   let hpAttr = boss.getAttribute($Attributes.MAX_HEALTH)
   if (!hpAttr) return
@@ -447,14 +504,44 @@ NativeEvents.onEvent($CurioCanEquipEvent, event => {
   }
 })
 
-// 3. Upscale boss max health on spawn (solo base + multiplayer party scaling)
+// 3. Upscale boss max health on spawn & empower Ender Dragon breath/fireball clouds immediately
 NativeEvents.onEvent($EntityJoinLevelEvent, event => {
   if (event.level.clientSide) return
 
   let entity = event.entity
-  if (!isBossEntity(entity)) return
+  if (!entity) return
 
-  syncBossHpScaling(entity)
+  if (isBossEntity(entity)) {
+    syncBossHpScaling(entity)
+    markBossActive(entity, true)
+    return
+  }
+
+  if (String(entity.type) == 'minecraft:area_effect_cloud') {
+    let owner = typeof entity.getOwner === 'function' ? entity.getOwner() : null
+    if (!owner || String(owner.type) != 'minecraft:ender_dragon') return
+
+    entity.setWaitTime(0)
+    entity.setRadius(Math.max(Number(entity.getRadius()), 5.0))
+
+    // DragonFireball spawns a 600-tick cloud on impact: trigger an immediate fireball burst so flying away doesn't skip all damage
+    if (Number(entity.getDuration()) >= 500) {
+      let players = event.level.players
+      if (players) {
+        let r2 = 25.0
+        for (let i = 0; i < players.size(); i++) {
+          let p = players.get(i)
+          if (!p || !p.isAlive() || p.isCreative() || p.isSpectator()) continue
+          let dx = p.x - entity.x
+          let dy = p.y - entity.y
+          let dz = p.z - entity.z
+          if (dx * dx + dy * dy + dz * dz <= r2) {
+            p.hurt(event.level.damageSources().indirectMagic(entity, owner), 24.0)
+          }
+        }
+      }
+    }
+  }
 })
 
 // 3b. Rate-limit Oritech Portable Laser & Electric Mace lightning spam (stops Feral Claws i-frame bypass + Power Glove abuse)
@@ -599,14 +686,33 @@ NativeEvents.onEvent($EventPriority.LOWEST, $LivingDamagePre, event => {
 
   let targetId = getEntityKey(entity)
   let entry = deProjCheckMap[targetId]
-  if (!entry) return
-  delete deProjCheckMap[targetId]
+  if (entry) {
+    delete deProjCheckMap[targetId]
+    if (entry.pierce && entry.tick == getLevelTime(entity) && entry.postArmorDmg > 0) {
+      let minPierceDmg = entry.postArmorDmg * 0.6
+      if (event.newDamage < minPierceDmg) {
+        event.setNewDamage(minPierceDmg)
+      }
+    }
+  }
 
-  if (!entry.pierce || entry.tick != getLevelTime(entity) || entry.postArmorDmg <= 0) return
-
-  let minPierceDmg = entry.postArmorDmg * 0.6
-  if (event.newDamage < minPierceDmg) {
-    event.setNewDamage(minPierceDmg)
+  // Ensure Ender Dragon breath & fireball clouds stay threatening through high Protection / Resistance / Shields
+  if (!entity.isCreative() && !entity.isSpectator()) {
+    let bossAttacker = resolveBossAttacker(event.source)
+    if (isDragonBreathOrFireballSource(event.source, bossAttacker)) {
+      let now = getLevelTime(entity)
+      let lastBreath = dragonBreathTickMap[targetId]
+      if (lastBreath == null || (now - lastBreath) >= 10) {
+        pruneMapIfLarge(dragonBreathTickMap, 256)
+        dragonBreathTickMap[targetId] = now
+        let targetMaxHp = Math.max(1.0, Number(entity.getMaxHealth()))
+        let partyDmgMult = 1.0 + Math.max(0, Math.min(8, getBossPartyPlayers(bossAttacker) - 1)) * 0.35
+        let minBreathDmg = Math.max(24.0, targetMaxHp * 0.14 * partyDmgMult)
+        if (event.newDamage < minBreathDmg) {
+          event.setNewDamage(minBreathDmg)
+        }
+      }
+    }
   }
 })
 
@@ -623,6 +729,7 @@ NativeEvents.onEvent($EventPriority.HIGHEST, $LivingIncomingDamageEvent, event =
 NativeEvents.onEvent($EventPriority.HIGHEST, $LivingDamagePost, event => {
   let entity = event.entity
   if (!entity || entity.level.clientSide || !isBossEntity(entity)) return
+  markBossActive(entity, true)
   let source = event.source
   if (source && !isAdminVoidKill(source)) {
     let win = getBossWindowState(entity, getBossProfile(entity))
@@ -660,14 +767,25 @@ NativeEvents.onEvent($EventPriority.HIGHEST, $LivingIncomingDamageEvent, event =
   if (target.isCreative() || target.isSpectator()) return
 
   let source = event.source
-  let attacker = source.actual || source.entity
-  if (!isBossEntity(attacker)) return
+  let attacker = resolveBossAttacker(source)
+  if (!attacker) return
 
+  markBossActive(attacker, true)
   syncBossHpScaling(attacker)
   let profile = getBossProfile(attacker)
   let armor = Math.max(0.0, target.getAttributeValue($Attributes.ARMOR))
   let toughness = Math.max(0.0, target.getAttributeValue($Attributes.ARMOR_TOUGHNESS))
   let opPieces = countOpArmorPieces(target)
+  let isDragonBreath = isDragonBreathOrFireballSource(source, attacker)
+
+  let baseAmount = Number(event.amount)
+  if (String(attacker.type) == 'minecraft:ender_dragon') {
+    if (isDragonBreath) {
+      baseAmount = Math.max(baseAmount, 24.0) * 1.6
+    } else {
+      baseAmount = Math.max(baseAmount, 20.0)
+    }
+  }
 
   // Diminishing-returns armor scaling (prevents 300+ Armor + OP suits hitting 2800+ one-shots while keeping 400 HP tense)
   let armorScale = 1.0 + Math.min(105.0, Math.max(0.0, armor - 15.0)) * 0.025 + Math.max(0.0, armor - 120.0) * 0.006 + Math.min(100.0, toughness) * 0.02
@@ -679,20 +797,28 @@ NativeEvents.onEvent($EventPriority.HIGHEST, $LivingIncomingDamageEvent, event =
 
   // Counter Pylon / Potion Resistance II+ stacking (each Resistance tier above I shreds less against Awakened Bosses)
   let resistEff = target.getEffect($MobEffects.DAMAGE_RESISTANCE)
-  let resistCounter = resistEff != null && resistEff.amplifier >= 1 ? 1.0 + Math.min(4, resistEff.amplifier) * 0.35 : 1.0
+  let resistStep = isDragonBreath ? 0.45 : 0.35
+  let resistCounter = resistEff != null && resistEff.amplifier >= 1 ? 1.0 + Math.min(4, resistEff.amplifier) * resistStep : 1.0
 
-  let scaledDamage = event.amount * profile.dmgMult * partyDmgMult * armorScale * suitScale * resistCounter
+  let scaledDamage = baseAmount * profile.dmgMult * partyDmgMult * armorScale * suitScale * resistCounter
   event.setAmount(scaledDamage)
 
   // Prevent 100%-absorption suits (MekaSuit / Draconic Shields / Infinity / Quantum) from AFK-tanking bosses at 0 HP loss
-  if (opPieces > 0 && target.invulnerableTime <= 10) {
-    let bleedPct = 0.03 * opPieces // 3% to 12% Max HP per boss hit window
-    let bleed = Math.max(2.0, Number(target.getMaxHealth()) * bleedPct)
-    let curHp = Number(target.getHealth())
-    if (curHp > 1.0) {
-      target.setHealth(Math.max(1.0, curHp - bleed))
+  if (opPieces > 0) {
+    let targetId = getEntityKey(target)
+    let now = getLevelTime(target)
+    let lastBleed = opBleedCooldownMap[targetId]
+    if (lastBleed == null || (now - lastBleed) >= 10) {
+      pruneMapIfLarge(opBleedCooldownMap, 256)
+      opBleedCooldownMap[targetId] = now
+      let bleedPct = (isDragonBreath ? 0.04 : 0.03) * opPieces // 3% to 16% Max HP per 0.5s combat window
+      let bleed = Math.max(2.0, Number(target.getMaxHealth()) * bleedPct)
+      let curHp = Number(target.getHealth())
+      if (curHp > 1.0) {
+        target.setHealth(Math.max(1.0, curHp - bleed))
+      }
+      target.potionEffects.add($MobEffects.WITHER, 60, 1, false, true)
     }
-    target.potionEffects.add($MobEffects.WITHER, 60, 1, false, true)
   }
 })
 
@@ -747,6 +873,57 @@ NativeEvents.onEvent($EventPriority.LOWEST, $LivingIncomingDamageEvent, event =>
     entry.pierce = true
   } else {
     delete deProjCheckMap[targetId]
+  }
+})
+
+// 5d. Regenerate abandoned bosses back to full HP when no combat players remain nearby (~2s check cadence)
+NativeEvents.onEvent($ServerTickEventPost, event => {
+  bossRegenTickCounter = (bossRegenTickCounter + 1) % BOSS_REGEN_INTERVAL_TICKS
+  if (bossRegenTickCounter !== 0) return
+
+  let keys = Object.keys(trackedBosses)
+  for (let i = 0; i < keys.length; i++) {
+    let id = keys[i]
+    let entry = trackedBosses[id]
+    let boss = entry ? entry.entity : null
+    if (!boss || boss.isRemoved() || !boss.isAlive()) {
+      delete trackedBosses[id]
+      delete bossDamageWindowMap[id]
+      delete bossPartyPeakPlayers[id]
+      continue
+    }
+    if (!boss.level || boss.level.clientSide) continue
+
+    let now = getLevelTime(boss)
+    let nearby = countRawNearbyCombatPlayers(boss, BOSS_REGEN_RADIUS)
+    if (nearby > 0) {
+      entry.lastCombatTick = now
+      if (nearby > (bossPartyPeakPlayers[id] || 1)) {
+        syncBossHpScaling(boss)
+      }
+      continue
+    }
+
+    if ((now - entry.lastCombatTick) < BOSS_REGEN_IDLE_TICKS) continue
+
+    let maxHp = Math.max(1.0, Number(boss.getMaxHealth()))
+    let curHp = Number(boss.getHealth())
+    if (curHp < maxHp - 0.5) {
+      let healStep = Math.max(20.0, maxHp * BOSS_REGEN_PCT_PER_STEP)
+      let nextHp = Math.min(maxHp, curHp + healStep)
+      boss.setHealth(nextHp)
+      if (nextHp >= maxHp - 0.5) {
+        delete bossDamageWindowMap[id]
+        if ((bossPartyPeakPlayers[id] || 1) > 1) {
+          bossPartyPeakPlayers[id] = 1
+          let hpAttr = boss.getAttribute($Attributes.MAX_HEALTH)
+          if (hpAttr) {
+            hpAttr.removeModifier(BOSS_PARTY_HP_MODIFIER_ID)
+            boss.setHealth(Math.max(1.0, Number(boss.getMaxHealth())))
+          }
+        }
+      }
+    }
   }
 })
 
