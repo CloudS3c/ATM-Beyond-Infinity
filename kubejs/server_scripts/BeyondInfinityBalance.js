@@ -196,7 +196,10 @@ function isBossEntity(entity) {
   try {
     let et = $BuiltInRegistries.ENTITY_TYPE.get($ResourceLocation.parse(typeId))
     if (et != null) {
-      inTag = et.builtInRegistryHolder()['is(net.minecraft.tags.TagKey)'](BOSSES_TAG)
+      let holder = et.builtInRegistryHolder()
+      inTag = holder && typeof holder.isTag === 'function'
+        ? holder.isTag(BOSSES_TAG.location())
+        : et['is(net.minecraft.tags.TagKey)'](BOSSES_TAG)
     }
   } catch (e) {
     inTag = false
@@ -246,15 +249,26 @@ let bossDamageWindowMap = {}
 
 function getEntityKey(entity) {
   if (!entity) return 'null'
-  return String(entity.getStringUUID())
+  if (typeof entity.getStringUuid === 'function') return String(entity.getStringUuid())
+  if (entity.stringUuid != null) return String(entity.stringUuid)
+  if (typeof entity.getStringUUID === 'function') return String(entity.getStringUUID())
+  if (typeof entity.getUuid === 'function') return String(entity.getUuid())
+  if (entity.uuid != null) return String(entity.uuid)
+  if (typeof entity.getUUID === 'function') return String(entity.getUUID())
+  return String(entity.getId())
 }
 
 function getLevelTime(entity) {
-  return entity && entity.level ? Number(entity.level.getGameTime()) : 0
+  if (!entity || !entity.level) return 0
+  let lvl = entity.level
+  if (typeof lvl.getTime === 'function') return Number(lvl.getTime())
+  if (lvl.time != null) return Number(lvl.time)
+  if (typeof lvl.getGameTime === 'function') return Number(lvl.getGameTime())
+  return Number(lvl.gameTime || 0)
 }
 
 function isAdminVoidKill(source) {
-  return source['is(net.minecraft.tags.TagKey)']($DamageTypeTags.BYPASSES_INVULNERABILITY) && source.entity == null && source.actual == null
+  return source['is(net.minecraft.tags.TagKey)']($DamageTypeTags.BYPASSES_INVULNERABILITY) && source.actual == null && source.immediate == null && source.entity == null
 }
 
 function getBossWindowState(boss, profile) {
@@ -449,7 +463,7 @@ NativeEvents.onEvent($EventPriority.HIGH, $LivingIncomingDamageEvent, event => {
   if (!entity || entity.level.clientSide || event.isCanceled() || entity.isPlayer()) return
 
   let source = event.source
-  let attacker = source.entity || source.actual
+  let attacker = source.actual || source.entity
   if (!attacker || !attacker.isPlayer()) return
 
   let now = getLevelTime(entity)
@@ -499,7 +513,7 @@ NativeEvents.onEvent($EventPriority.NORMAL, $LivingDamagePre, event => {
   if (!entity || entity.level.clientSide) return
 
   let source = event.source
-  let attacker = source.entity || source.actual
+  let attacker = source.actual || source.entity
 
   // Soft diminishing-returns curve on player hit spikes (+ Oritech clamps & PvP burst cap)
   if (attacker && attacker.isPlayer()) {
@@ -614,7 +628,7 @@ NativeEvents.onEvent($EventPriority.HIGHEST, $LivingDamagePost, event => {
     let win = getBossWindowState(entity, getBossProfile(entity))
     win.state.spent += Math.max(0.0, Number(event.newDamage))
   }
-  let attacker = source ? (source.entity || source.actual) : null
+  let attacker = source ? (source.actual || source.entity) : null
   if (attacker && attacker.isPlayer() && entity.invulnerableTime < 10) {
     entity.invulnerableTime = 10
   }
@@ -629,7 +643,7 @@ NativeEvents.onEvent($EventPriority.NORMAL, $LivingDropsEvent, event => {
   if (!rule) return
 
   let source = event.source
-  let directKiller = (source && (source.entity || source.actual)) || null
+  let directKiller = (source && (source.actual || source.entity)) || null
   let killer = (directKiller && directKiller.isPlayer()) ? directKiller : entity.killCredit
   if (!killer || !killer.isPlayer() || killer instanceof $FakePlayer) return
 
@@ -646,7 +660,7 @@ NativeEvents.onEvent($EventPriority.HIGHEST, $LivingIncomingDamageEvent, event =
   if (target.isCreative() || target.isSpectator()) return
 
   let source = event.source
-  let attacker = source.entity || source.actual
+  let attacker = source.actual || source.entity
   if (!isBossEntity(attacker)) return
 
   syncBossHpScaling(attacker)
@@ -673,9 +687,10 @@ NativeEvents.onEvent($EventPriority.HIGHEST, $LivingIncomingDamageEvent, event =
   // Prevent 100%-absorption suits (MekaSuit / Draconic Shields / Infinity / Quantum) from AFK-tanking bosses at 0 HP loss
   if (opPieces > 0 && target.invulnerableTime <= 10) {
     let bleedPct = 0.03 * opPieces // 3% to 12% Max HP per boss hit window
-    let bleed = Math.max(2.0, target.maxHealth * bleedPct)
-    if (target.health > 1.0) {
-      target.setHealth(Math.max(1.0, target.health - bleed))
+    let bleed = Math.max(2.0, Number(target.getMaxHealth()) * bleedPct)
+    let curHp = Number(target.getHealth())
+    if (curHp > 1.0) {
+      target.setHealth(Math.max(1.0, curHp - bleed))
     }
     target.potionEffects.add($MobEffects.WITHER, 60, 1, false, true)
   }
